@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-29",
+  "scope": "nasional",
+  "published_at": "2026-11-29T05:46:03+07:00",
+  "coverage": {
+    "from": "2026-11-28T05:46:03+07:00",
+    "to": "2026-11-29T05:46:03+07:00"
+  },
+  "generated_at": "2026-11-29T05:46:03+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 12,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_peresmian_gedung_harapan_kita_519f",
+      "angle": "Peresmian gedung hibah Jepang senilai Rp 1 triliun; tarif dan jaminan pasien belum jelas",
+      "kicker": "Kesehatan",
+      "title": "Prabowo Resmikan RS Harapan Kita-Tokushukai Hibah Rp 1 T",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Gedung Harapan Kita-Tokushukai dibangun dengan hibah 10 miliar yen (sekitar Rp 1 triliun) sejak Oktober 2024 dan menambah 462 tempat tidur.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:46:03+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto meresmikan Gedung Harapan Kita-Tokushukai di kawasan Tomang, Jakarta Barat, Sabtu (28/11/2026). Menurut pantauan detikcom ia tiba sekitar pukul 15.00 WIB, sementara okezone.com mencatat 15.05 WIB, selisih beberapa menit yang muncul di dua laporan lapangan. Ia didampingi Menko PMK Sugiono, Menkes Budi Gunadi Sadikin, Mensesneg Prasetyo Hadi, dan Seskab Teddy Indra Wijaya. Dalam sambutannya Prabowo menyatakan meresmikan gedung itu, menekan sirene bersama, lalu menandatangani prasasti. Ia juga berkelakar takut kepada dokter dan jarum suntik meski pernah menjadi tentara, seperti dilaporkan beberapa media pada hari yang sama.",
+        "Gedung ini berdiri dalam satu kawasan dengan Rumah Sakit Jantung dan Pembuluh Darah Harapan Kita. Laporan soal jumlah lantainya berbeda: satu laporan detik.com menyebut 22 lantai, laporan detik.com lainnya menyebut 23 lantai, sedangkan keduanya sepakat ada tiga basement. Helipad ditempatkan di lantai 22 untuk mempercepat penanganan kegawatdaruratan. Fasilitas yang paling disorot adalah layanan operasi bedah jantung dengan teknologi robotik, yang digambarkan sebagai bagian dari transformasi menuju standar global. Sampai berita ini disusun, belum ada penjelasan resmi mengenai selisih jumlah lantai tersebut.",
+        "Menurut laman Kemenkes yang dikutip sejumlah media, gedung ini dibangun dengan nilai hibah 10 miliar yen atau sekitar Rp 1 triliun. Pembangunan berjalan sejak Oktober 2024 oleh Tokushukai Medical Corporation dari Jepang, bekerja sama dengan Kementerian Kesehatan, dengan PTPP sebagai kontraktor utama. Yang belum jelas adalah siapa yang menandatangani kerja sama Indonesia-Jepang untuk proyek ini; bahan yang ada hanya menyebut pihak yang terlibat, bukan nama penanda tangan atau tanggal penandatanganannya. Dubes RI untuk Jepang Nurmala Kartini hadir dalam peresmian, tetapi kehadirannya belum tentu berarti ia menandatangani naskah kerja sama itu.",
+        "Kapasitas layanan disebut akan berlipat. Saat ini RS Harapan Kita memiliki 414 tempat tidur, dan gedung baru menambah 462 tempat tidur. Selain ruang perawatan, Menkes Budi Gunadi Sadikin mengumumkan bahwa rumah sakit ini menjadi pusat pelatihan dokter berstandar Jepang untuk meningkatkan sumber daya manusia kesehatan. Pada hari yang sama ia juga menyampaikan bahwa Luhut Binsar Pandjaitan kini dirawat di RS Harapan Kita dan tidak perlu lagi berobat ke luar negeri. Rincian jenis ruang, jumlah kamar operasi, dan pembagian layanan antara gedung lama dan baru belum diuraikan dalam bahan.",
+        "Beberapa hal yang paling sering ditanyakan pembaca belum terjawab. Pertama, kapan gedung mulai menerima pasien: bahan hanya menyebut peresmian, bukan tanggal operasional. Kedua, tarif layanan, termasuk apakah bedah robotik dikenakan biaya tambahan. Ketiga, jaminan layanan bagi pasien tidak mampu, misalnya apakah pasien BPJS atau penerima bantuan biaya bisa mengakses seluruh fasilitas baru. Tidak ada pernyataan resmi soal ketiganya dalam bahan yang tersedia, sehingga detail itu belum bisa dipastikan. Yang tercatat hanya komitmen umum Prabowo agar pemerintah terus mengupayakan pelayanan kesehatan terbaik."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa itu RS Harapan Kita-Tokushukai?",
+          "a": "Gedung baru di kawasan RS Jantung dan Pembuluh Darah Harapan Kita, Jakarta, berlantai puluhan dengan helipad dan layanan bedah jantung robotik.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8774162/prabowo-tinjau-gedung-rs-harapan-kita-tokushukai-didampingi-sugiono-budi-gunadi"
+          }
+        }
+      ],
+      "action": "Periksa pengumuman resmi Kemenkes soal jadwal layanan dan tarif sebelum berobat ke gedung baru ini.",
+      "image": {
+        "url": "assets/890684a3ff.webp",
+        "credit": "okezone.com",
+        "alt": "Prabowo Resmikan RS Harapan Kita-Tokushukai Hibah Rp 1 T"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/28/337/3256774/prabowo-hadiri-peresmian-gedung-harapan-kita-tokushukai",
+          "published_at": "2026-11-28T15:43:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8774162/prabowo-tinjau-gedung-rs-harapan-kita-tokushukai-didampingi-sugiono-budi-gunadi",
+          "published_at": "2026-11-28T15:36:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261128161544-32-1432699/prabowo-saya-dulu-tentara-tapi-saya-takut-dokter",
+          "published_at": "2026-11-28T16:20:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/prabowo-saya-dulu-tentara-tapi-saya-takut-sama-dokter-iejB",
+          "published_at": "2026-11-28T20:10:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1777413/15/akui-takut-sama-dokter-prabowo-saya-dulu-tentara-tapi-kalau-lihat-suntikan-saya-nervous-1795875119",
+          "published_at": "2026-11-28T21:12:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Akui Takut Sama Dokter, Prabowo: Saya Dulu Tentara, Tapi Kalau Lihat Suntikan Saya Nervous",
+          "url": "https://nasional.sindonews.com/read/1777413/15/akui-takut-sama-dokter-prabowo-saya-dulu-tentara-tapi-kalau-lihat-suntikan-saya-nervous-1795875119",
+          "at": "2026-11-28T21:12:35+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Prabowo: Saya Dulu Tentara, tapi Saya Takut Sama Dokter",
+          "url": "https://tirto.id/prabowo-saya-dulu-tentara-tapi-saya-takut-sama-dokter-iejB",
+          "at": "2026-11-28T20:10:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo: Saya Dulu Tentara, Tapi Saya Takut Dokter",
+          "url": "https://www.cnnindonesia.com/nasional/20261128161544-32-1432699/prabowo-saya-dulu-tentara-tapi-saya-takut-dokter",
+          "at": "2026-11-28T16:20:52+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_siswi_sma_malang_tewas_dikeroy_3497",
+      "angle": "Empat siswi jadi ABH, DPR minta mereka tak ikut ujian demi proses hukum",
+      "kicker": "Kriminal",
+      "title": "Empat Siswi Berstatus ABH, DPR Minta Mereka Tak Ikut Ujian",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Empat siswi ditetapkan sebagai ABH dengan jerat Pasal 80 Ayat (1)-(3) juncto Pasal 76C UU Perlindungan Anak, dan Ketua Komisi III DPR meminta mereka tidak mengi",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:46:03+07:00"
+      },
+      "body": [
+        "Polresta Malang Kota menetapkan empat siswi sebagai anak berhadapan dengan hukum (ABH) dalam kasus pengeroyokan yang menewaskan seorang siswi SMA. Penetapan itu dilakukan lewat gelar perkara pada Jumat, 27 November 2026, setelah keempatnya sebelumnya dimintai keterangan sebagai saksi. Kepala Polresta Malang Kota menyebut keempat ABH dijerat Pasal 80 Ayat (1), (2), dan (3) juncto Pasal 76C Undang-Undang Nomor 35 Tahun 2014 tentang Perlindungan Anak, lalu ditempatkan di sel khusus selama proses penanganan perkara berjalan. Status ABH belum berarti bersalah, sebab putusan tetap menunggu pengadilan. Menurut kepolisian, motif pengeroyokan adalah sakit hati seorang pelaku terhadap korban. Pemicu sakit hati itu belum diungkap, dan penyidik menyatakan masih mendalami kasusnya setelah memeriksa delapan saksi, termasuk terduga pelaku.",
+        "Ketua Komisi III DPR RI Habiburokhman meminta agar para pelaku tidak diberi kesempatan mengikuti ujian. Ia menyatakan sudah berkomunikasi dengan Kapolda Jawa Timur dan Kapolresta Malang Kota pada Sabtu, 28 November, agar tidak ada keistimewaan bagi para ABH. Menurutnya, permintaan itu dimaksudkan supaya mereka fokus mengikuti proses hukum yang menjadi konsekuensi perbuatannya dan tidak mengganggu penyidikan yang sedang berjalan. Ia juga menegaskan usia pelaku yang masih di bawah umur tidak menghilangkan pertanggungjawaban hukum, dan menyinggung praktik di Amerika Serikat sebagai pembanding, sambil menekankan proses hukum harus tetap berjalan sesuai ketentuan peraturan perundang-undangan. Sejauh bahan yang tersedia, belum ada keterangan dari pihak sekolah mengenai permintaan tersebut.",
+        "Habiburokhman menyatakan Komisi III akan berkomunikasi dengan pihak-pihak terkait dan mengawal penanganan kasus hingga keluarga korban memperoleh keadilan. Ia menekankan keadilan bagi korban dan keluarganya harus ditunjukkan sejak tahap penyidikan, dan meminta penyidik tidak mencederai keadilan dengan alasan pelaku masih berusia anak-anak. Komisi III, menurut pernyataannya, mengecam segala bentuk kekerasan terhadap anak dan meminta dugaan kekerasan yang menimpa korban diusut tuntas. Ia pun menyampaikan dukacita bagi keluarga yang ditinggalkan. Adapun tuntutan tertulis yang ditujukan khusus kepada sekolah, misalnya sanksi akademik, belum dirinci dalam bahan; yang tersedia baru permintaan agar para pelaku tidak mengikuti ujian.",
+        "Soal Komisi Perlindungan Anak Indonesia (KPAI), belum ada temuan yang tercantum dalam bahan ini, sehingga hasil pemeriksaan lembaga tersebut belum dapat diuraikan. Liputan6.com memberitakan keterangan dari seorang bernama Doli yang menyebut dua terduga pengeroyok tampak menyesal dan dua lainnya memerlukan penanganan; jabatan Doli tidak disebutkan dalam kutipan itu sehingga perannya belum jelas. Bahan lain menyebut pemindahan ke Lapas Perempuan Kelas IIA Malang dilakukan pada Jumat malam, sementara kepolisian menyatakan para ABH ditempatkan di sel khusus. Hubungan antara kedua keterangan itu, termasuk apakah sel khusus berada di lapas tersebut, belum dijelaskan.",
+        "Kronologi lengkap pengeroyokan belum dirinci dalam keterangan resmi yang tersedia. Bahan hanya menyebut korban tewas dalam peristiwa itu, penyidikan masih berjalan, dan status para pelaku dinaikkan dari saksi menjadi ABH pada 27 November setelah gelar perkara. Waktu dan tempat kejadian, awal perselisihan, serta peran masing-masing pelaku belum diumumkan. Penyebutan korban pun berbeda antarbahan: satu bahan menyebut nama Silva, bahan lain menyebut inisial SN berusia 17 tahun, siswi SMA Negeri 7 Kota Malang. Perbedaan penyebutan itu belum dijelaskan pihak berwenang, dan hingga Sabtu malam belum ada keterangan resmi yang merinci urutan peristiwanya."
+      ],
+      "explain": [
+        {
+          "q": "Apa arti status anak berhadapan dengan hukum (ABH)?",
+          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti; status ini belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran DPR dalam penanganan kasus seperti ini?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Habiburokhman dalam perkara ini?",
+          "a": "Ketua Komisi III DPR RI yang mengawal kasus penganiayaan siswi SMAN 7 Malang dan menegaskan pentingnya keadilan serta proses hukum yang adil.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8773745/komisi-iii-dpr-kawal-kasus-siswi-sma-di-malang-tewas-dikeroyok"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi kepolisian dan sekolah soal larangan ujian sebelum menyimpulkan hasil penyidikan.",
+      "image": {
+        "url": "assets/0f723fa213.webp",
+        "credit": "liputan6.com",
+        "alt": "Empat Siswi Berstatus ABH, DPR Minta Mereka Tak Ikut Ujian"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8773745/komisi-iii-dpr-kawal-kasus-siswi-sma-di-malang-tewas-dikeroyok",
+          "published_at": "2026-11-28T09:27:41+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8344280/4-terduga-pengeroyok-siswi-sma-malang-dipindahkan-ke-lapas",
+          "published_at": "2026-11-28T11:34:40+07:00",
+          "tier": 3,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "4 Terduga Pengeroyok Siswi SMA Malang Dipindahkan ke Lapas",
+          "url": "https://www.liputan6.com/news/read/8344280/4-terduga-pengeroyok-siswi-sma-malang-dipindahkan-ke-lapas",
+          "at": "2026-11-28T11:34:40+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Komisi III DPR Kawal Kasus Siswi SMA di Malang Tewas Dikeroyok",
+          "url": "https://news.detik.com/berita/d-8773745/komisi-iii-dpr-kawal-kasus-siswi-sma-di-malang-tewas-dikeroyok",
+          "at": "2026-11-28T09:27:41+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_imigrasi_gagalkan_39_wni_ke_ru_7934",
+      "angle": "Penundaan 39 keberangkatan ke Rusia membuka modus perekrutan dan celah pengawasan.",
+      "kicker": "Kriminal",
+      "title": "Imigrasi Tunda 39 WNI ke Rusia, Sebut Mereka Korban TPPO",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Imigrasi menunda keberangkatan 39 WNI ke Rusia karena diduga korban TPPO tentara bayaran.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:46:03+07:00"
+      },
+      "body": [
+        "Direktorat Jenderal Imigrasi menunda keberangkatan 39 warga negara Indonesia yang akan berangkat ke Rusia. Penundaan itu disampaikan Dirjen Imigrasi Hendarsam Marantoko di Grand Sahid Jaya, Jakarta, Sabtu (28/11/2026). Menurut keterangannya, puluhan orang tersebut terindikasi kuat sebagai korban tindak pidana perdagangan orang yang direkrut untuk dijadikan tentara bayaran. Ia menyebut angka 39 sebagai jumlah yang ditahan langkah keberangkatannya berdasarkan bukti yang dinilai valid, bukan dugaan awal belaka. Pengumuman ini muncul di tengah penyidikan Polri atas jaringan perekrutan dengan modus serupa, sehingga kasusnya tidak berdiri sendiri.",
+        "Angka yang sama muncul di tiga pemberitaan pada hari itu. Detik.com dan CNN Indonesia sama-sama menulis 39 orang, sedangkan Tirto.id merangkumnya sebagai penundaan keberangkatan 39 WNI yang diduga korban TPPO bermodus perekrutan tentara bayaran ke Rusia. Tujuan yang disebut adalah Rusia. Satu-satunya kota di Rusia yang muncul dalam bahan adalah Moskow, dan itu pun dalam konteks tawaran lowongan sebagai office boy, bukan sebagai lokasi penempatan militer. Rincian kota tujuan akhir, unit penempatan, atau jadwal keberangkatan yang dibatalkan tidak dijelaskan dalam bahan.",
+        "Istilah tentara bayaran dipakai dalam pernyataan Imigrasi dan dalam pemberitaan soal penyidikan Polri, tetapi bahan tidak memuat definisi hukumnya. Bahan juga tidak menjelaskan apakah ke-39 orang itu sudah menandatangani kontrak, sudah menerima uang muka, atau baru sampai tahap pendaftaran. Yang tergambar hanya dua hal: mereka dijanjikan pekerjaan tertentu, lalu diarahkan ke jalur militer setelah tiba di Rusia. Seberapa jauh keterlibatan mereka dalam latihan militer juga tidak dirinci, termasuk apakah ada di antara mereka yang sempat bertugas.",
+        "Dasar penundaan dijelaskan sebagai gabungan data dan hasil koordinasi dengan kepolisian. Menurut Hendarsam, pihaknya melakukan tindakan intercept, yakni mencegat keberangkatan sebelum orang yang bersangkutan keluar dari Indonesia. Ia tidak merinci dokumen atau temuan apa yang membuat bukti itu disebut valid, juga tidak menyebut apakah penundaan berlaku untuk satu jadwal tertentu atau untuk semua rencana perjalanan ke Rusia. Yang tersirat dari pernyataannya, langkah ini diposisikan sebagai perlindungan bagi calon korban, bukan sebagai hukuman atas pelanggaran yang sudah terbukti.",
+        "Soal tempat penampungan setelah penundaan, bahan tidak memberi keterangan apa pun. Tidak ada penyebutan rumah singgah, balai, kantor imigrasi tertentu, maupun lokasi penampungan sementara. Karena itu, di mana ke-39 orang itu berada sekarang belum dapat dipastikan dari pemberitaan yang tersedia. Yang disebut hanyalah rencana memasukkan mereka ke dalam daftar subject of interest agar tidak mencoba berangkat lagi di kemudian hari. Status mereka sebagai saksi, korban, atau calon tersangka juga belum diuraikan, begitu pula apakah mereka masih berada di wilayah Jakarta atau sudah kembali ke daerah masing-masing.",
+        "Modus perekrutan terbaca dari kasus seorang pria berinisial HS (38), warga Desa Tunjungseto, Kecamatan Sempor, Kabupaten Kebumen, Jawa Tengah. Kepala Kantor Imigrasi Purworejo Irwan Oktora Putra mengatakan HS awalnya melamar pekerjaan sebagai office boy di Moskow melalui grup lowongan kerja online yang menjanjikan gaji hingga puluhan juta rupiah. Setibanya di Rusia, melalui seorang penghubung, ia justru diarahkan mengikuti pelatihan militer. Pola itu menggabungkan janji kerja formal sebagai pintu masuk dengan pengalihan peran setelah korban berada jauh dari jangkauan keluarga.",
+        "Menurut Hendarsam, janji dan iming-iming yang ditawarkan para perekrut tidak pernah terwujud setibanya korban di negara tujuan. Sebaliknya, korban dihadapkan pada risiko tinggi. Ia menggambarkan mereka sebagai umpan peluru di sana. Pernyataan itu tidak dirinci per orang dan tampaknya merangkum pola dari kasus-kasus yang ditangani, bukan hasil pemeriksaan menyeluruh atas seluruh 39 orang. Bahan juga tidak memuat berapa lama proses perekrutan berlangsung, berapa biaya yang sudah dibayarkan korban, atau siapa yang membiayai keberangkatan mereka.",
+        "Identitas perekrut belum disebut. Bahan hanya menyatakan Polri tengah mengusut berbagai perkara jaringan TPPO bermodus pengiriman WNI sebagai tentara bayaran ke Rusia, dan sejumlah tersangka yang berperan sebagai perekrut telah ditahan. Nama, jumlah tersangka, maupun bentuk jaringan di baliknya tidak diuraikan. Titik perekrutan yang disebut adalah lima wilayah hasil patroli siber Imigrasi, yakni Medan, Malang, Banyumas, Bali, dan Kebumen. Dari lima wilayah itu, Kebumen muncul dalam bahan sebagai lokasi korban HS, tetapi tidak dijelaskan apakah 39 orang yang ditunda berasal dari wilayah yang sama.",
+        "Kasus HS disebut sebagai salah satu korban yang berujung kematian. Bahan menyatakan ia diduga menjadi korban TPPO setelah dikirim ke Rusia dan dijadikan tentara bayaran, lalu dikabarkan meninggal dunia usai tertipu tawaran lowongan kerja palsu. Kronologi kematiannya tidak dirinci, termasuk kapan dan dalam keadaan apa ia meninggal. Pengungkapan kasus ini bermula dari patroli siber Imigrasi yang menemukan indikasi perekrutan ilegal di lima wilayah tadi, lalu ditindaklanjuti setelah Polresta Jakarta Barat merilis informasi soal pengiriman WNI ke Rusia. Urutan waktu kedua temuan itu tidak dijelaskan lebih jauh.",
+        "Langkah Polri yang tercatat di bahan adalah penyidikan dan penahanan sejumlah tersangka perekrut. Tidak ada keterangan tentang pasal yang dipakai, jumlah korban yang sudah masuk berkas penyidikan, atau apakah 39 orang yang ditunda keberangkatannya termasuk di dalamnya. Keterangan dari Kementerian Luar Negeri juga tidak ada dalam bahan. Apakah Kemenlu akan memfasilitasi pemulangan, mendampingi korban, atau berkoordinasi dengan otoritas Rusia, belum diumumkan dalam pemberitaan yang tersedia. Pembaca perlu menunggu keterangan resmi untuk bagian ini, karena urusan warga negara di luar negeri biasanya melibatkan lebih dari satu lembaga.",
+        "Di sisi pencegahan, Imigrasi mengandalkan petugas imigrasi pembina desa di desa binaan yang menurut Hendarsam rata-rata berada di kantong-kantong TPPO. Penyuluhan tatap muka tetap dilakukan, tetapi sosialisasi diperluas secara digital. Ia menilai mengumpulkan 10 sampai 20 orang kurang efektif dibandingkan membuat video tentang masalah TPPO, karena pesan yang sama bisa menjangkau lebih banyak calon korban. Bahan tidak menyebut desa mana saja yang masuk kategori binaan, berapa jumlah petugas yang dikerahkan, atau bagaimana video itu disebarkan ke kelompok sasaran.",
+        "Program desa binaan itu bersifat pencegahan, bukan penindakan terhadap perekrut. Bahan tidak memuat angka hasilnya, misalnya berapa orang yang berhasil dicegah berangkat atau berapa laporan warga yang ditindaklanjuti. Tidak ada pula keterangan apakah program itu menyentuh lima wilayah yang disebut dalam patroli siber. Dengan kata lain, yang tersedia hanyalah gambaran cara kerja, bukan ukuran keberhasilan. Pembaca tidak bisa menyimpulkan dari bahan ini bahwa penyuluhan sudah cukup atau justru belum berjalan.",
+        "Hendarsam juga menyoroti persoalan lapangan pekerjaan sebagai pemicu warga tergiur tawaran kerja di luar negeri. Ia mengingatkan pemerintah saat ini sedang gencar membuka lapangan pekerjaan di dalam negeri. Kalimat itu disampaikan sebagai penjelasan konteks, bukan hasil penelitian tentang sebab korban menerima tawaran. Bahan tidak memuat data pengangguran, jumlah pencari kerja, atau perbandingan upah yang bisa menguatkan kaitan tersebut. Karena itu, hubungan antara sempitnya lapangan kerja dan keputusan berangkat masih berstatus penjelasan pejabat, bukan angka yang terukur.",
+        "Ada perbedaan kecil yang perlu dicatat. Detik.com menulis nama Dirjen Imigrasi sebagai Hendarsam Marantoko, sedangkan CNN Indonesia menulisnya Hendarsan Marantoko. Keduanya mengutip pernyataan yang sama dari acara yang sama pada hari yang sama, dan CNN Indonesia menyebut laporannya melansir Detik. Perbedaan itu tampak sebagai salah ketik, bukan dua orang berbeda. Tidak ada bahan yang memuat keterangan resmi soal ejaan namanya. Untuk menghindari kekeliruan, sebutan yang dipakai dalam tulisan ini mengikuti versi Detik.com, sumber yang lebih lengkap mengutip pernyataannya.",
+        "Bila diringkas, Ditjen Imigrasi menggagalkan keberangkatan 39 WNI yang diduga korban TPPO untuk dijadikan tentara bayaran di Rusia. Namun bagian terpentingnya justru masih gelap: siapa perekrut yang sudah ditahan, bagaimana 39 orang itu direkrut, apakah mereka sudah menyerahkan sejumlah uang, dan apa status mereka sekarang. Bahan juga tidak memuat keterangan tentang pendampingan psikologis, pemulangan bagi korban yang telanjur berangkat, atau bentuk kerja sama dengan otoritas Rusia. Semua itu belum dijawab oleh pemberitaan hari ini, dan menebaknya justru berisiko menyesatkan pembaca.",
+        "Bagi pembaca yang jarang membuka media sosial, kasus ini lebih berguna dibaca sebagai peringatan tentang bentuk tawaran kerja. Dalam kasus yang diuraikan bahan, pintu masuknya adalah lowongan yang tampak lazim, yakni office boy, dengan gaji puluhan juta, ditawarkan lewat grup percakapan online. Peralihan ke pelatihan militer baru terjadi setelah korban tiba di negara tujuan. Karena itu, yang perlu diperiksa bukan hanya negaranya, tetapi juga siapa yang mengurus keberangkatan, dokumen penempatan apa yang dijanjikan, dan apakah jalur itu tercatat resmi."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud imigrasi?",
+          "a": "Menurut bahan latar, imigrasi adalah perpindahan orang dari suatu negara-bangsa ke negara lain tempat ia bukan warga negara. Istilah itu biasanya merujuk pada perpindahan untuk menetap, sedangkan pendatang jangka pendek tidak dianggap imigran.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Imigrasi"
+          }
+        },
+        {
+          "q": "Mengapa keberangkatan pekerja ke luar negeri masuk wilayah pengawasan imigrasi?",
+          "a": "Bahan latar mencatat migrasi pekerja musiman sering dianggap sebagai bentuk imigrasi, sehingga perpindahan orang untuk bekerja di negara lain berada dalam jangkauan pengawasan keimigrasian, termasuk saat keberangkatan di perbatasan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Imigrasi"
+          }
+        },
+        {
+          "q": "Apa inti peristiwa yang dirangkum bahan latar?",
+          "a": "Ringkasan bahan latar menyebut Ditjen Imigrasi menggagalkan keberangkatan 39 WNI yang diduga korban TPPO untuk dijadikan tentara bayaran di Rusia.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8774127/imigrasi-gagalkan-keberangkatan-39-wni-diduga-korban-tppo-tentara-bayaran-rusia"
+          }
+        }
+      ],
+      "action": "Periksa agen dan dokumen penempatan resmi sebelum menerima tawaran kerja di luar negeri.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/39-wni-diduga-korban-tppo-imigrasi-tunda-keberangkatan-ke-rusia-iejr",
+          "published_at": "2026-11-28T16:27:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261128155344-12-1432692/imigrasi-gagalkan-keberangkatan-39-wni-ke-rusia-diduga-korban-tppo",
+          "published_at": "2026-11-28T17:20:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8774127/imigrasi-gagalkan-keberangkatan-39-wni-diduga-korban-tppo-tentara-bayaran-rusia",
+          "published_at": "2026-11-28T15:01:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Imigrasi menahan keberangkatan 39 WNI ke Rusia karena diduga korban TPPO tentara bayaran, tetapi perekrut dan tempat penampungan belum jelas.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "3",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Imigrasi Gagalkan Keberangkatan 39 WNI ke Rusia, Diduga Korban TPPO",
+          "url": "https://www.cnnindonesia.com/nasional/20261128155344-12-1432692/imigrasi-gagalkan-keberangkatan-39-wni-ke-rusia-diduga-korban-tppo",
+          "at": "2026-11-28T17:20:00+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "39 WNI Diduga Korban TPPO, Imigrasi Tunda Keberangkatan ke Rusia",
+          "url": "https://tirto.id/39-wni-diduga-korban-tppo-imigrasi-tunda-keberangkatan-ke-rusia-iejr",
+          "at": "2026-11-28T16:27:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_harga_bbm_subsidi_2027_e658",
+      "angle": "Pemerintah dan DPR bersuara setelah OECD menyarankan subsidi BBM diganti bantuan tunai.",
+      "kicker": "Nasional",
+      "title": "Subsidi BBM 2027: Airlangga Bicara, DPR Sebut Kenaikan Bisa Rasional",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Airlangga Hartarto memastikan tidak ada kenaikan harga BBM subsidi sampai akhir 2026, sementara keputusan untuk 2027 belum diumumkan.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:46:03+07:00"
+      },
+      "body": [
+        "Isu harga bahan bakar minyak bersubsidi kembali mencuat setelah kantor berita Reuters memberitakan bahwa pemerintah disebut sedang mempertimbangkan menaikkan harga BBM bersubsidi pada awal 2027. Menurut pemberitaan yang dikutip CNBC Indonesia, langkah itu akan menjadi kenaikan pertama dalam lima tahun dan disebut terkait harga minyak global yang tinggi serta rupiah yang melemah. Rapat pembahasan proposal tersebut digelar pekan lalu dan dihadiri pejabat Bank Indonesia, Pertamina, Danantara, serta Kementerian Koordinator Bidang Perekonomian. Perlu dicatat, sampai saat ini semuanya masih berupa isu yang beredar di media, bukan keputusan resmi.",
+        "Menanggapi hal itu, Menteri Koordinator Bidang Perekonomian Airlangga Hartarto tidak menjelaskan berapa harga BBM bersubsidi pada 2027. Ia hanya memastikan harga tidak naik sampai akhir tahun ini, sesuai yang selama ini disampaikan Presiden Prabowo Subianto. “Sampai akhir tahun ini tidak ada (kenaikan BBM subsidi),” ujar Airlangga seperti dikutip CNBC Indonesia, Sabtu (28/11/2026). Pernyataan itu menutup kemungkinan kenaikan dalam hitungan pekan tersisa, tetapi tidak menjawab apa yang akan terjadi setelah 2026. Soal pagu subsidi BBM untuk 2027, bahan yang ada belum menyebutkan angkanya, sehingga besaran yang diusulkan belum bisa dipastikan.",
+        "Pembahasan ini muncul setelah OECD memberi saran kepada Indonesia untuk mengurangi subsidi BBM yang diberikan secara luas. Dalam OECD Economic Surveys: Indonesia 2026, lembaga itu menyarankan subsidi diganti secara bertahap dengan bantuan tunai yang lebih tepat sasaran. Menurut OECD, subsidi BBM secara tidak proporsional lebih menguntungkan kelompok kaya: 20 persen rumah tangga terkaya menikmati sekitar 46 persen total subsidi pada 2019, sedangkan 40 persen rumah tangga terbawah hanya menerima 18 persen. OECD juga menilai subsidi BBM menghambat target iklim. Dalam APBN 2026, subsidi energi dan kompensasi diperkirakan sekitar 1,4 persen dari PDB, dan berpotensi mendekati 2 persen bila konflik di Timur Tengah berlanjut.",
+        "Dari DPR, Mukhamad Misbakhun menilai kenaikan harga BBM bersubsidi bisa menjadi langkah rasional untuk mengurangi tekanan pada ruang fiskal. Ia menyatakan baru mendapatkan informasi soal itu dan menegaskan keputusan harus mempertimbangkan besaran kenaikan serta daya beli masyarakat. Misbakhun mengingatkan harga BBM berkaitan langsung dengan inflasi, tarif transportasi, biaya logistik, dan harga barang. Ia juga menyebut pengurangan subsidi berpotensi membuka ruang fiskal untuk kegiatan yang lebih produktif, asalkan bentuknya jelas. Mengenai kompensasi energi, ia meminta hal itu dikonfirmasi kepada Menteri Keuangan karena komisinya belum menerima laporan. Artikel yang sama menyebutnya sebagai Ketua Komisi XII di bagian awal dan Ketua Komisi XI di bagian lain, sehingga nomor komisinya perlu dipastikan.",
+        "Sejumlah pertanyaan penting belum terjawab dari bahan yang ada. Tidak ada angka pagu subsidi BBM yang diusulkan untuk 2027, dan tidak ada pernyataan resmi yang secara eksplisit menolak atau mendukung perubahan harga. Apakah harga BBM nonsubsidi ikut disesuaikan juga belum disebut. Begitu pula kapan keputusan akhir diambil dan siapa yang memutuskan; bahan hanya menyebut proposal dibahas dalam rapat pekan lalu tanpa menyebut jadwal keputusan. Yang tercatat hanyalah penegasan Airlangga bahwa tidak ada kenaikan sampai akhir 2026 dan penilaian Misbakhun bahwa kenaikan bisa rasional dengan syarat tertentu. Pembaca sebaiknya menunggu pengumuman resmi pemerintah atau dokumen APBN 2027 sebelum menyimpulkan."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud batas harga jual BBM bersubsidi?",
+          "a": "Batas harga jual bahan bakar bersubsidi yang ditetapkan pemerintah; penjualan di atas batas itu melanggar aturan dan bisa dikenai sanksi.",
+          "source": {
+            "outlet": "ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran DPR dalam kebijakan subsidi?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Benarkah harga BBM subsidi naik pada 2027?",
+          "a": "Sampai bahan ini disusun, itu masih berupa pertanyaan dan kabar yang beredar; belum ada keputusan resmi soal kenaikan pada 2027.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261128103222-4-789286/ramai-soal-harga-bbm-subsidi-2027-airlangga-dpr-buka-suara"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi APBN 2027 dan cek apakah pagu subsidi BBM berubah atau harga nonsubsidi ikut naik.",
+      "image": {
+        "url": "assets/41ae901a3f.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Subsidi BBM 2027: Airlangga Bicara, DPR Sebut Kenaikan Bisa Rasional"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261128103222-4-789286/ramai-soal-harga-bbm-subsidi-2027-airlangga-dpr-buka-suara",
+          "published_at": "2026-11-28T12:45:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261128130216-85-1432654/dpr-respons-rekomendasi-oecd-agar-ri-kurangi-subsidi-bbm",
+          "published_at": "2026-11-28T14:17:43+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_imigrasi_cegah_dua_wni_ke_rusi_2ecd",
+      "angle": "Imigrasi membantah serangan siber; jumlah data yang diklaim bocor masih simpang siur.",
+      "kicker": "Nasional",
+      "title": "Imigrasi Bantah Klaim Kebocoran Jutaan Data Paspor WNI",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Imigrasi menyatakan tidak ada indikasi serangan siber pada sistem penyimpanan datanya, sementara jumlah data yang diklaim bocor belum terkonfirmasi.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:46:03+07:00"
+      },
+      "body": [
+        "Direktur Jenderal Imigrasi Hendarsam Marantoko membantah dugaan kebocoran jutaan data paspor Warga Negara Indonesia. Ia menyatakan tidak ada indikasi serangan siber pada sistem penyimpanan data mereka hingga Sabtu (28/11). Menurutnya, pihaknya sudah mengamankan data yang beredar terkait pihak yang disebut menyerang keamanan mereka, sekaligus melakukan investigasi dan validasi untuk menelusuri sumber informasi itu. Ia menambahkan, perkembangan hasil investigasi akan disampaikan secara berkala. Dugaan ini sendiri berasal dari kelompok bernama HYFLOCK, yang mengklaim berhasil mengakses situs milik jaringan internal Kementerian Imigrasi pada Kamis (26/11). Kelompok itu mengaku memperoleh jutaan berkas paspor WNI, mencakup nomor paspor hingga sidik jari dan data biometrik lainnya.",
+        "Soal jumlah, angka yang beredar masih simpang siur: ada yang menyebut 90 juta hingga 190 juta berkas, dan belum ada pihak yang dapat mengonfirmasi angka itu. Sampai keterangan ini disampaikan, belum jelas apakah sudah ada penyelidikan resmi lanjutan atau laporan dari warga yang menjadi korban; detail tersebut belum diumumkan. Yang ditegaskan Imigrasi baru sebatas penyangkalan adanya serangan siber dan janji penyampaian hasil investigasi secara berkala. Angka 90–190 juta sebaiknya belum dianggap sebagai jumlah final; keterangan berikutnya dari pihak berwenang masih ditunggu untuk mengetahui seberapa luas dampaknya."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud dengan imigrasi?",
+          "a": "Imigrasi adalah perpindahan orang dari suatu negara-bangsa ke negara lain, tempat ia bukan warga negara; istilah ini biasanya merujuk pada perpindahan untuk menetap permanen, bukan kunjungan singkat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Imigrasi"
+          }
+        },
+        {
+          "q": "Siapa yang dimaksud WNI?",
+          "a": "Warga Negara Indonesia adalah orang yang diakui oleh undang-undang sebagai warga negara Republik Indonesia, dan memperoleh dokumen kependudukan seperti KTP serta nomor identitas unik.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Warga_Negara_Indonesia"
+          }
+        },
+        {
+          "q": "Siapa Hendarsam Marantoko?",
+          "a": "Ia adalah Direktur Jenderal Imigrasi yang buka suara menanggapi isu jutaan data paspor WNI yang diduga bocor.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261128144629-12-1432673/imigrasi-buka-suara-terkait-jutaan-paspor-wni-bocor"
+          }
+        }
+      ],
+      "action": "Tahan diri membagikan nomor paspor atau data biometrik Anda, dan pantau keterangan resmi Imigrasi soal hasil investigasi.",
+      "image": {
+        "url": "assets/2bc6d8d3ac.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Imigrasi Bantah Klaim Kebocoran Jutaan Data Paspor WNI"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261128144629-12-1432673/imigrasi-buka-suara-terkait-jutaan-paspor-wni-bocor",
+          "published_at": "2026-11-28T16:12:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-11-23",
+      "previous_edition": "2026-11-28",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_tarif_listrik_puerto_rico_melo_6b61",
+      "angle": "Ribuan warga Puerto Riko turun ke jalan di San Juan memprotes tarif listrik tertinggi",
+      "kicker": "Ekonomi",
+      "title": "Ribuan Warga Puerto Riko Protes Tarif Listrik yang Melonjak",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Media lokal memperkirakan sekitar 8.000 orang mengikuti demonstrasi di San Juan pada 27 November 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:46:03+07:00"
+      },
+      "body": [
+        "Ribuan warga Puerto Riko turun ke jalan di ibu kota San Juan pada Jumat (27/11/2026) waktu setempat dalam aksi bertajuk \"Hari Kemarahan Nasional\". Menurut CNBC Indonesia yang mengutip Al Jazeera, demonstrasi digerakkan sekitar 30 kelompok, mulai dari serikat pekerja hingga organisasi keagamaan, dan diikuti pensiunan, mahasiswa, sopir bus, serta warga lain. Media lokal memperkirakan massa sekitar 8.000 orang. Aksi ini dicatat sebagai salah satu demonstrasi terbesar di teritori Amerika Serikat tersebut sejak Gubernur Jenniffer Gonzalez menjabat pada Januari 2025. Massa menduduki dan memaksa penutupan salah satu jalan raya utama pulau sambil mengenakan bendera Puerto Riko, termasuk bendera era sebelum 1952, sebagai simbol kebanggaan budaya sekaligus perlawanan.",
+        "Pemicu kemarahan warga adalah tagihan listrik. Berdasarkan data Administrasi Informasi Energi AS (EIA) yang dikutip CNBC Indonesia, tagihan bulanan sebagian pelanggan residensial melonjak sekitar 18%, dengan tarif per kilowatt-hour jauh melampaui rata-rata pelanggan di daratan utama AS. Sejumlah pengunjuk rasa menuding Luma Energy, perusahaan swasta yang mengawasi transmisi dan distribusi listrik, sebagai biang krisis. Yang belum jelas adalah rincian perhitungan kenaikan itu dan besaran tarif berikutnya, karena belum ada pengumuman resmi. Mahkamah Agung Puerto Riko pada Rabu menyetujui pembatalan kontrak pemerintah dengan Luma Energy, tetapi keputusan itu memunculkan kekhawatiran soal kelanjutan pasokan listrik. Asosiasi Industri Puerto Riko memperingatkan potensi hambatan investasi swasta, sementara perbaikan jaringan rusak akibat Badai Maria 2017 masih berjalan."
+      ],
+      "explain": [
+        {
+          "q": "Apa status persemakmuran yang disandang Puerto Riko?",
+          "a": "Puerto Riko adalah persemakmuran tak berbadan hukum dengan wilayah terorganisasi di bawah naungan Amerika Serikat, dibagi menjadi 78 munisipalitas.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Puerto_Riko"
+          }
+        },
+        {
+          "q": "Di mana letak Puerto Riko?",
+          "a": "Di Karibia bagian timur laut, sebelah timur Republik Dominika dan sebelah barat Kepulauan Virgin Amerika Serikat serta Kepulauan Virgin Inggris.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Puerto_Riko"
+          }
+        },
+        {
+          "q": "Seberapa besar kenaikan harga listrik menurut bahan latar?",
+          "a": "Bahan latar hanya menyebut harga listrik naik tajam tanpa angka; angka kenaikan sekitar 18% berasal dari artikel berita.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261128110558-4-789293/ribuan-warga-negara-ini-ngamuk-tarif-listrik-naik-gila-gilaan"
+          }
+        }
+      ],
+      "action": "Pantau keputusan lanjutan soal kontrak Luma Energy dan dampaknya pada tarif listrik Puerto Riko.",
+      "image": {
+        "url": "assets/229f212274.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Ribuan Warga Puerto Riko Protes Tarif Listrik yang Melonjak"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261128110558-4-789293/ribuan-warga-negara-ini-ngamuk-tarif-listrik-naik-gila-gilaan",
+          "published_at": "2026-11-28T14:00:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://ekbis.sindonews.com/read/1777415/34/tarif-listrik-naik-ugal-ugalan-ribuan-warga-negara-ini-ngamuk-turun-ke-jalan-1795875090",
+          "published_at": "2026-11-28T21:22:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Tarif Listrik Naik Ugal-ugalan, Ribuan Warga Negara Ini Ngamuk Turun ke Jalan",
+          "url": "https://ekbis.sindonews.com/read/1777415/34/tarif-listrik-naik-ugal-ugalan-ribuan-warga-negara-ini-ngamuk-turun-ke-jalan-1795875090",
+          "at": "2026-11-28T21:22:05+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Ribuan Warga Negara Ini Ngamuk Tarif Listrik Naik Gila-Gilaan!",
+          "url": "https://www.cnbcindonesia.com/news/20261128110558-4-789293/ribuan-warga-negara-ini-ngamuk-tarif-listrik-naik-gila-gilaan",
+          "at": "2026-11-28T14:00:02+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_siswi_sma_malang_tewas_dikeroy_3497",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Siswi SMA Malang Tewas Dikeroyok",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 460 komentar di reddit untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Lebih baik membuat aturan/kebijakan yg membuat jera anak berkelahi apalagi hingga tewas, b” “Sudah sangat terburu waktu, legilasi DPR merevisi pasal tentang hukuman pidana pelaku diba” “Serba salah juga, kalo dihukum gak boleh ujian, maka kedepannya gak punya pendidikan. Jadi”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8773745/komisi-iii-dpr-kawal-kasus-siswi-sma-di-malang-tewas-dikeroyok",
+          "published_at": "2026-11-28T09:27:41+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8344280/4-terduga-pengeroyok-siswi-sma-malang-dipindahkan-ke-lapas",
+          "published_at": "2026-11-28T11:34:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1y7km92/setelah_bacabaca_sma_nya_juga_anomali/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1y7gwsb/titik_sma_negeri_10_kota_malang_hilang_dari/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "reddit",
+        "count": 460
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Slamet mulyono",
+          "platform": "detik.com",
+          "text": "Lebih baik membuat aturan/kebijakan yg membuat jera anak berkelahi apalagi hingga tewas, buat aturan keras yang membuat guru/sekolah bisa menerapkan hukuman kepada anak didik yg be",
+          "score": 1
+        },
+        {
+          "author": "Witarka Vinita",
+          "platform": "detik.com",
+          "text": "Sudah sangat terburu waktu, legilasi DPR merevisi pasal tentang hukuman pidana pelaku dibawah umur, dengan hasil yang akan seperti berikut : Setengah masa hukuman kurungan dijatuhk",
+          "score": 0
+        },
+        {
+          "author": "Gelundung",
+          "platform": "detik.com",
+          "text": "Serba salah juga, kalo dihukum gak boleh ujian, maka kedepannya gak punya pendidikan. Jadinya gak bisa kerja, jadi nganggur. Maka kemungkinan bisa jadi ngaco alias orang gak bener ",
+          "score": 0
+        }
+      ],
+      "comparison": {
+        "platform": "detik.com",
+        "count": 14,
+        "note": "juga aktif"
+      },
+      "reading": "Publik vokal di reddit (460); detik.com: 14 (juga aktif).",
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "4 Terduga Pengeroyok Siswi SMA Malang Dipindahkan ke Lapas",
+          "url": "https://www.liputan6.com/news/read/8344280/4-terduga-pengeroyok-siswi-sma-malang-dipindahkan-ke-lapas",
+          "at": "2026-11-28T11:34:40+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Komisi III DPR Kawal Kasus Siswi SMA di Malang Tewas Dikeroyok",
+          "url": "https://news.detik.com/berita/d-8773745/komisi-iii-dpr-kawal-kasus-siswi-sma-di-malang-tewas-dikeroyok",
+          "at": "2026-11-28T09:27:41+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1y7km92/setelah_bacabaca_sma_nya_juga_anomali/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_11_29",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga klaim salah hari ini: foto AI Listyo Sigit dan dana pesangon",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 29 November 2026, tiga klaim diperiksa oleh TurnBackHoax dan seluruhnya berputusan salah. Klaim pertama berupa foto Listyo Sigit yang dikatakan memakai baju tahanan; hasil analisis dengan Truth Scan menunjukkan tingkat probabilitas mencapai 99 persen bahwa foto itu dihasilkan oleh AI. Klaim kedua menyebut perusahaan diwajibkan menyetor dana pesangon ke Danantara. Klaim ketiga berupa foto Listyo Sigit yang dikatakan sakit di dalam penjara.",
+        "Pola yang terlihat hari ini: dua dari tiga pemeriksaan menyangkut sosok yang sama, yaitu Listyo Sigit, dan keduanya berbentuk foto. Pada salah satunya, alat analisis menempatkan gambar itu sebagai hasil AI dengan probabilitas 99 persen. Sementara itu, klaim soal pesangon dibantah langsung oleh Direktur Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja Kemnaker, Indah Anggoro Putri, yang menegaskan Kemnaker tidak pernah menyampaikan pernyataan bahwa Danantara akan menjadi pengelola DCP. Untuk klaim foto sakit di dalam penjara, tidak ditemukan informasi valid dari sumber kredibel yang membenarkannya.",
+        "Sebaiknya pembaca berhenti sebelum meneruskan gambar atau klaim semacam ini. Periksa apakah ada sumber kredibel yang membenarkannya, dan bila klaim menyangkut pernyataan lembaga atau pejabat, cari konfirmasi resmi dari lembaga yang disebut. Untuk gambar, ingat bahwa foto hasil AI bisa tampak meyakinkan tanpa pernah benar-benar terjadi."
+      ],
+      "action": "Periksa sumber kredibel sebelum meneruskan foto atau klaim apa pun.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:46:03+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Foto Listyo Sigit Pakai Baju Tahanan",
+          "verdict": "salah",
+          "reason": "Hasil analisis menggunakan Truth Scan menunjukkan tingkat probabilitas mencapai 99%, artinya bahwa foto tersebut dihasilkan oleh AI.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37537-salah-foto-listyo-sigit-pakai-baju-tahanan"
+        },
+        {
+          "claim": "Perusahaan Diwajibkan Setor Dana Pesangon ke Danantara",
+          "verdict": "salah",
+          "reason": "Direktur Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja (PHI-JSK) Kemnaker, Indah Anggoro Putri, menegaskan Kemnaker tidak pernah menyampaikan pernyataan bahwa Danantara akan menjadi pengelola DCP.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37535-salah-perusahaan-diwajibkan-setor-dana-pesangon-ke-danantara"
+        },
+        {
+          "claim": "Foto Listyo Sigit Sakit di Dalam Penjara",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid dari sumber kredibel yang membenarkan klaim tersebut.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37527-salah-foto-listyo-sigit-sakit-di-dalam-penjara"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim hari ini menyangkut sosok yang sama dan berbentuk foto, dan salah satunya terbukti dihasilkan AI."
+    }
+  ]
+}

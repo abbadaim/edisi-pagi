@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T05:56:10+07:00",
-  "latest": "2026-11-28",
+  "generated_at": "2026-11-29T05:52:54+07:00",
+  "latest": "2026-11-29",
   "latest_by_scope": {
-    "nasional": "2026-11-28",
+    "nasional": "2026-11-29",
     "lokal": null,
     "mingguan": "2026-11-22"
   },
@@ -12,6 +12,14 @@
     "oldest": "2026-11-09"
   },
   "editions": [
+    {
+      "edition_id": "2026-11-29",
+      "scope": "nasional",
+      "published_at": "2026-11-29T05:46:03+07:00",
+      "card_count": 8,
+      "reading_time_min": 12,
+      "path": "data/editions/2026-11-29.nasional.json"
+    },
     {
       "edition_id": "2026-11-28",
       "scope": "nasional",
