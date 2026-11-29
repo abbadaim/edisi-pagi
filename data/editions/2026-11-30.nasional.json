@@ -1,0 +1,837 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-30",
+  "scope": "nasional",
+  "published_at": "2026-11-30T05:45:43+07:00",
+  "coverage": {
+    "from": "2026-11-29T05:45:43+07:00",
+    "to": "2026-11-30T05:45:43+07:00"
+  },
+  "generated_at": "2026-11-30T05:45:43+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 12,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_momen_prabowo_jabat_tangan_gib_acb8",
+      "angle": "Prabowo menyebut ada operasi dan niat membunuh yang menyasar dirinya di HUT Golkar.",
+      "kicker": "Kriminal",
+      "title": "Prabowo Sebut Listyo Sigit Ingin Membunuhnya dan Singgung Operasi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut Listyo Sigit ingin membunuhnya dan menyinggung operasi terhadap dirinya dalam pidato di HUT Golkar pada 29 November 2026.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-30T05:45:43+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memakai panggung Puncak HUT ke-62 Partai Golkar di Sentul International Convention Center, Bogor, Jawa Barat, Minggu (29/11), untuk berbicara soal dugaan operasi yang menyasar dirinya. Di hadapan hadirin, ia menyinggung pihak yang dinilainya berharap rupiah dan perekonomian Indonesia memburuk, lalu menyebut nama mantan Kapolri Jenderal Listyo Sigit Prabowo. Menurut pemberitaan CNN Indonesia, Prabowo mengatakan dirinya mungkin akan dicaci maki, bahkan menyebut Listyo ingin membunuhnya, sebelum menyerahkan persoalan itu kepada Yang Maha Kuasa. Ia juga menegaskan sudah siap mati untuk bangsa dan negara sejak usia muda. Pernyataan itu menjadi sorotan karena disampaikan seorang kepala negara di forum partai, bukan di ruang sidang atau konferensi pers kepolisian.",
+        "Kutipan yang diberitakan CNN Indonesia memberi gambaran nada pernyataan tersebut. \"Boleh enggak saya ngomong? Nanti saya dicaci maki oleh Listyo Sigit. Saya bukan dicaci maki, dia mau bunuh saya, saudara-saudara sekalian. Tapi saya serahkan kepada Yang Maha Kuasa,\" kata Prabowo. Kalimat itu muncul di tengah pembahasan soal ekonomi, bukan dalam sesi tanya jawab khusus tentang kasus hukum, sehingga konteks lengkapnya perlu dibaca dari rekaman atau transkrip resmi. Bahan juga tidak menjelaskan apakah pernyataan itu disiapkan atau spontan. Yang tercatat, hadirin merespons dengan meneriakkan nama presiden, lalu Prabowo melanjutkan dengan pernyataan soal kesiapan berkorban. Ia tidak menjelaskan lebih dahulu apa yang dimaksud dengan kata operasi saat mengucapkan kalimat tersebut.",
+        "Judul pemberitaan Liputan6 menyebut Prabowo mengungkap motif di balik \"operasi Listyo Sigit dan jenderal polisi lainnya\". Namun bahan itu hanya memuat satu kalimat, tanpa penjelasan soal bentuk operasi, siapa saja jenderal yang dimaksud, atau motif yang disebut. Dengan demikian, istilah operasi dalam pemberitaan tersebut belum bisa diuraikan lebih jauh dari bahan yang tersedia. Yang bisa dicatat, pernyataan presiden itu muncul bersamaan dengan penetapan Listyo sebagai tersangka dalam kasus dugaan makar, dan ia sendiri menyebut adanya pihak lain yang terlibat. Apakah yang dimaksud operasi adalah rangkaian pertemuan, penyadapan, atau upaya lain, belum jelas dari pemberitaan yang dihimpun. Bahan juga tidak menyebut apakah operasi itu berkaitan langsung dengan dugaan penyadapan yang sedang disidik.",
+        "Detik.com memberitakan bahwa Prabowo mengungkap adanya pertemuan yang membahas penurunan dirinya. Menurut pemberitaan itu, pertemuan tersebut diinisiasi Listyo Sigit pada 3 Oktober 2024. Bahan tidak menjelaskan siapa saja yang hadir, di mana pertemuan berlangsung, atau apa isi pembicaraannya. Tanggal 3 Oktober 2024 disebut sebagai penanda waktu, tetapi kaitannya dengan peristiwa lain dalam pemberitaan ini tidak diuraikan lebih jauh. Karena itu, klaim soal pertemuan itu masih berupa pernyataan presiden yang belum dilengkapi rincian, dan belum ada dokumen yang disebut sebagai pendukungnya. Bila pertemuan itu benar terjadi, belum ada keterangan resmi yang memaparkan hasil atau tindak lanjutnya.",
+        "Di jalur hukum, CNN Indonesia melaporkan Listyo Sigit telah ditetapkan sebagai tersangka dugaan tindak pidana makar bersama lima orang lainnya. Penetapan itu disebut sebagai pengembangan dari penyidikan kasus dugaan penyadapan ilegal terhadap Prabowo dan sejumlah tokoh lain. Dengan kata lain, kasus makar dan kasus penyadapan saling terkait dalam pemberitaan yang sama. Bahan tidak menyebut kapan penetapan tersangka dilakukan, pasal apa yang dikenakan, atau apakah para tersangka sudah ditahan. Keterangan lebih rinci soal status hukum mereka belum tersedia dalam bahan-bahan yang dihimpun, sehingga perkembangan kasusnya masih harus diikuti dari keterangan resmi berikutnya. Bahan juga tidak menyebut apakah penetapan itu sudah disertai surat perintah penangkapan.",
+        "Kabareskrim Polri Komjen Asep Safrudin, sebagaimana dikutip CNN Indonesia, menyebut para tersangka diduga melakukan permufakatan, persiapan, hingga permulaan pelaksanaan makar. Motif yang disebut adalah mempertahankan jabatan Kapolri. Menurut penyidik, upaya itu diduga dilakukan dengan cara melemahkan kepercayaan masyarakat terhadap pemerintahan Prabowo. Keterangan itu menjelaskan kerangka tuduhan dari sisi kepolisian, tetapi belum memerinci perbuatan konkret masing-masing tersangka. Nama lima tersangka lain juga tidak disebutkan dalam bahan, sehingga peta peran mereka belum bisa digambarkan. Yang tercatat hanya jumlahnya, yaitu lima orang di samping Listyo. Keterangan itu belum menjelaskan peran masing-masing tersangka dalam dugaan permufakatan tersebut.",
+        "Pertanyaan soal bukti belum terjawab oleh bahan yang ada. Tidak ada satu pun bahan yang menyebut dokumen, rekaman, atau alat bukti lain yang mendukung tuduhan operasi tersebut. Pemberitaan hanya memuat pernyataan presiden dan keterangan penyidik soal dugaan permufakatan serta permulaan pelaksanaan makar. Apakah penyidik memiliki bukti tertulis, kesaksian, atau hasil pemeriksaan digital, belum diumumkan dalam bahan-bahan ini. Karena itu, pembaca sebaiknya menahan kesimpulan soal kekuatan bukti sampai ada keterangan resmi atau dokumen yang dipublikasikan. Hal yang sama berlaku untuk klaim soal pertemuan pada 3 Oktober 2024. Pertanyaan serupa juga berlaku untuk identitas lima tersangka lain dan peran mereka.",
+        "Tanggapan dari pihak yang dituding juga belum ada dalam bahan. Tidak ada pernyataan Listyo Sigit, kuasa hukumnya, atau perwakilan lima tersangka lain yang dimuat dalam pemberitaan yang dihimpun. Begitu pula tidak ada bantahan atau klarifikasi dari pihak kepolisian selain keterangan Kabareskrim soal dugaan makar. Ketiadaan itu bukan berarti pihak yang dituding tidak akan menjawab, hanya saja jawaban mereka belum tercatat pada bahan bertanggal 29 November 2026 ini. Sampai bahan disusun, belum ada keterangan yang bisa dipakai untuk menimbang versi kedua, sehingga laporan ini baru memuat satu sisi. Tidak ada pula keterangan dari pihak Istana selain pernyataan presiden itu sendiri.",
+        "Sejauh yang tercatat, langkah kepolisian yang disebut adalah penetapan tersangka dan penjelasan motif oleh Kabareskrim. Bahan tidak menyebut penangkapan, penahanan, pelimpahan berkas ke kejaksaan, atau pemeriksaan saksi tambahan. Kaitan antara kasus dugaan penyadapan ilegal dan kasus dugaan makar juga baru disebut sebagai pengembangan penyidikan, tanpa kronologi yang rinci. Jika ada langkah lanjutan setelah 29 November, hal itu belum masuk ke dalam bahan. Pembaca perlu memantau keterangan resmi kepolisian untuk mengetahui arah penanganannya, termasuk apakah penyidik akan memanggil pihak-pihak yang disebut presiden dalam pidatonya. Arah penyidikan berikutnya belum bisa disimpulkan dari bahan yang ada.",
+        "Riwayat pernyataan serupa sebelumnya tidak dijelaskan dalam bahan-bahan ini. Yang tersedia hanya pernyataan Prabowo pada 29 November 2026, ditambah catatan latar bahwa ia pernah menyebut Listyo diduga ingin membunuhnya. Bahan tidak memuat perbandingan dengan pernyataan pada waktu lain, sehingga tidak bisa dipastikan apa yang membedakan kesempatan kali ini dari sebelumnya. Bisa dikatakan, pernyataan ini muncul bersamaan dengan status tersangka Listyo, sebuah konteks yang disebut dalam pemberitaan. Namun apakah status tersangka itu yang membuat pernyataan kali ini berbeda, atau ada faktor lain, belum bisa dipastikan dari bahan yang ada. Pembaca yang ingin membandingkan perlu mencari arsip pemberitaan lain, karena bahan ini tidak menyediakannya.",
+        "Sebelum menyinggung Listyo, Prabowo membahas kondisi ekonomi. Ia menilai pertumbuhan sekitar 5 persen per tahun selama bertahun-tahun seharusnya membuat Indonesia semakin kuat dan kaya, tetapi ia menyoroti data yang menurutnya justru menunjukkan jumlah masyarakat miskin bertambah. Ia lalu menyindir ekonom yang kerap memperkirakan rupiah akan jatuh. \"Hei profesor-profesor ekonomi... kamu yang tiap hari meramalkan rupiah akan kolaps. Bukan kau ramalkan, kamu memang berdoa rupiah kolaps,\" ujarnya seperti dikutip CNN Indonesia. Kutipan itu menjelaskan mengapa pernyataannya menyentuh soal pihak yang dianggap menginginkan keadaan memburuk, sebelum ia menyebut nama mantan Kapolri. Ia tidak menyebut angka pasti jumlah penduduk miskin dalam kutipan yang dimuat media.",
+        "CNN Indonesia juga mencatat bagian lain sambutan itu. Prabowo mengatakan sebagian orang elite tidak mau mengakui keadaan sebenarnya dan tidak merasakan rakyat yang miskin atau susah makan. Ia bercerita tentang anak-anak di Sekolah Rakyat yang bingung saat diberi sikat gigi karena biasanya satu sikat dipakai untuk satu keluarga. Dari situ ia menilai ada penyimpangan dalam sistem ekonomi dan politik, dan menyebut yang terjadi adalah konglomerasi: segelintir orang semakin kaya, rakyat semakin tertinggal. Bagian ini menjelaskan nada keseluruhan pidatonya, yang bergerak dari kritik sosial ke pernyataan soal dirinya. Ia menilai hanya orang yang sangat tidak mau melihat yang menganggap sistem ekonomi dan politik negara ini sudah sesuai cita-cita pendiri bangsa.",
+        "Dalam kesempatan yang sama, Prabowo juga membahas kursi wakil presiden. Detik.com mengutip ucapannya bahwa ia menghadapi situasi sulit setelah Gibran Rakabuming Raka mundur dari jabatan wakil presiden, sehingga sesuai konstitusi ia harus mengajukan dua nama calon. CNBC Indonesia melaporkan dua nama yang dipilih adalah Andi Amran Sulaiman dan Sugiono, dengan penekanan pada kinerja dan integritas. Sindonews menulis Bahlil Lahadalia menyerahkan keputusan itu sepenuhnya kepada presiden dan menilai dua cawapres yang diusulkan \"paten\". Bagian ini bukan inti tuduhan, tetapi menunjukkan pidato itu memuat beberapa agenda dalam satu kesempatan. Bahan tidak menjelaskan kapan pemilihan itu dijadwalkan atau bagaimana mekanismenya di MPR.",
+        "Yang paling jelas dari bahan-bahan ini adalah adanya pernyataan langsung dari presiden, bukan rumor anonim, dan pernyataan itu langsung diberitakan enam media nasional. Yang belum jelas justru bagian-bagian penting: bentuk operasi yang dimaksud, bukti yang mendukung, tanggapan pihak yang dituding, serta langkah hukum lanjutan. Perbedaan penekanan antarpemberitaan juga terlihat, misalnya satu media menyoroti operasi dan media lain menyoroti dampak ekonomi. Pembaca sebaiknya membedakan antara apa yang sudah menjadi keterangan resmi kepolisian dan apa yang masih berupa pernyataan presiden, karena keduanya belum tentu memiliki kekuatan yang sama sebagai dasar kesimpulan. Tuduhan soal operasi dan niat membunuh itu belum disertai bukti yang diumumkan dalam bahan ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan bagaimana latar belakang militernya?",
+          "a": "Prabowo adalah politikus, pengusaha, dan pensiunan perwira militer yang menjabat presiden kedelapan Indonesia sejak 2024. Sebelumnya ia Menteri Pertahanan ke-26 pada 2019–2024, dan disebut sebagai presiden ketiga berlatar militer setelah Soeharto.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa isi tuduhan yang diatribusikan kepada Prabowo soal Listyo Sigit?",
+          "a": "Catatan latar CNN Indonesia menyebut Prabowo mengatakan Listyo Sigit diduga ingin membunuh dirinya. Pernyataan itu disampaikan sendiri oleh Prabowo, bukan hasil penyelidikan yang diumumkan.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261129214505-32-1433006/prabowo-blak-blakan-listyo-sigit-diduga-ingin-bunuh-dirinya"
+          }
+        }
+      ],
+      "action": "Telusuri keterangan resmi kepolisian dan klarifikasi pihak yang dituding sebelum menyimpulkan isi operasi.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261129214505-32-1433006/prabowo-blak-blakan-listyo-sigit-diduga-ingin-bunuh-dirinya",
+          "published_at": "2026-11-29T21:49:55+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8344889/prabowo-ungkap-operasi-listyo-sigit-saya-mau-diturunkan-sebelum-dilantik",
+          "published_at": "2026-11-29T22:02:43+07:00",
+          "tier": 3,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/29/337/3256977/prabowo-singgung-listyo-sigit-cs-kalau-mau-jadi-presiden-ikut-pemilu",
+          "published_at": "2026-11-29T22:15:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261129220857-4-789529/pesan-prabowo-buat-2-cawapresnya-jangan-main-uang",
+          "published_at": "2026-11-29T22:10:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8775738/prabowo-ingatkan-amran-dan-sugiono-jangan-gontokan-jangan-main-uang",
+          "published_at": "2026-11-29T22:07:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1777713/12/golkar-ikut-keputusan-prabowo-soal-wapres-baru-bahlil-dua-sahabat-saya-ini-paten-pak-1795965089",
+          "published_at": "2026-11-29T22:15:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 7,
+      "first_seen": "2026-11-13",
+      "previous_edition": "2026-11-29",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Di HUT Golkar, Prabowo menyebut ada operasi dan niat jahat terhadap dirinya, tetapi bukti dan tanggapan pihak yang dituding belum jelas.",
+      "optional": true,
+      "read_min": 8,
+      "stats": [
+        {
+          "value": "3",
+          "label": "halaman"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Golkar Ikut Keputusan Prabowo soal Wapres Baru, Bahlil: Dua Sahabat Saya Ini Paten, Pak",
+          "url": "https://nasional.sindonews.com/read/1777713/12/golkar-ikut-keputusan-prabowo-soal-wapres-baru-bahlil-dua-sahabat-saya-ini-paten-pak-1795965089",
+          "at": "2026-11-29T22:15:36+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Pesan Prabowo Buat 2 Cawapresnya: Jangan Main Uang!",
+          "url": "https://www.cnbcindonesia.com/news/20261129220857-4-789529/pesan-prabowo-buat-2-cawapresnya-jangan-main-uang",
+          "at": "2026-11-29T22:10:32+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Ungkap Operasi Listyo Sigit: Saya Mau Diturunkan Sebelum Dilantik",
+          "url": "https://www.liputan6.com/news/read/8344889/prabowo-ungkap-operasi-listyo-sigit-saya-mau-diturunkan-sebelum-dilantik",
+          "at": "2026-11-29T22:02:43+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_kapolres_malang_ditarik_ke_yan_6ed8",
+      "angle": "Mutasi ke NTT dibatalkan; AKBP Rulian Syauri diperiksa di Yanma Mabes Polri.",
+      "kicker": "Kriminal",
+      "title": "Kapolres Malang Ditarik ke Yanma, Mutasi ke NTT Dibatalkan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Surat Telegram Kapolri Nomor ST/2646/XI/KEP./2026 tertanggal 29 November 2026 memuat mutasi AKBP Rulian Syauri menjadi Pamen Yanma Polri dalam rangka pemeriksaa",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-30T05:45:43+07:00"
+      },
+      "body": [
+        "Mabes Polri membatalkan serah terima jabatan AKBP Rulian Syauri dari Kapolres Malang ke Kapolres Manggarai Barat, Nusa Tenggara Timur. Berdasarkan Surat Telegram Kapolri Nomor ST/2646/XI/KEP./2026 tertanggal 29 November 2026, ia dimutasi menjadi Perwira Menengah Yanma Polri dalam rangka pemeriksaan. Kapolri Jenderal Suyudi Ario Seto juga meminta Kapolda NTT menunda serah terima jabatan Kapolres Manggarai Barat dari AKBP Christian Kadang hingga ada penunjukan pejabat baru. Sejumlah pemberitaan menyebut langkah itu sebagai penyesuaian penugasan, bukan sekadar perpindahan wilayah.",
+        "Alasan pembatalan tidak dijelaskan secara rinci. Karo Penmas Divisi Humas Polri Brigjen Pol Trunoyudo Wisnu Andiko mengatakan keputusan itu diambil setelah Kapolri mencermati perkembangan situasi di wilayah serta aspirasi masyarakat. Menurut keterangan yang sama, Divisi Propam Polri sudah diterjunkan untuk mengawasi dan mengevaluasi manajemen serta kepemimpinan di wilayah Malang. Penilaian itu mencakup profesionalitas, proseduralitas, proporsionalitas, kompetensi teknis, dan etik para kepala satuan wilayah maupun pejabat utama. Apa yang spesifik memicu pembatalan mutasi belum disebut.",
+        "Yang menanti Rulian di Yanma adalah pemeriksaan, tetapi jenis dan lingkup pemeriksaannya belum dirinci. Polri hanya menyebut mutasi ke Yanma dilakukan dalam rangka pemeriksaan. Dalam keterangannya, Trunoyudo juga menyoroti kemampuan komunikasi publik seluruh personel, bukan hanya fungsi Humas, dan merujuk Peraturan Kapolri Nomor 6 Tahun 2023 tentang Penyelenggaraan Kehumasan di Lingkungan Polri. Ia menegaskan personel harus berkomunikasi secara tepat, profesional, dan humanis tanpa kehilangan ketegasan. Belum ada keterangan apakah pemeriksaan di Yanma berkaitan langsung dengan cara komunikasi pejabat atau dengan penanganan perkara di Malang.",
+        "Di Malang, perhatian publik juga tertuju pada kematian Silva Nur Intania Putri, siswi SMAN 7 Malang yang tewas akibat perundungan. Namun status pemeriksaan etik maupun pidana atas kasus itu tidak tergambar dalam keterangan yang tersedia. Bahan hanya menyebut adanya pengawasan dan evaluasi Propam terhadap manajemen dan kepemimpinan di Malang. Terpisah dari itu, polisi menetapkan anggota Polres Malang berinisial RAA sebagai tersangka kecelakaan lalu lintas yang menewaskan Sugiarto alias Sugik pada Sabtu, 28 November, pukul 01.30 WIB di Jalan Raya Bulurejo, Desa Asrikaton, Kecamatan Pakis, Kabupaten Malang. Kecelakaan itu melibatkan truk dinas RAA dan sepeda motor yang dikendarai Revagio serta membonceng Retan Ardi dan Sugiarto. Polisi menyatakan peristiwa tabrakan tersebut tidak terkait massa yang menggeruduki rumah salah satu pelaku perundungan.",
+        "Dua hal yang diminta publik belum terjawab. Tuntutan Komisi III DPR setelah mendatangi Malang belum tergambar dalam keterangan resmi yang terhimpun; isi dan bentuk desakan itu belum tersedia. Waktu pengumuman hasil pemeriksaan Yanma juga belum disampaikan, dan tidak ada keterangan resmi soal kapan hasilnya akan diumumkan. Yang bisa dipastikan baru langkah penarikan Rulian ke Yanma, penundaan serah terima jabatan di Manggarai Barat, dan pengawasan Propam di Malang. Belum ada rincian apa yang diperiksa dalam pemeriksaan tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Apa dasar hukum yang mengatur peran Polri?",
+          "a": "Undang-Undang Nomor 2 Tahun 2002 menyebut Polri sebagai alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan dalam rangka terpeliharanya keamanan dalam negeri.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa arti Pamen dalam kepangkatan Polri?",
+          "a": "Pamen adalah singkatan dari Perwira Menengah, golongan kepangkatan yang disebut dalam pemberitaan soal mutasi AKBP Rulian Syauri ke Yanma Polri.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/eks-kapolres-malang-akbp-rulian-batal-mutasi-ke-ntt-ditarik-ke-yanma-mabes-untuk-diperiksa-28fXKZ8XGU2"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Mabes Polri soal waktu dan hasil pemeriksaan AKBP Rulian Syauri di Yanma.",
+      "image": {
+        "url": "assets/b66530765a.webp",
+        "credit": "kumparan.com",
+        "alt": "Kapolres Malang Ditarik ke Yanma, Mutasi ke NTT Dibatalkan"
+      },
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/eks-kapolres-malang-akbp-rulian-batal-mutasi-ke-ntt-ditarik-ke-yanma-mabes-untuk-diperiksa-28fXKZ8XGU2",
+          "published_at": "2026-11-29T22:26:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/29/337/3256981/polri-mutasi-kapolres-malang-akbp-rulian-syauri-ke-yanma-polri-ini-alasannya",
+          "published_at": "2026-11-30T02:10:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1777719/13/kapolres-malang-akbp-rulian-syauri-dimutasi-ke-yanma-polri-1795968662",
+          "published_at": "2026-11-29T23:10:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8775769/kapolres-malang-akbp-rulian-syauri-dimutasi-ke-yanma-polri-untuk-diperiksa",
+          "published_at": "2026-11-29T22:44:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Polri Mutasi Kapolres Malang AKBP Rulian Syauri ke Yanma Polri, Ini Alasannya",
+          "url": "https://news.okezone.com/read/2026/11/29/337/3256981/polri-mutasi-kapolres-malang-akbp-rulian-syauri-ke-yanma-polri-ini-alasannya",
+          "at": "2026-11-30T02:10:18+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Kapolres Malang AKBP Rulian Syauri Dimutasi ke Yanma Polri untuk Diperiksa",
+          "url": "https://news.detik.com/berita/d-8775769/kapolres-malang-akbp-rulian-syauri-dimutasi-ke-yanma-polri-untuk-diperiksa",
+          "at": "2026-11-29T22:44:36+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Eks Kapolres Malang AKBP Rulian Batal Mutasi ke NTT, Ditarik ke Yanma Mabes untuk Diperiksa",
+          "url": "https://kumparan.com/kumparannews/eks-kapolres-malang-akbp-rulian-batal-mutasi-ke-ntt-ditarik-ke-yanma-mabes-untuk-diperiksa-28fXKZ8XGU2",
+          "at": "2026-11-29T22:26:33+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_mertua_kapolri_mundur_dari_bay_5675",
+      "angle": "Mundur enam hari setelah dilantik; alasan moral diklaim, kaitan jabatan Kapolri dibantah.",
+      "kicker": "Ekonomi",
+      "title": "Nurfaizi Suwandi Mundur dari Komisaris Independen Bayan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Nurfaizi Suwandi mengundurkan diri dari jabatan Komisaris Independen BYAN lewat surat 29 November 2026, enam hari setelah diangkat pada 23 November 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-30T05:45:43+07:00"
+      },
+      "body": [
+        "Nurfaizi Suwandi mengajukan pengunduran diri dari jabatan Komisaris Independen PT Bayan Resources Tbk (BYAN) melalui surat tertanggal 29 November 2026. Surat itu ditujukan kepada Dewan Komisaris dan Direksi Perseroan, dan menurut keterangan resmi yang dikutip CNN Indonesia, keputusan akhirnya akan dibahas serta diputuskan melalui mekanisme Rapat Umum Pemegang Saham (RUPS). Tirto.id melaporkan langkah yang sama, dengan alasan menjaga kepercayaan masyarakat pada Polri. Yang membuat kasus ini menonjol adalah waktunya: ia diangkat lewat Rapat Umum Pemegang Saham Luar Biasa pada 23 November 2026, sehingga masa jabatannya hanya sekitar enam hari sebelum surat pengunduran diri dikirim. Hingga laporan ini disusun, belum ada penjelasan tentang kapan RUPS yang akan membahas pengunduran diri itu digelar.",
+        "Alasan yang dinyatakan adalah tanggung jawab moral. Dalam keterangan resmi yang dikutip CNN Indonesia, Nurfaizi mengatakan ia mengambil keputusan itu secara sukarela sebagai purnawirawan Polri, dan menegaskan kepercayaan masyarakat kepada Polri lebih berharga daripada jabatan apa pun. Ia menyebut tidak ingin hubungan kekeluargaannya dengan Kapolri Suyudi Ario Seto menimbulkan keraguan sekecil apa pun terhadap independensi institusi yang telah membesarkannya, dan tidak ingin keluarganya menanggung beban dari persepsi tersebut. Ia juga mengaku mengikuti perhatian publik sejak pengangkatannya dan menghormatinya sebagai bagian dari kontrol masyarakat yang sehat. Laporan yang dikutip di sini belum memuat tanggapan resmi Bayan Resources maupun otoritas pasar modal mengenai pengunduran diri tersebut.",
+        "Nurfaizi secara eksplisit membantah bahwa kehadirannya di emiten berkode BYAN berkaitan dengan jabatan siapa pun di kepolisian. Ia menyatakan telah mengenal pengusaha Andi Syamsuddin Arsyad alias Haji Isam sejak 2002, lebih dari dua dekade sebelum pengangkatan, dan bergabung dengan bekal pengalaman panjang di bidang penegakan hukum, pemerintahan, dan diplomasi. Menurut laporan yang sama, Haji Isam kini merupakan pemegang saham individual atau entitas tunggal terbesar di BYAN dengan porsi 30,25 persen melalui PT Jhonlin Baratama. Dengan begitu, ada dua hal yang berdiri berdampingan: penyangkalan soal kaitan jabatan, dan pengakuan bahwa persepsi publik atas hubungan keluarga dengan Kapolri itulah yang disebutnya sebagai dorongan untuk mundur.",
+        "Sejumlah pertanyaan belum terjawab oleh laporan yang ada. Soal ada atau tidaknya kaitan antara pengangkatan itu dan jabatan Kapolri yang dipegang menantunya, satu-satunya pernyataan yang tersedia datang dari Nurfaizi sendiri, tanpa penjelasan dari pihak Bayan Resources maupun kepolisian. Aturan yang mengatur komisaris independen mengenai rangkap jabatan atau afiliasi politik tidak diuraikan dalam laporan-laporan ini, sehingga tidak bisa dipastikan apakah ada ketentuan yang dilanggar. Jadwal dan hasil RUPS yang akan memutuskan pengunduran diri juga belum diumumkan. Selain itu, ejaan nama anak Nurfaizi ditulis berbeda antar laporan, Dewi Yuali dan Dewi Yuliali, meski keduanya merujuk pada orang yang sama, istri Kapolri."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Nurfaizi Suwandi?",
+          "a": "Purnawirawan Polri dan mantan Duta Besar Indonesia untuk Mesir. Ia ayah dari Dewi Yuali, istri Kapolri Suyudi Ario Seto, dan diangkat sebagai Komisaris Independen Bayan Resources pada 23 November 2026 sebelum mundur pada 29 November 2026.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261129104510-85-1432853/mertua-kapolri-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan"
+          }
+        },
+        {
+          "q": "Siapa Haji Isam dan apa kaitannya dengan Bayan Resources?",
+          "a": "Nama lengkapnya Andi Syamsuddin Arsyad. Ia disebut sebagai pemegang saham individual atau entitas tunggal terbesar di BYAN dengan porsi 30,25 persen melalui PT Jhonlin Baratama, dan telah dikenal Nurfaizi sejak 2002.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261129104510-85-1432853/mertua-kapolri-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan"
+          }
+        },
+        {
+          "q": "Apa itu RUPS dan mengapa pengunduran diri ini melewatinya?",
+          "a": "RUPS adalah forum pemegang saham yang akan membahas dan memutuskan pengunduran diri tersebut. Laporan yang ada belum merinci jadwal maupun tahapan resminya.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261129104510-85-1432853/mertua-kapolri-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi BYAN dan hasil RUPS untuk memastikan status pengunduran diri itu sebelum menyimpulkan benturan kepentingan.",
+      "image": {
+        "url": "assets/a5b4952a9c.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Nurfaizi Suwandi Mundur dari Komisaris Independen Bayan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261129104510-85-1432853/mertua-kapolri-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan",
+          "published_at": "2026-11-29T11:05:55+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/nurfaizi-suwandi-mundur-dari-komisaris-pt-bayan-resources-usai-jabat-hanya-enam-hari-iej9",
+          "published_at": "2026-11-29T14:05:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Nurfaizi Mundur dari Komisaris PT Bayan Usai Jabat Hanya 6 Hari",
+          "url": "https://tirto.id/nurfaizi-suwandi-mundur-dari-komisaris-pt-bayan-resources-usai-jabat-hanya-enam-hari-iej9",
+          "at": "2026-11-29T14:05:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Mertua Kapolri Nurfaizi Suwandi Mundur dari Komisaris Independen Bayan",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261129104510-85-1432853/mertua-kapolri-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan",
+          "at": "2026-11-29T11:05:55+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_prabowo_puji_kapolri_suyudi_aeb0",
+      "angle": "Prabowo memuji Kapolri Suyudi dan mengaku menunjuknya karena keyakinan atau insting kuat.",
+      "kicker": "Nasional",
+      "title": "Prabowo Puji Kapolri Suyudi dan Sebut Dipilih Lewat Insting",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo memuji Kapolri Suyudi dan mengaku memilihnya karena insting kuat dalam pidato HUT ke-62 Golkar pada 29 November 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-30T05:45:43+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memuji Kapolri Jenderal Suyudi dalam pidato perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center, Bogor, Minggu malam, 29 November 2026. Menurut pemberitaan detik.com dan liputan6.com, Prabowo menyebut Suyudi berhasil membongkar kasus besar dan berharap Kapolri menjadi pemimpin yang dicintai rakyat. Pada acara yang sama, Prabowo mengaku mengandalkan insting ketika menunjuk Kapolri. Ia mengatakan beberapa hari sebelumnya memanggil Suyudi ke rumahnya dan menyampaikan bahwa keputusan itu lahir dari keyakinan kuat, tanpa menjelaskan perhitungan lain di baliknya.",
+        "Dalam pidato yang dikutip CNBC Indonesia, Prabowo menilai Kapolri telah menyelamatkan negara dengan membongkar apa yang ia sebut konspirasi jahat. Menurut Presiden, kelompok itu berniat merusak ekonomi dan berencana membakar gedung DPR yang dibiayai uang rakyat. Ia juga menuduh kelompok tersebut menyogok jenderal, polisi, dan menteri. Prabowo menyebut mereka orang-orang berniat buruk dan mengaku tidak paham mengapa hal itu terjadi pada zaman sekarang. Tudingan itu disampaikan sebagai bagian dari pidato; bahan yang tersedia tidak memuat rincian bukti, nama tersangka, atau berkas perkara yang mendasarinya.",
+        "Prabowo secara lugas menyebut nama Listyo Sigit dan kelompoknya. Ia mengaku mengetahui bahwa kelompok tersebut menggelar pertemuan pada 3 Oktober 2024, sebelum pelantikannya pada 20 Oktober 2024, untuk menjegal dirinya. Menurut Prabowo, mereka tidak menginginkan pemerintah yang bekerja benar untuk rakyat dan justru menghendaki pemerintah yang melindungi tambang ilegal, judi online, serta narkoba. Ia menambahkan bahwa kelompok itu berupaya membuat kekacauan pada pelantikan di DPR-MPR. Semua pernyataan ini berasal dari pidato Prabowo sebagaimana dikutip CNBC Indonesia, dan bahan tidak memuat tanggapan dari pihak yang disebut.",
+        "Selain pernyataan lisan, bahan memuat sejumlah angka dan tanggal yang dapat dicatat. Keterangan foto dalam pemberitaan CNBC Indonesia menyebut pemusnahan barang bukti narkoba sebanyak 601,7 ton senilai Rp61,6 triliun untuk periode November 2025 hingga November 2026 di Lapangan Bhayangkara Mabes Polri, Jakarta, Kamis, 26 November 2026. Acara tempat pidato berlangsung adalah HUT ke-62 Partai Golkar pada 29 November 2026. Nama lengkap Kapolri muncul di keterangan foto sebagai Suyudi Ario Seto, sementara bahan tidak menyebut sejak kapan ia menjabat maupun siapa yang mengusulkannya.",
+        "Yang belum jelas, bahan tidak memuat keterangan resmi dari Polri, Kapolri Suyudi, maupun Listyo Sigit mengenai tuduhan konspirasi tersebut. Tidak ada penjelasan soal status hukum, penyidikan, atau langkah lanjutan setelah pidato itu, termasuk apakah pernyataan tentang pemilihan Kapolri lewat insting berkaitan dengan prosedur resmi. Bahan juga tidak memuat tanggapan istana, DPR, atau pihak lain yang namanya disebut. Karena itu langkah berikutnya belum dapat dipastikan dari bahan yang ada; yang tersedia hanyalah kutipan pidato pada acara partai tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat presiden?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Prabowo sebelum menjadi presiden?",
+          "a": "Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019 hingga 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Perlakukan kutipan itu sebagai pernyataan politik dan tunggu keterangan resmi Polri sebelum menyimpulkan isi konspirasi.",
+      "image": {
+        "url": "assets/f9867a8ad5.webp",
+        "credit": "liputan6.com",
+        "alt": "Prabowo Puji Kapolri Suyudi dan Sebut Dipilih Lewat Insting"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8344909/prabowo-puji-kapolri-suyudi-anda-bisa-jadi-hoegeng-kedua",
+          "published_at": "2026-11-29T23:26:08+07:00",
+          "tier": 3,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261129223638-4-789532/prabowo-puji-kapolri-suyudi-bilang-dulu-memilihnya-pakai-insting-kuat",
+          "published_at": "2026-11-29T22:42:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8775766/prabowo-puji-kapolri-suyudi-anda-bisa-jadi-hoegeng-imam-santoso-kedua",
+          "published_at": "2026-11-29T22:39:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Puji Kapolri Suyudi: Anda Bisa jadi Hoegeng Kedua",
+          "url": "https://www.liputan6.com/news/read/8344909/prabowo-puji-kapolri-suyudi-anda-bisa-jadi-hoegeng-kedua",
+          "at": "2026-11-29T23:26:08+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Puji Kapolri Suyudi, Bilang Dulu Memilihnya Pakai Insting Kuat",
+          "url": "https://www.cnbcindonesia.com/news/20261129223638-4-789532/prabowo-puji-kapolri-suyudi-bilang-dulu-memilihnya-pakai-insting-kuat",
+          "at": "2026-11-29T22:42:02+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_mensos_targetkan_48_juta_kk_di_f5bc",
+      "angle": "Mensos menargetkan 48 juta keluarga masuk data Perlinsos hingga akhir 2026.",
+      "kicker": "Nasional",
+      "title": "Mensos targetkan 48 juta keluarga masuk data Perlinsos hingga 2026",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Mensos menargetkan 48 juta KK terdaftar di Perlinsos Digital hingga 2026, sementara jumlah keluarga yang sudah masuk belum disebutkan.",
+        "status": "sebagian",
+        "confidence": 0.52,
+        "band": "diragukan",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-30T05:45:43+07:00"
+      },
+      "body": [
+        "Menteri Sosial Gus Ipul menargetkan 48 juta KK atau kartu keluarga terdaftar dalam sistem Perlinsos Digital hingga 2026. Angka itu disebut dalam keterangan latar pemberitaan soal pendataan warga, sementara pernyataan Gus Ipul yang dikutip media harian lebih banyak membahas proses pemutakhiran data ketimbang capaian angkanya. Menurutnya, pemerintah sudah dua tahun berkonsolidasi dan memutakhirkan Data Tunggal Sosial dan Ekonomi Nasional di bawah arahan Presiden Prabowo Subianto. Tujuannya agar program bantuan dan perlindungan sosial menjangkau warga yang benar-benar membutuhkan.",
+        "Data yang menjadi rujukan adalah Data Tunggal Sosial dan Ekonomi Nasional (DTSEN). BPS mengelola data itu, sedangkan Kementerian Sosial dan pemerintah daerah mendukung pemutakhiran, verifikasi, dan validasi. Sistem barunya disebut lebih lengkap: jika sebelumnya pendataan hanya mengandalkan nama dan alamat, kini ditambah teknologi pengenalan wajah untuk membantu identifikasi dan pemadanan data. Menurut Gus Ipul, kelayakan penerima akhirnya ditentukan mesin yang memadankan data dari berbagai instansi. Pemerintah menjalankan dua mekanisme: registrasi ulang seluruh penerima manfaat dan kesempatan bagi warga mengajukan diri sebagai calon penerima.",
+        "Berapa keluarga yang sudah masuk ke data itu hingga kini belum disebutkan dalam bahan. Yang tersedia justru catatan soal kualitas data: evaluasi Dewan Ekonomi Nasional pada 2024 menilai sekitar 40 persen data belum akurat, sehingga penyaluran bantuan dinilai belum sepenuhnya tepat sasaran. Gus Ipul menyebut sebagian besar registrasi masih dibantu agen Perlinsos, sedangkan warga yang mendaftar sendiri masih relatif sedikit. Karena itu pengurus RT/RW, kader Posyandu, pendamping sosial, dan aparatur daerah diminta ikut membantu pendataan warga di lingkungan masing-masing.",
+        "Untuk data yang dinilai keliru, pemerintah membuka saluran pengusulan dan sanggahan, baik lewat jalur formal maupun partisipasi masyarakat. Warga dapat mengusulkan tetangga yang dinilai layak menerima bantuan atau menyanggah penerima yang dianggap tidak lagi memenuhi kriteria. Data dibuka, kata Gus Ipul, agar masyarakat ikut mengevaluasi, sementara pemerintah melakukan verifikasi dan validasi. Di tingkat kampung, pengurus RT/RW diharapkan berkoordinasi dengan operator data desa dan kelurahan. Namun bentuk formulir, tenggat pengajuan sanggahan, dan pihak yang memutus sengketa data belum dijelaskan.",
+        "Bansos apa saja yang akan memakai data ini belum dirinci. Bahan hanya menyebut bantuan sosial dari pemerintah secara umum dan menyinggung pendamping PKH sebagai salah satu peserta acara di Kota Kediri, bukan sebagai daftar program yang memakai data baru. Tenggatnya disebut hingga 2026, tanpa tanggal pasti, dan konsekuensi bila target 48 juta KK tidak tercapai juga belum diumumkan. Yang ditegaskan Gus Ipul, pemutakhiran data dibutuhkan agar bantuan tidak lagi mengalir ke warga yang sudah meninggal, pindah tempat tinggal, atau tak lagi memenuhi syarat sebagai penerima manfaat."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Perlinsos Digital?",
+          "a": "Sistem pendataan baru yang disebut meningkatkan akurasi data dan penyaluran bantuan sosial, dengan target 48 juta KK terdaftar hingga 2026.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8775066/mensos-targetkan-48-juta-keluarga-terdaftar-perlinsos-hingga-akhir-2026"
+          }
+        },
+        {
+          "q": "Apa yang perlu diketahui tentang Mensos targetkan 48 juta keluarga di bansos?",
+          "a": "Gus Ipul mengatakan, pemerintah terus melakukan konsolidasi dan pemutakhiran Data Tunggal Sosial dan Ekonomi Nasional (DTSEN) selama dua tahun terakhir di bawah arahan Presiden Prabowo Subianto. Upaya ini dilakukan untuk memastikan program bantuan dan perlindungan sosial menjangkau masyarakat yang benar-benar membutuhkan. \"Intinya adalah kita ingin semua warga masuk dalam layanan sistem digital kita sehingga data…",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8775066/mensos-targetkan-48-juta-keluarga-terdaftar-perlinsos-hingga-akhir-2026"
+          }
+        }
+      ],
+      "action": "Tanyakan ke RT/RW atau operator desa apakah keluarga Anda sudah terdaftar di Perlinsos Digital, dan ajukan sanggahan bila datanya keliru.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8775066/mensos-targetkan-48-juta-keluarga-terdaftar-perlinsos-hingga-akhir-2026",
+          "published_at": "2026-11-29T12:09:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_iwip_ekspor_hilirisasi_rp26_3_8b19",
+      "angle": "Angka ekspor Rp26,3 triliun muncul bersama penegasan syarat lingkungan bagi tenant.",
+      "kicker": "Ekonomi",
+      "title": "Ekspor hilirisasi IWIP Rp26,3 triliun, kewajiban tenant ditegaskan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "IWIP menyebut 28 perusahaan di kawasannya mengekspor produk hilirisasi senilai Rp26,3 triliun sejak awal Oktober 2026.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-30T05:45:43+07:00"
+      },
+      "body": [
+        "Pengelola Indonesia Weda Bay Industrial Park (IWIP) di Halmahera Tengah, Maluku Utara, menyebut 28 perusahaan di kawasan itu mencatat ekspor produk hilirisasi senilai 1,45 miliar dolar AS atau sekitar Rp26,3 triliun sejak awal Oktober 2026. Total volumenya 702.166,66 metrik ton, mencakup hasil pengolahan nikel dan aluminium serta material dan komponen baterai kendaraan listrik. Secara akumulatif sepanjang 2026, nilai ekspor kawasan ini disebut mencapai 10,81 miliar dolar AS atau sekitar Rp196 triliun, dengan volume 4,39 juta metrik ton dan 11 jenis produk manufaktur.",
+        "IWIP juga menegaskan kepatuhan tenant menjadi syarat sejak tahap awal, bukan urusan belakangan. General Manager Health, Safety, and Environment IWIP, Iwan Kurniawan, mengatakan syarat keselamatan kerja dan perlindungan lingkungan harus dipenuhi mulai dari perencanaan, perizinan, pembangunan, sampai operasional. Tenant wajib punya dokumen RKL-RPL yang mengacu pada dokumen lingkungan kawasan, Persetujuan Teknis dan Surat Kelayakan Operasional untuk air limbah serta emisi, juga rincian teknis penyimpanan limbah B3. IWIP menyediakan template dokumen dan mendampingi tenant. Pengawasan dilakukan IWIP sesuai kewenangan pengelola kawasan, tetapi seberapa sering pemeriksaan berlangsung belum disebutkan dalam bahan yang tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu IWIP dalam konteks kawasan industri?",
+          "a": "Kawasan industri di Halmahera Tengah yang menyewakan fasilitas kepada perusahaan tenant dan bertindak sebagai pengelola kawasan, termasuk menetapkan kewajiban K3 serta perlindungan lingkungan bagi penyewa.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://esgnow.republika.co.id/berita/tp8o2h416/iwip-wajibkan-tenant-penuhi-standar-lingkungan-dan-keselamatan"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud tenant di kawasan industri?",
+          "a": "Perusahaan penyewa yang menjalankan kegiatan industri di dalam kawasan; kewajiban keselamatan dan kesehatan kerja serta perlindungan lingkungan melekat pada mereka sejak tahap perencanaan.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://esgnow.republika.co.id/berita/tp8o2h416/iwip-wajibkan-tenant-penuhi-standar-lingkungan-dan-keselamatan"
+          }
+        },
+        {
+          "q": "Mengapa pemenuhan syarat lingkungan diminta sejak perencanaan, bukan saat beroperasi?",
+          "a": "Pengelola kawasan mewajibkan tenant memenuhi ketentuan K3 dan perlindungan lingkungan sejak tahap perencanaan pembangunan fasilitas, sehingga syarat itu menjadi bagian dari proses, bukan pemeriksaan di akhir.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://esgnow.republika.co.id/berita/tp8o2h416/iwip-wajibkan-tenant-penuhi-standar-lingkungan-dan-keselamatan"
+          }
+        }
+      ],
+      "action": "Tanyakan siapa yang mengaudit dan seberapa sering tenant diperiksa sebelum menilai klaim standar lingkungan IWIP.",
+      "image": {
+        "url": "assets/2f7d61affc.webp",
+        "credit": "antaranews.com",
+        "alt": "Ekspor hilirisasi IWIP Rp26,3 triliun, kewajiban tenant ditegaskan"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5887027/kawasan-iwip-catat-ekspor-produk-hilirisasi-rp263-triliun",
+          "published_at": "2026-11-30T00:06:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://esgnow.republika.co.id/berita/tp8o2h416/iwip-wajibkan-tenant-penuhi-standar-lingkungan-dan-keselamatan",
+          "published_at": "2026-11-29T07:59:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Kawasan IWIP catat ekspor produk hilirisasi Rp26,3 triliun",
+          "url": "https://www.antaranews.com/berita/5887027/kawasan-iwip-catat-ekspor-produk-hilirisasi-rp263-triliun",
+          "at": "2026-11-30T00:06:31+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "IWIP Wajibkan Tenant Penuhi Standar Lingkungan dan Keselamatan",
+          "url": "https://esgnow.republika.co.id/berita/tp8o2h416/iwip-wajibkan-tenant-penuhi-standar-lingkungan-dan-keselamatan",
+          "at": "2026-11-29T07:59:40+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_momen_prabowo_jabat_tangan_gib_acb8",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Prabowo blak-blatan soal dugaan operasi",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 902 komentar di detik.com untuk topik ini. Nada bacaan: mayoritas kritis.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Lebih mirip stalin gk sih. Di puncak keparnoannya, semua orang dikirim ke gulak wkwkwkw” “Halu tingkat tinggi? Atau lagi sebarin narasi yg berbahaya? Kacau banget...” “Orang biasa kalo ngomong gini pasti udah ditangkep krn dianggep nyebarin hoax, ngomong ses”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261129214505-32-1433006/prabowo-blak-blakan-listyo-sigit-diduga-ingin-bunuh-dirinya",
+          "published_at": "2026-11-29T21:49:55+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261129214540-20-1433007/prabowo-sebut-banyak-rakyat-susah-wudu-dan-tidak-punya-sabun",
+          "published_at": "2026-11-29T21:50:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1y8hwaq/prabowo_soal_listyo_sigit_dia_mau_bunuh_saya/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1y8atod/prabowo_ingin_warga_tak_berobat_ke_luar_negeri/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 902
+      },
+      "tone": "Mayoritas kritis",
+      "quotes": [
+        {
+          "author": "Live_Juggernaut4984",
+          "platform": "reddit",
+          "text": "Lebih mirip stalin gk sih. Di puncak keparnoannya, semua orang dikirim ke gulak wkwkwkw",
+          "score": 13
+        },
+        {
+          "author": "pornets",
+          "platform": "reddit",
+          "text": "Halu tingkat tinggi? Atau lagi sebarin narasi yg berbahaya? Kacau banget...",
+          "score": 6
+        },
+        {
+          "author": "UnderstandingFun4038",
+          "platform": "reddit",
+          "text": "Orang biasa kalo ngomong gini pasti udah ditangkep krn dianggep nyebarin hoax, ngomong sesuatu tanpa bukti",
+          "score": 5
+        }
+      ],
+      "comparison": {
+        "platform": "reddit",
+        "count": 298,
+        "note": "juga aktif"
+      },
+      "reading": "Publik vokal di detik.com (902); reddit: 298 (juga aktif).",
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo Sebut Banyak Rakyat Susah Wudu dan Tidak Punya Sabun",
+          "url": "https://www.cnnindonesia.com/nasional/20261129214540-20-1433007/prabowo-sebut-banyak-rakyat-susah-wudu-dan-tidak-punya-sabun",
+          "at": "2026-11-29T21:50:39+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1y8hwaq/prabowo_soal_listyo_sigit_dia_mau_bunuh_saya/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_11_30",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Hari Ini: Foto AI Listyo Sigit dan Isu Pesangon Danantara Diperiksa",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 30 November 2026, TurnBackHoax memeriksa tiga klaim yang beredar dan menyatakan ketiganya salah. Dua di antaranya menyangkut foto Listyo Sigit: satu klaim menampilkan foto dia memakai baju tahanan, satu lagi menampilkan foto yang diklaim memperlihatkan kondisinya sakit di dalam penjara. Klaim ketiga menyebut perusahaan diwajibkan menyetor dana pesangon ke Danantara.",
+        "Pola yang terlihat hari ini adalah penggunaan foto figur yang sama untuk dua narasi berbeda. Pada klaim baju tahanan, analisis dengan Truth Scan menunjukkan probabilitas mencapai 99%, artinya foto tersebut dihasilkan AI. Pada klaim sakit di dalam penjara, tidak ditemukan informasi valid dari sumber kredibel yang membenarkan klaim tersebut. Sementara klaim soal pesangon dibantah langsung oleh Direktur Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja (PHI-JSK) Kemnaker, Indah Anggoro Putri, yang menegaskan Kemnaker tidak pernah menyampaikan pernyataan bahwa Danantara akan menjadi pengelola DCP.",
+        "Sebaiknya pembaca memeriksa sumber dan konteks sebelum meneruskan unggahan, terutama yang bertumpu pada satu foto tanpa keterangan asal. Untuk klaim kebijakan, rujuk pernyataan resmi instansi terkait; untuk foto, pertimbangkan kemungkinan hasil rekayasa AI."
+      ],
+      "action": "Periksa sumber dan konteks foto sebelum membagikan ulang klaim semacam ini.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-11-30T05:45:43+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-11-30",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Foto Listyo Sigit Pakai Baju Tahanan",
+          "verdict": "salah",
+          "reason": "Hasil analisis menggunakan Truth Scan menunjukkan tingkat probabilitas mencapai 99%, artinya bahwa foto tersebut dihasilkan oleh AI.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37537-salah-foto-listyo-sigit-pakai-baju-tahanan"
+        },
+        {
+          "claim": "Perusahaan Diwajibkan Setor Dana Pesangon ke Danantara",
+          "verdict": "salah",
+          "reason": "Direktur Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja (PHI-JSK) Kemnaker, Indah Anggoro Putri, menegaskan Kemnaker tidak pernah menyampaikan pernyataan bahwa Danantara akan menjadi pengelola DCP.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37535-salah-perusahaan-diwajibkan-setor-dana-pesangon-ke-danantara"
+        },
+        {
+          "claim": "Foto Listyo Sigit Sakit di Dalam Penjara",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid dari sumber kredibel yang membenarkan klaim tersebut.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37527-salah-foto-listyo-sigit-sakit-di-dalam-penjara"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim memakai foto figur yang sama untuk narasi berbeda, sementara klaim kebijakan dibantah langsung oleh instansi terkait."
+    }
+  ]
+}
