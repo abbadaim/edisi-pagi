@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-29",
+  "scope": "mingguan",
+  "published_at": "2026-11-29T05:00:00+07:00",
+  "coverage": {
+    "from": "2026-11-22T05:00:00+07:00",
+    "to": "2026-11-29T05:00:00+07:00"
+  },
+  "generated_at": "2026-11-29T05:00:00+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 29,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "rules",
+      "model": "evidence-class"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 4,
+  "truncated_reason": "Korpus terbatas: 4 thread dengan >=2 media",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_polri_ungkap_dugaan_makar_peny_0dcb",
+      "angle": "Rekap 5 hari",
+      "kicker": "Rekap pekan",
+      "title": "Enam Tersangka Dugaan Makar: Listyo Sigit dan Jejak Penyadapan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bareskrim Polri menetapkan enam orang tersangka dugaan makar, termasuk eks Kapolri Listyo Sigit Prabowo, dan menyita uang tunai Rp735 juta.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:00:00+07:00"
+      },
+      "body": [
+        "Bareskrim Polri menetapkan enam orang sebagai tersangka dalam perkara dugaan makar. Pengumuman itu disampaikan Kabareskrim Polri Komjen Pol Asep Safrudin dalam konferensi pers di Jakarta, Senin malam, 23 November 2026. Enam orang itu adalah eks Kapolri Jenderal Pol Listyo Sigit Prabowo, Irjen Slamet Uliandi, Irjen Eko Hadi Santoso, Irjen Ahrie Sonta Nasution, Brigjen Tedjo Kusumo, dan Kombes Iman Imanuddin. Polri menyebut penetapan ini sebagai pengembangan dari perkara dugaan penyadapan ilegal yang lebih dulu menyasar sejumlah perwira. Kadiv Humas Polri Irjen Pol Johnny Eddizon Isir mengatakan penyidik mendalami perkara penyadapan hingga mengarah ke dugaan makar. Perlu dicatat sejak awal: status tersangka bukan berarti bersalah, dan putusan tetap menunggu pengadilan.",
+        "Empat dari enam nama sudah dikenal sebagai tersangka dalam perkara penyadapan, yakni Listyo Sigit, Slamet Uliandi, Eko Hadi Santoso, dan Ahrie Sonta. Dua nama terakhir, Tedjo Kusumo dan Iman Imanuddin, disebut sebagai tersangka baru. Sebelum menetapkan keduanya, penyidik menggeledah rumah dan bangunan yang terkait di lima lokasi di Bogor dan Tangerang. Penggeledahan itu dikonfirmasi Direktur Tindak Pidana Umum Bareskrim Polri Brigjen Susatyo Purnomo Condro pada Jumat, 20 November. Ia menyebut penggeledahan menyasar rumah terkait Brigjen Tedjo Kusumo dan Kombes Iman Imanuddin, termasuk satu lokasi di Kecamatan Curug, Tangerang, dan satu rumah di Bogor yang disebut terindikasi menjadi posko bagi Iman.",
+        "Pertanyaan pertama yang wajar muncul: apa yang berubah selama sepekan? Urutannya cukup jelas dari pemberitaan. Pada Selasa, 17 November malam, penyidik menggeledah rumah eks Direktur Tindak Pidana Narkoba Bareskrim Irjen Eko Hadi Santoso di kawasan Cipete, Jakarta Selatan. Tiga hari kemudian, Jumat, 20 November, penggeledahan berlangsung di lima lokasi di Bogor dan Tangerang. Puncaknya pada Senin, 23 November, polisi mengumumkan enam tersangka dan merinci barang bukti. Jadi perubahan terbesar bukan sekadar jumlah tersangka yang bertambah, tetapi pergeseran fokus perkara: dari dugaan penyadapan ilegal ke dugaan makar, dengan ancaman hukuman yang jauh lebih berat.",
+        "Perkara ini berangkat dari dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto dan sejumlah figur lain. Bahan-bahan menyebut titik mulai yang tidak sepenuhnya sama. Satu laporan menyebut penyadapan diduga terjadi sejak 2025. Laporan lain menyebut penyidik mengungkap tiga tahapan dugaan makar yang dimulai sejak Oktober 2024, menjelang pelantikan Presiden Prabowo. Perbedaan ini perlu dibaca hati-hati: yang satu berbicara tentang awal penyadapan, yang lain tentang awal rangkaian dugaan makar, sehingga keduanya bisa merujuk pada hal berbeda. Namun bahan yang ada belum menjelaskan secara rinci bagaimana tiga tahapan itu disusun, siapa melakukan apa pada tiap tahap, dan bukti apa yang menandai masing-masing tahap.",
+        "Motif yang dipaparkan polisi adalah mempertahankan jabatan Kapolri untuk tujuan konstelasi politik. Kabareskrim menyebut para tersangka diduga melakukan pemufakatan, persiapan, dan permulaan pelaksanaan makar dengan cara melemahkan kepercayaan masyarakat terhadap pemerintahan Presiden Prabowo. Kalimat itu perlu ditempatkan sebagai klaim penyidik, bukan kesimpulan akhir, karena belum diuji di pengadilan. Bahan juga belum merinci apa bentuk konkret upaya melemahkan kepercayaan itu menurut penyidik, misalnya dokumen, pesan, atau pertemuan tertentu. Karena itu, pembaca sebaiknya membedakan tiga hal: tuduhan polisi, alat bukti yang disebut telah dikumpulkan, dan pembuktian di persidangan yang belum berlangsung.",
+        "Ada perbedaan mencolok dalam pasal yang dikutip pemberitaan. Satu laporan menyebut para tersangka dijerat Pasal 258 KUHP dan/atau Pasal 332 KUHP ayat (1) dan (2) dan/atau Pasal 32 ayat (1) UU ITE. Laporan lain menyebut Pasal 191 KUHP dan/atau Pasal 193 KUHP dan/atau Pasal 196 KUHP juncto Pasal 160 KUHP juncto Pasal 20 huruf a, b, c, dan d KUHP juncto UU Nomor 1 Tahun 2026 tentang Penyesuaian Tindak Pidana. Satu laporan bahkan merujuk Pasal 160 UU Nomor 1 Tahun 2023 tentang KUHP saat menjelaskan definisi makar. Perbedaan ini tidak dijelaskan dalam bahan, apakah karena pergantian dasar hukum, kekeliruan penyebutan, atau pencampuran antara perkara penyadapan dan perkara makar. Pembaca perlu menunggu dokumen resmi atau surat penetapan tersangka.",
+        "Yang paling membuat perkara ini berat adalah ancaman hukumannya. Kabareskrim menyebut para tersangka terancam pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 tahun. Angka itu muncul dari pasal dugaan tindak pidana makar yang dijeratkan. Dalam penjelasan polisi, makar didefinisikan sebagai niat untuk melakukan serangan yang telah diwujudkan dengan persiapan perbuatan. Definisi ini penting karena menunjukkan bahwa yang dinilai bukan sekadar niat di kepala, melainkan persiapan yang sudah nyata. Namun bahan belum memerinci persiapan mana yang dimaksud penyidik untuk masing-masing tersangka, sehingga jarak antara tuduhan dan pembuktian masih harus diisi di persidangan.",
+        "Polri membeberkan barang bukti yang cukup beragam. Penyidik menyita 39 unit perangkat elektronik yang terdiri atas telepon genggam, laptop, CPU, dan hard disk. Ada pula 250 kaus hitam bergambar senjata api bertuliskan 'All Cops Are Bastard', serta 251 kaus hitam bertuliskan 'Sadar Dipalak, Sadar Dibakar, Sadar Dimiskinkan' bergambar salam tiga jari dengan tagar Indonesia Sadar. Barang bukti lain adalah satu buku catatan analisis dan evaluasi satgas berwarna biru, 20 bendera One Piece, dan uang tunai Rp735 juta. Penyidik juga menyebut telah memeriksa 71 saksi. Bahan tidak menjelaskan bagaimana masing-masing barang bukti itu dihubungkan dengan unsur makar, sehingga kaitan antara tumpukan barang dan tuduhan masih menjadi pertanyaan terbuka.",
+        "Kenapa perubahan ini penting? Karena yang menjadi tersangka bukan orang biasa. Listyo Sigit Prabowo adalah jenderal polisi yang menjabat Kapolri sejak 2021, mantan ajudan Presiden Joko Widodo, dan pernah memimpin Bareskrim. Penetapan tersangka terhadap mantan Kapolri, ditambah sejumlah perwira tinggi lain, membuat perkara ini berbeda dari kasus biasa: ia menyentuh langsung institusi kepolisian, bukan hanya individu. Bagi pembaca yang jarang mengikuti berita, intinya begini: sebuah perkara yang semula tampak sebagai soal penyadapan kini berkembang menjadi tuduhan yang menyangkut pemerintahan yang sah, dengan ancaman hukuman mati.",
+        "Yang paling terdampak jelas keenam tersangka dan keluarganya: status tersangka membawa risiko pidana berat, tekanan publik, dan kemungkinan kehilangan jabatan. Namun dampaknya lebih luas. Dua perwira dalam perkara terkait sudah menjalani sidang etik, yakni Ahrie Sonta pada 10 November dan Eko Hadi pada 17 November, dengan putusan pemberhentian tidak dengan hormat atau pemecatan. Artinya, sanksi internal kepolisian berjalan lebih dulu daripada proses pidana. Yang juga terdampak adalah institusi Polri, karena kasus ini melibatkan orang-orang yang pernah memegang posisi penting, serta pemerintahan Presiden Prabowo yang dalam tuduhan disebut menjadi sasaran pelemahan kepercayaan.",
+        "Banyak hal yang belum jelas. Bahan menyebut Kabareskrim menguraikan peran masing-masing tersangka, tetapi isi uraian itu tidak dimuat lengkap. Bahan juga belum menjelaskan bagaimana 39 perangkat elektronik, kaus, bendera, buku catatan, dan uang Rp735 juta dihubungkan ke unsur makar. Selain itu ada ketidaksesuaian penyebutan status: satu laporan menyebut Listyo Sigit sebagai jenderal aktif yang juga menjabat Kepala Kantor Staf Presiden, laporan lain menyebutnya Jenderal (Purn). Perbedaan itu belum dijelaskan. Belum jelas pula apakah akan ada upaya hukum praperadilan, siapa penasihat hukum para tersangka, dan apakah proses etik untuk nama lain akan menyusul.",
+        "Perlu ditegaskan satu hal yang mudah tenggelam di tengah berita besar. Menurut bahan latar, tersangka adalah seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti, dan status itu belum berarti bersalah. Putusan tetap berada di pengadilan. Artinya, apa pun bobot tuduhan dan beratnya ancaman hukuman, keenam orang itu masih berhak dianggap tidak bersalah sampai ada putusan yang berkekuatan hukum tetap. Bagi pembaca, ini bukan formalitas: tanpa penegasan itu, pemberitaan tentang penetapan tersangka mudah berubah menjadi penghakiman sebelum proses hukum berjalan.",
+        "Langkah berikutnya yang perlu dipantau adalah kelanjutan penyidikan. Penyidik telah meningkatkan status perkara dugaan makar ke tahap penyidikan, dan bahan belum menyebut kapan berkas akan dilimpahkan ke kejaksaan atau apakah tahap itu sudah dijadwalkan. Bahan juga tidak menyebut jadwal pemeriksaan lanjutan atau kemungkinan tersangka tambahan. Yang juga layak dipantau adalah proses etik di internal Polri untuk nama-nama selain Ahrie Sonta dan Eko Hadi, serta kemungkinan gugatan praperadilan atas penetapan tersangka. Semua itu belum diumumkan dalam bahan yang ada, sehingga pembaca sebaiknya tidak menyimpulkan lebih jauh dari yang sudah disampaikan resmi.",
+        "Ringkasnya, dalam sepekan terakhir perkara ini bergerak cepat: dari penggeledahan di Cipete dan lima lokasi di Bogor-Tangerang, lalu penetapan enam tersangka pada 23 November. Perubahan itu penting karena mengubah wajah perkara dari penyadapan menjadi dugaan makar dengan ancaman pidana mati, dan karena yang tersangkut adalah mantan Kapolri beserta perwira tinggi. Yang paling terdampak adalah para tersangka, institusi Polri, dan pemerintahan. Yang belum jelas adalah kaitan barang bukti dengan unsur makar, rincian peran tiap orang, dan dasar pasal yang tepat. Yang perlu dipantau adalah kelanjutan berkas, proses etika, dan jalannya pembuktian di pengadilan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo dalam bahan latar?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021, mantan ajudan Presiden Joko Widodo, dan pernah memimpin Bareskrim; pada November 2026 ia ditetapkan sebagai tersangka dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti; status ini belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut undang-undang?",
+          "a": "Menurut UU Nomor 2 Tahun 2002, Polri adalah alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261123172820-12-1430487/bareskrim-polri-tetapkan-listyo-sigit-dkk-sebagai-tersangka-makar",
+          "published_at": "2026-11-23T19:40:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8766455/motif-dugaan-makar-listyo-sigit-dkk-ingin-pertahankan-jabatan-kapolri",
+          "published_at": "2026-11-23T19:50:58+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/23/337/3255773/kasus-makar-listyo-sigit-cs-polisi-sita-20-bendera-one-piece-hingga-kaus-salam-tiga-jari",
+          "published_at": "2026-11-23T19:57:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Enam tersangka dugaan makar, termasuk eks Kapolri, menandai naiknya perkara penyadapan menjadi ancaman pidana mati.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "5 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "deep_dive",
+      "topic_id": "t_kebakaran_pabrik_permen_cikand_93ce",
+      "angle": "Rekap 4 hari",
+      "kicker": "Rekap pekan",
+      "title": "Kebakaran Pabrik Permen Cikande: Enam Jenazah, Pencarian Berlanjut",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Enam kantong jenazah telah dievakuasi dari lokasi kebakaran pabrik PT Fonusa Agung Mulia di Cikande, sementara jumlah karyawan yang belum diketahui keberadaanny",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 5,
+          "independent_owners": 5,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:00:00+07:00"
+      },
+      "body": [
+        "Kebakaran melanda pabrik permen PT Fonusa Agung Mulia di kawasan industri Cikande, Kabupaten Serang, Banten, pada Sabtu, 21 November 2026, sekitar pukul 17.00 WIB. Sehari kemudian, api belum sepenuhnya padam dan petugas gabungan masih bekerja di lokasi. Basarnas mengerahkan tim penyelamat untuk membantu proses evakuasi, menyusul dugaan adanya korban jiwa yang terjebak di dalam pabrik. Keluarga karyawan pun mulai berdatangan dan bertahan di sekitar area pabrik untuk menunggu kabar. Situasi di lapangan masih berubah, sehingga hampir semua keterangan yang beredar pada hari itu bersifat sementara dan bisa diperbarui beberapa jam kemudian.",
+        "Angka korban menjadi bagian paling sensitif dalam peristiwa ini. Kasubsie Operasi dan Siaga Kantor Pencarian dan Pertolongan Banten, Rizky Dwianto, mengatakan bahwa dalam pencarian terhadap 36 orang, tiga orang dinyatakan meninggal dunia, seperti dikutip detik.com. Pernyataan itu disampaikan pada Minggu, 22 November. Pada hari yang sama, kepolisian menyebut tim gabungan telah mengevakuasi enam kantong jenazah dari lokasi kejadian. Ambulans dan kantong jenazah sudah disiapkan di lokasi sejak pagi, dan jenazah yang ditemukan langsung dimasukkan ke kantong. Dua keterangan itu muncul dari instansi berbeda, dengan cakupan yang tidak dijelaskan secara rinci.",
+        "Polda Banten menyatakan telah membentuk Posko Antemortem dan Posko Postmortem sebagai bagian dari penanganan korban. Kabid Humas Polda Banten, Kombes Maruli Hutapea, mengatakan tim Disaster Victim Identification atau DVI diturunkan dengan melibatkan ahli forensik, ahli DNA, dan dokter gigi forensik. Enam kantong jenazah yang sudah dievakuasi akan menjalani proses identifikasi oleh tim Post Mortem Polri. Kepolisian juga menyatakan terus berkoordinasi dengan pihak keluarga dan perusahaan untuk memastikan keberadaan karyawan yang diduga berada di dalam area pabrik saat kebakaran terjadi. Posko antemortem disiapkan untuk mengumpulkan data dari keluarga, sementara posko postmortem menangani data dari jenazah.",
+        "Pencarian di dalam gedung tidak bisa dilakukan sekaligus. Menurut Maruli, proses pencarian dan evakuasi di dalam gedung produksi maupun perkantoran baru akan dilaksanakan setelah proses pendinginan selesai dan kondisi lokasi dinyatakan aman oleh petugas. Artinya, sisa bangunan yang masih panas menjadi penentu kapan penyisiran bisa dilanjutkan. Sebelumnya, personel Kantor Pencarian dan Pertolongan Banten sudah melakukan penyisiran pada sejumlah bagian bangunan berdasarkan area atau site yang dicurigai terdapat korban. Penyisiran bertahap itu menjelaskan mengapa informasi mengenai jumlah korban bisa berbeda antara pagi dan sore pada hari yang sama.",
+        "Di luar pagar pabrik, suasana berbeda berlangsung. Keluarga karyawan yang belum diketahui keberadaannya masih bertahan di sekitar pabrik permen PT Fonusa Agung Mulia di Cikande, Serang. Sejumlah keluarga memadati area sekitar pabrik untuk menanti kabar dan kepastian mengenai nasib anggota keluarga mereka. Mereka tidak hanya menunggu informasi, tetapi juga menunggu proses pencarian yang bergantung pada kondisi bangunan. Polda Banten menyediakan layanan hotline pengaduan keluarga di nomor 0851-3949-5373 bagi keluarga yang membutuhkan informasi. Kehadiran mereka di lokasi menunjukkan bahwa bagi keluarga, angka statistik belum cukup menjadi jawaban.",
+        "Perbedaan angka muncul di laporan media pada hari yang sama. Detik.com mengutip keterangan Basarnas dengan angka pencarian 36 orang, sedangkan Tirto.id melaporkan sekitar 50 karyawan PT Fonusa Agung Mulia belum diketahui keberadaannya dan proses pendataan masih berjalan. Dua angka itu tidak dijelaskan sebagai hal yang sama, dan tidak ada keterangan yang menyebutkan apakah 36 orang adalah bagian dari 50 orang, atau keduanya berasal dari metode pendataan yang berbeda. Sampai bahan ini disusun, belum ada angka tunggal yang dinyatakan resmi oleh satu posko. Pembaca sebaiknya memperlakukan kedua angka sebagai laporan yang masih berjalan, bukan kesimpulan akhir.",
+        "Pertanyaan tentang apa yang berubah selama sepekan tidak bisa dijawab penuh dari bahan yang tersedia. Seluruh laporan yang terkumpul bertanggal 22 November 2026, sehari setelah kebakaran. Bahan tidak memuat keterangan mengenai perkembangan setelah tanggal itu, termasuk apakah pendinginan sudah selesai, apakah pencarian di dalam gedung sudah dimulai, atau apakah identifikasi korban sudah menghasilkan nama. Karena itu, yang bisa dipastikan hanyalah keadaan pada 22 November: api belum padam sepenuhnya, enam kantong jenazah sudah dievakuasi, dan pendataan karyawan masih berlangsung. Perkembangan selanjutnya perlu dikonfirmasi langsung ke keterangan resmi instansi yang menangani.",
+        "Perubahan sekecil apa pun dalam peristiwa ini penting karena menyangkut dua hal yang tidak bisa diganti: nyawa dan identitas. Proses identifikasi menentukan apakah sebuah keluarga bisa menerima kepastian secara resmi, bukan hanya berdasarkan ciri-ciri atau dugaan. Posko antemortem dan postmortem dibentuk justru untuk menjawab kebutuhan itu, dengan melibatkan ahli forensik, ahli DNA, dan dokter gigi forensik. Sementara itu, pendataan karyawan menentukan siapa yang tercatat berada di dalam pabrik saat kebakaran. Tanpa dua proses itu, angka korban hanya akan menjadi perdebatan angka, bukan kepastian bagi keluarga yang menunggu di luar pagar.",
+        "Yang paling terdampak adalah keluarga karyawan yang belum mendapatkan kepastian. Mereka berada di sekitar lokasi, menunggu informasi yang datang sedikit demi sedikit. Karyawan lain yang selamat, rekan kerja, dan lingkungan kawasan industri juga terdampak, meski bahan tidak memuat rincian mengenai kondisi mereka. Pihak perusahaan ikut terlibat karena kepolisian berkoordinasi dengan perusahaan untuk mendata karyawan. Beban terberat tetap berada pada keluarga yang harus menunggu di antara kabar yang belum seragam dan proses pencarian yang belum tuntas. Bahan tidak menyebutkan berapa banyak keluarga yang sudah datang atau berapa yang telah menyerahkan data untuk keperluan identifikasi.",
+        "Beberapa hal masih belum jelas. Bahan tidak menyebutkan penyebab kebakaran, sumber api, atau kronologi yang lebih rinci selain waktu kejadian sekitar pukul 17.00 WIB. Bahan juga tidak memuat jumlah total korban jiwa yang final, daftar nama korban, atau pernyataan resmi mengenai jumlah karyawan yang hilang. Hubungan antara angka 36 orang dan sekitar 50 karyawan juga belum dijelaskan. Apakah keenam kantong jenazah seluruhnya sudah termasuk dalam tiga orang yang dinyatakan meninggal, juga tidak diuraikan. Ketiadaan keterangan itu bukan berarti informasi disembunyikan, tetapi menunjukkan bahwa penanganan masih berjalan saat laporan dibuat dan sebagian data memang belum tersedia untuk diumumkan.",
+        "Langkah berikutnya yang perlu dipantau adalah penyelesaian pendinginan dan pernyataan bahwa lokasi aman, karena dua hal itu menjadi syarat pencarian di dalam gedung produksi dan perkantoran. Setelah itu, proses identifikasi oleh tim Post Mortem Polri dan pembaruan data dari posko antemortem akan menentukan kapan keluarga menerima kepastian. Pendataan karyawan bersama perusahaan juga perlu diselesaikan agar angka yang beredar tidak terus berbeda. Pengumuman resmi dari satu sumber, misalnya posko gabungan, akan lebih berguna daripada penjumlahan angka dari berbagai laporan. Selain itu, hasil pemeriksaan forensik biasanya memerlukan waktu, sehingga tenggat yang pasti belum bisa disebutkan.",
+        "Lokasi kejadian berada di Kabupaten Serang, Banten, sebuah kabupaten yang secara hukum beribu kota di Kecamatan Ciruas dan terletak di ujung barat laut Pulau Jawa. Kabupaten Serang berbeda dengan Kota Serang, yang dimekarkan pada 2007, meski keduanya berada dalam kawasan metropolitan Serang Raya. Bagi pembaca di luar Banten, perbedaan itu penting karena pemberitaan sering menyebut Serang tanpa menjelaskan kabupaten atau kota. Kawasan industri Cikande sendiri berada di wilayah kabupaten, bukan di pusat kota, sehingga penanganan bencana melibatkan pemerintah kabupaten, provinsi, dan instansi pusat yang datang ke lokasi.",
+        "Basarnas, atau Badan Nasional Pencarian dan Pertolongan, dalam peristiwa ini mengerahkan tim penyelamat untuk membantu evakuasi. Peran itu disebut dalam laporan awal yang juga menyebut dugaan adanya korban jiwa yang terjebak di dalam pabrik. Keterlibatan Basarnas bersama kepolisian, dinas pemadam kebakaran, dan pihak perusahaan menunjukkan penanganan dilakukan lintas instansi. Namun bahan tidak merinci pembagian tugas masing-masing lembaga, jumlah personel yang dikerahkan, atau peralatan khusus yang digunakan. Rincian itu belum diumumkan dalam laporan yang tersedia, sehingga tidak bisa disimpulkan siapa yang memimpin keseluruhan operasi di lapangan.",
+        "Membaca peristiwa semacam ini memerlukan kehati-hatian. Angka yang naik turun dalam beberapa jam bukan tanda ketidakteraturan, melainkan ciri pendataan yang berjalan sambil pencarian berlangsung. Pernyataan pejabat pada Minggu pagi bisa berbeda dengan pernyataan pada Minggu sore karena lokasi belum sepenuhnya bisa dimasuki. Yang tetap sama adalah urutan kerjanya: pendinginan, penyisiran, evakuasi, lalu identifikasi. Karena itu, pembaca sebaiknya mengutip keterangan dengan tanggal dan waktu, dan tidak menyimpulkan jumlah korban dari potongan berita yang berbeda jam. Kebiasaan itu membantu membedakan informasi baru dari sekadar pengulangan keterangan lama.",
+        "Sampai laporan terakhir yang terkumpul, kebakaran pabrik permen PT Fonusa Agung Mulia di Cikande belum sepenuhnya padam dan pencarian korban masih berlangsung. Enam kantong jenazah telah dievakuasi, tiga orang dinyatakan meninggal dalam pencarian terhadap 36 orang, dan sekitar 50 karyawan dilaporkan belum diketahui keberadaannya. Keluarga masih menunggu di sekitar pabrik, sementara tim DVI menyiapkan proses identifikasi. Kepastian baru akan datang setelah pendinginan selesai, lokasi dinyatakan aman, dan tim identifikasi menyelesaikan pekerjaannya. Sampai saat itu, angka-angka yang beredar adalah laporan sementara yang perlu diperbarui setiap ada keterangan resmi baru."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Basarnas dalam peristiwa kebakaran ini?",
+          "a": "Basarnas mengerahkan tim penyelamat untuk membantu proses evakuasi di lokasi kebakaran pabrik, menyusul dugaan adanya korban jiwa yang terjebak di dalam bangunan.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://republika.co.id/page/shorts/yt-tovor1904574349/kebakaran-pt-fonusa-di-cikande-belum-padam-basarnas-kerahkan-tim"
+          }
+        },
+        {
+          "q": "Di mana Kabupaten Serang dan bagaimana bedanya dengan Kota Serang?",
+          "a": "Kabupaten Serang terletak di Provinsi Banten, di ujung barat laut Pulau Jawa, dengan ibu kota di Kecamatan Ciruas. Kabupaten ini berbeda dengan Kota Serang, yang dimekarkan pada 2007, meski keduanya berada di kawasan metropolitan Serang Raya.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kabupaten_Serang"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://republika.co.id/page/shorts/yt-tovor1904574349/kebakaran-pt-fonusa-di-cikande-belum-padam-basarnas-kerahkan-tim",
+          "published_at": "2026-11-22T07:45:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8764141/3-mayat-korban-kebakaran-pabrik-permen-di-serang-ditemukan-36-masih-dicari",
+          "published_at": "2026-11-22T10:13:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8340078/kebakaran-pabrik-permen-keluarga-berharap-bisa-berkumpul-lagi",
+          "published_at": "2026-11-22T12:37:51+07:00",
+          "tier": 3,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261122140126-22-1430045/foto-enam-kantong-jenazah-dievakuasi-dari-pabrik-permen",
+          "published_at": "2026-11-22T14:49:57+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/22/340/3255545/tangis-keluarga-korban-kebakaran-pabrik-di-cikande-pecah-nasib-kerabat-belum-jelas",
+          "published_at": "2026-11-22T15:17:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kebakaran-pabrik-permen-di-cikande-50-karyawan-belum-terlacak-id5q",
+          "published_at": "2026-11-22T16:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Kebakaran pabrik permen di Cikande menyisakan enam jenazah dan angka karyawan hilang yang belum seragam, sementara keluarga menunggu kepastian.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "8",
+          "label": "media"
+        },
+        {
+          "value": "4 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_bos_nikel_jadi_tersangka_tppu_adb1",
+      "angle": "Rekap 3 hari",
+      "kicker": "Rekap pekan",
+      "title": "Syahganda: Dasco Ikut Dibahas soal Cawapres, Tak Diajukan ke MPR",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Syahganda menyebut Dasco ikut dibahas dalam pertemuan di Istana, sementara nama Dasco tak diajukan ke MPR dan ia membantah ingin menjadi cawapres.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:00:00+07:00"
+      },
+      "body": [
+        "Kepala Bakom RI Syahganda Nainggolan mengungkap bahwa Dasco ikut dibahas dalam pertemuan di Istana, dan menurutnya pembicaraan itu mencakup urusan wakil presiden. Pernyataan tersebut ia sampaikan di Hotel St. Regis, Jakarta, Rabu 25 November, atau sehari setelah Dasco menegaskan tidak punya keinginan menjadi calon wakil presiden. Dalam pemberitaan yang sama, Prabowo disebut telah mengusulkan dua nama lain, yaitu Menko PMK Sugiono dan Menteri Pertanian Andi Amran Sulaiman, sebagai cawapres kepada MPR pada Senin 23 November. Nama Dasco sendiri disebut tidak ikut diajukan ke MPR, meski sejumlah pengurus daerah Gerindra dan partai politik di DPR mendukungnya menjadi cawapres menggantikan Gibran Rakabuming Raka. Dua arus informasi itu bertemu di satu titik: isu cawapres masih bergerak, tetapi arahnya belum bulat.",
+        "Syahganda menuturkan, 'kemarin siang kalau enggak salah saya di istana terus atau sore itu Pak Dasco diundang untuk membicarakan segala hal termasuk urusan wapres.' Kalimat itu dikutip dari pemberitaan CNN Indonesia. Perlu dicatat, ia sendiri memakai frasa 'kalau enggak salah' saat menyebut waktu pertemuan, sehingga kronologi yang ia sampaikan tidak disajikan sebagai catatan resmi, melainkan sebagai ingatan lisan. Bahan tidak memuat konfirmasi dari Istana maupun dari Dasco mengenai pertemuan tersebut. Karena itu, status keterangan ini masih sebatas pernyataan seorang narasumber kepada media, bukan dokumen atau pengumuman resmi. Pembaca perlu membedakan antara 'ada yang mengatakan' dan 'telah terbukti', terutama karena isu ini menyangkut jabatan publik.",
+        "Menurut pemberitaan CNN Indonesia, Prabowo telah mengusulkan Sugiono dan Andi Amran Sulaiman sebagai cawapres kepada MPR pada Senin 23 November. Bahan tidak menjelaskan mengapa dua nama itu dipilih, apakah sudah melalui pembicaraan antarpartai, atau bagaimana tanggapan MPR atas usulan tersebut. Yang tercatat hanya bahwa usulan itu disampaikan, sementara nama Dasco tidak termasuk di dalamnya. Dalam bahan, Sugiono disebut menjabat Menko PMK dan Andi Amran Sulaiman menjabat Menteri Pertanian, dua posisi yang eksplisit tertulis. Tidak ada penjelasan apakah pencalonan berarti mereka akan melepas jabatan menteri, dan bahan juga tidak memuat pernyataan keduanya. Bahan juga tidak menyebut apakah usulan itu disampaikan secara tertulis atau lisan, maupun apakah MPR sudah menanggapinya.",
+        "Sejumlah pengurus daerah Gerindra dan partai politik di DPR disebut mendukung Dasco menjadi cawapres untuk menggantikan Gibran Rakabuming Raka. Dukungan itu, menurut bahan, tidak berujung pada pencalonan karena namanya tak diajukan Prabowo ke MPR. Di sini ada dua lapis kenyataan yang perlu dipisahkan: dukungan di tingkat daerah dan partai, serta keputusan di tingkat pengusul. Bahan hanya menyebut dukungan itu ada, tanpa merinci berapa daerah atau partai yang menyuarakannya, sehingga besarnya dukungan belum bisa diukur. Tidak ada pula keterangan apakah dukungan tersebut disampaikan secara resmi lewat surat, forum, atau pernyataan lisan. Perbedaan antara suara daerah dan keputusan pusat inilah yang membuat isu ini tampak berlapis.",
+        "Syahganda menduga Prabowo lebih memilih Dasco tetap di DPR. Alasannya, menurut dia, beban kerja DPR cukup besar karena seluruh transformasi bangsa membutuhkan kerangka hukum dan legislasi yang harus diselesaikan di sana. Kalimat itu ia sampaikan sebagai kemungkinan, bukan kepastian, dan bahan tidak memuat pernyataan Prabowo yang membenarkannya. Karena itu, alasan tersebut sebaiknya dibaca sebagai tafsir seorang pengamat, bukan sebagai keputusan resmi. Bahan juga tidak menyebut apakah posisi Dasco di DPR akan berubah setelah isu ini mencuat, atau apakah ada pembicaraan lanjutan soal penempatan dia. Dengan kata lain, hubungan antara 'tidak diajukan' dan 'diinginkan tetap di DPR' masih berupa dugaan yang saling melengkapi, belum rangkaian sebab-akibat yang terbukti.",
+        "Dasco membantah punya ambisi menjadi cawapres. Ia menyatakan sejak awal tidak ada keinginan untuk menjadi salah satu kandidat calon wakil presiden, dan mengatakan penolakan itu sudah ia sampaikan dalam beberapa kesempatan. Pernyataan itu ia sampaikan di kompleks parlemen, Selasa 24 November, atau sehari sebelum Syahganda berbicara di Jakarta. Dasco menegaskan hanya ingin mengawal kemenangan Presiden Prabowo dengan posisinya saat ini sebagai Wakil Ketua DPR. Urutan waktunya penting: penolakan Dasco muncul lebih dulu, lalu klaim soal pertemuan di Istana menyusul. Bahan tidak memuat penjelasan Dasco soal pertemuan yang disebut Syahganda, dan tidak ada kutipan yang menyinggung dukungan pengurus daerah. Jadi bantahan Dasco berpusat pada niat pribadi, bukan pada benar atau tidaknya pertemuan itu terjadi.",
+        "Perubahan penting pekan ini bukan pada kursi wakil presiden itu sendiri, melainkan pada terbukanya perbedaan keterangan. Di satu sisi ada klaim bahwa pertemuan di Istana membahas urusan wapres dan bahwa Dasco ikut dibahas; di sisi lain ada bantahan Dasco bahwa ia tak pernah berniat mencalonkan diri. Bagi pembaca yang jarang mengikuti media sosial, perbedaan ini menjelaskan mengapa isu cawapres tetap hangat meski nama yang diajukan ke MPR adalah nama lain. Bahan tidak memberi bukti bahwa pertemuan itu benar-benar terjadi sebagaimana dikatakan, dan juga tidak membantahnya secara langsung. Yang bisa disimpulkan sementara adalah bahwa ada dua narasi yang berjalan bersamaan: narasi dukungan yang mengarah ke Dasco, dan narasi resmi yang mengarah ke dua nama menteri.",
+        "Yang paling terdampak dari perkembangan ini adalah publik yang menantikan kejelasan susunan kepemimpinan, terutama karena posisi wakil presiden menyangkut keberlangsungan pemerintahan. Partai dan pengurus daerah yang sudah menyatakan dukungan juga berada di posisi tidak nyaman: dukungan mereka tidak berujung pada pencalonan. Dasco sendiri tetap menjabat Wakil Ketua DPR, dan menurut bahan ia ingin bertahan di posisi itu. Sementara itu, Sugiono dan Andi Amran Sulaiman menjadi nama yang justru masuk dalam usulan, meski bahan tidak menyebut tanggapan mereka atas pencalonan tersebut. Tidak ada keterangan apakah keduanya sudah menyiapkan langkah atau justru menunggu proses di MPR. Dampak jangka pendeknya paling terasa pada perdebatan publik, bukan pada perubahan susunan kabinet yang bisa dipastikan hari ini.",
+        "Beberapa hal belum jelas. Bahan tidak memuat konfirmasi Istana soal isi pertemuan, tidak menjelaskan apakah Dasco benar-benar hadir, dan tidak menyebut kapan usulan ke MPR akan dibahas. Bahan juga tidak merinci dasar pemilihan Sugiono dan Andi Amran Sulaiman, maupun sikap partai-partai lain di luar Gerindra. Soal dukungan daerah, tidak ada angka pasti berapa pengurus atau partai yang menyuarakan Dasco. Semua kekosongan itu bukan berarti peristiwanya tidak terjadi, tetapi menandakan bahwa informasi yang beredar baru berasal dari sejumlah pihak, bukan dari satu keterangan resmi yang lengkap. Sampai ada pengumuman resmi, pembaca sebaiknya memperlakukan klaim dan bantahan sebagai dua versi yang sama-sama menunggu verifikasi.",
+        "Selain isu cawapres, pekan ini juga diwarnai perkembangan besar di bidang hukum. Kejaksaan Agung menetapkan PT BSJ sebagai tersangka korporasi dalam dugaan tindak pidana pencucian uang terkait korupsi tata kelola tambang nikel di Sulawesi Tenggara. Penetapan itu disampaikan Kapuspenkum Kejagung Anang Supriatna dalam jumpa pers di Gedung Bundar Kejagung, Jakarta Selatan, Rabu 25 November. Pada hari yang sama, penyidik juga menetapkan Arif Kurniawan selaku penerima manfaat atau beneficial owner PT BSJ sebagai tersangka. Perkara TPPU periode 2021-2026 ini disebut merupakan pengembangan dari dugaan korupsi tata kelola pertambangan nikel periode 2013-2025. Penetapan tersangka korporasi sendiri sebelumnya sudah dilakukan pada 10 November 2026.",
+        "Menurut bahan, Arif diduga menyamarkan harta kekayaan yang diduga berasal dari korupsi. Perbuatan itu disebut dilakukan di Jakarta, Sulawesi Tenggara, serta di tempat lain di dalam maupun di luar Indonesia. Sumber dananya diduga berasal dari penerbitan izin usaha pertambangan operasi produksi PT BSJ secara melawan hukum dan penjualan bijih nikel dari izin bermasalah tersebut. Penyidik juga menyebut adanya kerugian keuangan negara, setidaknya dari perolehan penjualan hasil tambang nikel ilegal yang dilakukan atas permufakatan jahat dengan pihak tertentu yang punya kewenangan menjual. Untuk menyamarkan aliran dana, Arif dan PT BSJ disebut mengalirkan harta melalui perusahaan perantara penjualan dan perusahaan afiliasi, dengan memakai pihak lain sebagai pengurus maupun pemegang saham nominee. Bahan tidak menyebut nilai kerugian negara secara rinci.",
+        "Penetapan tersangka dilakukan setelah penyidik memeriksa 60 saksi, termasuk dari Kementerian ESDM dan Dinas ESDM Sulawesi Tenggara. Soal izin, bahan memuat dua keterangan yang tidak sepenuhnya sama. Detik.com menulis izin PT BSJ sudah berakhir pada 2014 namun perusahaan tetap menambang hingga 2025, sedangkan CNN Indonesia menyebut IUP dari pengalihan eksplorasi PT BMS berdasarkan SK Bupati Konawe Utara Nomor 485/2014 berlaku Oktober 2014 sampai September 2017. Wilayah izin disebut seluas 1.030 hektare di Lasolo, Konawe Utara, terdiri atas areal penggunaan lain 244,98 hektare serta kawasan hutan lindung dan hutan produksi 797,02 hektare. Perbedaan versi soal masa izin itu perlu dicatat; bahan tidak menjelaskan mana yang menjadi dasar hukum final.",
+        "Kejagung menyita sejumlah aset dalam kasus ini, meliputi uang tunai, emas, hingga kendaraan, dan bahan menyebut barang bukti itu terkait dugaan korupsi IUP tambang nikel. Penyidik menyebut harta yang dialihkan antara lain ditempatkan, ditransfer, dibelanjakan, diubah bentuk, hingga dibawa ke luar negeri. Arif Kurniawan sendiri disebut berada di luar negeri dan sedang diburu penyidik. Ia dan PT BSJ disangkakan melanggar Pasal 607 ayat (1) huruf a juncto Pasal 20 huruf a atau c Undang-Undang Nomor 1 Tahun 2023 tentang KUHP, atau Pasal 607 ayat (1) huruf b dengan pasal yang sama. Bahan tidak merinci berapa nilai aset yang disita maupun di mana Arif berada. Yang tercatat hanya bahwa pencarian masih berlangsung dan penyidik telah menetapkan status tersangka terhadap korporasi maupun penerima manfaatnya.",
+        "Langkah berikutnya yang perlu dipantau ada dua jalur. Untuk isu cawapres, yang ditunggu adalah keterangan resmi soal isi pertemuan di Istana, tanggapan MPR atas usulan dua nama menteri, dan sikap Dasco bila kembali ditanya. Untuk kasus nikel, yang perlu diikuti adalah kelanjutan pencarian Arif Kurniawan, penelusuran dan penyitaan aset, serta perkembangan berkas korporasi PT BSJ. Bahan tidak memuat jadwal pasti untuk keduanya, sehingga pembaca hanya bisa berpegang pada keterangan resmi berikutnya. Sampai saat itu, kesimpulan yang jujur adalah bahwa pekan ini membuka dua pertanyaan besar dan belum menutup satu pun."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Syahganda Nainggolan dalam pemberitaan ini?",
+          "a": "Ia disebut sebagai Kepala Bakom RI. Bahan tidak memerinci tugas, sejarah, atau lingkup lembaga tersebut.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261125154857-32-1431418/syahganda-ungkap-prabowo-dan-dasco-turut-bahas-soal-cawapres"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud cawapres dalam pemberitaan ini?",
+          "a": "Cawapres adalah calon wakil presiden. Bahan menyebut Prabowo mengusulkan dua nama kepada MPR, tetapi tidak menjelaskan tata cara atau tahapan pencalonannya.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261125154857-32-1431418/syahganda-ungkap-prabowo-dan-dasco-turut-bahas-soal-cawapres"
+          }
+        },
+        {
+          "q": "Apa posisi Dasco menurut bahan?",
+          "a": "Bahan menyebut Dasco sebagai Wakil Ketua DPR yang ingin mengawal kemenangan Prabowo dari posisinya sekarang; riwayat jabatannya tidak dirinci.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261125154857-32-1431418/syahganda-ungkap-prabowo-dan-dasco-turut-bahas-soal-cawapres"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261125154857-32-1431418/syahganda-ungkap-prabowo-dan-dasco-turut-bahas-soal-cawapres",
+          "published_at": "2026-11-25T16:20:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8769751/kejagung-tetapkan-arif-kurniawan-jadi-tersangka-tppu-tambang-nikel",
+          "published_at": "2026-11-25T18:13:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/arif-kurniawan-jadi-tersangka-tppu-kasus-tambang-nikel-di-sultra-iedm",
+          "published_at": "2026-11-25T18:29:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261125201039-4-788516/kejagung-tetapkan-raja-nikel-1-korporasi-tersangka-pencucian-uang",
+          "published_at": "2026-11-25T20:14:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Syahganda menyebut Dasco ikut dibahas di Istana, tetapi namanya tak masuk usulan cawapres ke MPR; pekan ini juga menandai babak baru kasus nikel.",
+      "optional": true,
+      "read_min": 8,
+      "stats": [
+        {
+          "value": "24",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "3 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "deep_dive",
+      "topic_id": "t_jaringan_perekrut_tentara_baya_fb98",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "Imigrasi Cegah Dua WNI ke Rusia, Diduga Hendak Jadi Tentara",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Imigrasi mencegah keberangkatan dua WNI di Bandara Juanda yang diduga hendak menjadi tentara di Rusia, menurut pernyataan Dirjen Imipas pada 22 November 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-11-29T05:00:00+07:00"
+      },
+      "body": [
+        "Kabar ini pertama muncul dari pernyataan Direktur Jenderal Imigrasi dan Pemasyarakatan Hendarsam Marantoko di Jakarta, Minggu, 22 November 2026, seusai acara Pasporia di kawasan CFD. Ia mengatakan petugas mencegah dua warga negara Indonesia yang terindikasi ingin berangkat ke Rusia. Lokasinya disebut Bandara Juanda, Surabaya. Sejumlah media mengutip pernyataan yang sama pada hari itu, dan satu kanal menurunkan judul bahwa Imigrasi mencegah dua WNI menjadi tentara bayaran Rusia. Sampai di situ, yang resmi diketahui baru jumlah orang, tempat pencegahan, dan dugaan tujuan keberangkatan. Belum ada keterangan tentang identitas, usia, daerah asal, atau status hukum keduanya.",
+        "Menurut Hendarsam, indikasi itu tidak muncul dari barang bawaan, melainkan dari rekam jejak percakapan WhatsApp. Petugas menemukannya saat proses wawancara pembuatan paspor. Ia menyebut temuan itu bersandar pada intelijen sekaligus hasil wawancara. Dalam keterangannya, wawancara dipakai untuk menggali apakah permohonan itu wajar atau tidak. Dari percakapan itulah petugas menyimpulkan ada keinginan berangkat ke Rusia untuk menjadi tentara. Perlu dicatat, bahan hanya menyebut istilah terindikasi kuat; tidak ada penjelasan tentang isi percakapan, siapa lawan bicara di WhatsApp, atau bagaimana tawaran perekrutan itu disampaikan.",
+        "Ada perbedaan penekanan antarpemberitaan yang perlu dibaca hati-hati. Pemberitaan yang mengutip pernyataan langsung menempatkan temuan itu pada tahap wawancara paspor, sementara pemberitaan lain menyebut pencegahan keberangkatan di Bandara Juanda. Dua versi ini bisa saja menggambarkan tahap berbeda dalam satu rangkaian, tetapi bahan tidak menjelaskan urutannya. Bisa dibaca sebagai perbedaan titik fokus, bukan pertentangan fakta, karena keduanya tidak saling membantah secara eksplisit. Waktu pencegahan pun tidak disebut sebagai tanggal pasti. Hendarsam mengatakan lusa kemarin dari Minggu 22 November, yang bila dihitung menunjuk sekitar Jumat 20 November, tetapi tidak ada konfirmasi resmi terpisah soal tanggal itu.",
+        "Dalam pernyataannya, Hendarsam membingkai kasus ini sebagai upaya mencegah tindak pidana perdagangan orang, disingkat TPPO. Ia menyebut pemohon paspor yang mencurigakan bisa berakhir sebagai korban TPPO. Karena itu, pencegahan diposisikan sebagai bentuk perlindungan, bukan sekadar penolakan dokumen. Framing ini penting: fokusnya bergeser dari orang yang ingin berangkat menjadi orang yang mungkin sedang direkrut. Namun bahan tidak memuat penjelasan unsur hukum TPPO, tidak menyebut adanya tersangka perekrut, dan tidak menyatakan bahwa kedua WNI itu telah ditetapkan sebagai korban. Status keduanya, dengan demikian, berada di antara dugaan dan perlindungan, bukan pada putusan yang sudah final.",
+        "Hal lain yang disampaikan adalah soal gestur dan bahasa tubuh. Hendarsam menyebut cara menjawab pemohon menjadi salah satu indikasi, di samping isi percakapan. Dalam praktik wawancara, penilaian semacam ini lazim dipakai sebagai pintu masuk pemeriksaan lebih lanjut. Tetapi bahan tidak menjelaskan indikator apa yang dipakai, siapa yang menilai, atau apakah ada prosedur baku yang bisa diuji. Penilaian atas gestur bersifat subjektif dan bergantung pada pengalaman petugas, sehingga sulit direplikasi pembaca. Karena itu, bagian ini sebaiknya dibaca sebagai keterangan pejabat tentang cara kerja petugas, bukan sebagai bukti yang sudah terbuka untuk diperiksa publik.",
+        "Yang lebih struktural adalah modusnya. Hendarsam mengatakan perekrutan kini berkembang lewat media sosial dan aplikasi percakapan. Ia menyebut patroli siber akan dilakukan untuk memantau jalur itu. Di sisi lain, ia menyebut pendekatan dari bawah lewat petugas imigrasi pembina desa, yang ia singkat Pimpasa, dan ditempatkan di kantong-kantong tempat kasus TPPO biasa muncul. Dua pendekatan itu, pengawasan digital dan pendampingan desa, menunjukkan masalah ini dianggap bukan peristiwa tunggal. Sayangnya, bahan tidak memuat angka kasus, wilayah prioritas, jumlah petugas, atau hasil patroli sebelumnya, sehingga sulit menilai seberapa besar skala persoalan yang sedang dihadapi.",
+        "Rusia sendiri hanya muncul sebagai tujuan, tanpa penjelasan lebih jauh. Bahan tidak menguraikan jalur keberangkatan, agen perekrut, besaran imbalan, atau proses seleksi yang dijanjikan. Tidak ada pula keterangan apakah ada aturan Rusia atau Indonesia yang secara khusus melarang warganya bertugas di kesatuan asing. Istilah tentara bayaran juga tidak dijelaskan sebagai kategori hukum tertentu dalam bahan. Karena itu, klaim bahwa keduanya hendak menjadi tentara bayaran perlu ditempatkan sebagai dugaan pejabat, bukan kesimpulan final. Judul berita yang menyebutnya demikian berasal dari rumusan redaksi dan pernyataan pejabat, bukan dari putusan pengadilan atau dokumen resmi yang dipublikasikan.",
+        "Dalam sepekan yang sama, perhatian publik juga tersedot ke kasus lain yang melibatkan warga Indonesia di luar negeri. Pada 24 November, Polri mengumumkan 141 WNI berstatus tersangka penipuan daring di Manila, Filipina. Penyidik menyebut para tersangka berpindah-pindah di sejumlah negara, antara lain Pakistan, Kamboja, Laos, Thailand, Malaysia, Vietnam, Turki, dan Bangladesh. Dari jumlah itu, 139 orang telah dipulangkan ke Indonesia, sedangkan dua orang masih menjalani proses hukum karena juga menjadi tersangka di Filipina. Ancaman hukuman yang disebut mencapai 15 tahun penjara. Salah satu pemberitaan menyebut sindikat itu menargetkan korban di Indonesia, dan pengungkapan bermula dari laporan dua WNI.",
+        "Dua kasus itu berbeda dan sebaiknya tidak dicampur. Kasus Juanda berhenti di tahap pencegahan keberangkatan, dengan dua orang yang belum disebut sebagai tersangka. Kasus Manila adalah penegakan hukum terhadap 141 orang yang sudah berstatus tersangka. Angka 141, 139, dan dua menggambarkan kategori yang berbeda, bukan tiga versi dari satu jumlah yang sama. Yang menyambungkan keduanya adalah pola: pergerakan warga Indonesia ke luar negeri yang dimanfaatkan jaringan lintas negara. Penyidik sendiri menyebut mobilitas antarnegara sebagai aspek yang dicermati untuk mengidentifikasi kaitan dengan jaringan kejahatan transnasional. Namun bahan tidak menyatakan ada hubungan langsung antara kedua kasus.",
+        "Kalau ditarik sebagai rekap sepekan, yang berubah paling jelas adalah arah perhatian. Pada 22 November, sorotan ada pada pencegahan dua orang di Juanda. Dua hari kemudian, 24 November, perhatian bergeser ke pengungkapan 141 tersangka di Manila. Setelah itu, bahan yang tersedia tidak memuat keterangan baru soal kasus Juanda. Tidak ada penjelasan tentang perkembangan pemeriksaan, tidak ada nama perekrut, dan tidak ada angka kasus sejenis. Artinya, perubahan terbesar dalam sepekan bukan pada fakta kasusnya, melainkan pada cara publik membicarakannya: dari dugaan perekrutan tentara bayaran menjadi narasi besar soal pekerja Indonesia yang terjebak jaringan lintas negara.",
+        "Yang paling langsung terdampak adalah kedua WNI dan keluarganya, terutama karena status mereka belum jelas. Kelompok berikutnya adalah pemohon paspor pada umumnya. Wawancara yang lebih ketat bisa memperlambat proses, meski belum ada keterangan resmi soal perubahan prosedur. Yang juga terkena adalah warga di daerah yang menjadi kantong perekrutan, tempat petugas pembina desa bekerja. Pembaca yang jarang membuka media sosial mungkin justru paling rentan: modus yang disebut berjalan lewat WhatsApp dan aplikasi lain tidak meninggalkan jejak yang mudah dilihat orang sekitar. Kerabat di kampung halaman sering baru tahu setelah keberangkatan terjadi, dan bahan tidak menjelaskan apakah ada jalur pengaduan untuk kasus semacam ini.",
+        "Banyak hal belum terjawab. Bahan tidak menyebut identitas, usia, atau daerah asal kedua WNI. Tidak dijelaskan apakah mereka sudah membeli tiket, berada di terminal keberangkatan, atau baru mengurus paspor. Tidak ada keterangan apakah mereka diperiksa lebih lanjut, dipulangkan ke daerah asal, atau dilepas setelah dicegah. Soal perekrut, tidak ada nama, jaringan, atau modus pembayaran yang diungkap. Apakah ada koordinasi dengan Polri, Kementerian Luar Negeri, atau otoritas Rusia, juga tidak disebut. Semua kekosongan itu bukan detail kecil, karena tanpa itu publik sulit menilai apakah pencegahan ini bagian dari respons yang lebih luas atau hanya tindakan di satu pintu keberangkatan.",
+        "Bagi pembaca yang jarang membuka media sosial, ada dua hal yang layak dipegang. Pertama, perbedaan antara dicegah dan ditetapkan sebagai tersangka itu penting; yang pertama bersifat administratif di pintu keberangkatan, yang kedua adalah status hukum. Kedua, pernyataan pejabat pada hari kejadian biasanya masih berisi dugaan, dan itu wajar. Yang menjadi masalah adalah ketika dugaan berubah menjadi judul yang terdengar seperti keputusan final. Membaca dua atau tiga sumber yang mengutip pernyataan sama bisa membantu, karena perbedaan kecil pada tahap kejadian, misalnya wawancara paspor versus terminal keberangkatan, sering hilang dalam satu judul saja.",
+        "Langkah berikutnya yang perlu dipantau adalah keterangan resmi lanjutan. Pertama, status kedua WNI: apakah kasusnya naik ke penyelidikan atau berhenti sebagai pencegahan administratif. Kedua, hasil patroli siber yang dijanjikan, termasuk apakah ada akun atau jaringan perekrut yang ditindak. Ketiga, apakah prosedur wawancara paspor berubah dan bagaimana dampaknya bagi pemohon biasa. Keempat, koordinasi lintas lembaga, karena kasus semacam ini biasanya tidak selesai di pintu imigrasi. Tanpa pengumuman berkala, publik hanya akan mendapat potongan kabar yang mudah ditafsirkan salah, sementara kelompok yang paling berisiko justru yang paling sedikit mendapat informasi."
+      ],
+      "explain": [
+        {
+          "q": "Lembaga mana yang mencegah keberangkatan dua WNI itu?",
+          "a": "Bahan latar menyebut Kementerian Imigrasi dan Pemasyarakatan (Kemenimipas) sebagai pihak yang mencegah dua WNI yang terindikasi hendak menjadi tentara bayaran di Rusia.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8764198/imigrasi-cegah-2-wni-di-bandara-juanda-diduga-hendak-gabung-tentara-rusia"
+          }
+        },
+        {
+          "q": "Apa tugas Polri menurut bahan latar?",
+          "a": "Bahan latar menyebut Polri sebagai kepolisian nasional dan lembaga penegak hukum yang menurut UU Nomor 2 Tahun 2002 memelihara keamanan dan ketertiban, menegakkan hukum, serta memberi perlindungan dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Mengapa kasus imigrasi dan kepolisian sering dibahas bersama?",
+          "a": "Bahan latar menempatkan Polri sebagai penegak hukum dalam negeri, sementara bahan berita menunjukkan urusan perlintasan orang ditangani imigrasi; bahan tidak menjelaskan pembagian kewenangan resmi di antara keduanya.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8764198/imigrasi-cegah-2-wni-di-bandara-juanda-diduga-hendak-gabung-tentara-rusia",
+          "published_at": "2026-11-22T11:08:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1775069/174/imigrasi-cegah-keberangkatan-2-wni-ke-rusia-untuk-jadi-tentara-bayaran-1795363897",
+          "published_at": "2026-11-22T23:54:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261124163103-8-788024/video-imigrasi-cegah-2-wni-menjadi-tentara-bayaran-rusia",
+          "published_at": "2026-11-24T19:10:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-11-29T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-11-29",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Pencegahan di Juanda menyingkap dugaan perekrutan tentara bayaran lewat WhatsApp, tetapi identitas dan status hukum dua WNI itu belum jelas.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "18",
+          "label": "artikel"
+        },
+        {
+          "value": "8",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    }
+  ]
+}
