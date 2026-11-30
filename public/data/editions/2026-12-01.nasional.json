@@ -1,0 +1,802 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-01",
+  "scope": "nasional",
+  "published_at": "2026-12-01T05:46:13+07:00",
+  "coverage": {
+    "from": "2026-11-30T05:46:13+07:00",
+    "to": "2026-12-01T05:46:13+07:00"
+  },
+  "generated_at": "2026-12-01T05:46:13+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 30,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 7,
+  "truncated_reason": "Hanya 7 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_polri_ungkap_dugaan_makar_peny_0dcb",
+      "angle": "Prabowo menuding Listyo Sigit merancang makar; Polri menetapkan enam tersangka.",
+      "kicker": "Nasional",
+      "title": "Klaim Prabowo soal Makar Listyo Sigit dan Sidang Etik Polri",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut Listyo Sigit merencanakan makar sebelum pelantikan 20 Oktober 2024, dan Polri telah menetapkan enam tersangka.",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-01T05:46:13+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memakai panggung puncak HUT ke-62 Partai Golkar di Sentul, Jawa Barat, Minggu (29/11) malam, untuk menuding mantan Kapolri Jenderal Listyo Sigit Prabowo merancang langkah menjatuhkan dirinya. Menurut pemberitaan CNN Indonesia, Prabowo menyebut pertemuan pada 3 Oktober 2024, beberapa hari sebelum ia dilantik pada 20 Oktober 2024, sebagai bagian dari rencana itu. Sejak awal perlu ditegaskan: yang disampaikan Prabowo adalah klaim dalam pidato politik, bukan putusan pengadilan. Polisi telah menetapkan Listyo sebagai tersangka dalam perkara dugaan makar dan penyadapan ilegal, tetapi status tersangka belum berarti kesalahan terbukti. Dalam pidato yang sama ia juga menyinggung dugaan penyuapan terhadap hakim, jenderal TNI dan Polri, serta menteri.",
+        "Inti klaim Prabowo adalah soal waktu. Ia menyebut pertemuan 3 Oktober 2024 terjadi sebelum pelantikannya, dan karena itu ia menilai kelompok Listyo sudah menyusun strategi menurunkan dirinya sejak awal. “Sebelum dilantik mereka sudah merencanakan saya harus diturunkan,” ujarnya seperti dikutip CNN Indonesia. Ia juga menyebut ada rencana menciptakan kekacauan saat pelantikan di MPR pada 20 Oktober 2024. Dalam materi yang sama, Prabowo mengaitkan kelompok itu dengan narasi “Indonesia Gelap”, “Kabur aja Deh”, dan penggunaan simbol One Piece. Namun bahan tidak menjelaskan siapa saja yang hadir dalam pertemuan 3 Oktober itu, apa agenda resminya, atau bagaimana pertemuan tersebut terhubung dengan peristiwa pelantikan.",
+        "Pertanyaan pertama yang wajar diajukan adalah apa buktinya. Bahan yang tersedia tidak memuat rincian alat bukti, dokumen, atau rekaman yang dipakai Prabowo. Yang tercatat, ia menyebut dugaan konspirasi itu terungkap melalui penyelidikan kepolisian, dan bahwa penyidik menyusun konstruksi perkara dengan motif mempertahankan posisi Listyo sebagai Kapolri. Dengan kata lain, dasar yang bisa dibaca dari bahan adalah konstruksi penyidik, bukan paparan bukti di ruang sidang. Karena itu, pernyataan bahwa ada pihak yang merancang makar masih berstatus tuduhan dan bahan penyidikan. Sampai bahan ini disusun, belum ada putusan pengadilan yang menyatakan siapa pun bersalah atas rencana tersebut.",
+        "Konstruksi perkara itu sendiri cukup rinci dalam pemberitaan. Bareskrim Polri menetapkan enam anggota polisi sebagai tersangka dalam kasus dugaan tindak pidana makar, yang merupakan pengembangan dari kasus penyadapan ilegal terhadap Presiden Prabowo. Empat di antaranya adalah Listyo Sigit, eks Kadiv TIK Irjen Slamet Uliandi, eks Kadivkum Polri Irjen Ahrie Sonta Nasution, dan eks Direktur Tindak Pidana Narkoba Bareskrim Irjen Eko Hadi Santoso. Dua tersangka lain adalah eks Direktur Intelijen Densus 88 Antiteror Brigjen Tedjo Kusumo dan eks Direktur Kriminal Umum Polda Metro Jaya Kombes Iman Imanuddin. Menurut penyidik, Listyo diduga memerintahkan sekaligus menerima hasil penyadapan, sedangkan Ahrie disebut menentukan sasaran dan mengorganisasi tindakan tersebut.",
+        "Bahan juga menyebut sejumlah sanksi yang sudah dijatuhkan. Polri memberhentikan tidak dengan hormat atau PTDH Ahrie Sonta, Eko Hadi Santoso, dan Tedjo Kusumo sebagai anggota polisi. Selain itu, dua anggota Densus 88 Antiteror, Kombes Chairul Anam dan AKBP Guntur Yayus Putra, juga dikenai PTDH karena disebut membantu Tedjo melakukan pengintaian terhadap pejabat negara yang tidak terkait terorisme. Sanksi-sanksi ini adalah langkah internal kepolisian, bukan vonis pidana. Motif yang disampaikan penyidik adalah mempertahankan posisi Listyo sebagai Kapolri, dan dugaan makar disebut telah direncanakan sejak Prabowo belum dilantik. Bahan tidak memuat rincian waktu serta dasar pasal masing-masing sanksi, sehingga urutan prosesnya tidak bisa dipastikan hanya dari sini.",
+        "Satu elemen dalam sudut pemberitaan yang tidak ditemukan di bahan adalah soal “100 batalyon TNI” yang disebut siap melindungi. Tidak ada satu pun bahan di atas yang menyebut jumlah batalyon, kesiapan pasukan, atau peran TNI dalam melindungi pihak tertentu. Yang ada hanyalah tuduhan Prabowo bahwa kelompok itu menyuap jenderal TNI dan Polri. Karena itu, detail mengenai 100 batalyon belum bisa dijelaskan dari bahan ini dan perlu dikonfirmasi ke sumber resmi. Menuliskannya seolah-olah fakta akan melampaui apa yang benar-benar tersedia. Bahan hanya mencatat bahwa penyuapan yang disebut menyasar hakim, jenderal TNI dan Polri, serta menteri Kabinet Merah Putih.",
+        "Tuduhan lain yang disampaikan Prabowo lebih luas dari soal makar. Ia mengaku mendapat ancaman pembunuhan dari Listyo dan mengatakan “dia mau bunuh saya” di hadapan peserta acara. Ia juga menuduh kelompok itu hendak mengatur siapa yang menjadi kepala daerah hingga presiden, mempertahankan tambang ilegal, judi online, penyelundupan, dan narkoba, serta menyuap hakim, jenderal, dan menteri. Prabowo menambahkan tuduhan bahwa kelompok tersebut membiayai kerusuhan dan berencana membakar gedung DPR. Bahan tidak memuat bukti terpisah untuk masing-masing tuduhan itu, dan tidak ada tanggapan langsung dari pihak yang dituduh dalam materi yang tersedia.",
+        "Prabowo membingkai persoalan ini sebagai pertarungan antara kekuasaan yang sah dan cara-cara tidak sah. Ia menyebut mereka “orang-orang ini jahat” dan menantang: kalau ingin merebut kekuasaan, seharusnya membentuk partai, maju pemilu, atau maju pilkada. Ia juga menyebut dirinya baru menang setelah tiga kali pemilu. Di bagian lain pidato, Prabowo memuji Kapolri Jenderal Suyudi Ario Seto yang dilantik 1 Oktober 2026 dan menyebutnya berpotensi menjadi polisi legendaris seperti Jenderal Hoegeng Iman Santoso. Menurut Prabowo, Suyudi “menyelamatkan negara” dan “membongkar suatu konspirasi jahat”. Pujian itu disampaikan di panggung yang sama dengan tuduhan terhadap Listyo.",
+        "Sementara itu, proses etik terhadap Listyo berjalan di Mabes Polri. Sidang Komisi Kode Etik Profesi atau KKEP kedua digelar Senin (30/11) di ruang sidang Divisi Propam, dengan delapan saksi yang seluruhnya personel Polri. Listyo kembali tidak hadir setelah juga mangkir pada sidang pertama Kamis (26/11). Karo Penmas Divisi Humas Polri Brigjen Trunoyudo Wisnu Andiko mengatakan majelis tetap melanjutkan sidang secara in absentia. Karena ketidakhadiran itu, menurut Trunoyudo, seluruh sidang KKEP akan bersifat final dan mengikat, dan Listyo tidak memiliki hak mengajukan banding terhadap putusan tersebut.",
+        "Susunan majelis juga disebutkan. Sidang dipimpin Analis Kebijakan Utama Bidang Pidum Bareskrim Polri Komjen Hendro Pandowo, dengan Kalemdiklat Polri Komjen Rudi Darmoko sebagai wakil ketua. Anggota majelis terdiri dari Kapolda Metro Jaya Komjen Dadang Hartanto, Kabaintelkam Polri Komjen Dedi Kusuma Bakti, dan Sekjen KP2MI Komjen Dwiyono. Bahan tidak menjelaskan pasal etik yang diduga dilanggar, bobot ancaman sanksinya, maupun apakah Listyo sudah menyampaikan pembelaan tertulis. Yang tercatat hanya bahwa sidang berjalan tanpa kehadiran terduga pelanggar dan bahwa putusannya nanti bersifat final.",
+        "Pertanyaan soal bantahan Listyo Sigit tidak bisa dijawab dari bahan ini. Tidak ada pernyataan Listyo, kuasa hukumnya, atau juru bicaranya yang memuat bantahan atas tuduhan makar dan penyadapan. Yang tercatat justru langkah tidak menghadiri dua sidang KKEP. Polri dalam perkara ini berposisi sebagai penyidik dan penggelar perkara, bukan pihak yang dituduh, sehingga bantahan Polri atas tuduhan Prabowo juga tidak ditemukan dalam materi. Bila nanti ada bantahan resmi, isinya perlu ditambahkan. Sampai bahan ini disusun, detail tersebut belum tersedia, dan pembaca sebaiknya tidak mengisi kekosongan itu dengan dugaan sendiri.",
+        "Soal dasar hukum, bahan hanya menyebut frasa “dugaan tindak pidana makar” dan “penyadapan ilegal”. Tidak ada pasal kitab undang-undang pidana atau peraturan lain yang dikutip dalam materi, jadi dasar hukum rincinya belum bisa disebutkan di sini. Yang bisa dijelaskan adalah pembagian jalurnya: perkara pidana ditangani penyidik Bareskrim, sedangkan KKEP adalah forum etik internal kepolisian. Menurut Undang-Undang Nomor 2 Tahun 2002, Polri berperan memelihara keamanan dan ketertiban masyarakat serta menegakkan hukum. Karena itu, putusan etik dan putusan pidana adalah dua hal berbeda yang tidak saling menggantikan.",
+        "Ada satu perbedaan yang perlu disebut terang-terangan. Satu bahan, berupa pemberitaan singkat, menyatakan Mabes Polri menjatuhkan sanksi PTDH kepada mantan Kapolri Listyo Sigit. Bahan lain yang lebih rinci justru menyebut PTDH sudah dijatuhkan kepada Ahrie Sonta, Eko Hadi Santoso, dan Tedjo Kusumo, sementara sidang etik terhadap Listyo baru berjalan dan belum disebut selesai. Bahan tidak menjelaskan mana yang paling akhir atau apakah ada putusan PTDH untuk Listyo yang belum dirinci. Pembaca sebaiknya tidak menyimpulkan satu versi sebagai pasti. Perbedaan ini perlu dicek ke pengumuman resmi Polri agar tidak menjadi kabar yang saling bertentangan.",
+        "Pernyataan Prabowo dan langkah Polri terjadi berurutan dalam dua hari. Pidato disampaikan Minggu malam, lalu sidang KKEP digelar Senin dengan delapan saksi. Dalam kronologi yang lebih panjang, peristiwa yang dibicarakan Prabowo terjadi pada 2024, yaitu pertemuan 3 Oktober dan pelantikan 20 Oktober 2024. Sementara penetapan tersangka dan sidang etik yang diberitakan berlangsung pada November 2026, dan pelantikan Kapolri Suyudi Ario Seto disebut pada 1 Oktober 2026. Bahan tidak memuat tanggal penetapan tersangka secara pasti, sehingga jarak antara penyelidikan dan sidang etik tidak bisa dihitung dari materi ini.",
+        "Bagi pembaca yang jarang membuka media sosial, ada tiga lapis yang sebaiknya dipisahkan. Pertama, klaim dalam pidato: rinci dan keras, tetapi belum diuji di pengadilan. Kedua, status tersangka: enam orang telah ditetapkan, dan sebagian sudah dikenai sanksi internal. Ketiga, putusan: belum ada vonis pidana yang disebut dalam bahan. Dapat dibaca sebagai peringatan agar tidak menyamakan tuduhan, status hukum, dan putusan menjadi satu. Bahan juga tidak memuat pembelaan dari pihak yang dituduh, sehingga gambaran yang tersaji masih satu sisi. Memisahkan ketiga lapis itu membantu menilai berita tanpa ikut menyimpulkan lebih jauh dari yang diketahui.",
+        "Beberapa hal masih terbuka. Rincian alat bukti yang mendasari dugaan makar belum dipaparkan, termasuk isi pertemuan 3 Oktober 2024. Bantahan Listyo Sigit belum ada dalam bahan. Dasar pasal pidana yang dipakai tidak disebut. Peran TNI, termasuk angka 100 batalyon, tidak ditemukan. Hasil akhir sidang KKEP dan kelanjutan perkara pidana juga belum diketahui. Semua ini bukan alasan mengabaikan tuduhan, tetapi alasan menahan diri menyebutnya sebagai fakta yang sudah selesai. Detail-detail itu belum tersedia atau belum diumumkan dalam materi yang diberikan, dan semuanya masih menunggu konfirmasi resmi."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo dalam bahan latar?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021 dan mantan ajudan Presiden Joko Widodo; ia pernah memimpin Bareskrim dan pada November 2026 ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut undang-undang?",
+          "a": "Menurut Undang-Undang Nomor 2 Tahun 2002, Polri adalah alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Sejak kapan Prabowo menjabat presiden dan apa latar belakangnya?",
+          "a": "Prabowo Subianto menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya ia Menteri Pertahanan pada 2019 sampai 2024 dan berlatar belakang perwira militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Baca tuduhan itu sebagai klaim yang belum terbukti, lalu pantau putusan sidang etik dan proses pidana Listyo Sigit.",
+      "image": {
+        "url": "assets/9ca324e8f0.webp",
+        "credit": "liputan6.com",
+        "alt": "Klaim Prabowo soal Makar Listyo Sigit dan Sidang Etik Polri"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/photo/read/8345387/listyo-sigit-kembali-tolak-hadiri-sidang-etik-propam-polri-lanjutkan-persidangan",
+          "published_at": "2026-11-30T16:12:28+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261130060142-32-1433022/prabowo-sebut-listyo-sigit-rancang-makar-sebelum-pelantikan-presiden",
+          "published_at": "2026-11-30T06:12:57+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-11-22",
+      "previous_edition": "2026-11-30",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Listyo Sigit Kembali Tolak Hadiri Sidang Etik, Propam Polri Lanjutkan Persidangan",
+          "url": "https://www.liputan6.com/photo/read/8345387/listyo-sigit-kembali-tolak-hadiri-sidang-etik-propam-polri-lanjutkan-persidangan",
+          "at": "2026-11-30T16:12:28+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo Sebut Listyo Sigit Rancang Makar Sebelum Pelantikan Presiden",
+          "url": "https://www.cnnindonesia.com/nasional/20261130060142-32-1433022/prabowo-sebut-listyo-sigit-rancang-makar-sebelum-pelantikan-presiden",
+          "at": "2026-11-30T06:12:57+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_yusril_sebut_lsp_sadap_ilegal_9f13",
+      "angle": "Yusril kaitkan dugaan makar dengan tambang ilegal dan janji buru dalangnya",
+      "kicker": "Nasional",
+      "title": "Yusril: Dalang Dugaan Makar Diburu, Jejaknya Disebut ke Tambang Ilegal",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Yusril Ihza Mahendra menyatakan dalang dugaan makar akan dicari di dalam maupun luar negeri dan mengaitkan perkara itu dengan penertiban tambang ilegal.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-01T05:46:13+07:00"
+      },
+      "body": [
+        "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra menyatakan bahwa dalang dugaan tindakan makar terhadap Presiden akan diburu sampai ke mana pun, termasuk ke luar negeri. Pernyataan itu disampaikannya saat ditemui di Jakarta pada Senin, 30 November 2026. Menurut Yusril, aktor intelektual itu bisa berada di mana saja, sehingga penyidik akan terus menjalankan berbagai langkah penegakan hukum untuk mengusutnya. \"Saya kira sampai dimana pun orang itu pasti akan dicari di dalam maupun di luar negeri,\" kata dia. Kalimat itu menempatkan kasus ini bukan sebagai persoalan yang berhenti di meja penyidik, melainkan sebagai perkara yang menurut pemerintah menyangkut keselamatan kepala negara.",
+        "Yusril menegaskan bahwa dugaan makar terhadap Presiden bukan masalah biasa. Ia menyebutnya sebagai kejahatan serius yang mengancam keselamatan Presiden, dan karena itu turut mengancam keselamatan bangsa dan negara. Dalam rumusan yang ia pakai, tidak ada toleransi terhadap tindakan tersebut, tetapi langkah penegakan hukum harus dilakukan dengan tepat, benar, serta adil. Dua hal itu ia letakkan berdampingan: pengejaran yang tidak berhenti, sekaligus tuntutan agar proses hukum tidak melenceng. Bahan yang tersedia tidak menjelaskan bagaimana keseimbangan itu akan diuji dalam praktik, misalnya lewat pengawasan apa dan oleh lembaga mana.",
+        "Sebagai Menko, Yusril memposisikan diri sebagai pihak yang memastikan langkah hukum berjalan sesuai aturan. \"Saya berkewajiban sebagai Menko untuk memastikan bahwa apa yang dilakukan itu telah sesuai dengan keadaan-keadaan hukum yang berlaku,\" tuturnya. Pernyataan itu dapat dibaca sebagai penegasan bahwa koordinasi lintas lembaga diperlukan, bukan bahwa ia memimpin penyidikan. Bahan tidak menjelaskan kewenangan konkret apa yang ia pakai, lembaga mana saja yang ia koordinasikan, atau apakah ada rapat khusus sebelum pernyataan itu keluar. Yang jelas, ia berbicara di Jakarta pada 30 November, tujuh hari setelah Bareskrim mengumumkan tersangka.",
+        "Kasus ini bermula dari pengumuman Direktorat Tindak Pidana Umum Bareskrim Polri. Menurut bahan, direktorat itu menetapkan Jenderal berinisial LSP dan lima petinggi Polri lainnya sebagai tersangka kasus dugaan makar yang berkaitan dengan dugaan penyadapan ilegal terhadap Presiden. Kepala Bareskrim Polri Komisaris Jenderal Polisi Asep Safrudin menyampaikan hal itu dalam konferensi pers di Gedung Bareskrim Polri, Jakarta, Senin, 23 November. Lima petinggi lain yang disebut adalah SU, EH, ASN, TK, dan II. Berita lain menyebut LSP sebagai Listyo Sigit Prabowo; bahan tidak memuat penjelasan resmi mengenai kepanjangan inisial lainnya.",
+        "Asep Safrudin, dalam kutipan bahan, mengatakan para tersangka diduga melakukan permufakatan persiapan dan permulaan pelaksanaan makar dengan motif mempertahankan jabatan Kapolri. Motif itu, menurut kutipan yang sama, bertujuan membentuk konstelasi politik dengan cara melemahkan kepercayaan masyarakat terhadap pemerintahan Presiden Prabowo Subianto. Perlu ditegaskan bahwa kalimat itu adalah rumusan dugaan penyidik, bukan putusan pengadilan. Bahan tidak memuat tanggapan para tersangka, tidak menyebut pasal yang disangkakan secara rinci, dan tidak menjelaskan apakah ada penahanan. Semua itu membuat status hukum mereka masih berjalan.",
+        "Empat dari nama yang disebut memiliki riwayat perkara tersendiri. Bahan menyebut LSP, EH, ASN, dan SU sebelumnya telah ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal, akses ilegal, dan penghapusan data elektronik. Dua perkara itu, yakni dugaan penyadapan dan dugaan makar, disebut berkaitan, tetapi bahan tidak menguraikan bagaimana keduanya bersambung secara hukum. Tidak dijelaskan pula apakah berkas keduanya disatukan, apakah tersangkanya sama untuk semua pasal, atau apakah penetapan tersangka makar menambah pasal bagi empat nama tersebut. Yang tersedia hanya urutan peristiwanya: penyadapan lebih dulu, lalu makar.",
+        "Pada 30 November, Yusril mengaitkan dugaan makar dengan upaya Presiden Prabowo menertibkan kawasan pembalakan hutan dan pertambangan ilegal. Pernyataan itu disampaikan di Jakarta dan dikutip sejumlah pemberitaan. Bahan lain menulis hal serupa: dugaan makar terhadap Presiden disebut memiliki petunjuk keterkaitan dengan praktik pertambangan ilegal, dan kelompok yang dimaksud disebut sebagai pihak yang berkepentingan atas praktik itu. Hubungan sebab-akibatnya tidak diuraikan secara rinci dalam bahan. Karena itu, kaitan antara penertiban tambang dan dugaan makar sebaiknya dibaca sebagai pernyataan pejabat, bukan sebagai temuan yang sudah dibuktikan.",
+        "Bahan juga menyinggung keterangan Marthinus Hukom, mantan Kepala Densus 88 Antiteror Polri. Menurut Yusril, keterangan itu memberi petunjuk dalam penyelidikan dugaan makar. Namun bahan yang tersedia tidak memuat isi keterangan tersebut, tidak menyebut kapan dan di mana keterangan diberikan, serta tidak menjelaskan bagian mana yang dianggap penting. Pembahasan mengenai alat Densus 88 yang disebut dipakai untuk penyadapan juga tidak tergambar dalam potongan bahan ini. Dengan demikian, peran keterangan Hukom baru sampai pada taraf disebut memberi petunjuk, belum pada taraf menjelaskan apa yang sebenarnya terjadi.",
+        "Nama aktor intelektual mencuat dari pernyataan Kepala Badan Komunikasi Pemerintah (Bakom) RI Syahganda Nainggolan. Di Jakarta, Jumat, 27 November, ia menyebut pengusaha sektor tambang berinisial AK sebagai salah satu pihak yang terindikasi menjadi aktor intelektual di balik dugaan upaya makar. Ia lalu menyebut nama Arif Kurniawan dan mengaitkannya dengan politik serta oligarki. \"Kita melihat bahwa indikasi aktor intelektual itu adalah penguasa tambang,\" demikian kutipan bahan. Perlu dicatat, kata \"indikasi\" bukan penetapan tersangka; bahan tidak menyebut AK berstatus tersangka dalam perkara ini.",
+        "Menurut Syahganda, AK telah meninggalkan Indonesia dan kemungkinan berada di China. Ia menyebut dugaan keterlibatan aktor intelektual itu masih perlu didalami. Bahan tidak memuat bukti keberangkatan, tanggal keberangkatan, atau konfirmasi dari pihak berwenang di luar negeri. Tidak ada pula keterangan dari AK atau kuasanya. Karena itu, klaim bahwa yang bersangkutan berada di luar negeri masih berupa pernyataan pejabat yang belum diverifikasi dalam bahan ini. Yusril sendiri, tiga hari kemudian, hanya mengatakan orang itu akan dicari di dalam maupun di luar negeri, tanpa menyebut nama.",
+        "Bahan menyebut Presiden Prabowo telah menugaskan Kapolri Jenderal Pol Suyudi Ario Seto dan Kepala Badan Intelijen Negara Herindra untuk mendalami persoalan tersebut. Menurut penjelasan Syahganda, kepolisian menangani dari sisi hukum, sedangkan BIN menelusuri pihak yang diduga menjadi aktor intelektual. Pembagian itu penting karena menjelaskan mengapa ada dua jenis pernyataan yang beredar: satu soal status tersangka, satu soal dugaan siapa yang berada di belakang. Bahan tidak menjelaskan kapan penugasan diberikan, apakah ada instruksi tertulis, atau bagaimana kedua jalur itu saling berbagi informasi.",
+        "Bila disusun, urutan peristiwanya seperti ini: 23 November Bareskrim mengumumkan enam tersangka dugaan makar; 27 November Bakom menyebut inisial aktor intelektual; 30 November Menko Hukum berbicara soal pengejaran ke luar negeri dan kaitan dengan tambang ilegal. Tiga pernyataan itu datang dari tiga mulut berbeda dengan bobot berbeda. Status tersangka adalah tindakan hukum, sedangkan sebutan aktor intelektual dalam bahan masih berupa indikasi yang, menurut pengucapnya sendiri, perlu didalami. Menyamakan keduanya akan membuat gambaran perkara ini tampak lebih pasti daripada kenyataannya.",
+        "Untuk memahami mengapa kata \"ilegal\" penting, perlu diketahui dasar penyadapan. Menurut bahan latar, penyadapan hanya sah bila dilakukan aparat penegak hukum dengan izin pengadilan dalam perkara tertentu, seperti korupsi dan narkotika. Penyadapan tanpa dasar hukum dapat dipidana. Dari situ, label \"penyadapan ilegal\" dalam perkara ini menyangkut dua hal sekaligus: siapa yang menyadap dan atas dasar apa. Bahan tidak menyebut izin pengadilan mana yang menjadi persoalan, tidak menyebut pasal yang disangkakan, dan tidak menjelaskan dasar hukum apa yang dipakai pihak-pihak yang dituding menyadap. Titik-titik itu masih terbuka.",
+        "Yang belum jelas masih panjang. Bahan tidak memuat rincian alasan yang dipaparkan Yusril; salah satu pemberitaan memang menyebut ia membeberkan alasan tersebut, tetapi isi rinciannya tidak termuat dalam potongan bahan ini. Bahan juga hanya menyinggung imbauan Yusril kepada sejumlah pihak tanpa menyebut isi imbauan itu. Soal aktor intelektual, belum ada kepastian apakah ia sudah berstatus tersangka, apakah keberadaannya di luar negeri terkonfirmasi, dan apakah ada permintaan bantuan hukum antarnegara. Langkah berikutnya, menurut bahan, adalah penyidik terus mengusut dan mencari. Publik hanya bisa memantau keterangan resmi berikutnya untuk melihat apakah klaim-klaim itu berubah menjadi status hukum yang pasti."
+      ],
+      "explain": [
+        {
+          "q": "Apa syarat penyadapan yang sah?",
+          "a": "Penyadapan hanya sah bila dilakukan aparat penegak hukum dengan izin pengadilan dalam perkara tertentu, seperti korupsi dan narkotika.",
+          "source": {
+            "outlet": "UU ITE",
+            "url": "https://www.kominfo.go.id/"
+          }
+        },
+        {
+          "q": "Apa akibat penyadapan tanpa dasar hukum?",
+          "a": "Penyadapan tanpa dasar hukum dapat dipidana, sehingga sebutan \"ilegal\" dalam perkara ini menyangkut pertanggungjawaban pidana.",
+          "source": {
+            "outlet": "UU ITE",
+            "url": "https://www.kominfo.go.id/"
+          }
+        },
+        {
+          "q": "Siapa yang berwenang menyadap menurut bahan latar?",
+          "a": "Bahan latar hanya menyebut aparat penegak hukum yang memperoleh izin pengadilan; pihak lain di luar itu tidak disebut sebagai yang berwenang.",
+          "source": {
+            "outlet": "UU ITE",
+            "url": "https://www.kominfo.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Bareskrim dan Bakom, lalu bedakan status tersangka dari sebutan aktor intelektual yang masih berupa indikasi.",
+      "image": {
+        "url": "assets/7b660306d0.webp",
+        "credit": "antaranews.com",
+        "alt": "Yusril: Dalang Dugaan Makar Diburu, Jejaknya Disebut ke Tambang Ilegal"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5889311/yusril-sebut-lsp-ingin-gunakan-alat-densus-88-untuk-penyadapan-ilegal",
+          "published_at": "2026-11-30T22:32:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpc6n4377/yusril-keterangan-eks-kadensus-marthinus-hukom-jadi-petunjuk-ada-gerakan-makar",
+          "published_at": "2026-12-01T05:33:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-01",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Yusril: Keterangan Eks Kadensus Marthinus Hukom Jadi Petunjuk Ada Gerakan Makar",
+          "url": "https://news.republika.co.id/berita/tpc6n4377/yusril-keterangan-eks-kadensus-marthinus-hukom-jadi-petunjuk-ada-gerakan-makar",
+          "at": "2026-12-01T05:33:04+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Yusril sebut LSP ingin gunakan alat Densus 88 untuk penyadapan ilegal",
+          "url": "https://www.antaranews.com/video/5889311/yusril-sebut-lsp-ingin-gunakan-alat-densus-88-untuk-penyadapan-ilegal",
+          "at": "2026-11-30T22:32:19+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_tarif_as_dan_proyek_energi_ri_2c75",
+      "angle": "Tarif AS hingga 25 persen, lelang panas bumi 40 MW, dan rencana PLTN 500 MW.",
+      "kicker": "Ekonomi",
+      "title": "AS Disebut Bisa Terapkan Tarif 25 Persen, RI Lelang Panas Bumi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kementerian ESDM membuka pendaftaran lelang WKP Danau Ranau berkapasitas 40 MWe pada 26 November sampai 15 Desember 2026 dengan jaminan lelang Rp1 miliar.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-01T05:46:13+07:00"
+      },
+      "body": [
+        "Pemerintah disebut perlu mewaspadai kemungkinan Amerika Serikat menerapkan tarif alternatif hingga 25 persen terhadap barang Indonesia. Angka itu muncul dalam pemberitaan yang menilai komitmen Indonesia dalam kesepakatan dagang belum memadai, sehingga tarif tambahan bisa dikenakan. Namun bahan yang tersedia tidak merinci produk mana yang masuk daftar maupun besaran tarif per sektor. Bahan juga tidak memuat pernyataan resmi kementerian atau juru bicara pemerintah soal langkah mitigasi, misalnya negosiasi ulang atau pengalihan pasar. Yang tercatat hanya penilaian bahwa risiko itu perlu diantisipasi. Dengan bahan yang ada, dampak tarif terhadap nilai ekspor Indonesia belum bisa dihitung: tidak ada angka ekspor, negara tujuan alternatif, atau perkiraan kerugian yang disebutkan.",
+        "Di jalur energi, Kementerian Energi dan Sumber Daya Mineral membuka lelang Wilayah Kerja Panas Bumi Danau Ranau dengan kapasitas pengembangan 40 megawatt listrik. Lelang memakai mekanisme prakualifikasi; badan usaha maupun konsorsium boleh mengambil dan menyampaikan formulir pendaftaran secara daring, melengkapi dokumen administrasi, serta menyetorkan jaminan lelang Rp1 miliar. Pendaftaran dibuka 26 November 2026 pukul 00.01 WIB sampai 15 Desember 2026 pukul 12.00 WIB. Wilayah kerja itu mencakup dua area: Kabupaten Ogan Komering Ulu Selatan di Sumatera Selatan dan Kabupaten Lampung Barat di Lampung, seluas 8.561 hektare, dengan potensi cadangan mungkin 42,60 megawatt listrik dan suhu reservoir 200 sampai 250 derajat Celsius. Syarat peserta antara lain berpengalaman di panas bumi, migas, mineral, batubara, pembangkit listrik, atau usaha penunjang seperti EPC dan pengeboran. Nama peserta yang sudah mendaftar belum diumumkan.",
+        "Untuk nuklir, Wakil Ketua MPR Eddy Soeparno menyatakan Indonesia akan membangun dua pembangkit listrik tenaga nuklir berkapasitas total 500 megawatt, masing-masing 250 megawatt, dengan target mulai terbangun pada 2032. Menurutnya, ada sembilan lokasi yang sudah diidentifikasi, tetapi yang paling ideal adalah Bangka Belitung dan Kalimantan Barat. Pernyataan itu disampaikan di sela Seminar Nasional OJK di Jakarta pada 30 November 2026. Ia juga menyebut pemerintah sedang menyusun Peraturan Presiden tentang Nuclear Energy Programme Implementing Organization yang akan mengoordinasikan proyek. Rincian pemilihan lokasi, pendanaan, dan pemilik proyek belum dijelaskan dalam bahan.",
+        "Teknologi yang dituju adalah kombinasi Amerika Serikat dan Jepang. Menurut Eddy, rencana itu merupakan tindak lanjut penandatanganan Agreement on Reciprocal Trade antara Indonesia dan Amerika Serikat, dengan Hitachi dari Jepang bersama mitra dari Amerika. Indonesia juga mempelajari opsi Rusia: Rosatom disebut telah mengkaji reaktor skala kecil dan menengah, termasuk pembangkit terapung, yang dinilai cocok untuk daerah rawan gempa. Namun ia menegaskan pembagian lokasi masih bergantung pada kajian lanjutan. Pilihan teknologi belum final; satu bahan lain hanya menyebut Indonesia mulai mengerucutkan pilihan.",
+        "Ada perbedaan jadwal yang perlu dicatat. Target politik menyebut pembangunan dimulai 2032, sedangkan Direktur Utama PLN Suroso Isnandar menyatakan nuklir baru beroperasi komersial sekitar 2034 dan keputusan investasi harus diambil dalam beberapa tahun ini. PLN memasukkan nuklir dalam RUPTL 2025 sampai 2034 dan menghitung kebutuhan 7.000 megawatt pada 2034 sampai 2040, dengan proyeksi kapasitas terpasang 7 gigawatt pada 2040. RUPTL juga merencanakan tambahan kapasitas 69,5 gigawatt, dibulatkan 70 gigawatt, di atas kapasitas terpasang 80 gigawatt, dan 76 persen di antaranya dari energi baru terbarukan serta teknologi baru termasuk nuklir dan penyimpanan energi. Hubungan langsung antara tarif Amerika Serikat dan proyek energi ini tidak dijelaskan dalam bahan."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud tarif alternatif dalam perdagangan Indonesia–AS?",
+          "a": "Bahan hanya menyebut pemerintah perlu mewaspadai kemungkinan AS menerapkan tarif alternatif hingga 25 persen bila komitmen Indonesia dinilai belum memadai; mekanisme dan cakupan produknya tidak dijelaskan.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/menakar-dampak-usulan-tarif-tambahan-18-persen-as-ke-ekonomi-ri-iejf"
+          }
+        },
+        {
+          "q": "Apa itu Amerika Serikat?",
+          "a": "AS adalah negara republik konstitusional federal yang terdiri dari lima puluh negara bagian dan satu distrik federal, terletak di bagian tengah Amerika Utara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman peserta lelang panas bumi Danau Ranau dan kepastian tarif AS sebelum menilai dampaknya ke ekspor.",
+      "image": {
+        "url": "assets/6c2a3f46da.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "AS Disebut Bisa Terapkan Tarif 25 Persen, RI Lelang Panas Bumi"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261130113722-4-789663/esdm-lelang-wilayah-panas-bumi-danau-ranau-sumatra-kapasitas-40-mw",
+          "published_at": "2026-11-30T13:20:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/menakar-dampak-usulan-tarif-tambahan-18-persen-as-ke-ekonomi-ri-iejf",
+          "published_at": "2026-11-30T10:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/ri-pertimbangkan-teknologi-nuklir-as-jepang-rusia-masih-dikaji-28fqEHeOq9Z",
+          "published_at": "2026-12-01T04:00:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-01",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "RI Pertimbangkan Teknologi Nuklir AS-Jepang, Rusia Masih Dikaji",
+          "url": "https://kumparan.com/kumparanbisnis/ri-pertimbangkan-teknologi-nuklir-as-jepang-rusia-masih-dikaji-28fqEHeOq9Z",
+          "at": "2026-12-01T04:00:02+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "ESDM Lelang Wilayah Panas Bumi Danau Ranau Sumatra, Kapasitas 40 MW",
+          "url": "https://www.cnbcindonesia.com/news/20261130113722-4-789663/esdm-lelang-wilayah-panas-bumi-danau-ranau-sumatra-kapasitas-40-mw",
+          "at": "2026-11-30T13:20:02+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Menakar Dampak Usulan Tarif Tambahan 18 Persen AS ke Ekonomi RI",
+          "url": "https://tirto.id/menakar-dampak-usulan-tarif-tambahan-18-persen-as-ke-ekonomi-ri-iejf",
+          "at": "2026-11-30T10:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_tuntutan_7_5_tahun_korupsi_kuo_9003",
+      "angle": "Tuntutan 7,5 tahun dibacakan; vonis belum dijadwalkan.",
+      "kicker": "Kriminal",
+      "title": "Jaksa Tuntut Yaqut dan Gus Alex 7,5 Tahun Penjara Kasus Kuota Haji",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Jaksa menuntut Yaqut Cholil Qoumas dan Gus Alex masing-masing 7 tahun 6 bulan penjara dalam kasus dugaan korupsi kuota haji 2023–2024.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 5,
+          "independent_owners": 5,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-01T05:46:13+07:00"
+      },
+      "body": [
+        "Jaksa Penuntut Umum dari Komisi Pemberantasan Korupsi membacakan tuntutan bagi mantan Menteri Agama Yaqut Cholil Qoumas dan mantan staf khususnya, Ishfah Abidal Aziz atau Gus Alex, di Pengadilan Tindak Pidana Korupsi pada Pengadilan Negeri Jakarta Pusat, Senin, 30 November. Keduanya dituntut pidana penjara tujuh tahun enam bulan. Untuk Yaqut, jaksa juga meminta denda Rp300 juta dengan ketentuan bila tidak dibayar diganti pidana penjara 100 hari. Jaksa menilai keduanya terbukti secara sah dan meyakinkan melakukan tindak pidana korupsi secara bersama-sama.",
+        "Dakwaan yang dipakai jaksa adalah Pasal 603 juncto Pasal 20 huruf c KUHP. Untuk Gus Alex, surat tuntutan merinci pasal itu sebagai Pasal 603 jo. Pasal 20 huruf c KUHP Nasional jo. Pasal 18 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana diubah dengan UU Nomor 20 Tahun 2001, sedangkan sejumlah laporan hanya menyebut pasal KUHP tanpa merinci UU Tipikor tersebut. Kerugian keuangan negara yang dihitung dalam perkara ini Rp622.090.207.166,41 atau sekitar Rp622 miliar, mengacu pada Laporan Hasil Pemeriksaan Investigatif Badan Pemeriksa Keuangan.",
+        "Hal yang memberatkan menurut jaksa, Yaqut dinilai tidak mendukung program pemerintah dalam pemberantasan korupsi dan merusak kepercayaan terhadap institusi Kementerian Agama. Yang meringankan, terdakwa memiliki tanggungan keluarga, bersikap sopan, dan belum pernah dihukum. Bagi Gus Alex, jaksa menambahkan pidana uang pengganti 192.500 dolar Amerika Serikat dan Rp100 juta dengan subsider satu tahun penjara. Jumlah itu dikurangi aset yang sudah dirampas negara, yakni 121.500 dolar AS dan Rp100 juta, sehingga sisa yang harus dibayar 71 ribu dolar AS.",
+        "Dalam sidang yang sama, jaksa membacakan tuntutan untuk dua terdakwa lain: Direktur Operasional Maktour Ismail Adham lima tahun penjara dan mantan Ketua Umum Kesatuan Tour Travel Haji Umrah RI Asrul Aziz Taba empat tahun, masing-masing dengan denda Rp300 juta subsider 100 hari penjara. Menurut jaksa, perbuatan melawan hukum yang diduga dilakukan para terdakwa adalah mengalihkan dan mengatur penetapan pembagian kuota haji khusus tambahan 2024 sebesar 50 persen tanpa landasan kajian teknis, serta mengisi kuota 2023 dan 2024 dengan jamaah tanpa masa tunggu atau bermasa tunggu tidak sesuai mekanisme. Pengisian itu disebut bertujuan mengakomodasi permintaan asosiasi penyelenggara ibadah haji khusus disertai penerimaan biaya percepatan. Kasus ini diduga turut memperkaya 313 penyelenggara ibadah haji khusus.",
+        "Bantahan kuasa hukum kedua terdakwa belum tercantum dalam bahan yang tersedia, sehingga isi pembelaan mereka belum bisa diuraikan. Jadwal sidang vonis juga belum diumumkan dalam laporan-laporan ini. Yang tercatat baru tahap pembacaan tuntutan pada 30 November, dan sejumlah media menyebut sidang berlangsung malam. Dengan begitu, lama hukuman yang akan dijatuhkan majelis hakim belum diketahui, dan tuntutan tujuh tahun enam bulan masih sebatas permintaan jaksa."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Yaqut Cholil Qoumas yang dituntut dalam perkara ini?",
+          "a": "Mantan Menteri Agama yang menjadi terdakwa kasus dugaan korupsi kuota haji tambahan tahun 2023–2024.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130200007-12-1433421/eks-menag-yaqut-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji"
+          }
+        },
+        {
+          "q": "Apa inti perkara yang menjerat Yaqut?",
+          "a": "Dugaan korupsi pengaturan kuota haji tambahan tahun 2023–2024; pada 30 November 2026 jaksa membacakan tuntutan 7 tahun 6 bulan penjara.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130200007-12-1433421/eks-menag-yaqut-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji"
+          }
+        },
+        {
+          "q": "Apa tahap yang tersisa setelah tuntutan dibacakan?",
+          "a": "Sidang vonis, tetapi tanggalnya belum tercantum dalam bahan yang tersedia.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130200007-12-1433421/eks-menag-yaqut-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji"
+          }
+        }
+      ],
+      "action": "Pantau jadwal sidang vonis dan baca putusan lengkapnya agar tahu apakah tuntutan jaksa dikabulkan.",
+      "image": {
+        "url": "assets/08d1944ab9.webp",
+        "credit": "republika.co.id",
+        "alt": "Jaksa Tuntut Yaqut dan Gus Alex 7,5 Tahun Penjara Kasus Kuota Haji"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpbupo7130000/eks-stafsus-yaqut-gus-alex-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji",
+          "published_at": "2026-12-01T01:15:24+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1778157/13/kasus-kuota-haji-gus-alex-eks-stafsus-gus-yaqut-dituntut-75-tahun-penjara-1796051462",
+          "published_at": "2026-11-30T22:44:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261130200007-12-1433421/eks-menag-yaqut-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji",
+          "published_at": "2026-11-30T20:03:15+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8345595/korupsi-kuota-haji-gus-yaqut-dituntut-75-tahun-penjara",
+          "published_at": "2026-11-30T20:39:14+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5889499/eks-stafsus-yaqut-dituntut-75-tahun-bui-di-kasus-korupsi-kuota-haji",
+          "published_at": "2026-12-01T01:04:37+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-01",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Eks Stafsus Yaqut Gus Alex Dituntut 7,5 Tahun Penjara Kasus Korupsi Kuota Haji",
+          "url": "https://news.republika.co.id/berita/tpbupo7130000/eks-stafsus-yaqut-gus-alex-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji",
+          "at": "2026-12-01T01:15:24+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Eks stafsus Yaqut dituntut 7,5 tahun bui di kasus korupsi kuota haji",
+          "url": "https://www.antaranews.com/berita/5889499/eks-stafsus-yaqut-dituntut-75-tahun-bui-di-kasus-korupsi-kuota-haji",
+          "at": "2026-12-01T01:04:37+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Kasus Kuota Haji, Gus Alex Eks Stafsus Gus Yaqut Dituntut 7,5 Tahun Penjara",
+          "url": "https://nasional.sindonews.com/read/1778157/13/kasus-kuota-haji-gus-alex-eks-stafsus-gus-yaqut-dituntut-75-tahun-penjara-1796051462",
+          "at": "2026-11-30T22:44:27+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Korupsi Kuota Haji, Gus Yaqut Dituntut 7,5 Tahun Penjara",
+          "url": "https://www.liputan6.com/news/read/8345595/korupsi-kuota-haji-gus-yaqut-dituntut-75-tahun-penjara",
+          "at": "2026-11-30T20:39:14+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Eks Menag Yaqut Dituntut 7,5 Tahun Penjara Kasus Korupsi Kuota Haji",
+          "url": "https://www.cnnindonesia.com/nasional/20261130200007-12-1433421/eks-menag-yaqut-dituntut-75-tahun-penjara-kasus-korupsi-kuota-haji",
+          "at": "2026-11-30T20:03:15+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_selain_gibran_ini_daftar_pemim_8cc6",
+      "angle": "MPR masukkan putusan MK dan MA soal ijazah ke bagian menimbang TAP Gibran.",
+      "kicker": "Nasional",
+      "title": "MPR Disebut akan Memasukkan Putusan MK dan MA ke TAP Gibran",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Rancangan TAP MPR tentang pernyataan berhenti Gibran disebut akan memuat putusan MK dan MA terkait ijazah serta dinamika hak menyatakan pendapat di DPR.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-01T05:46:13+07:00"
+      },
+      "body": [
+        "Panitia Ad Hoc MPR kembali membahas rancangan Ketetapan MPR tentang pernyataan berhenti atas kehendak sendiri Wakil Presiden Gibran Rakabuming Raka. Dalam rapat di kompleks parlemen pada Senin, 30 November, Ketua Pelaksana Panitia Ad Hoc Benny K Harman menyebut bagian menimbang rancangan itu tidak hanya memuat surat pernyataan berhenti yang disampaikan Gibran pada 12 November 2026. Rancangan tersebut juga disebut akan memuat sejumlah kondisi pendahuluan, yakni putusan Mahkamah Konstitusi dan putusan Mahkamah Agung, yang menurut pemberitaan berkaitan dengan ijazah Gibran, serta dinamika politik di DPR.",
+        "Benny merinci tiga pertimbangan yang akan masuk ke bagian menimbang. Pertama, pengunduran diri yang didahului putusan Mahkamah Konstitusi. Kedua, pengunduran diri yang didahului putusan Mahkamah Agung. Ketiga, dinamika politik di DPR terkait usulan hak menyatakan pendapat yang disebut diteken semua fraksi. Menurut Benny, ketiga pertimbangan itu merujuk pada aturan penyusunan undang-undang. Karena akan menjadi produk hukum, TAP disebut harus memuat alasan sosio-politis, sosio-historis, filosofis, dan yuridis. Ia menegaskan tiga alasan itu wajib ada dalam bagian menimbang setiap peraturan, baik tingkat undang-undang maupun ketetapan majelis.",
+        "Soal nomor putusan, bahan yang tersedia belum menyebutkan nomor putusan Mahkamah Konstitusi maupun Mahkamah Agung yang akan dimasukkan. Bahan juga belum merinci pasal atau dasar konstitusional yang dipakai untuk memberhentikan wakil presiden di tengah masa jabatan. Yang disebut hanya rujukan pada aturan penyusunan undang-undang dan keempat alasan penyusunan produk hukum tadi. Dengan begitu, belum bisa dipastikan dasar hukum mana yang menjadi pijakan utama TAP ini.",
+        "Dari sisi waktu, Benny menyebut tiga pertimbangan itu akan dibacakan dalam rapat paripurna pada 11 Desember mendatang. Sebelum paripurna, pembahasan dilakukan di Panitia Ad Hoc, seperti rapat pada 30 November. Namun bahan belum menyebut secara jelas kapan TAP ditargetkan rampung, apakah pada tanggal paripurna itu atau setelahnya. Tahapan setelah paripurna juga belum diuraikan dalam bahan yang tersedia.",
+        "Hingga berita ini disusun, bahan yang tersedia belum memuat keterangan tentang dokumen apa yang diverifikasi tim MPR dan siapa pihak yang menandatanganinya. Tanggapan Istana maupun Gibran atas langkah MPR ini juga belum disebutkan. Karena itu, sejumlah detail penting masih belum jelas: nomor putusan, dokumen verifikasi beserta penandatangan, dasar konstitusional yang dirinci, serta sikap kedua pihak. Yang tergambar dari bahan baru sebatas arah pembahasan di Panitia Ad Hoc dan rencana pembacaan pada paripurna."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Gibran Rakabuming Raka?",
+          "a": "Wakil Presiden RI sejak 2024; sebelumnya Wali Kota Surakarta dan pengusaha, dan disebut sebagai putra Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wapres RI",
+            "url": "https://www.wapresri.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu MPR?",
+          "a": "Lembaga negara yang terdiri dari anggota DPR dan DPD; dalam bahan, MPR digambarkan berperan dalam sistem ketatanegaraan Indonesia, khususnya sebelum amendemen UUD 1945.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Majelis_Permusyawaratan_Rakyat_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa peran Panitia Ad Hoc dalam penyusunan TAP ini?",
+          "a": "Panitia Ad Hoc MPR membahas rancangan TAP pemberhentian Gibran, dengan tiga pertimbangan utama yang akan dibahas.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130185639-32-1433398/mpr-siapkan-tap-mpr-pengunduran-diri-gibran-buntut-putusan-mk-dan-ma"
+          }
+        }
+      ],
+      "action": "Pantau pembahasan rancangan TAP MPR dan tunggu keterangan resmi soal nomor putusan serta dasar hukumnya.",
+      "image": {
+        "url": "assets/ee56644b64.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "MPR Disebut akan Memasukkan Putusan MK dan MA ke TAP Gibran"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5889327/mpr-sebut-akan-masukkan-putusan-ma-dan-mk-ke-tap-pemberhentian-gibran",
+          "published_at": "2026-11-30T22:36:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261130185639-32-1433398/mpr-siapkan-tap-mpr-pengunduran-diri-gibran-buntut-putusan-mk-dan-ma",
+          "published_at": "2026-11-30T19:11:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8345593/mpr-ungkap-rangkaian-peristiwa-yang-bakal-masuk-tap-pemberhentian-gibran",
+          "published_at": "2026-11-30T20:40:34+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-11-15",
+      "previous_edition": "2026-11-30",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "MPR sebut akan masukkan putusan MA dan MK ke TAP pemberhentian Gibran",
+          "url": "https://www.antaranews.com/video/5889327/mpr-sebut-akan-masukkan-putusan-ma-dan-mk-ke-tap-pemberhentian-gibran",
+          "at": "2026-11-30T22:36:06+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "MPR Ungkap Rangkaian Peristiwa yang Bakal Masuk TAP Pemberhentian Gibran",
+          "url": "https://www.liputan6.com/news/read/8345593/mpr-ungkap-rangkaian-peristiwa-yang-bakal-masuk-tap-pemberhentian-gibran",
+          "at": "2026-11-30T20:40:34+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "MPR Siapkan TAP MPR Pengunduran Diri Gibran Buntut Putusan MK dan MA",
+          "url": "https://www.cnnindonesia.com/nasional/20261130185639-32-1433398/mpr-siapkan-tap-mpr-pengunduran-diri-gibran-buntut-putusan-mk-dan-ma",
+          "at": "2026-11-30T19:11:23+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_ulta_levenia_ditangkap_di_band_00ed",
+      "angle": "Eks tenaga ahli KSP ditangkap saat mendarat; perkara yang menjeratnya belum jelas.",
+      "kicker": "Kriminal",
+      "title": "Polisi Tangkap Ulta Levenia di Bandara, Perkara Belum Dijelaskan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Ulta Levenia Nababan ditangkap Direktorat Siber Polda Metro Jaya di Bandara Soekarno-Hatta, tetapi perkara yang disangkakan belum diumumkan.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-01T05:46:13+07:00"
+      },
+      "body": [
+        "Ulta Levenia Nababan, mantan tenaga profesional Badan Komunikasi (Bakom) Pemerintah RI, ditangkap di Terminal 3 Kedatangan Internasional Bandara Soekarno-Hatta, Kota Tangerang, Banten. Sejumlah laporan menyebut ia diamankan pada Jumat, 27 November, tak lama setelah turun dari pesawat All Nippon Airways bernomor NH871 dengan rute Haneda (HBD) ke Jakarta (CGK). Detik.com mengutip Handrio yang membenarkan bahwa penangkapan dilakukan Direktorat Siber Polda Metro Jaya. Sebelum konfirmasi itu, CNNIndonesia.com masih menulis peristiwa tersebut sebagai kabar yang belum dikonfirmasi, dan menyatakan belum jelas kasus apa yang membuat polisi mengamankan Ulta. Konfirmasi kepolisian baru muncul tiga hari setelah peristiwa.",
+        "Sebelum ditangkap, Ulta adalah pejabat yang berpindah dari Kantor Staf Presiden (KSP) ke Bakom RI. Kepala Staf Kepresidenan Dudung Abdurachman menyatakan Ulta sudah bukan bagian KSP sejak September 2026. \"Dulu dia di staf KSP sebagai tenaga ahli utama, tetapi sekarang sudah tidak,\" kata Dudung di Gedung Bina Graha, Kamis, 10 September, seperti dikutip CNNIndonesia.com. Setelah itu ia menjabat tenaga profesional di Bakom RI, lembaga yang dipimpin Kepala Bakom Syahganda Nainggolan. Dua lembaga itu sama-sama berada di lingkup pemerintah, sehingga pernyataan pejabat di dalamnya mudah dianggap mewakili sikap resmi negara. Perpindahan itu juga menjelaskan mengapa namanya muncul di dua lingkar kekuasaan dalam waktu berdekatan.",
+        "Karier Ulta di Bakom juga pendek. Syahganda menyatakan Ulta resmi diberhentikan dari jabatan tenaga profesional terhitung 1 November 2026, berdasarkan Keputusan Bakom RI Nomor 19 Tahun 2026. Ia menegaskan, segala tindak tanduk, pernyataan, perjanjian, maupun aktivitas lain yang dilakukan Ulta tidak lagi menjadi tanggung jawab Bakom RI. Keterangan itu disampaikan pada Jumat, 27 November malam, berdekatan dengan kabar penangkapan di Bandara Soekarno-Hatta pada hari yang sama. Jarak antara pemberhentian dan penangkapan kurang dari empat pekan. Nomor keputusan yang sama dikutip CNNIndonesia.com dan detik.com, sehingga rincian pemberhentian itu relatif konsisten. Namun belum ada keterangan resmi yang menghubungkan pemberhentian tersebut dengan penangkapan.",
+        "Ada satu perbedaan kecil yang perlu dicatat. Dalam kutipan yang sama, Dudung menyebut Ulta \"sekarang salah satu deputi di Bakom\". Sementara pemberitaan CNNIndonesia.com dan detik.com menyebut jabatannya tenaga profesional. Perbedaan penyebutan jabatan ini belum dijelaskan oleh pihak mana pun. Kutipan Dudung itu sendiri muncul pada 10 September, saat ia menjelaskan bahwa Ulta tak lagi berada di KSP. Bagi pembaca, ini pengingat bahwa sebutan jabatan dalam pemberitaan awal bisa berbeda dari dokumen resmi, dan sebaiknya tidak dipakai untuk menilai bobot pernyataan seseorang sebelum ada klarifikasi.",
+        "Yang paling belum jelas justru inti perkaranya. Detik.com menulis belum diketahui perkara apa yang membuat perempuan kelahiran Bukittinggi, 1995, itu dibekuk. CNNIndonesia.com juga menyatakan belum jelas kasus apa yang membuat polisi mengamankan Ulta, dan menyebut upayanya menghubungi Ulta belum mendapat respons hingga berita diturunkan. Sejumlah media lain, termasuk CNBC Indonesia, menurunkan berita singkat tanpa rincian perkara. Hingga berita ini disusun, belum ada keterangan resmi soal pasal yang disangkakan, status hukum Ulta, tempat penahanan, maupun ada tidaknya pendampingan kuasa hukum. Semua rincian itu masih menunggu pengumuman kepolisian.",
+        "Penangkapan ini menarik perhatian karena Ulta sebelumnya menjadi sorotan publik lewat sejumlah pernyataannya. CNNIndonesia.com menyebut ia ramai dibicarakan setelah melontarkan pernyataan soal berbagai isu ketika menjabat di Bakom RI dan KSP. Salah satu yang paling banyak dikutip adalah pernyataannya yang mengaitkan erupsi sejumlah gunung api di Indonesia dengan proyek High-frequency Active Auroral Research Program (HAARP) milik Amerika Serikat. Kaitan antara penangkapan dan pernyataan-pernyataan itu belum dinyatakan resmi oleh polisi, sehingga sebaiknya dibaca sebagai latar, bukan sebab. Pembaca yang jarang membuka media sosial perlu memisahkan dua hal ini: pernyataan kontroversial adalah konteks, sedangkan penangkapan adalah peristiwa hukum yang alasannya belum diumumkan.",
+        "Dalam unggahan Instagram yang dikutip CNNIndonesia.com, Ulta mengakui kemungkinan bahwa rangkaian bencana alam di Indonesia memang natural. Namun ia juga menawarkan pemikiran alternatif, termasuk kemungkinan peran HAARP, program penelitian ionosfer atau lapisan atmosfer yang terionisasi karena menyerap radiasi Matahari. Ia menulis bahwa HAARP sering dikaitkan dengan teori konspirasi karena awalnya didanai US Air Force, US Navy, dan DARPA, lalu menambahkan bahwa tidak ada bukti ilmiah meski banyak spekulasi soal kemampuannya mengendalikan cuaca, membuat badai, hingga gempa bumi. Kalimat itu sendiri memuat pengakuan bahwa dasar klaimnya adalah spekulasi.",
+        "Ulta kemudian menghubungkan HAARP dengan pertemuan Presiden RI Prabowo Subianto dan Presiden Rusia Vladimir Putin di Vladivostok pada 3 September. Ia menulis soal enam gunung vulkanik Indonesia yang erupsi bersamaan setelah pertemuan itu, dengan kalimat yang menyebut tidak ada bukti ilmiah kredibel namun mengajak pembaca mempertimbangkan kemungkinan tersebut. Ia juga menyatakan kecurigaan serupa datang dari negara lain, seperti Jepang, China, dan Turki. Pernyataan itu menuai sorotan karena dianggap menghubungkan aktivitas gunung api dengan teknologi HAARP tanpa bukti yang kredibel. Rangkaian kalimat itu disusun sebagai dugaan, bukan sebagai temuan penelitian.",
+        "Selain soal gunung api, CNNIndonesia.com menyebut Ulta juga menjadi perbincangan publik karena pernyataannya terkait keputusan Indonesia bergabung ke dalam Board of Peace (BoP), serta komentarnya soal jas kuning Universitas Indonesia. Uraian lengkap dua pernyataan itu tidak dimuat dalam bahan yang tersedia, sehingga isi dan konteksnya belum bisa dijelaskan di sini. Yang bisa dipastikan, dua topik itu ikut membentuk citra publiknya sebelum penangkapan, dan keduanya berbeda jauh dari urusan jabatan maupun administrasi lembaga. Dalam pemberitaan, dua topik itu hanya disebut sekilas tanpa kronologi, sehingga tidak cukup untuk menilai isi pernyataannya.",
+        "Latar pendidikannya juga menjadi bagian pemberitaan. Menurut profil profesional yang dikutip sejumlah media, Ulta menempuh Ilmu Politik di Fakultas Ilmu Sosial dan Ilmu Politik Universitas Indonesia, lalu melanjutkan di University of Leeds dengan fokus keamanan, terorisme, dan insurgensi. Detik.com menulis ia disebut lulus magister pada 2023. Untuk , akun LinkedIn yang dikutip detik.com mencantumkan masuk 2013 dan lulus 2016 atau 2018, sebuah rentang yang tidak pasti. DetikJogja mencoba mengecek nama Ulta di PDDikti Kemdiktisaintek pada 30 November 2026 pukul 12.34 WIB, tetapi namanya tidak ditemukan, sehingga data pendidikannya belum sepenuhnya terverifikasi.",
+        "Jejak kariernya sebagian besar berada di bidang riset. Detik.com mencatat ia menjadi research assistant di INFID pada 2015, CFO di Total Printing pada 2014-2017, magang di DPR RI September 2016-Januari 2017, asisten riset di Pusat Riset Ilmu Kepolisian dan Terorisme Agustus 2016-Februari 2017, serta assistant head of school di Terrorism Studies Universitas Indonesia Oktober 2016-Juni 2017. Pada Juni 2018 ia menjadi periset senior di Center of Terrorism and Radicalism Studies (CTRS) hingga Maret 2025, lalu masuk KSP sebagai tenaga ahli pada November 2025. Sejumlah rentang waktu dalam daftar itu bertumpang tindih dan belum dijelaskan, termasuk jeda antara Maret dan November 2025.",
+        "Nama Ulta juga tercatat dalam dokumen Komisi Pemilihan Umum (KPU) tentang daftar tim Kampanye Nasional pasangan calon nomor urut 2 pada Pilpres 2024. Dalam dokumen itu ia tercatat sebagai wakil komandan FANTA, bagian dari struktur tim kampanye Prabowo Subianto dan Gibran Rakabuming Raka, dengan nomor urut 128. Catatan ini menunjukkan bahwa namanya sudah dikenal di luar lingkaran riset, jauh sebelum ia masuk KSP dan Bakom. Namun dokumen itu tidak menjelaskan peran sehari-harinya di tim kampanye, dan singkatan FANTA tidak diuraikan dalam pemberitaan yang tersedia. Nomor urut 128 dalam dokumen itu menjadi rincian paling spesifik soal keterlibatannya di politik elektoral.",
+        "Soal urutan pemberitaan, ada hal yang layak diperhatikan. CNNIndonesia.com lebih dulu menulis penangkapan sebagai kabar dari sumber, lengkap dengan nomor penerbangan dan terminal kedatangan. Konfirmasi kepolisian muncul kemudian melalui kutipan detik.com dari Handrio pada Senin, 30 November 2026, tiga hari setelah peristiwa. Sesudah itu, sejumlah media menurunkan ulang berita singkat yang menegaskan hal yang sama, termasuk CNNIndonesia.com pada sore hari. Pola ini lazim pada peristiwa yang terjadi di bandara, ketika informasi awal datang dari petugas di lapangan sebelum ada keterangan resmi yang lengkap.",
+        "Bakom RI telah menyatakan tidak bertanggung jawab atas pernyataan dan aktivitas Ulta setelah pemberhentiannya. Sementara itu, kepolisian baru membenarkan penangkapan tanpa menguraikan perkara. Langkah berikutnya yang masuk akal untuk ditunggu adalah keterangan resmi Polda Metro Jaya soal sangkaan, status hukum, dan proses lanjutan. Sampai itu ada, pembaca sebaiknya menahan kesimpulan: yang terkonfirmasi adalah penangkapan di bandara, sedangkan soal perkara dan kaitannya dengan pernyataan lamanya masih terbuka. Perkembangan bisa dipantau lewat keterangan resmi kepolisian, bukan lewat potongan kutipan di media sosial. Bila kepolisian menyebut sangkaan dan pasal, barulah kaitan antara penangkapan dan pernyataan lamanya bisa dinilai dengan dasar yang jelas."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Ulta Levenia Nababan dalam pemberitaan ini?",
+          "a": "Ia disebut sebagai mantan tenaga profesional Bakom RI yang sebelumnya menjabat tenaga ahli utama di KSP, dan ditangkap di Bandara Soekarno-Hatta setelah pulang dari Jepang.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130113339-12-1433148/ulta-levenia-dikabarkan-ditangkap-di-bandara-soetta"
+          }
+        },
+        {
+          "q": "Apa itu Bakom RI?",
+          "a": "Badan Komunikasi Pemerintah Republik Indonesia, lembaga yang dipimpin Kepala Bakom Syahganda Nainggolan dan tempat Ulta menjabat tenaga profesional sebelum diberhentikan per 1 November 2026.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130113339-12-1433148/ulta-levenia-dikabarkan-ditangkap-di-bandara-soetta"
+          }
+        },
+        {
+          "q": "Apa itu HAARP yang dikaitkan Ulta dengan erupsi gunung?",
+          "a": "Program penelitian ionosfer milik Amerika Serikat yang menurut unggahan Ulta awalnya didanai US Air Force, US Navy, dan DARPA; ia sendiri menyebut tidak ada bukti ilmiah atas spekulasi pengendalian cuaca.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261130113339-12-1433148/ulta-levenia-dikabarkan-ditangkap-di-bandara-soetta"
+          }
+        }
+      ],
+      "action": "Tunggu keterangan resmi Polda Metro Jaya soal sangkaan sebelum menyimpulkan perkara Ulta Levenia.",
+      "image": {
+        "url": "assets/318d221d56.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Polisi Tangkap Ulta Levenia di Bandara, Perkara Belum Dijelaskan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261130113339-12-1433148/ulta-levenia-dikabarkan-ditangkap-di-bandara-soetta",
+          "published_at": "2026-11-30T11:49:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261130133733-4-789723/profil-ulta-levenia-eks-tenaga-profesional-bakom-ditangkap-di-bandara",
+          "published_at": "2026-11-30T13:47:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://www.detik.com/jogja/berita/d-8776368/sosok-ulta-levenia-eks-tenaga-ahli-ksp-yang-ditangkap-polda-metro-jaya",
+          "published_at": "2026-11-30T13:05:37+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-01",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_01",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Kabar Salah Seputar MBG dan Listyo Sigit Diperiksa",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 1 Desember 2026, TurnBackHoax memeriksa tiga kabar yang beredar di media sosial, dan ketiganya dinyatakan salah. Kabar pertama menyebut Ketua BGN mengumumkan kenaikan anggaran MBG menjadi Rp25.000 per porsi. Faktanya, BGN menetapkan alokasi anggaran penyediaan makanan MBG sebesar Rp13.000 untuk porsi kecil dan Rp15.000 untuk porsi besar. Kabar kedua menyebut TNI menyegel tambang nikel milik keluarga Listyo Sigit di Sulawesi. Kabar ketiga menyebut Listyo Sigit mengalami gangguan mental dan hilang ingatan.",
+        "Dua dari tiga kabar menyasar nama yang sama, yakni mantan Kapolri Listyo Sigit Prabowo, meski temanya berbeda. Pada kabar tambang nikel, sebuah akun Facebook membagikan video arsip pada Rabu (25/11/2026) yang menyebut penyegelan tambang nikel ilegal seluas 71 hektar. Untuk kabar kesehatan, tidak ditemukan pemberitaan dari media kredibel, pernyataan resmi, maupun bukti medis yang membenarkan bahwa Listyo Sigit mengalami penurunan kondisi kesehatan, dirawat di rumah sakit, atau menderita gangguan ingatan. Pada kabar MBG, yang keliru adalah angkanya: alokasi resmi yang disebut BGN lebih rendah daripada Rp25.000 per porsi.",
+        "Pembaca sebaiknya menahan diri meneruskan kabar semacam ini. Untuk program MBG, rujuk pengumuman resmi BGN; untuk kabar tentang pejabat, tunggu pernyataan resmi atau liputan media kredibel. Rekaman lama yang diberi konteks baru perlu diperiksa tanggal dan sumber aslinya sebelum dibagikan."
+      ],
+      "action": "Periksa angka anggaran MBG dan kabar tentang pejabat pada sumber resmi sebelum meneruskannya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-01T05:46:13+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-01",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Ketua BGN Mengumumkan Kenaikan Anggaran MBG Menjadi Rp25.000 per Porsi",
+          "verdict": "salah",
+          "reason": "BGN menetapkan alokasi anggaran penyediaan makanan MBG sebesar Rp13.000 untuk porsi kecil dan Rp15.000 untuk porsi besar.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37562-salah-ketua-bgn-mengumumkan-kenaikan-anggaran-mbg-menjadi-rp25-000-per-porsi"
+        },
+        {
+          "claim": "TNI Segel Tambang Nikel Milik Keluarga Listyo Sigit di Sulawesi",
+          "verdict": "salah",
+          "reason": "Akun Facebook “Ummu Fithrie” pada Rabu (25/11/2026) membagikan video [ arsip ] yang menyebut bahwa TNI telah menyegel tambang nikel ilegal di Sulawesi seluas 71 hektar milik keluarga mantan Kapolri Listyo Sigit Prabowo. Berikut narasi lengkapnya: “BERITA TERKINI TAMBANG NIKEL ILEGAL SELUAS 71",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37563-salah-tni-segel-tambang-nikel-milik-keluarga-listyo-sigit-di-sulawesi"
+        },
+        {
+          "claim": "Listyo Sigit Alami Gangguan Mental dan Hilang Ingatan",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan pemberitaan dari media kredibel ataupun pernyataan resmi maupun bukti medis yang membenarkan kabar bahwa Listyo Sigit Prabowo mengalami penurunan kondisi kesehatan, dirawat di rumah sakit, atau menderita gangguan ingatan.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37565-salah-listyo-sigit-alami-gangguan-mental-dan-hilang-ingatan"
+        }
+      ],
+      "pattern": "Dua dari tiga kabar menyasar figur yang sama, dan satu di antaranya memakai rekaman arsip yang diedarkan ulang dengan konteks baru."
+    }
+  ]
+}
