@@ -1,0 +1,955 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-02",
+  "scope": "nasional",
+  "published_at": "2026-12-02T02:13:39+07:00",
+  "coverage": {
+    "from": "2026-12-01T02:13:39+07:00",
+    "to": "2026-12-02T02:13:39+07:00"
+  },
+  "generated_at": "2026-12-02T02:13:39+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 26,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_listyo_sigit_dipecat_di_kasus_05c4",
+      "angle": "Sanksi etik final tanpa banding, penahanan diperpanjang, dan klaim Presiden soal ancaman",
+      "kicker": "Kriminal",
+      "title": "Listyo Sigit Dipecat KKEP Tanpa Banding, Ditahan hingga 2027",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Majelis KKEP menjatuhkan PTDH kepada Listyo Sigit pada sidang 30 November 2026, dan putusan itu final karena ia tidak hadir.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-02T02:13:39+07:00"
+      },
+      "body": [
+        "Komisi Kode Etik Profesi (KKEP) Polri menjatuhkan sanksi Pemberhentian Tidak Dengan Hormat (PTDH) kepada eks Kapolri Jenderal Listyo Sigit Prabowo. Putusan itu disampaikan Kepala Biro Penerangan Masyarakat Divisi Humas Polri Brigjen Trunoyudo Wisnu Andiko dalam konferensi pers, setelah sidang berlangsung sekitar delapan jam pada Senin, 30 November 2026. Di hari yang sama, Bareskrim Polri memperpanjang masa penahanannya, dan Mabes Polri membagikan dokumentasi penahanan di Rumah Tahanan Mako Brimob. Dua jalur berjalan bersamaan: sanksi etik di lingkungan internal kepolisian dan proses pidana di penyidikan. Bahan yang tersedia memuat keduanya secara terpisah, tanpa menjelaskan kaitan resmi antara satu dan lainnya.",
+        "Menurut Trunoyudo, Majelis Sidang KKEP menilai Listyo terbukti melanggar dan menyalahgunakan kewenangan. Ia juga dinilai memerintahkan kegiatan illegal access berupa provisioning, dengan memakai akses atau alat teknologi milik Polri secara tidak prosedural dan profesional. Dari penilaian itu majelis menjatuhkan sanksi administratif berupa PTDH sebagai anggota Polri. Bahan belum memuat rincian pasal atau butir aturan kode etik yang dipakai satu per satu sebagai dasar pelanggaran; yang tersedia baru ringkasan penilaian majelis sebagaimana disampaikan juru bicara kepolisian. Perkara ini sendiri disebut berkait dugaan penyadapan ilegal dan makar terhadap Presiden Prabowo Subianto.",
+        "Sidang dipimpin Analis Kebijakan Utama Bidang Pidana Umum Bareskrim Polri Komjen Hendro Pandowo, dengan Kalemdiklat Polri Komjen Rudi Darmoko sebagai wakil ketua. Anggota majelis terdiri dari Kapolda Metro Jaya Komjen Dadang Hartanto, Kabaintelkam Polri Komjen Dedi Kusuma Bakti, dan Sekjen KP2MI Komjen Dwiyono. Majelis menghadirkan delapan saksi. Tiga di antaranya adalah tersangka kasus penyadapan ilegal dan makar, yakni mantan Kadivkum Polri Irjen Ahrie Sonta Nasution, mantan Kadiv TIK Polri Irjen Slamet Uliandi, dan mantan Direktur Tindak Pidana Narkoba Bareskrim Polri Irjen Eko Hadi Santoso. Lima saksi lain hanya disebut dengan inisial: Kombes PG, AKBP J, Iptu M, Kompol AP, dan AKP FSN. Bahan tidak menyebut apa yang diterangkan masing-masing saksi.",
+        "Listyo tidak hadir dalam sidang maupun pembacaan putusan. Menurut Trunoyudo, ketidakhadiran itu membuat seluruh putusan langsung bersifat final dan mengikat, dan yang bersangkutan tidak memiliki hak mengajukan banding. Ia merujuk Pasal 65 huruf c Peraturan Polri Nomor 4 Tahun 2026 tentang Kode Etik Profesi dan Komisi Kode Etik Polri, yang menyatakan putusan KKEP final dan mengikat apabila terduga pelanggar tidak hadir saat sidang dan pembacaan putusan. Konsekuensi praktisnya, jalur koreksi di ranah etik internal kepolisian tertutup. Bahan tidak menjelaskan apakah masih ada upaya hukum lain di luar jalur itu, dan tidak menyebut alasan ketidakhadiran Listyo di persidangan.",
+        "PTDH adalah sanksi etik-administratif, sedangkan perkara yang sama juga berjalan di jalur pidana. Bareskrim Polri menetapkan Listyo sebagai tersangka dalam dugaan penyadapan ilegal dan makar, lalu memperpanjang penahanannya. Dua jalur ini punya akibat berbeda: PTDH memutus statusnya sebagai anggota Polri, sementara status tersangka menyangkut proses pidana yang ujungnya di pengadilan. Menurut bahan latar, status tersangka ditetapkan penyidik berdasarkan minimal dua alat bukti dan belum berarti bersalah, karena putusan tetap di pengadilan. Dengan begitu, pemecatan belum tentu berarti kesalahan pidananya terbukti, dan proses pidana tidak batal oleh sanksi etik. Bahan tidak memuat penjelasan resmi soal hubungan kedua jalur tersebut.",
+        "Penahanan Listyo berlangsung di Rumah Tahanan Mako Brimob, Kelapa Dua, Depok, Jawa Barat. Kepala Rutan AKBP Christian Tonato menyebut penahanan tahap pertama berjalan 4 hingga 23 November 2026, lalu diperpanjang penyidik Bareskrim sejak 24 November 2026 sampai 2 Januari 2027. Ia menyatakan Listyo ditempatkan seorang diri di sel dan berada dalam kondisi sehat. Kadiv Propam Polri Irjen M. Nazly Harahap mengecek sel itu pada 30 November 2026 dan memastikan tidak ada perlakuan istimewa; Listyo disebut diperlakukan sama dengan terduga pelanggar lain. Dokumentasi yang dibagikan Mabes Polri memperlihatkan Listyo memakai baju tahanan biru bernomor satu dan duduk di balik jeruji. Seluruh keterangan dan gambar itu berasal dari pejabat kepolisian sendiri.",
+        "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra memastikan Listyo berada di bawah standar penjagaan Rutan Mako Brimob. Menurutnya, penjagaan itu untuk mengantisipasi berbagai kemungkinan, termasuk upaya melarikan diri atau ancaman dari pihak lain. Ia menyebut aparat penegak hukum punya kepentingan mengamankan tersangka agar tidak diganggu, dan menilai keterangan Listyo penting untuk mengungkap kasus makar sejelas-jelasnya. Yusril juga menilai Mako Brimob sebagai tempat paling tepat untuk menahan eks Kapolri itu. Pernyataan itu muncul setelah beredar kabar soal ancaman pembunuhan terhadap Listyo. Bahan tidak memerinci bentuk ancaman yang dimaksud maupun siapa yang disebut sebagai sumbernya.",
+        "Pernyataan yang memantik rangkaian tanggapan itu datang dari Presiden Prabowo Subianto. Dalam pidato di puncak HUT ke-62 Partai Golkar di Sentul International Convention Center, Bogor, Minggu, 29 November 2026, ia menyebut Listyo Sigit ingin membunuhnya. \"Saya bukan dicaci maki, dia mau bunuh saya, Saudara-saudara sekalian,\" ujar Prabowo dalam kutipan yang beredar. Tirto.id menyoroti bahwa pernyataan terbuka kepala negara soal tuduhan percobaan pembunuhan itu menguji batas komunikasi kepala negara dan asas praduga tak bersalah. Bahan tidak memuat pernyataan resmi Istana yang merinci dasar tuduhan tersebut, dan tidak menjelaskan apakah kalimat itu bagian dari pidato resmi kenegaraan atau bagian lain dari acara partai.",
+        "Menko Yusril Ihza Mahendra kemudian memastikan Presiden Prabowo sudah memiliki bukti dugaan upaya pembunuhan oleh Listyo, demikian dikutip dari detik.com. Ia juga menduga ada sosok intelektual lain di balik Listyo dalam kasus penyadapan terhadap Prabowo, dan menyebut Listyo bukan end user atau pengguna akhir dalam kasus dugaan penyadapan ilegal dan makar. Ketiga pernyataan itu disampaikan sebagai dugaan dan keyakinan pejabat, bukan sebagai temuan pengadilan. Bahan tidak menyebut siapa sosok yang dimaksud, apa bentuk bukti yang diklaim sudah ada, dan belum ada keterangan resmi soal siapa yang disebut sebagai pengguna akhir kegiatan penyadapan. Tidak ada pula rincian soal peran masing-masing pihak dalam rangkaian peristiwa yang dituduhkan.",
+        "Dari sisi pengamanan negara, Dudung, dikutip dari cnnindonesia.com, menyatakan sudah berkomunikasi dengan TNI, Polri, dan Paspampres agar sistem pengamanan diperketat. Ia menilai ancaman itu benar adanya karena disampaikan langsung oleh Presiden, dan menyebut pemerintah akan mewaspadai kemungkinan ancaman dengan mempertimbangkan rekam jejak Listyo yang pernah berada di lingkaran dalam Prabowo. Bahan tidak mencantumkan jabatan Dudung, sehingga penyebutan namanya di sini mengikuti sumber yang mengutipnya. Tirto.id juga mencatat adanya permintaan yang disampaikan Dudung setelah pernyataan Presiden, tetapi belum merinci isi permintaan tersebut maupun kepada siapa permintaan itu ditujukan.",
+        "Pertanyaan soal ajudan Jokowi perlu dijelaskan hati-hati. Bahan latar menyebut Listyo Sigit adalah mantan ajudan Presiden Joko Widodo, seorang jenderal polisi yang menjabat Kapolri sejak 2021 dan pernah memimpin Bareskrim; pada November 2026 ia ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal. Dalam sidang KKEP, Listyo diperiksa sebagai terduga pelanggar, bukan sebagai saksi, dan ia tidak hadir. Bahan tidak menyebut ajudan Jokowi lain yang ikut diperiksa, tidak memuat nama ajudan lain, dan tidak menjelaskan dalam kapasitas apa orang lain dipanggil. Jadi, satu-satunya nama yang tersedia dalam kaitannya dengan lingkaran ajudan presiden adalah Listyo sendiri.",
+        "Respons Polri terlihat dari pernyataan resmi dan dokumentasi. Karo Penmas Divisi Humas Polri mengumumkan sanksi beserta dasar penilaian majelis; Kadiv Propam mengecek langsung kondisi sel; Kepala Rutan menjelaskan status penahanan. Mabes Polri juga membagikan foto penahanan ke media. Sementara itu, bahan yang tersedia tidak memuat pernyataan resmi Istana dalam arti kantor komunikasi kepresidenan soal pemecatan tersebut. Yang ada adalah pernyataan Prabowo di acara partai dan tanggapan dua menteri, Yusril Ihza Mahendra serta Dudung. Bahan juga tidak memuat tanggapan resmi dari pihak Listyo, kuasa hukumnya, atau keluarganya, sehingga belum ada versi lain yang bisa dibandingkan.",
+        "Beberapa hal masih terbuka. Bahan tidak memerinci pasal pidana yang disangkakan, tidak menyebut kapan berkas dilimpahkan ke kejaksaan atau kapan persidangan dimulai, dan tidak menjelaskan apakah PTDH memengaruhi proses pidana. Alasan ketidakhadiran Listyo di sidang KKEP juga tidak disebut. Begitu pula identitas sosok yang diduga berada di balik Listyo, bentuk bukti yang diklaim Presiden, dan isi permintaan Dudung. Bahan tidak memuat bantahan atau penjelasan dari pihak Listyo. Semua itu perlu ditunggu sebelum pembaca menarik kesimpulan yang lebih jauh daripada apa yang benar-benar dinyatakan para pejabat dalam kutipan di atas.",
+        "Yang paling masuk akal dipantau sekarang adalah jalur pidana, bukan lagi jalur etik. Putusan KKEP sudah final dan menutup banding internal, sedangkan penahanan berjalan sampai 2 Januari 2027. Bahan tidak menyebut apa yang akan dilakukan penyidik setelah tanggal itu, dan tidak menjelaskan apakah berkas akan segera dilimpahkan. Di titik itulah dasar-dasar tuduhan makar serta penyadapan mesti diuji secara terbuka, termasuk soal siapa yang disebut sebagai pengguna akhir. Sampai sekarang, keterangan yang beredar berasal dari kepolisian dan sejumlah menteri, sementara pihak yang dituduh belum bersuara dalam bahan yang tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit sebelum perkara ini mencuat?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021, mantan ajudan Presiden Joko Widodo, dan pernah memimpin Bareskrim sebelum ditetapkan sebagai tersangka pada November 2026.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa beda status tersangka dengan putusan bersalah?",
+          "a": "Tersangka ditetapkan penyidik berdasarkan minimal dua alat bukti; status itu belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto dalam rangkaian peristiwa ini?",
+          "a": "Presiden Indonesia kedelapan yang menjabat sejak 2024 dan sebelumnya Menteri Pertahanan; dalam perkara ini ia yang menyebut adanya ancaman pembunuhan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa inti perkara yang membuat Listyo dipecat?",
+          "a": "Pemecatannya berkait kasus dugaan penyadapan ilegal dan makar terhadap Prabowo, dengan penahanan yang diperpanjang hingga 2027.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261201063423-12-1433456/kasus-makar-penyadapan-listyo-sigit-dipecat-penahanan-diperpanjang"
+          }
+        }
+      ],
+      "action": "Bedakan sanksi etik PTDH dari proses pidana: pantau perkembangan penyidikan makar dan penyadapan di Bareskrim, bukan hanya putusan KKEP.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261201063423-12-1433456/kasus-makar-penyadapan-listyo-sigit-dipecat-penahanan-diperpanjang",
+          "published_at": "2026-12-01T06:53:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8346229/yusril-sebut-end-user-penyadapan-prabowo-tidak-berhenti-di-listyo-sigit",
+          "published_at": "2026-12-01T17:20:14+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8778404/yusril-pastikan-prabowo-punya-bukti-dugaan-upaya-pembunuhan-oleh-listyo",
+          "published_at": "2026-12-01T16:21:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/menguji-batas-kebebasan-bicara-prabowo-praduga-tak-bersalah-iemR",
+          "published_at": "2026-12-01T08:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "PTDH menutup jalur banding etik, tetapi proses pidana makar dan penyadapan masih berjalan dengan penahanan sampai Januari 2027.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "3",
+          "label": "halaman"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Yusril Sebut End User Penyadapan Prabowo Tidak Berhenti di Listyo Sigit",
+          "url": "https://www.liputan6.com/news/read/8346229/yusril-sebut-end-user-penyadapan-prabowo-tidak-berhenti-di-listyo-sigit",
+          "at": "2026-12-01T17:20:14+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Yusril Pastikan Prabowo Punya Bukti Dugaan Upaya Pembunuhan oleh Listyo",
+          "url": "https://news.detik.com/berita/d-8778404/yusril-pastikan-prabowo-punya-bukti-dugaan-upaya-pembunuhan-oleh-listyo",
+          "at": "2026-12-01T16:21:31+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Menguji Batas Kebebasan Bicara Prabowo & Praduga Tak Bersalah",
+          "url": "https://tirto.id/menguji-batas-kebebasan-bicara-prabowo-praduga-tak-bersalah-iemR",
+          "at": "2026-12-01T08:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_ruu_migas_dan_masyarakat_adat_994d",
+      "angle": "Tiga RUU, tiga tahap: inisiatif Baleg, usulan revisi UU Buku, dan DIM pidana mati.",
+      "kicker": "Nasional",
+      "title": "DPR bahas tiga RUU: masyarakat adat, perbukuan, dan pidana mati",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Baleg DPR menyepakati RUU Masyarakat Adat sebagai usul inisiatif pada 30 November 2026, sementara Komisi III dan pemerintah menyetujui DIM 117 soal pidana mati ",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-02T02:13:39+07:00"
+      },
+      "body": [
+        "Badan Legislasi DPR menyepakati Rancangan Undang-Undang tentang Masyarakat Adat sebagai usul inisiatif DPR dalam rapat pleno di Kompleks Parlemen, Senayan, Jakarta, Senin (30/11). Kesepakatan diambil setelah panitia kerja menyampaikan laporan hasil pembahasan dan tiap fraksi menyampaikan pandangan mini fraksi. Artinya, rancangan ini sudah berstatus usul yang datang dari DPR sendiri, bukan lagi bahan diskusi, dan prosesnya berlanjut mengikuti mekanisme peraturan perundang-undangan. Persetujuan diambil lewat pertanyaan yang diajukan Wakil Ketua Baleg, Sturman Panjaitan, kepada peserta rapat.",
+        "Ketua Panja RUU Masyarakat Adat, Martin Manurung, menyebut penyusunan rancangan itu melalui pembahasan intensif di tingkat panja pada 19 November, lalu 23 sampai 26 November, dan 30 November 2026. Ia menyatakan proses menuju rancangan ini sudah berjalan hingga 18 tahun. RUU tersebut terdiri atas 16 bab dan 62 pasal, dan disebut sebagai tindak lanjut konstitusional Pasal 18B ayat 2 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Angka-angka itu penting karena menunjukkan yang dibahas adalah naskah berbentuk pasal demi pasal, bukan sekadar daftar keinginan.",
+        "Mekanisme pengakuan menjadi salah satu dari tujuh pokok pengaturan. Menurut Martin, pengakuan dilakukan lewat tahapan pendataan, identifikasi, verifikasi, dan validasi, yang legalitasnya kemudian ditetapkan oleh bupati, wali kota, gubernur, atau menteri sesuai tingkat kewenangannya. Bahan latar menggambarkan masyarakat adat sebagai kelompok yang turun-temurun mendiami wilayah tertentu, menjalankan hukum adat, dan mengelola kehidupan bersama lewat lembaga adat. Yang perlu dicatat, paparan Martin tidak menyebut kata tanah secara eksplisit dalam daftar hak, sementara bahan latar justru menekankan hak atas tanah dan sumber daya alam; rincian pasal soal tanah belum dijelaskan dalam bahan ini.",
+        "Hak yang akan diatur menurut Martin mencakup pengakuan atas identitas dan eksistensi, hak mengambil keputusan, hak atas pendidikan dan informasi, hak atas restitusi dan kompensasi, hak atas pembagian manfaat, hak atas spiritualitas dan kebudayaan, serta hak atas pemulihan lingkungan hidup. Rancangan itu juga disebut mengatur pengakuan, perlindungan, dan pemberdayaan masyarakat adat di wilayah dengan status keistimewaan atau kekhususan yang sudah diatur peraturan perundang-undangan. Daftar itu disampaikan sebagai penegasan, bukan rincian pasal, sehingga bentuk operasional tiap hak belum tampak dari bahan yang ada.",
+        "Dua pokok lain adalah penyelesaian sengketa dan perlindungan korban. Martin menyebut rancangan mengatur sengketa internal masyarakat adat, sengketa antarmasyarakat adat, dan sengketa antara masyarakat adat dengan pihak lain. Untuk perlindungan, masyarakat adat yang mengalami ancaman atau kekerasan fisik, psikis, seksual, maupun verbal disebut berhak mendapat pendampingan psikologis, pendampingan hukum, program pemulihan, dan/atau dana bantuan korban. Rancangan itu juga menyiapkan sistem informasi terpadu untuk mendukung pendataan sekaligus pemberdayaan. Bagaimana sengketa diselesaikan, lewat pengadilan atau lembaga adat, belum dirinci dalam bahan.",
+        "Martin menyebut tujuh pokok pengaturan itu sebagai jawaban negara atas pertanyaan panjang masyarakat adat soal pengakuan, perlindungan, dan ruang untuk berdaya. Setelah laporan panja dan pandangan mini fraksi, rapat menyetujui rancangan diproses lebih lanjut. Namun bahan tidak menyebut kapan pembahasan bersama pemerintah dimulai, apakah rancangan masuk daftar prioritas prolegnas, atau kapan paripurna membahasnya. Bagi pembaca, perlu diingat bahwa keputusan DPR dan pemerintah yang mengikat warga biasanya baru terasa setelah aturan turunannya terbit, bukan pada hari rancangan disetujui di rapat.",
+        "Di forum Baleg yang sama, Senin (30/11), Komisi XIII mengusulkan revisi Undang-Undang Nomor 3 Tahun 2017 tentang Sistem Perbukuan. Usulan itu dibawa Ketua Komisi XIII DPR, Willy Aditya, yang dalam pemberitaan cnnindonesia.com mengutip detikcom menilai pengelolaan ekosistem perbukuan masih perlu diperkuat. Bahan menyebut objek pembahasannya sebagai revisi UU Nomor 3 Tahun 2017; sebagian kalimat mencampur singkatan RUU dengan nomor undang-undang, sehingga bentuk resmi naskah yang dibahas tidak sepenuhnya jelas dari bahan. Yang jelas, rapat itu membahas materi usulan, bukan mengesahkan undang-undang.",
+        "Willy mengusulkan pembentukan Dewan Buku Nasional dengan komposisi yang lebih luas daripada sekadar pemerintah. Ia menyebut kelembagaan perbukuan sejauh ini berada di bawah Kementerian Pendidikan Dasar dan Menengah dan menginginkan dewan yang multistakeholder, melibatkan penerbit, penulis, editor, pengelola toko buku, pemerintah, dan bila mungkin DPR. Menurutnya, keterlibatan itu membuat political will menjadi lebih komprehensif. Ia juga menyoroti keadaan pelaku industri dengan kalimat bahwa penulis tidak hidup, editor mati, toko buku gulung tikar, dan penerbit megap-megap. Nama anggota dewan, kewenangan, dan cara pengangkatannya belum disebut dalam bahan.",
+        "Pada bagian lain paparannya, Willy mengusulkan insentif perpajakan dan kepabeanan, termasuk yang ia sebut pajak penulis, karena menilai honor penulis miris. Ia juga meminta perlindungan terhadap pembajakan buku lewat ketelusuran platform dan pidana khusus, serta menyebut isu hak cipta ini senapas dengan pembahasan Undang-Undang Hak Cipta di Baleg. Ia mempertanyakan anggapan bahwa buku impor adalah barang mewah. Semua itu masih berupa usulan yang disampaikan dalam rapat, belum berupa pasal yang disepakati, dan besaran insentif maupun bentuk sanksinya tidak dijelaskan dalam bahan.",
+        "Willy mendorong perubahan paradigma dengan menempatkan buku sebagai sumber daya strategis nasional dan instrumen pembangunan peradaban, bukan komoditas yang sepenuhnya diserahkan ke pasar. Ia menyinggung perhatian Presiden Prabowo Subianto terhadap dunia perbukuan dan menyebut presiden selalu mengunjungi toko buku saat berkunjung ke daerah. Ia juga mengatakan kebutuhan masyarakat atas ilmu pengetahuan tidak berhenti saat pendidikan formal berakhir, sehingga akses buku perlu dijamin sepanjang hayat, dan menyebut buku sebagai nutrisi peradaban yang harus setara bagi semua. Semua itu adalah pendapat pengusul, bukan temuan penelitian yang dipaparkan dalam bahan.",
+        "Beralih ke pidana mati, Komisi III DPR menggelar rapat di Jakarta, Selasa (1/12/2026), yang dipimpin Wakil Ketua Komisi III Ahmad Sahroni. Dari pihak pemerintah, Daftar Inventarisasi Masalah dibacakan Direktur Jenderal Peraturan Perundang-undangan Kementerian Hukum, Dhaha Putra. Sahroni memastikan pembahasan RUU Pidana Mati merupakan tindak lanjut KUHP baru dan tidak membahas agenda lain. Dengan begitu, ada dua hal berbeda yang berjalan pada hari-hari itu: Baleg menyepakati usul inisiatif untuk masyarakat adat dan membahas usulan revisi UU Perbukuan, sementara Komisi III membahas DIM pemerintah soal pidana mati.",
+        "Poin yang menyita perhatian adalah DIM nomor 117 mengenai tata cara hukuman mati. Rumusan yang dibahas berbunyi pidana mati dilaksanakan dengan menembak terpidana sampai mati oleh regu tembak atau dengan cara lain. Fraksi PDIP dan PKS mencatat klausul dengan cara lain terlalu terbuka, menimbulkan ketidakpastian hukum, dan perlu dibatasi. Pemerintah bertahan pada rumusan itu dengan alasan klausul tersebut sudah dijelaskan pada pasal yang mengatur kemungkinan cara lain yang lebih manusiawi di kemudian hari. Bahan menyebut nomor Pasal 17 ayat 1 di satu bagian dan Pasal 117 ayat 1 di kutipan lain, sehingga nomor pasal yang tepat belum bisa dipastikan dari bahan.",
+        "Anggota Komisi III, Soedeson Tandra, mempertanyakan apakah klausul itu membuka ruang metode lain dan menyoroti keberatan organisasi internasional terhadap eksekusi tembak karena kadang salah sasaran sehingga menimbulkan penderitaan. Edward Omar, yang dalam pemberitaan detik.com tidak disebutkan jabatannya, menjawab bahwa di Amerika Serikat ada tiga cara: tembak, suntik, dan kursi listrik. Menurutnya, berdasarkan penelitian, eksekusi listrik lebih cepat mematikan, tetapi Indonesia belum memiliki teknologinya dan baru mengenal tembak mati. Ia menyebut klausul cara lain dimaksudkan membuka kemungkinan bila kelak ada penelitian baru. Soedeson menegaskan tujuan hukuman mati bukan untuk menyiksa terpidana.",
+        "Setelah penjelasan itu, Sahroni meminta persetujuan atas DIM tersebut dan pemerintah bersama DPR menyetujui klausul itu. cnnindonesia.com menyebut pembicaraan sengit terjadi soal metode eksekusi dan hasilnya tetap tembak atau dengan cara lain. tirto.id menyebut DPR dan pemerintah menyepakati sejumlah poin baru RUU Pidana Mati, mulai dari tangan terpidana diborgol hingga opsi metode eksekusi selain regu tembak. Rincian poin lain, termasuk alasan dan rumusan lengkap soal borgol, tidak diuraikan dalam bahan yang tersedia, sehingga butir itu baru bisa disebut sebagai salah satu hal yang disepakati menurut pemberitaan tersebut.",
+        "Yang belum jelas dari jalur masyarakat adat dan perbukuan cukup banyak. Untuk RUU Masyarakat Adat, bahan tidak menyebut jadwal pembahasan tingkat pertama bersama pemerintah, nomor urut prolegnas, maupun tenggat pengesahan. Untuk revisi UU Sistem Perbukuan, belum ada keterangan soal bentuk akhir Dewan Buku Nasional, siapa yang mengangkat anggotanya, besaran insentif pajak, atau bagaimana ketelusuran platform diterapkan. Bahan juga tidak memastikan apakah kedua rancangan itu dibahas dalam satu sesi rapat pada 30 November atau dalam sesi berbeda di hari yang sama; yang tercatat hanya keduanya berada di forum Baleg.",
+        "Untuk RUU Pidana Mati, yang belum jelas adalah kapan pembahasan dilanjutkan ke tingkat berikutnya dan kapan rancangan itu dibawa ke paripurna. Bahan hanya menyebut kesepakatan atas DIM pada rapat 1 Desember, plus penegasan bahwa pembahasan merupakan tindak lanjut KUHP baru. Belum ada keterangan soal metode lain yang dimaksud, siapa yang berwenang menetapkannya, atau apakah eksekusi akan memakai cara selain tembak dalam waktu dekat. Karena klausul cara lain masih bergantung pada aturan dan pertimbangan di kemudian hari, pembaca belum bisa menyimpulkan perubahan praktik apa pun dari kesepakatan hari itu.",
+        "Membaca ketiganya bersama, pola yang tampak adalah tahap yang berbeda. RUU Masyarakat Adat sudah berstatus usul inisiatif DPR, revisi UU Perbukuan masih berupa usulan yang dipaparkan pengusul di Baleg, dan RUU Pidana Mati berada di tahap pembahasan DIM antara pemerintah dan Komisi III. Ketiganya belum menjadi undang-undang, dan bahan belum memuat naskah finalnya. Bagi pembaca yang jarang membuka media sosial, tanggal rapat, nomor pasal yang disepakati, dan nama pejabat yang berbicara kemungkinan lebih mudah dilacak sebagai penanda perubahan, karena di situ rincian kebijakan biasanya mulai terlihat."
+      ],
+      "explain": [
+        {
+          "q": "Apa tugas DPR dan berapa lama anggotanya menjabat?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Kapan keputusan DPR dan pemerintah mulai terasa bagi warga?",
+          "a": "Keputusan itu mengikat warga, tetapi dampaknya biasanya baru terasa setelah aturan turunan terbit, bukan pada hari kesepakatan di rapat.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Siapa yang disebut masyarakat adat?",
+          "a": "Kelompok sosial yang turun-temurun mendiami wilayah tertentu berdasarkan garis keturunan leluhur, menjalankan hukum adat, dan mengelola kehidupan bersama lewat lembaga adat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Masyarakat_adat"
+          }
+        }
+      ],
+      "action": "Periksa nomor pasal dan tanggal rapat di laman resmi DPR sebelum menyimpulkan isi ketiga RUU itu.",
+      "image": {
+        "url": "assets/a5630bfbce.webp",
+        "credit": "kumparan.com",
+        "alt": "DPR bahas tiga RUU: masyarakat adat, perbukuan, dan pidana mati"
+      },
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/ruu-masyarakat-adat-disepakati-jadi-usul-inisiatif-dpr-atur-hak-hingga-sengketa-28g1rkWSUWE",
+          "published_at": "2026-12-01T04:04:53+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8778598/komisi-iii-dpr-pemerintah-bahas-dim-ruu-pidana-mati-sepakat-eksekusi-tembak",
+          "published_at": "2026-12-01T17:51:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/ruu-tata-cara-pidana-mati-dibahas-dpr-ini-poin-yang-disepakati-ienW",
+          "published_at": "2026-12-01T14:31:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261201081406-12-1433496/ruu-sistem-perbukuan-dibahas-anggota-dpr-dorong-literasi-ri-bangkit",
+          "published_at": "2026-12-01T08:29:13+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-01",
+      "previous_edition": "2026-12-01",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Komisi III DPR-Pemerintah Bahas DIM RUU Pidana Mati, Sepakat Eksekusi Tembak",
+          "url": "https://news.detik.com/berita/d-8778598/komisi-iii-dpr-pemerintah-bahas-dim-ruu-pidana-mati-sepakat-eksekusi-tembak",
+          "at": "2026-12-01T17:51:00+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "RUU Tata Cara Pidana Mati Dibahas DPR, Ini Poin yang Disepakati",
+          "url": "https://tirto.id/ruu-tata-cara-pidana-mati-dibahas-dpr-ini-poin-yang-disepakati-ienW",
+          "at": "2026-12-01T14:31:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "RUU Masyarakat Adat Disepakati jadi Usul Inisiatif DPR, Atur Hak hingga Sengketa",
+          "url": "https://kumparan.com/kumparannews/ruu-masyarakat-adat-disepakati-jadi-usul-inisiatif-dpr-atur-hak-hingga-sengketa-28g1rkWSUWE",
+          "at": "2026-12-01T04:04:53+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_rupiah_nyaris_rp18_400_per_dol_9108",
+      "angle": "Rupiah nyaris Rp18.400; BI sebut tekanan global, arah BI Rate belum jelas",
+      "kicker": "Ekonomi",
+      "title": "Rupiah Nyaris Rp18.400, BI Buka Suara soal Arah BI Rate",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Data Bloomberg yang dikutip CNN Indonesia menempatkan rupiah di Rp18.395 per dolar AS pada 1 Desember 2026 pukul 14.35 WIB, atau nyaris Rp18.400.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-02T02:13:39+07:00"
+      },
+      "body": [
+        "Rupiah berada di level Rp18.395 per dolar AS pada Selasa, 1 Desember 2026, berdasarkan data Bloomberg yang dikutip CNN Indonesia pada pukul 14.35 WIB, atau hanya berselisih tipis dari Rp18.400. Angka itu menunjukkan rupiah masih bertahan di kisaran tersebut dan belum beranjak jauh sepanjang hari. Pergerakan harian dilaporkan hanya 0,01 persen, sehingga posisi hari ini praktis sama dengan sebelumnya. Level ini penting karena dipakai untuk menghitung harga barang impor, biaya bahan baku, dan beban pembayaran valuta asing.",
+        "Gubernur Bank Indonesia Destry Damayanti menyebut tekanan terhadap rupiah dipengaruhi dinamika global. Ia menyoroti indeks dolar AS yang kembali naik ke level 104 dan harga minyak dunia yang kembali di atas US$96 per barel. Menurutnya, kedua faktor itu berada di luar kendali Indonesia, tetapi tetap memengaruhi pasar valuta asing domestik. Pernyataan itu disampaikan di Gedung Bank Indonesia, Jakarta, Selasa (1/12). BI sendiri belum menyebut secara rinci seberapa besar porsi masing-masing faktor dalam pelemahan terbaru.",
+        "Untuk menjaga stabilitas nilai tukar, BI menyatakan akan terus melakukan intervensi di pasar. Upaya itu antara lain berupa insentif lindung nilai atau hedging melalui transaksi swap dan Domestic Non-Deliverable Forward (DNDF). Lewat kebijakan tersebut, bank sentral menyebut telah mendatangkan aliran modal asing masuk sekitar US$14,1 miliar pada periode Juni hingga November 2026. Destry menegaskan BI akan terus mendorong masuknya dana asing setiap kali ada ruang penguatan. Besaran intervensi harian tidak dirinci dalam bahan.",
+        "Soal arah BI Rate, BI belum memberikan sinyal pasti untuk Desember 2026. Destry mengatakan keputusan suku bunga tetap mengacu pada perkembangan data atau data dependent, dan inflasi domestik hanya salah satu pertimbangan. Ia menyebut kenaikan suku bunga sebelumnya dilakukan untuk mengantisipasi tekanan inflasi yang meningkat, sementara tekanan itu kini mereda. Data BPS yang dikutip menyebut deflasi 0,04 persen secara bulanan pada November 2026 dan inflasi tahunan 3,01 persen, masih dalam sasaran 2,5 persen plus minus 1 persen. BI tetap mencermati kenaikan belanja masyarakat menjelang akhir tahun.",
+        "Dampak kurs ini ke harga barang dan utang belum dijelaskan rinci dalam bahan. Destry hanya menyebut pelemahan rupiah dapat membuka peluang bagi industri yang memakai bahan baku domestik, karena harga produk dalam negeri menjadi relatif lebih murah dibanding produk negara lain. Ia menegaskan itu bukan berarti Indonesia berharap rupiah terus melemah. Sementara soal dampak ke utang, termasuk utang luar negeri, tidak disebut dalam bahan. Perlu dicatat, dua artikel CNBC Indonesia memuat kutipan bertanggal 1 November 2026 meski artikelnya dirilis 1 Desember 2026; perbedaan tanggal itu belum dijelaskan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu rupiah dan siapa yang menerbitkannya?",
+          "a": "Rupiah adalah mata uang resmi Indonesia yang diterbitkan dan dikendalikan Bank Indonesia, dengan nama yang berasal dari kata Sanskerta untuk perak.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Rupiah"
+          }
+        },
+        {
+          "q": "Siapa Gubernur Bank Indonesia yang menyampaikan keterangan soal kurs ini?",
+          "a": "Destry Damayanti, yang dalam bahan disebut sebagai Gubernur Bank Indonesia.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261201150630-78-1433693/bi-buka-suara-soal-rupiah-melemah-hingga-nyaris-rp18400-per-dolar"
+          }
+        },
+        {
+          "q": "Mengapa level Rp18.400 per dolar disebut penting?",
+          "a": "Karena penguatan dolar AS kembali menekan rupiah hingga nyaris menyentuh Rp18.400 per dolar AS, sehingga level itu menjadi penanda tekanan kurs saat ini.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261201150630-78-1433693/bi-buka-suara-soal-rupiah-melemah-hingga-nyaris-rp18400-per-dolar"
+          }
+        }
+      ],
+      "action": "Pantau kurs acuan Bank Indonesia dan hitung ulang kebutuhan valas sebelum mengambil keputusan belanja atau utang.",
+      "image": {
+        "url": "assets/8b6a4baafb.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Rupiah Nyaris Rp18.400, BI Buka Suara soal Arah BI Rate"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261201150630-78-1433693/bi-buka-suara-soal-rupiah-melemah-hingga-nyaris-rp18400-per-dolar",
+          "published_at": "2026-12-01T15:13:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261201152438-4-790163/destry-buka-suara-soal-arah-bi-rate-di-desember-ini-yang-diwaspadai",
+          "published_at": "2026-12-01T15:27:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_ica_cepa_resmi_berlaku_29db",
+      "angle": "CEPA Indonesia-Kanada berlaku 1 Desember; tarif preferensial plus dana teknis Kanada.",
+      "kicker": "Ekonomi",
+      "title": "ICA CEPA Berlaku, 3.100 Pos Tarif Dapat Tarif Preferensial",
+      "status": "sebagian",
+      "truth": {
+        "claim": "ICA CEPA berlaku 1 Desember 2026 dan mencakup sekitar 3.100 pos tarif dengan akses pasar preferensial.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-02T02:13:39+07:00"
+      },
+      "body": [
+        "Indonesia dan Kanada resmi memberlakukan Kesepakatan Kemitraan Ekonomi Komprehensif (ICA CEPA) pada 1 Desember. Pemberlakuannya ditandai resepsi di Jakarta, Selasa malam, yang dihadiri Kuasa Usaha Kedutaan Besar Kanada untuk Indonesia dan Timor Leste Juan-Pablo Valdez serta Direktur Perundingan Bilateral Kementerian Perdagangan RI Basaria Tiara Lumbangaol. Valdez menyebut ICA CEPA sebagai kesepakatan perdagangan bebas bilateral pertama yang dijalin Kanada dengan negara anggota ASEAN, dan berlakunya bertepatan dengan langkah kedua negara menyongsong 75 tahun hubungan bilateral pada 2027. Ia menilai pakta ini menunjukkan optimisme Kanada terhadap potensi ekonomi Indonesia, termasuk posisi Indonesia sebagai jembatan Kanada ke Asia Tenggara. Dari sisi Indonesia, Tiara menyatakan kesepakatan ini mencerminkan keterbukaan, ketangguhan, dan persahabatan kedua negara di tengah ketidakpastian global. Presiden Prabowo, menurut Tiara, menyebut kemitraan ini bernilai strategis bagi Indonesia.",
+        "Menurut Valdez, lebih dari 90 persen pos tarif antara Kanada dan Indonesia, atau sekitar 3.100 pos tarif, memperoleh akses pasar preferensial. Sekitar 97 persen ekspor Kanada ke Indonesia akan mendapat tarif preferensial sesuai ketentuan ICA CEPA. Kanada juga menyiapkan bantuan teknis lewat skema Ecotech hingga 25 juta dolar Kanada, yang oleh Antara disebut setara Rp322 miliar, tersedia selama lima tahun sejak 1 Desember 2026. Valdez menyebut dukungan finansial itu yang pertama disepakati Kanada dalam sebuah kemitraan ekonomi komprehensif bilateral. Komisioner Perdagangan Senior Kedutaan Besar Kanada Sree Sanyal mencontohkan dana itu bisa dipakai untuk pelatihan pengurangan tarif impor bagi petugas Bea Cukai atau dukungan bagi perempuan pengusaha Indonesia di rantai pasok global, dengan penyaluran yang dikoordinasikan bersama Bappenas untuk mengidentifikasi sektor prioritas.",
+        "Kementerian Perdagangan menyiapkan tiga langkah: diseminasi informasi nasional agar dunia usaha memahami cara memakai akses preferensial, pemberdayaan usaha kecil lewat pusat khusus UMKM untuk persiapan ekspor dan pelatihan perdagangan bilateral, serta dukungan lapangan melalui Atase Perdagangan RI di Kanada dan Pusat Promosi Perdagangan RI di Vancouver yang menghubungkan calon pembeli dan investor. Kemendag juga menyiapkan forum bisnis, misi dagang, dan dialog sektoral antarasosiasi. Tiara optimistis dengan alasan total perdagangan Januari-September 2026 mencapai 4,03 miliar dolar AS, naik 19,76 persen dari 3,36 miliar dolar AS pada periode sama 2025. Produk unggulan Indonesia ke Kanada pada 2025 antara lain telepon dan gawai 114 juta dolar AS, mesin elektronik 103 juta dolar AS, karet alam 89 juta dolar AS, lemak kakao 65 juta dolar AS, dan alas kaki 63 juta dolar AS.",
+        "Yang belum jelas: bahan tidak merinci pos tarif mana saja yang mendapat preferensi, begitu pula hitungan resmi nilai bantuan dalam rupiah karena angka Rp322 miliar berasal dari pemberitaan Antara, sementara pernyataan pejabat hanya menyebut 25 juta dolar Kanada. Daftar sektor prioritas dan proyek yang didanai skema Ecotech juga belum diumumkan karena masih diidentifikasi bersama Bappenas. Jadwal diseminasi, nama pusat UMKM, dan waktu misi dagang belum disebut. Langkah berikutnya adalah masa implementasi: dunia usaha perlu memahami prosedur pemanfaatan tarif preferensial, sementara pemerintah menyiapkan informasi dan pendampingan bagi eksportir, termasuk usaha kecil yang hendak masuk pasar Kanada."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu ICA CEPA?",
+          "a": "Kesepakatan Kemitraan Ekonomi Komprehensif antara Indonesia dan Kanada, kesepakatan dagang bilateral yang mulai berlaku 1 Desember.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5892199/ica-cepa-resmi-berlaku-3100-pos-tarif-kini-bebas-bea-impor"
+          }
+        },
+        {
+          "q": "Mengapa tanggal 1 Desember 2026 penting?",
+          "a": "Tanggal itu adalah pemberlakuan resmi kesepakatan, sehingga ketentuan akses pasar preferensial mulai berlaku.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5892199/ica-cepa-resmi-berlaku-3100-pos-tarif-kini-bebas-bea-impor"
+          }
+        },
+        {
+          "q": "Apakah 'ICA' di sini sama dengan Region Ica di Peru?",
+          "a": "Tidak. Region Ica adalah wilayah di Peru dengan ibu kota Ica; ICA dalam nama perjanjian ini adalah singkatan Indonesia-Kanada.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Region_Ica"
+          }
+        }
+      ],
+      "action": "Cek daftar pos tarif dan prosedur pemanfaatan tarif preferensial sebelum mengirim barang ke Kanada.",
+      "image": {
+        "url": "assets/da9e5d074f.webp",
+        "credit": "republika.co.id",
+        "alt": "ICA CEPA Berlaku, 3.100 Pos Tarif Dapat Tarif Preferensial"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5892199/ica-cepa-resmi-berlaku-3100-pos-tarif-kini-bebas-bea-impor",
+          "published_at": "2026-12-02T00:11:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpdpdx9030000/ica-cepa-resmi-berlaku-kemendag-siap-fasilitasi-eksportir-manfaatkan-pasar-kanada",
+          "published_at": "2026-12-02T01:15:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "ICA CEPA Resmi Berlaku, Kemendag Siap Fasilitasi Eksportir Manfaatkan Pasar Kanada",
+          "url": "https://news.republika.co.id/berita/tpdpdx9030000/ica-cepa-resmi-berlaku-kemendag-siap-fasilitasi-eksportir-manfaatkan-pasar-kanada",
+          "at": "2026-12-02T01:15:33+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "ICA CEPA resmi berlaku, 3.100 pos tarif kini bebas bea impor",
+          "url": "https://www.antaranews.com/berita/5892199/ica-cepa-resmi-berlaku-3100-pos-tarif-kini-bebas-bea-impor",
+          "at": "2026-12-02T00:11:23+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_fahd_arafiq_direhabilitasi_di_096e",
+      "angle": "Tersangka HGB Fahd Arafiq direhabilitasi di BNN; KPK sebut proses hukum tetap jalan.",
+      "kicker": "Kriminal",
+      "title": "Fahd Arafiq Jalani Rehabilitasi BNN, KPK Sebut Proses Hukum Jalan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Fahd Arafiq mulai menjalani rehabilitasi di BNN pada 30 November 2026 setelah sebelumnya dirawat di RS Polri Kramat Jati.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-02T02:13:39+07:00"
+      },
+      "body": [
+        "Fahd Arafiq, politikus Partai Golkar yang berstatus tersangka, kini menjalani rehabilitasi di Badan Narkotika Nasional. Kabar itu disampaikan Juru Bicara KPK Budi Prasetyo kepada wartawan pada Selasa, 1 Desember 2026. Menurut Budi, Fahd sebelumnya dibantarkan di Rumah Sakit Polri, Kramat Jati, Jakarta Timur, untuk menjalani perawatan atas sakit yang dideritanya. Setelah perawatan kesehatan di rumah sakit itu, kata Budi, muncul kebutuhan untuk melakukan rehabilitasi di BNN. KPK menegaskan proses hukum terhadap Fahd tetap berjalan sebagaimana mestinya, jadi rehabilitasi tidak dibingkai sebagai penghentian perkara. Sampai pernyataan itu disampaikan, tidak ada keterangan yang menyebut Fahd sudah divonis atau dinyatakan bersalah dalam kasus yang menjeratnya.",
+        "Dalam pemberitaan, nama Fahd muncul dalam beberapa bentuk: Fahd A Rafiq, Fahd Arafiq, dan Fahd El Fouz alias Fahd Arafiq. Ia disebut sebagai politikus Partai Golkar. Kasus yang menjeratnya adalah penyidikan dugaan suap terkait pengurusan Hak Guna Bangunan PT Summarecon Agung Tbk dan penerimaan lainnya di lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional. Ringkasan latar dari CNN Indonesia menyebut Fahd sebagai politikus Partai Golkar yang merupakan tersangka kasus dugaan korupsi dan menjalani rehabilitasi di BNN. Sementara KPK menempatkannya dalam daftar delapan orang tersangka yang diproses hukum dalam penyidikan ini. Penyebutan nama yang berbeda-beda itu penting dicatat agar pembaca tidak menyimpulkan ada dua orang berbeda dalam perkara yang sama.",
+        "KPK memproses hukum delapan orang tersangka dalam penyidikan kasus dugaan suap pengurusan HGB PT Summarecon Agung Tbk dan penerimaan lainnya di lingkungan Kementerian ATR/BPN. Selain Fahd, daftar itu memuat Kepala Kantor Pertanahan Kabupaten Bogor I, Sontang Coin Manurung; politikus Partai Golkar, Fahd A Rafiq; mantan Bupati Kebumen, Arif Sugiyanto; dan Presiden Direktur PT Summarecon Agung Tbk, Adrianto Pitojo Adhi. Empat tersangka lainnya adalah Direktur Jenderal Pengendalian dan Penertiban Tanah dan Ruang Kementerian ATR/BPN, Lampri, serta Muhammad Fakhry, Erwin, dan Rizal Pahlevi. Daftar yang sama muncul dalam dua laporan CNN Indonesia pada hari yang sama, sehingga komposisi tersangka tidak berubah di antara kedua pernyataan itu.",
+        "Menurut Budi, selama Fahd ditahan, tim dokter KPK beberapa kali memeriksa kesehatannya dan merujuknya ke RS Polri Kramat Jati. Dari pemeriksaan itu ditemukan gejala-gejala tertentu, sehingga ia dirujuk untuk menjalani asesmen. Setelah asesmen oleh BNN, diputuskan Fahd menjalani rehabilitasi di lembaga tersebut. Budi mengatakan rehabilitasi mulai dijalani 'per hari kemarin', yaitu sehari sebelum pernyataannya dikutip pada Selasa malam, 1 Desember. Detik.com merangkum rangkaian itu dengan menyebut Fahd menjalani rehabilitasi setelah terdeteksi gejala oleh dokter, dan menambahkan bahwa KPK memastikan tidak ada narkoba selama penahanan. Bahan tidak menyebut siapa dokter yang memeriksa atau gejala apa yang ditemukan.",
+        "Tanggal mulai rehabilitasi disebut dalam bentuk yang berbeda. Tirto.id menulis Fahd mulai menjalani rehabilitasi di BNN sejak 30 November 2026. Adapun Budi, dalam pernyataan yang dikutip pada Selasa malam, 1 Desember, hanya menyebut rehabilitasi dimulai 'per hari kemarin' tanpa menyebut tanggal. Okezone.com menulis keputusan rehabilitasi diambil setelah KPK menerima asesmen dari BNN, tanpa merinci tanggal mulainya. Dua keterangan itu dapat dibaca sebagai merujuk pada hari yang sama, tetapi bahan yang tersedia tidak memuat pernyataan resmi yang menyebut angka tanggal 30 November secara langsung dari KPK. Pembaca sebaiknya memperlakukan tanggal itu sebagai keterangan satu media sampai ada konfirmasi lanjutan.",
+        "KPK membingkai rehabilitasi sebagai pemenuhan hak dasar. Budi mengatakan pelaksanaan rehabilitasi adalah bentuk pemenuhan hak dasar, termasuk bagi tahanan KPK, agar kondisinya segera fit untuk bisa mengikuti proses hukum dengan baik. Ia juga menegaskan proses hukum terhadap yang bersangkutan tetap berjalan sebagaimana mestinya. Dari dua pernyataan itu dapat dibaca bahwa KPK ingin memisahkan urusan kesehatan tahanan dari kelanjutan perkara. Namun bahan tidak memuat penjelasan tentang dasar hukum atau prosedur internal yang dipakai KPK untuk mengajukan rehabilitasi bagi seorang tahanan. Tidak ada pula rincian tentang siapa yang mengajukan permohonan asesmen ke BNN.",
+        "Soal konsumsi obat terlarang, KPK menempatkan waktunya sebelum Fahd menjadi tersangka atau sebelum ditahan. Budi mengatakan yang bersangkutan diduga telah melakukan konsumsi atas obat-obat terlarang itu sebelum menjadi tersangka ataupun sebelum dilakukan penahanan di Rutan KPK. Liputan6.com menulis KPK menduga Fahd mengonsumsi narkoba sebelum ditahan. Dalam pernyataan lain, Budi juga menyebut penggunaan narkoba oleh Fahd dilakukan sebelum ia ditahan di Rutan KPK. Bahan tidak memerinci jenis obat atau narkoba yang dimaksud, berapa lama sebelum penahanan, atau di mana konsumsi itu terjadi. Kata 'diduga' dipakai KPK sendiri, sehingga klaim ini belum menjadi temuan yang final.",
+        "KPK memastikan tidak ada narkoba selama Fahd berada di Rutan KPK. Budi mengatakan barang-barang milik Fahd telah dicek dan dinyatakan klir, dan ia memastikan selama menjadi tahanan di rutan KPK kondisinya klir. Detik.com menulis hal serupa, yakni KPK memastikan tidak ada narkoba selama penahanan. Pemeriksaan kesehatan berkala oleh tim dokter KPK dan rujukan ke RS Polri Kramat Jati disebut sebagai bagian dari penanganan selama masa penahanan. Bahan tidak menyebut kapan tepatnya pengecekan barang dilakukan atau apakah ada pemeriksaan lain, misalnya tes urine, yang hasilnya dipublikasikan.",
+        "Ada perbedaan penekanan soal perilaku Fahd di rutan. Tirto.id menulis ia mulai menjalani rehabilitasi usai sempat memicu keributan di Rutan KPK. Okezone.com menulis KPK membantah Fahd membuat kegaduhan di rutan dan menyebut aktivitasnya bersama tahanan lain. Liputan6.com menulis KPK menyebut Fahd sempat terlibat dinamika dengan tahanan lain. Ketiga rumusan itu tidak identik: satu menyebut keributan, satu memuat bantahan KPK, dan satu memakai kata 'dinamika'. Bahan yang ada belum memuat penjelasan resmi tentang bentuk peristiwa yang dimaksud, siapa tahanan lain yang terlibat, atau kapan peristiwa itu terjadi. Karena itu, sebaiknya tidak menyimpulkan adanya keributan sebagai fakta yang sudah pasti.",
+        "Beberapa hal belum jelas dari bahan yang ada. Bahan tidak menyebut jenis obat terlarang yang diduga dikonsumsi, hasil asesmen BNN secara rinci, lama rehabilitasi yang akan dijalani, maupun apakah status penahanan Fahd secara resmi dibantarkan selama rehabilitasi. Istilah 'dibantarkan' muncul dalam laporan mengenai perawatan di RS Polri, tetapi dasar dan jangka waktunya tidak diuraikan. Tidak ada kutipan dari BNN dalam bahan ini, sehingga belum diketahui bagaimana lembaga itu menjelaskan metode atau tahapan rehabilitasi. KPK juga belum merinci apakah Fahd ditempatkan di fasilitas tertentu atau menjalani perawatan dengan pengawasan tertentu selama proses berlangsung.",
+        "Langkah berikutnya yang ditegaskan KPK adalah melanjutkan proses hukum. Budi menyatakan proses hukum tetap berjalan, dan KPK masih memproses delapan tersangka dalam penyidikan kasus ini. Namun bahan tidak memuat jadwal pemeriksaan lanjutan, agenda pelimpahan berkas, atau keterangan tentang kapan Fahd akan kembali menjalani pemeriksaan sebagai tersangka. Bahan juga tidak memuat keterangan dari Fahd atau kuasa hukumnya. Sampai berita-berita itu terbit pada 1 Desember malam, belum ada pengumuman resmi mengenai hasil asesmen BNN atau rencana pengembalian Fahd ke rutan setelah rehabilitasi selesai.",
+        "Ringkasan angka dan tanggal yang tersedia: pernyataan KPK disampaikan Selasa, 1 Desember 2026; rehabilitasi disebut mulai 30 November 2026 oleh Tirto.id; jumlah tersangka dalam kasus ini delapan orang; dan Fahd disebut sebagai tersangka kasus dugaan suap pengurusan HGB PT Summarecon Agung Tbk. Laporan yang dipakai di sini terbit antara Selasa siang dan Selasa malam, dengan versi yang sedikit berbeda soal tanggal mulai rehabilitasi. Tidak ada angka lain, misalnya durasi rehabilitasi atau jumlah barang bukti, yang disebut dalam bahan. Angka delapan tersangka muncul konsisten di dua laporan CNN Indonesia pada hari yang sama.",
+        "Untuk membaca kasus ini, perlu diingat dua hal. KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi. Sementara status tersangka berarti seseorang ditetapkan penyidik berdasarkan minimal dua alat bukti, dan status itu belum berarti bersalah karena putusan tetap di pengadilan. Karena itu, rehabilitasi yang dijalani Fahd dan penyidikan kasus suap yang menjeratnya berada di jalur yang berbeda: yang satu soal layanan kesehatan tahanan, yang lain soal pembuktian perkara. Pembaca yang jarang membuka media sosial sebaiknya menunggu keterangan resmi berikutnya sebelum menyimpulkan apa pun tentang kesalahan Fahd atau tentang hasil pemeriksaan kesehatannya."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK dan apa kewenangannya?",
+          "a": "KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi, sehingga penyidikan kasus suap HGB ini berada di ranah kewenangannya.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka bagi Fahd Arafiq?",
+          "a": "Tersangka ditetapkan penyidik berdasarkan minimal dua alat bukti; status itu belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Fahd Arafiq dalam pemberitaan ini?",
+          "a": "Ia digambarkan sebagai politikus Partai Golkar yang berstatus tersangka kasus dugaan korupsi dan kini menjalani rehabilitasi di BNN.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261201151635-12-1433696/tersangka-kpk-fahd-arafiq-jalani-rehabilitasi-di-bnn"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi KPK dan BNN soal hasil asesmen serta status penahanan Fahd, dan jangan menyimpulkan kesalahannya sebelum ada putusan pengadilan.",
+      "image": {
+        "url": "assets/3d03faadc8.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Fahd Arafiq Jalani Rehabilitasi BNN, KPK Sebut Proses Hukum Jalan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261201151635-12-1433696/tersangka-kpk-fahd-arafiq-jalani-rehabilitasi-di-bnn",
+          "published_at": "2026-12-01T15:38:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8779026/fahd-arafiq-direhabilitasi-di-bnn-kpk-ada-gejala-ditemukan-dokter",
+          "published_at": "2026-12-01T23:37:29+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8346135/fahd-arafiq-direhabilitasi-bnn-ini-penjelasan-kpk",
+          "published_at": "2026-12-01T16:11:31+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/sempat-bikin-onar-di-rutan-kpk-fahd-arafiq-kini-direhab-bnn-ieo9",
+          "published_at": "2026-12-01T21:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/01/337/3257395/kpk-bantah-fahd-arafiq-bikin-gaduh-di-rutan-hanya-dinamika-sosial",
+          "published_at": "2026-12-01T21:30:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Fahd Arafiq Direhabilitasi di BNN, KPK: Ada Gejala Ditemukan Dokter",
+          "url": "https://news.detik.com/berita/d-8779026/fahd-arafiq-direhabilitasi-di-bnn-kpk-ada-gejala-ditemukan-dokter",
+          "at": "2026-12-01T23:37:29+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "KPK Bantah Fahd Arafiq Bikin Gaduh di Rutan: Hanya Dinamika Sosial",
+          "url": "https://news.okezone.com/read/2026/12/01/337/3257395/kpk-bantah-fahd-arafiq-bikin-gaduh-di-rutan-hanya-dinamika-sosial",
+          "at": "2026-12-01T21:30:06+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Sempat Bikin Onar di Rutan KPK, Fahd Arafiq Kini Direhab BNN",
+          "url": "https://tirto.id/sempat-bikin-onar-di-rutan-kpk-fahd-arafiq-kini-direhab-bnn-ieo9",
+          "at": "2026-12-01T21:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Fahd Arafiq Direhabilitasi BNN, Ini Penjelasan KPK",
+          "url": "https://www.liputan6.com/news/read/8346135/fahd-arafiq-direhabilitasi-bnn-ini-penjelasan-kpk",
+          "at": "2026-12-01T16:11:31+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_prabowo_buka_muktamar_icmi_fdff",
+      "angle": "Pembukaan di Istana jadi momen langka; substansi muktamar baru dibahas di Ambon.",
+      "kicker": "Budaya",
+      "title": "Prabowo Buka Muktamar VIII ICMI di Istana, Lanjut ke Ambon",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo membuka Muktamar VIII ICMI di Istana pada 1 Desember 2026 dan menerima penghargaan serta kartu tanda anggota.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-02T02:13:39+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto resmi membuka Muktamar ke-8 Ikatan Cendekiawan Muslim se-Indonesia (ICMI) di Istana Kepresidenan Jakarta, Selasa sore, 1 Desember 2026. Pembukaan ditandai pemukulan gong secara simbolik setelah ia menyatakan muktamar dibuka. Sejumlah laporan menyebut acara ini terasa istimewa karena ICMI sudah sekitar sepuluh tahun tidak menggelar acara bersama presiden di Istana. Peserta dan tamu undangan mulai berdatangan ke halaman tengah Istana sejak pukul 14.00 WIB, sedangkan pembukaan dijadwalkan pukul 15.00 WIB. Bagi pembaca yang jarang mengikuti kegiatan organisasi kemasyarakatan, peristiwa ini penting karena mempertemukan presiden, kabinet, dan kumpulan cendekiawan dalam satu forum yang jarang dipakai.",
+        "Dalam pidato pembukaannya, Prabowo mengucapkan kalimat resmi bahwa muktamar ke-8 ICMI tahun 2026 dinyatakan dibuka. Kalimat itu disampaikan di hadapan anggota ICMI dan sejumlah menteri Kabinet Merah Putih yang memenuhi lokasi. Setelah pernyataan itu, ia memukul gong sebagai penanda acara dimulai. Rangkaian tersebut dapat dibaca sebagai penanda kedekatan pemerintah dengan kelompok cendekiawan muslim, meski bahan tidak memuat penjelasan resmi soal makna politiknya. Yang tercatat jelas hanyalah urutan acara: penyerahan penghargaan, pernyataan pembukaan, lalu pemukulan gong.",
+        "Kesiapan acara terungkap lewat keterangan Sekretaris Kabinet Teddy Indra Wijaya. Ia menyatakan presiden akan membuka muktamar ke-8 ICMI sore itu di Istana. Menurutnya, Prabowo berharap muktamar menjadi momentum bagi cendekiawan dari berbagai daerah untuk terus mengambil peran sebagai sumber inspirasi bangsa. Konfirmasi itu disampaikan sebelum acara, sehingga publik mengetahui agenda ini beberapa jam lebih awal. Pantauan di lokasi menunjukkan arus kedatangan pejabat dan anggota ICMI berlangsung sejak pukul 14.00 WIB, satu jam sebelum jadwal pembukaan. Tidak ada keterangan tentang jumlah kursi undangan atau pembatasan tamu.",
+        "Daftar hadir memberi gambaran siapa saja yang diundang. Tercatat Menko Pangan Zulkifli Hasan, Menko Perekonomian Airlangga Hartarto, Mendikti Saintek Brian Yuliarto, dan Wakil Ketua Wantimpres Hatta Rajasa. Sumber lain menambahkan Menko PMK Sugiono serta Mentan Andi Amran Sulaiman. Ketua Umum ICMI yang juga Kepala BRIN, Arif Satria, berada di barisan penyelenggara. Kehadiran sejumlah menteri dalam satu forum organisasi kemasyarakatan memberi kesan bahwa pembukaan ini menarik perhatian kabinet, kendati bahan tidak menyebut apakah semua menteri diundang atau hanya sebagian. Bahan juga tidak menjelaskan apakah kehadiran mereka membawa pesan kebijakan tertentu.",
+        "Alasan memilih Istana dijelaskan Arif Satria. Menurutnya, pembukaan sengaja digelar di Istana karena selama kurang lebih sepuluh tahun ICMI tidak mengadakan acara bersama Presiden RI di sana. Ia menyebut ini kesempatan bagi organisasi untuk menggelar acara di Istana, dan menambahkan bahwa presiden menyetujui lokasi tersebut. Dalam kalimat lain, Arif menilai kehadiran ICMI di Istana mencerminkan keberpihakan presiden kepada cendekiawan. Pernyataan itu adalah pandangan ketua umum organisasi, bukan penjelasan resmi dari Istana, sehingga sebaiknya dibaca sebagai klaim pihak penyelenggara. Bahan tidak memuat tanggapan Istana atas penilaian tersebut.",
+        "Jumlah peserta dilaporkan berbeda antar media. Salah satu laporan menyebut pembukaan dihadiri sekitar 500 cendekiawan muslim dari berbagai daerah. Laporan lain menyatakan muktamar dijadwalkan dihadiri lebih dari 1.000 cendekiawan. Perbedaan ini belum dijelaskan oleh penyelenggara: kemungkinan angka pertama merujuk pada tamu pembukaan di Istana, sedangkan angka kedua mencakup peserta muktamar di Ambon. Bahan tidak memuat rincian resmi soal jumlah undangan, sehingga angka pasti peserta belum bisa dipastikan. Pembaca sebaiknya tidak memakai salah satu angka sebagai patokan sebelum ada keterangan panitia.",
+        "Sebelum membuka muktamar, Prabowo menerima dua hal dari ICMI: penghargaan Life Time Achievement dan Kartu Tanda Anggota. Arif Satria menyerahkan keduanya dan menilai Prabowo memiliki ikatan historis serta berkontribusi menguatkan ICMI. Menurut Arif, pemberian kartu anggota merupakan peneguhan ikatan kekeluargaan dan rumah perjuangan bersama. Sejumlah media menulis Prabowo menerima penghargaan itu atas kiprahnya. Rincian kriteria penilaian, siapa yang mengusulkan, dan kapan keputusan itu diambil tidak dijelaskan dalam bahan. Bahan juga tidak menyebut apakah penghargaan serupa pernah diberikan kepada pejabat lain.",
+        "Setelah rangkaian pembukaan, Prabowo disebut menggelar diskusi tertutup dengan para cendekiawan muslim. Informasi ini muncul dalam satu laporan dan tidak dirinci lebih jauh. Bahan tidak menyebut topik diskusi, siapa saja yang ikut, berapa lama berlangsung, maupun apakah ada kesimpulan yang diumumkan. Karena tertutup, hasil pembicaraan tidak dapat diverifikasi dari pemberitaan yang tersedia. Pembaca perlu menunggu keterangan resmi Istana atau ICMI bila ingin mengetahui isi pertemuan tersebut. Sampai saat itu, klaim tentang isi diskusi sebaiknya diperlakukan sebagai informasi yang belum lengkap.",
+        "Muktamar kali ini mengusung tema Transformasi Cendekiawan Muslim untuk Indonesia Berdaya, Bermartabat, dan Berkelanjutan. Tema itu tercantum dalam laporan mengenai pembukaan di Istana. Bahan tidak menguraikan bagaimana tema tersebut diterjemahkan menjadi agenda sidang, panel, atau rekomendasi kebijakan. Kata transformasi dalam tema memberi isyarat bahwa organisasi ingin membicarakan perubahan peran cendekiawan, tetapi arah perubahan itu belum dijelaskan. Tanpa dokumen resmi muktamar, tema masih berfungsi sebagai judul, bukan program kerja yang bisa dinilai. Bahan juga tidak memuat daftar pembicara atau jadwal sesi.",
+        "Ada beberapa ketidakcocokan kecil dalam pemberitaan yang perlu dicatat. Satu laporan menulis acara berlangsung Selasa (1/12), laporan lain menulis Senin (1/12). Tanggal 1 Desember 2026 jatuh pada hari Selasa, sehingga penyebutan Senin tampak keliru. Lokasi juga ditulis berbeda: Istana Kepresidenan Jakarta dan Istana Negara. Bahan tidak menjelaskan apakah keduanya merujuk pada kompleks yang sama atau ada perbedaan gedung. Perbedaan ini tidak mengubah inti peristiwa, tetapi menunjukkan bahwa detail teknis masih perlu dicek ke sumber resmi. Pembaca yang mengutip berita sebaiknya menyebut tanggal 1 Desember 2026 tanpa menambahkan nama hari yang berbeda-beda.",
+        "Setelah dibuka di Jakarta, muktamar akan berlanjut di Ambon, Provinsi Maluku, pada 4–6 Desember 2026. Jadwal itu disebut konsisten oleh beberapa laporan. Artinya, pembukaan di Istana hanya bagian awal, sementara pembahasan dan pengambilan keputusan organisasi berlangsung beberapa hari kemudian di daerah lain. Bahan tidak menyebut apakah presiden akan hadir di Ambon, siapa yang memimpin sidang, atau berapa peserta yang diberangkatkan. Belum ada pula informasi soal biaya, kepanitiaan, dan agenda harian selama tiga hari tersebut. Jarak antara pembukaan dan sidang di Ambon hanya tiga hari, sehingga persiapan teknis kemungkinan berjalan beriringan.",
+        "Yang belum jelas dan menjadi langkah berikutnya: susunan acara resmi, hasil diskusi tertutup, dan keputusan organisasi yang akan diambil di Ambon. Bahan juga tidak memuat pernyataan presiden soal substansi muktamar, hanya harapan agar cendekiawan berperan sebagai sumber inspirasi bangsa. Pembaca yang ingin mengikuti kelanjutannya perlu memantau keterangan ICMI dan pemberitaan dari Ambon pada 4–6 Desember. Sampai saat itu, yang bisa dipastikan hanyalah pembukaan di Istana, penyerahan penghargaan dan kartu anggota, serta jadwal lanjutan di Maluku. Tidak ada keterangan tentang hasil voting, pergantian pengurus, atau rekomendasi politik dalam bahan yang tersedia.",
+        "Bila dibaca sebagai rangkaian, peristiwa ini memperlihatkan dua lapis kegiatan yang sering tertukar di pemberitaan: seremoni kenegaraan dan kerja organisasi. Seremoni berlangsung singkat di Istana, sementara kerja organisasi menunggu di Ambon. Bahan tidak memberi bukti bahwa keduanya saling memengaruhi. Karena itu, menilai muktamar hanya dari pembukaan di Istana akan memberi gambaran tidak utuh. Pembaca perlu menunggu hasil sidang di Maluku untuk mengetahui arah organisasi, termasuk apakah tema transformasi berujung pada keputusan konkret atau berhenti sebagai judul acara."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto menurut keterangan latar yang tersedia?",
+          "a": "Ia disebut politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024, setelah sebelumnya menjadi Menteri Pertahanan ke-26 pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa latar militer Prabowo yang disebut dalam bahan latar?",
+          "a": "Bahan latar menyebutnya presiden ketiga Indonesia yang berlatar militer setelah Soeharto dan Susilo, meski potongan teksnya terputus sehingga nama lengkapnya tidak terbaca utuh.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang disebut bahan latar tentang kelanjutan muktamar?",
+          "a": "Bahan latar menyatakan bahwa selepas dibuka Prabowo, Muktamar VIII ICMI akan diselenggarakan di Ambon, Provinsi Maluku, pada 4–6 Desember 2026.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/prabowo-akan-buka-muktamar-viii-icmi-di-istana-selasa-sore-ienP"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi ICMI dan pemberitaan dari Ambon pada 4–6 Desember untuk mengetahui hasil muktamar.",
+      "image": {
+        "url": "assets/6ed19a1cb4.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Buka Muktamar VIII ICMI di Istana, Lanjut ke Ambon"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261201182943-4-790228/prabowo-buka-muktamar-viii-icmi-di-istana-negara",
+          "published_at": "2026-12-01T18:33:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/prabowo-akan-buka-muktamar-viii-icmi-di-istana-selasa-sore-ienP",
+          "published_at": "2026-12-01T13:37:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261201152402-20-1433704/presiden-prabowo-buka-muktamar-ke-8-icmi-di-istana-sore-ini",
+          "published_at": "2026-12-01T15:35:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8778496/buka-muktamar-icmi-prabowo-dapat-kta",
+          "published_at": "2026-12-01T17:03:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8346224/jadi-anggota-icmi-prabowo-dapat-lifetime-achievement",
+          "published_at": "2026-12-01T17:17:05+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/01/337/3257355/prabowo-terima-penghargaan-lifetime-achievement-dan-kartu-anggota-icmi",
+          "published_at": "2026-12-01T17:42:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Buka Muktamar VIII ICMI di Istana Negara",
+          "url": "https://www.cnbcindonesia.com/news/20261201182943-4-790228/prabowo-buka-muktamar-viii-icmi-di-istana-negara",
+          "at": "2026-12-01T18:33:28+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "Prabowo Terima Penghargaan Lifetime Achievement dan Kartu Anggota ICMI",
+          "url": "https://news.okezone.com/read/2026/12/01/337/3257355/prabowo-terima-penghargaan-lifetime-achievement-dan-kartu-anggota-icmi",
+          "at": "2026-12-01T17:42:16+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Jadi Anggota ICMI, Prabowo Dapat Lifetime Achievement",
+          "url": "https://www.liputan6.com/news/read/8346224/jadi-anggota-icmi-prabowo-dapat-lifetime-achievement",
+          "at": "2026-12-01T17:17:05+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Prabowo akan Buka Muktamar VIII ICMI di Istana Selasa Sore",
+          "url": "https://tirto.id/prabowo-akan-buka-muktamar-viii-icmi-di-istana-selasa-sore-ienP",
+          "at": "2026-12-01T13:37:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_listyo_sigit_dipecat_di_kasus_05c4",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Listyo Sigit Dipecat di Kasus Makar",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 906 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Boss kuota khusus penerimaan polri” “Klo liat isinya emang tidak ada yg istimewa, janggal, negatif ato bahkan provokasi, datar ”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261201063423-12-1433456/kasus-makar-penyadapan-listyo-sigit-dipecat-penahanan-diperpanjang",
+          "published_at": "2026-12-01T06:53:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/menguji-batas-kebebasan-bicara-prabowo-praduga-tak-bersalah-iemR",
+          "published_at": "2026-12-01T08:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 906
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Indra s",
+          "platform": "detik.com",
+          "text": "Boss kuota khusus penerimaan polri",
+          "score": 0
+        },
+        {
+          "author": "bahedi",
+          "platform": "detik.com",
+          "text": "Klo liat isinya emang tidak ada yg istimewa, janggal, negatif ato bahkan provokasi, datar aja. Jadi...no problem toh?",
+          "score": 0
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di detik.com (906); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Menguji Batas Kebebasan Bicara Prabowo & Praduga Tak Bersalah",
+          "url": "https://tirto.id/menguji-batas-kebebasan-bicara-prabowo-praduga-tak-bersalah-iemR",
+          "at": "2026-12-01T08:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Kasus Makar dan Penyadapan: Listyo Sigit Dipecat, Penahanan Diperpanjang",
+          "url": "https://www.cnnindonesia.com/nasional/20261201063423-12-1433456/kasus-makar-penyadapan-listyo-sigit-dipecat-penahanan-diperpanjang",
+          "at": "2026-12-01T06:53:42+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_02",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah: Gibran Ditangkap hingga Ahok Gabung PSI",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "TurnBackHoax memeriksa tiga klaim yang beredar pada 2 Desember 2026, dan ketiganya dinyatakan salah. Klaim pertama menyebut Gibran Rakabuming Raka ditangkap Bareskrim Polri terkait kasus surat keterangan penyetaraan ijazah SMA; tidak ditemukan informasi valid yang mendukungnya. Klaim kedua menyatakan Ahok resmi bergabung dengan PSI, dan kontennya merupakan hasil rekayasa AI dengan probabilitas 99,9 persen. Klaim ketiga menyebut Gibran ditangkap KPK.",
+        "Pola yang terlihat: dua dari tiga klaim menempatkan Gibran sebagai pihak yang ditangkap aparat, masing-masing dengan lembaga yang berbeda. Satu di antaranya, narasi penangkapan oleh KPK, bukan hal baru, melainkan narasi lama yang pernah ramai beredar pada Januari 2023 dan telah dinyatakan keliru. Sementara itu, klaim tentang Ahok dan PSI menunjukkan pola berbeda, yakni konten yang dibuat oleh kecerdasan buatan, bukan sekadar pengulangan narasi lama.",
+        "Sebaiknya pembaca memeriksa lebih dulu klaim semacam ini di situs fact-check sebelum meneruskan ke orang lain, terutama bila klaim menyebut penangkapan pejabat atau keputusan politik besar tanpa sumber yang jelas. Narasi lama yang diberi tanggal baru dan konten buatan AI sulit dibedakan hanya dari tampilannya, jadi keberadaan putusan fact-check menjadi rujukan yang lebih aman."
+      ],
+      "action": "Periksa klaim di situs fact-check sebelum meneruskan pesan ke orang lain.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-02T02:13:39+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-02",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Gibran Rakabuming Raka Ditangkap Bareskrim Polri\"",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid yang menyebutkan Gibran Rakabuming Raka ditangkap Bareskrim Polri terkait kasus surat keterangan penyetaraan ijazah SMA.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37577-salah-gibran-rakabuming-raka-ditangkap-bareskrim-polri"
+        },
+        {
+          "claim": "Ahok Resmi Gabung dengan PSI",
+          "verdict": "salah",
+          "reason": "Konten merupakan hasil rekayasa AI, probabilitas atau kemungkinannya mencapai 99,9 persen.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37578-salah-ahok-resmi-gabung-dengan-psi"
+        },
+        {
+          "claim": "Gibran Rakabuming Raka Ditangkap KPK",
+          "verdict": "salah",
+          "reason": "Narasi Gibran ditangkap KPK merupakan narasi lama yang pernah ramai beredar pada Januari 2023 dan merupakan informasi yang telah dinyatakan keliru.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37579-salah-gibran-rakabuming-raka-ditangkap-kpk"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim menyebut penangkapan Gibran oleh aparat berbeda, dan satu di antaranya adalah narasi lama Januari 2023 yang beredar kembali."
+    }
+  ]
+}
