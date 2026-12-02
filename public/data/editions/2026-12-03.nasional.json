@@ -1,0 +1,952 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-03",
+  "scope": "nasional",
+  "published_at": "2026-12-03T00:53:44+07:00",
+  "coverage": {
+    "from": "2026-12-02T00:53:44+07:00",
+    "to": "2026-12-03T00:53:44+07:00"
+  },
+  "generated_at": "2026-12-03T00:53:44+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 32,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_pemecatan_irjen_slamet_uliandi_9653",
+      "angle": "Sidang etik Polri memutus pemecatan Irjen Slamet Uliandi lewat daring dari rumah sakit.",
+      "kicker": "Kriminal",
+      "title": "Irjen Slamet Uliandi Dipecat Usai Sidang Etik Daring dari Rumah Sakit",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Majelis KKEP menjatuhkan sanksi PTDH kepada Irjen Slamet Uliandi pada 2 Desember 2026 setelah sidang daring dari rumah sakit.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "Mabes Polri menggelar sidang Komisi Kode Etik Profesi (KKEP) terhadap Irjen Slamet Uliandi pada Rabu, 2 Desember 2026. Sidang berlangsung secara daring lewat Zoom, dan Slamet mengikuti pemeriksaan dari rumah sakit, bukan dari ruang sidang. Karo Penmas Divisi Humas Polri, Brigjen Trunoyudo Wisnu Andiko, menyatakan tim dokter ikut mengawasi, memonitor, dan mengobservasi kondisi kesehatan sepanjang pemeriksaan. Dalam konferensi pers, ia menyebut agenda itu sebagai pemeriksaan sidang KKEP atas nama terduga pelanggar berinisial SU. Pada hari yang sama, Mabes Polri menjatuhkan sanksi pemberhentian tidak dengan hormat (PTDH) kepada Slamet terkait penyadapan ilegal terhadap Presiden Prabowo Subianto. Sidang etik dan putusan pemecatan itu terjadi dalam satu hari yang sama.",
+        "Sidang tersebut bukan jadwal pertama. Pemeriksaan semula diagendakan pada Rabu, 25 November 2026, lalu ditunda. Menurut Trunoyudo, asesmen dan diagnosa tim dokter Polri saat itu merekomendasikan Slamet belum bisa menjalani sidang KKEP, baik secara langsung maupun daring. Penjadwalan ulang dilakukan setelah kondisi Slamet mulai membaik. Pada sidang 2 Desember, tim kedokteran tetap dilibatkan untuk memantau keadaan yang bersangkutan selama pemeriksaan berlangsung, sebagaimana disampaikan dalam konferensi pers. Bahan tidak menyebutkan apa diagnosisnya, di rumah sakit mana ia dirawat, atau seberapa lama penundaan itu direncanakan.",
+        "Perkara yang menjerat Slamet berkaitan dengan dugaan penyadapan ilegal dan dugaan makar terhadap Presiden Prabowo Subianto. Dalam pemberitaan, ia disebut sebagai terduga pelanggar kode etik dengan inisial SU. Mabes Polri menyebut sanksi PTDH dijatuhkan terkait penyadapan ilegal terhadap presiden, sedangkan unsur makar muncul dalam penyebutan perkara secara keseluruhan. Sejauh bahan yang tersedia, tidak ada rincian tentang perbuatan mana yang dinilai terbukti oleh majelis, kapan perbuatan itu terjadi, atau di mana lokasinya. Bahan juga tidak memuat pernyataan langsung dari Slamet maupun dari kuasa hukumnya, sehingga belum ada versi lain yang bisa dibandingkan dengan keterangan kepolisian.",
+        "Bahan latar menyebut Polri sebagai kepolisian nasional dan lembaga penegak hukum yang, menurut Undang-Undang Nomor 2 Tahun 2002, berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan dan pelayanan kepada masyarakat. Dalam kerangka itu, sidang kode etik profesi menjadi forum internal untuk menilai perilaku anggota, terpisah dari peradilan pidana. Bahan tidak menguraikan tata cara sidang KKEP, jenjang sanksi yang tersedia, atau siapa yang berwenang mengajukan banding. Karena itu, pembaca hanya bisa bersandar pada keterangan Divisi Humas Polri soal susunan majelis dan jalannya pemeriksaan, bukan pada aturan tertulis yang dikutip langsung.",
+        "Majelis sidang KKEP dipimpin oleh Kalemdiklat Polri Komjen Rudi Darmoko. Posisi wakil ketua diisi Irjen Jayadi. Anggota majelis adalah Irjen M. Zulkarnain, Irjen Arie Ardian Rishadi, dan Irjen Rakhmad Setyadi. Kelimanya adalah perwira tinggi yang namanya disebut langsung oleh Divisi Humas Polri dalam konferensi pers. Bahan tidak menjelaskan bagaimana komposisi majelis ditetapkan, apakah kelima perwira itu berasal dari satu kesatuan, atau apakah ada unsur dari luar Polri yang ikut menilai. Susunan yang serba internal itu, tanpa keterangan lebih lanjut, tidak bisa dipakai untuk menilai independensi majelis.",
+        "Majelis juga menghadirkan sembilan orang saksi. Inisial mereka disebutkan sebagai AS, EHS, J, AP, DE, YDN, FSN, KYS, dan M. Bahan tidak menjelaskan siapa mereka, dari unit mana, atau apa yang mereka sampaikan dalam sidang. Keterangan kepada wartawan baru mencakup tahap pemeriksaan, komposisi majelis, dan kehadiran tim dokter, bukan materi pemeriksaannya. Karena itu, isi kesaksian yang menjadi dasar putusan belum diketahui publik, dan tidak bisa disimpulkan dari inisial yang beredar. Tidak ada pula keterangan apakah para saksi diperiksa secara langsung, daring, atau lewat keterangan tertulis.",
+        "Apa arti PTDH? Istilah itu adalah singkatan dari pemberhentian tidak dengan hormat, dan muncul dalam pemberitaan tentang sanksi bagi Slamet maupun bagi mantan Kapolri Listyo Sigit Prabowo. Bahan tidak memuat pasal atau prosedur yang menjadi dasar putusan terhadap Slamet. Dari namanya, KKEP adalah komisi yang menangani kode etik profesi; bahan tidak merinci kewenangan maupun mekanisme bandingnya. Yang tergambar dari bahan, sanksi etik tidak otomatis sama dengan putusan pidana. Menurut bahan latar, status tersangka pun belum berarti bersalah: penyidik menetapkannya berdasarkan minimal dua alat bukti, dan putusan tetap berada di pengadilan. Dua jalur itu berjalan dengan standar pembuktian yang berbeda, meski bahan tidak membandingkannya secara rinci.",
+        "Kasus ini bukan hanya soal Slamet. Listyo Sigit Prabowo, mantan Kapolri, lebih dulu dijatuhi sanksi PTDH dalam perkara dugaan penyadapan ilegal dan makar yang juga menyangkut Presiden Prabowo. Listyo disebut tidak menghadiri dua sidang etik di Divisi Propam Polri. Bahan tidak menyebut secara eksplisit hubungan antara perkara Listyo dan perkara Slamet, misalnya apakah keduanya satu rangkaian penyidikan atau satu berkas perkara. Yang tersedia hanya keterangan bahwa keduanya terkait dugaan penyadapan ilegal dan makar terhadap presiden, serta bahwa keduanya sama-sama menerima sanksi pemberhentian tidak dengan hormat.",
+        "Setelah pemecatannya, Listyo menulis surat dari Rutan Mako Brimob, Kelapa Dua, Depok, bertanggal 30 November 2026. Surat itu terdiri dari tiga halaman dan beredar di media sosial. Kepala Biro Penerangan Masyarakat Divisi Humas Polri membenarkan bahwa tulisan tangan tersebut adalah surat Listyo. Dalam suratnya, Listyo menyatakan memilih dihukum PTDH dan tidak mengajukan banding, meminta maaf kepada keluarga besar Polri, serta menegaskan bahwa dirinya bukan pengkhianat. Ia juga mengutip ajaran kesetiaan kepada negara dan pimpinan negara, serta meminta anggotanya menjaga semangat Tri Brata dan Catur Prasetya. Dua pemberitaan menuliskan nama doktrin yang dikutipnya dengan ejaan berbeda: satu versi menulis Satya Haprabu, versi lain Saptamarga Prabu.",
+        "Pemerintah menanggapi surat itu melalui Kepala Badan Komunikasi Pemerintah (Bakom) RI Syahganda Nainggolan. Ia menilai langkah Listyo membela diri dari rumah tahanan sebagai hal yang lumrah dalam proses hukum, dan merujuk pada hak setiap warga negara menyampaikan pembelaan sebelum ada putusan pengadilan yang berkekuatan hukum tetap. Syahganda juga menyatakan bahwa Presiden Prabowo mendalami persoalan sebelum berbicara di publik, dengan menghimpun laporan dari kepolisian dan intelijen. Ia menuturkan, dua hari setelah penangkapan Listyo, dirinya dan Wakil Kepala Bakom dipanggil Presiden ke kediaman di Widya Chandra, Jakarta, tempat Presiden disebut telah memperkirakan adanya dugaan rencana pembunuhan dan makar. Menurutnya, pernyataan terbuka Presiden baru disampaikan setelah informasi awal itu terkonfirmasi oleh aparat.",
+        "Dari sisi politik, Sekjen PDIP Hasto Kristiyanto menanggapi pemecatan itu dengan menekankan bahwa Polri semestinya mengabdi kepada rakyat, bukan kepada kekuasaan. Ia juga mendesak agar dugaan rencana pembunuhan Presiden Prabowo oleh Listyo Sigit diusut secara hukum, termasuk aktor intelektual dugaan makar. Bahan tidak memuat tanggapan resmi Polri atas pernyataan Hasto, maupun konfirmasi atau bantahan atas dugaan rencana pembunuhan tersebut. Kedua pernyataan Hasto muncul dalam dua pemberitaan berbeda pada hari yang sama, dan tidak dijelaskan apakah keduanya disampaikan dalam satu kesempatan. Tidak ada pula keterangan apakah desakan itu sudah berbuah laporan atau penyelidikan baru.",
+        "Untuk memahami perkara penyadapan, bahan latar menyebutkan bahwa penyadapan hanya sah bila dilakukan aparat penegak hukum dengan izin pengadilan dalam perkara tertentu, seperti korupsi dan narkotika. Penyadapan tanpa dasar hukum dapat dipidana. Bahan tidak menjelaskan apakah dalam perkara Slamet ada izin pengadilan, alat bukti apa yang dipakai, atau pasal yang disangkakan. Karena itu, penyebutan penyadapan ilegal sejauh ini bersandar pada keterangan Mabes Polri dalam pemberitaan, bukan pada uraian hukum terbuka yang bisa diperiksa pembaca. Pembaca yang ingin menilai sendiri perlu menunggu dokumen putusan atau keterangan resmi yang memuat dasar hukumnya.",
+        "Yang belum jelas cukup banyak. Bahan tidak memuat pertimbangan lengkap majelis, amar putusan selain PTDH, serta apakah Slamet mengajukan banding atau menempuh upaya hukum lain. Tidak dijelaskan pula apakah ia masih menjalani perawatan, apa diagnosisnya, dan kapan putusan mulai berlaku. Posisi Slamet dalam proses pidana, apakah ia diperiksa sebagai tersangka, saksi, atau hanya terduga pelanggar etik, juga tidak dinyatakan. Identitas sembilan saksi dan isi kesaksian mereka belum diumumkan kepada publik. Bahan juga tidak menyebut apakah ada pihak lain yang ikut diperiksa dalam perkara yang sama.",
+        "Ada baiknya memisahkan tiga hal yang sering tercampur dalam pemberitaan. Pertama, putusan etik berupa PTDH, yang sudah diumumkan Mabes Polri. Kedua, proses pidana atas dugaan penyadapan dan makar, yang menurut bahan masih berjalan dan belum punya putusan pengadilan. Ketiga, perdebatan politik setelah pemecatan, yang diisi pernyataan pejabat pemerintah dan partai. Bahan tidak memberi dasar untuk menyimpulkan bahwa ketiganya selesai bersamaan. Menyamakan putusan etik dengan vonis pidana akan melewati batas yang justru ditegaskan dalam bahan latar soal praduga tak bersalah.",
+        "Langkah berikutnya bergantung pada dua jalur yang berjalan terpisah: etik dan pidana. Bahan hanya memastikan putusan PTDH sudah dijatuhkan pada 2 Desember, sementara kelanjutan penyidikan tidak diuraikan. Pembaca yang ingin mengikuti perkara ini sebaiknya menunggu keterangan resmi Polri atau pengadilan, bukan potongan surat yang beredar di media sosial. Bahan juga tidak menyebut jadwal konferensi pers berikutnya maupun kemungkinan pemeriksaan lanjutan terhadap para saksi. Sampai keterangan baru muncul, yang bisa dipastikan hanyalah rangkaian peristiwanya: sidang daring, sembilan saksi, majelis lima perwira, lalu sanksi pemecatan pada hari yang sama."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KKEP dan bagaimana sidang Slamet Uliandi digelar?",
+          "a": "KKEP adalah komisi kode etik profesi Polri. Sidang untuk Slamet digelar secara daring lewat Zoom dari rumah sakit pada 2 Desember 2026, dengan pengawasan tim dokter.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261202103558-12-1434002/polri-gelar-sidang-etik-slamet-uliandi-di-kasus-penyadapan-dan-makar"
+          }
+        },
+        {
+          "q": "Kapan penyadapan boleh dilakukan menurut hukum?",
+          "a": "Hanya oleh aparat penegak hukum dengan izin pengadilan dalam perkara tertentu seperti korupsi dan narkotika; penyadapan tanpa dasar hukum dapat dipidana.",
+          "source": {
+            "outlet": "UU ITE",
+            "url": "https://www.kominfo.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Penyidik menetapkannya berdasarkan minimal dua alat bukti. Status itu belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu Polri menurut undang-undang?",
+          "a": "UU Nomor 2 Tahun 2002 menyebut Polri sebagai alat negara yang memelihara keamanan dan ketertiban, menegakkan hukum, serta memberi perlindungan dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Pantau apakah Irjen Slamet Uliandi mengajukan banding dan bagaimana proses pidana kasusnya berjalan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261202103558-12-1434002/polri-gelar-sidang-etik-slamet-uliandi-di-kasus-penyadapan-dan-makar",
+          "published_at": "2026-12-02T10:40:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261202153716-4-790532/viral-surat-pecatan-polisi-tulisan-tangan-listyo-ini-isi-lengkapnya",
+          "published_at": "2026-12-02T15:41:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8780091/respons-surat-pecatan-polisi-listyo-hasto-ungkit-pesan-jaga-marwah-polri",
+          "published_at": "2026-12-02T16:08:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/pdip-dugaan-listyo-mau-bunuh-prabowo-usut-hingga-dalangnya-ieq1",
+          "published_at": "2026-12-02T17:10:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Sidang etik Polri memecat Irjen Slamet Uliandi terkait dugaan penyadapan dan makar, kasus yang juga menyeret mantan Kapolri Listyo Sigit.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "3",
+          "label": "halaman"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "PDIP: Dugaan Listyo Mau Bunuh Prabowo Usut hingga Dalangnya",
+          "url": "https://tirto.id/pdip-dugaan-listyo-mau-bunuh-prabowo-usut-hingga-dalangnya-ieq1",
+          "at": "2026-12-02T17:10:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Respons Surat 'Pecatan Polisi' Listyo, Hasto Ungkit Pesan Jaga Marwah Polri",
+          "url": "https://news.detik.com/berita/d-8780091/respons-surat-pecatan-polisi-listyo-hasto-ungkit-pesan-jaga-marwah-polri",
+          "at": "2026-12-02T16:08:35+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_ketum_parpol_koalisi_bahas_caw_68a0",
+      "angle": "Janji bebas impor gula, bawang putih, dan BBM dalam 2–4 tahun; beras diklaim sudah.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Klaim Bebas Impor Beras, Targetkan Gula, Bawang, BBM",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut Indonesia masih mengimpor sekitar 400 ribu ton bawang putih dan menargetkan swasembada dalam dua sampai tiga tahun.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "Pidato yang menjadi pangkal seluruh janji ini disampaikan di Desa Sembalun Bumbung, Lombok Timur, Nusa Tenggara Barat, pada Rabu, 2 Desember 2026. Acara itu dinamai Panen Raya 1.935 Ton Bawang Putih. Presiden Prabowo Subianto bertolak pagi hari dari Pangkalan TNI AU Halim Perdanakusuma, Jakarta, menuju Bandara Internasional Zainuddin Abdul Madjid di Lombok. Sekretaris Kabinet Teddy Indra Wijaya mengatakan agenda tersebut merupakan bagian dari perhatian pemerintah terhadap penguatan sektor pertanian, khususnya untuk meningkatkan produksi pangan nasional dan mendorong terwujudnya swasembada pangan. Bahan tidak menjelaskan rincian asal angka 1.935 ton yang melekat pada nama acara itu, apakah hasil satu lokasi, gabungan beberapa daerah, atau angka simbolis.",
+        "Dalam pidato itu Prabowo menyatakan Indonesia sudah memasuki tahun ketiga tanpa impor beras. Ia menyebut Indonesia yang tadinya pengimpor beras terbesar di dunia kini mulai mengekspor beras, dan bahwa beberapa negara tetangga sudah membeli beras dari Indonesia. Ia juga mengatakan dunia terkejut karena Indonesia tidak lagi impor. Klaim itu disampaikan sebagai pencapaian pemerintah, bukan sebagai laporan statistik. Bahan yang tersedia tidak memuat angka volume impor atau ekspor beras dari Badan Pusat Statistik maupun kementerian. Dengan bahan ini, status bebas impor beras belum bisa diperiksa lewat angka. Yang bisa dicatat, pernyataan itu muncul berulang di beberapa laporan hari yang sama dengan rumusan yang hampir sama.",
+        "Untuk bawang putih, Prabowo mengakui Indonesia masih mengimpor sekitar 400 ribu ton untuk memenuhi kebutuhan dalam negeri. Ia berharap dalam dua sampai tiga tahun ke depan Indonesia sudah bisa swasembada bawang putih. Ia menilai sudah banyak tempat yang mampu menghasilkan bawang putih dalam jumlah cukup besar, lalu menyampaikan harapan itu secara terbuka di depan peserta panen raya. Angka 400 ribu ton disebut sebagai kebutuhan yang masih dipasok dari luar negeri, tetapi bahan tidak merinci negara asal, nilai impor, atau sebaran penggunaannya. Target dua sampai tiga tahun itu juga belum dituangkan sebagai keputusan resmi dengan tenggat dan penanggung jawab yang jelas dalam bahan.",
+        "Komoditas berikutnya adalah gula. Prabowo menyatakan Indonesia masih mengimpor gula dan berharap dalam dua sampai tiga tahun sudah tidak impor gula lagi. Ia menempatkan gula sejajar dengan bawang putih sebagai komoditas yang sedang dikejar swasembadanya, dan menyebut keduanya dalam satu tarikan napas dengan capaian beras. Sama seperti bawang putih, bahan tidak menyebutkan besaran impor gula, negara asalnya, maupun instrumen kebijakan yang akan dipakai untuk menghentikannya. Yang tersedia hanya pernyataan target beserta rentang waktunya. Tidak ada pula penjelasan apakah target itu mencakup seluruh jenis gula atau hanya sebagian, dan siapa yang akan mengawalnya.",
+        "Prabowo juga menyinggung daging dan protein. Ia mengakui daging belum sepenuhnya dipenuhi dari produksi dalam negeri, tetapi menyatakan protein sudah tercukupi dan Indonesia bahkan akan mengekspor ke dunia. Pernyataan itu menunjukkan klaim swasembada tidak berlaku rata untuk semua komoditas: ada yang disebut sudah lewat, ada yang masih dikejar, dan ada yang diakui belum. Bahan tidak merinci komoditas protein mana yang dimaksud, berapa volumenya, atau ke negara mana ekspornya ditujukan. Bagian ini dapat dibaca sebagai pengakuan adanya celah, bukan sebagai daftar capaian yang lengkap dan terukur.",
+        "Pada bagian energi, Prabowo mengatakan Indonesia masih mengimpor bahan bakar minyak dan berharap dalam tiga sampai empat tahun tidak lagi impor BBM. Ia menyebut Indonesia sekarang sudah bisa menghasilkan solar atau diesel dari kelapa sawit, dan ke depan pemerintah berencana menghasilkan bensin dari kelapa sawit, jagung, hingga batu bara. Rencana itu disampaikan sebagai bagian dari upaya memperkuat kemandirian energi. Perhatikan perbedaan rentang waktu: BBM diberi tenggat tiga sampai empat tahun, lebih panjang daripada dua sampai tiga tahun untuk gula dan bawang putih. Bahan tidak menjelaskan kapasitas produksi bahan bakar nabati saat ini, berapa yang sudah menggantikan solar impor, atau teknologi apa yang dipakai.",
+        "Di acara yang sama, Prabowo menerima laporan penanaman dan panen bawang putih dari jajaran kepolisian di Sumatra Selatan dan Sumatra Utara. Kapolda Sumatra Selatan melaporkan target penanaman wilayahnya pada 2026 mencapai 81 hektare. Tahap pertama dilakukan di lahan 9,6 hektare pada 19 Agustus 2026 dengan melibatkan 14 kelompok tani, lalu dipanen di lahan 6,6 hektare dengan estimasi produksi 99 ton. Tahap kedua dimulai 28 November 2026 di lahan 50 hektare memakai 100 ton benih, dengan perkiraan panen akhir Maret 2027 dan potensi produksi 750 ton. Untuk tahap ketiga pada 2027, Polda Sumatra Selatan menargetkan penanaman di lahan 250 hektare.",
+        "Kapolda Sumatra Utara melaporkan penanaman bawang putih dilakukan di sembilan polres dengan melibatkan 10 kelompok tani yang beranggotakan 79 orang. Panen sedang berlangsung di Kabupaten Humbang Hasundutan pada lahan 7,64 hektare dengan potensi hasil 114,6 ton. Polda Sumatra Utara juga memproyeksikan panen dari lahan sekitar 9,6 hektare pada Februari 2027 dengan perkiraan produksi 144 ton. Hasil panen itu rencananya dijual kepada mitra Kementerian Pertanian. Angka-angka tersebut merupakan laporan kepolisian daerah, bukan hasil audit produksi nasional, sehingga statusnya masih estimasi dan proyeksi yang perlu dicocokkan dengan realisasi di lapangan.",
+        "Keterlibatan polisi di sektor pertanian menjadi salah satu bagian yang disorot Prabowo. Ia menceritakan banyak pihak dari negara asing heran melihat anggota kepolisian ikut menanam jagung dan bawang putih, lalu menjawab bahwa polisi adalah anak kandung rakyat. Ia menegaskan TNI dan Polri merupakan personel yang harus selalu siap mengabdi untuk rakyat, dan mengatakan ingin kepolisian Indonesia semakin unggul serta dicintai rakyat. Pernyataan itu dapat dibaca sebagai pembenaran atas peran kepolisian dalam produksi pangan, tetapi bahan tidak menjelaskan dasar hukum, sumber anggaran, atau pembagian tugas antara polisi, petani, dan kementerian. Bahan juga tidak memuat kritik atau tanggapan pihak lain atas peran tersebut.",
+        "Di sisi lain, bahan memuat data yang tidak searah dengan target bebas impor BBM. Menurut Badan Pusat Statistik, nilai impor minyak mentah pada Oktober 2026 naik 35,65 persen secara tahunan, sementara volumenya turun 5,82 persen. Impor hasil minyak naik dari sisi volume maupun nilai: volumenya bertambah 13,03 persen dan nilainya melonjak 107,36 persen dibanding periode yang sama tahun sebelumnya. Deputi Bidang Statistik Distribusi dan Jasa BPS Ateng Hartono mengatakan kelompok hasil minyak mencakup sejumlah produk, termasuk BBM dan liquefied petroleum gas atau LPG. Ia menilai perlu kajian lebih lanjut untuk mengetahui apakah kenaikan nilai impor itu dipengaruhi oleh harga.",
+        "Data BPS itu juga menyebut asal impor minyak mentah. Brasil menjadi salah satu pemasok utama dengan nilai 388,48 juta dolar Amerika Serikat pada Oktober 2026, naik 189,92 persen dibanding periode yang sama tahun sebelumnya. Indonesia juga mengimpor minyak mentah dari Libya senilai 91,32 juta dolar dan dari Azerbaijan senilai 95,45 juta dolar. Libya dan Azerbaijan tidak tercatat sebagai asal impor minyak mentah pada Oktober 2025. Dengan demikian, daftar asal impor pada Oktober 2026 berbeda dari Oktober 2025. Bahan tidak menjelaskan apakah perubahan itu terkait langsung dengan strategi penghentian impor BBM atau semata akibat pergeseran pasokan.",
+        "Target swasembada bukan janji yang benar-benar baru. Menurut Prabowo, pemerintah sebelumnya menargetkan swasembada pangan dalam empat tahun sejak ia dilantik pada 20 Oktober 2024. Namun ia mengklaim Indonesia telah mencapai swasembada untuk sebagian besar komoditas pangan dalam satu tahun. Ia tetap mengakui masih ada komoditas yang belum sepenuhnya dipenuhi dari produksi dalam negeri, termasuk daging. Dari dua pernyataan itu, ukuran keberhasilan dapat dibaca bergeser dari tenggat empat tahun ke klaim capaian satu tahun, tanpa penjelasan metode pengukuran. Bahan tidak memuat dokumen perencanaan atau indikator resmi yang dipakai untuk menyimpulkan capaian itu.",
+        "Beberapa hal belum jelas dan perlu disebut apa adanya. Bahan tidak memuat angka impor beras, gula, dan daging dari sumber statistik. Dengan bahan ini, klaim bebas impor beras tidak bisa diperiksa lewat angka. Bahan juga tidak menjelaskan instrumen kebijakan yang akan dipakai, apakah larangan impor, kuota, atau penargetan produksi, maupun siapa yang bertanggung jawab atas setiap tenggat. Rentang waktu berbeda antar komoditas, dan tidak ada penjelasan mengapa BBM butuh tiga sampai empat tahun sementara gula dan bawang putih dua sampai tiga tahun. Tidak ada pula pernyataan dari kementerian teknis atau BPS yang mengonfirmasi target-target tersebut dalam bahan ini.",
+        "Langkah berikutnya bisa dilacak dari jadwal yang disebut dalam laporan kepolisian. Panen bawang putih tahap kedua Polda Sumatra Selatan diperkirakan berlangsung akhir Maret 2027, sedangkan Polda Sumatra Utara memproyeksikan panen pada Februari 2027. Tahap ketiga Sumatra Selatan ditargetkan pada 2027 seluas 250 hektare. Prabowo meminta seluruh lahan dimanfaatkan dan pemerintah memusatkan dukungan pada perbenihan. Namun bahan tidak memuat jadwal evaluasi resmi, target produksi nasional per komoditas, atau mekanisme yang akan mengukur apakah impor benar-benar berhenti pada tenggat yang disebut.",
+        "Dalam pemberitaan energi hari itu, Menteri Koordinator Bidang Hilirisasi dan Energi Bahlil Lahadalia menceritakan bahwa ia sempat menolak ekspor listrik ke negara tetangga. Bahan latar menyebut Bahlil menjabat Menteri Energi dan Sumber Daya Mineral sejak 2024 dan Ketua Umum Partai Golkar, sebelumnya Menteri Investasi. Ada perbedaan penyebutan jabatan antara pemberitaan dan bahan latar, dan bahan tidak menjelaskan apakah ia merangkap dua posisi atau ada perubahan nomenklatur. Karena itu, detail kelembagaan ini sebaiknya tidak disimpulkan sendiri. Pernyataan itu juga tidak menjelaskan kapan penolakan terjadi atau alasan di baliknya.",
+        "Perlu diingat bahwa angka awal sering direvisi setelah data lengkap masuk, dan perubahan harga, kurs, atau suku bunga memengaruhi daya beli serta keputusan usaha. Karena itu, angka impor Oktober 2026 sebaiknya dibaca sebagai potret awal, bukan angka final. Bahan tidak menyertakan rilis data berikutnya yang bisa mengonfirmasi arah tren, sehingga belum bisa disimpulkan apakah kenaikan nilai impor migas berlanjut atau hanya gejolak satu bulan. Pembaca yang ingin menilai janji bebas impor perlu menunggu data volume impor per komoditas, bukan hanya nilai dalam dolar Amerika Serikat."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat presiden?",
+          "a": "Prabowo Subianto Djojohadikusumo adalah politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya ia Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Bahlil Lahadalia yang disebut dalam bahan latar?",
+          "a": "Menteri Energi dan Sumber Daya Mineral sejak 2024 dan Ketua Umum Partai Golkar; sebelumnya ia menjabat Menteri Investasi.",
+          "source": {
+            "outlet": "Kementerian ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Mengapa angka impor bisa berbeda atau berubah antar rilis?",
+          "a": "Perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha, dan angka awal sering direvisi setelah data lengkap masuk.",
+          "source": {
+            "outlet": "OJK",
+            "url": "https://www.ojk.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau realisasi panen bawang putih 2027 dan rilis impor BPS sebelum menilai target bebas impor.",
+      "image": {
+        "url": "assets/88c41dcddd.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Klaim Bebas Impor Beras, Targetkan Gula, Bawang, BBM"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261202114517-532-1434029/prabowo-sebut-dunia-kaget-ri-tak-lagi-impor-beras-dan-kini-ekspor",
+          "published_at": "2026-12-02T11:52:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261202123456-4-790458/prabowo-bangsa-asing-heran-polisi-ri-ikut-tanam-jagung-bawang-putih",
+          "published_at": "2026-12-02T13:40:57+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-11-23",
+      "previous_edition": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_percepatan_pemulihan_jalan_dan_d269",
+      "angle": "Kasatgas PRR usul dua opsi perbaikan; Tito sebut pemulihan sampai akhir 2028.",
+      "kicker": "Bencana",
+      "title": "Tito Usul Dua Opsi Pulihkan Jalan Aceh yang Amblas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Tito Karnavian mengusulkan dua alternatif penanganan jalan provinsi yang amblas di Gayo Lues dan menyebut pemulihan wilayah berlanjut hingga akhir 2028.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "Jalan provinsi yang menghubungkan Kabupaten Gayo Lues dengan Kabupaten Aceh Barat Daya amblas dan sama sekali tidak bisa dilalui. Menteri Dalam Negeri yang juga menjabat Kepala Satuan Tugas Percepatan Rehabilitasi dan Rekonstruksi (Kasatgas PRR), Tito Karnavian, meninjau lokasi pada Rabu, 2 Desember 2026, dan menyebut ruas itu terputus total. Menurut laporan yang dikutip dari pemberitaan CNN Indonesia, kerusakan dipicu curah hujan tinggi yang mengakibatkan banjir dan longsor. Banjir susulan kemudian menggeser aliran sungai ke area persawahan di dekat badan jalan, dan derasnya arus menggerus tanah di sekitarnya hingga badan jalan ambles.",
+        "Tito menggambarkan kondisi itu dengan bahasa lugas saat berada di lokasi. \"Jalan ini jadi jalan provinsi, tapi kita melihat karena dampak yang kemarin, ada banjir susulan, ini betul-betul amblas. Jalannya sama sekali enggak bisa dilalui,\" kata Tito dalam keterangan tertulis, Rabu (2/12), seperti dikutip dari CNN Indonesia. Pemberitaan Tirto juga mencatat bahwa Tito mengecek langsung kerusakan jalan akibat banjir dan longsor susulan di Kabupaten Gayo Lues. Artinya, yang dihadapi bukan hanya genangan, melainkan hilangnya badan jalan sebagai penghubung antarkabupaten.",
+        "Untuk memulihkan konektivitas, Tito menyampaikan dua alternatif penanganan. Alternatif pertama adalah mengembalikan aliran sungai ke jalur semula agar tidak kembali menggerus badan jalan. Pada opsi ini, konstruksi bagian bawah jalan diperbaiki lebih dulu sebelum ruas yang terputus disambung kembali. Alternatif kedua adalah memperlebar jalan alternatif di kawasan atas agar menunjang mobilitas masyarakat. Keduanya disebut sebagai usulan, bukan keputusan yang sudah ditetapkan, dan belum ada keterangan resmi mengenai opsi mana yang akan dipilih.",
+        "Tito menambahkan alasan untuk opsi pelebaran jalan atas. \"Kalau [jalan bagian atas] itu juga dipelebar, maka Nagan Raya sampai dengan Gayo Lues, Nagan Raya, Aceh Barat Daya, itu semua akan aman insyaallah. Jadi mohon atensinya kita bersama-sama bekerja,\" imbuhnya, dikutip dari CNN Indonesia. Kalimat itu menunjukkan bahwa pelebaran bukan sekadar perbaikan satu titik, melainkan upaya menjaga konektivitas beberapa kabupaten sekaligus. Namun rincian teknis pelebaran, seperti panjang ruas dan lebar target, tidak disebutkan dalam bahan.",
+        "Soal pembiayaan, Tito menjelaskan bahwa meski berstatus jalan provinsi, skala kerusakan memerlukan dukungan pemerintah pusat. Anggaran pemerintah daerah, baik provinsi maupun kabupaten, disebut terbatas. Ia menyatakan bahwa bila ditangani provinsi, anggarannya tidak kuat, apalagi kabupaten. Dukungan Kementerian Pekerjaan Umum dibutuhkan untuk dua aspek: pengelolaan aliran sungai oleh Balai Wilayah Sungai dan perbaikan infrastruktur jalan oleh Direktorat Jenderal Bina Marga.",
+        "Tito tidak datang sendiri. Wakil Gubernur Aceh Fadhlullah dan Bupati Gayo Lues Suhaidi mendampinginya di lokasi, sementara perwakilan Balai Wilayah Sungai dan Bina Marga Kementerian PU turut hadir. Kehadiran lintas tingkat pemerintahan itu sejalan dengan penjelasan Tito bahwa penanganan membutuhkan koordinasi pemerintah daerah dan pemerintah pusat. Ia menyebut jalan tersebut sebagai urat nadi yang sangat penting karena menghubungkan Gayo Lues dengan Aceh Barat Daya dan Nagan Raya.",
+        "Selain meninjau jalan, Tito menyalurkan bantuan untuk mempercepat pemulihan. Pemberitaan Tirto menyebut bantuan berupa ekskavator, kendaraan water supply, dan logistik senilai Rp693 juta. Pemberitaan CNN Indonesia menyebut 32 alat berat dan logistik untuk mempercepat pemulihan pascabencana di Gayo Lues. Kedua angka itu muncul di bahan yang berbeda, dan bahan tidak merinci bagaimana keduanya saling terkait, misalnya apakah 32 alat berat itu termasuk ekskavator yang disebut sebelumnya atau merupakan penghitungan tersendiri.",
+        "Di sisi lain, perhatian juga diarahkan ke hunian tetap atau huntap. Hunian di lokasi yang ditinjau dibangun dengan sistem Rumah Instan Sederhana Sehat (RISHA). Pembangunannya dilaksanakan Kementerian Perumahan dan Kawasan Permukiman, sedangkan pemerintah kabupaten menyiapkan lahan. Tito menyampaikan apresiasi atas dukungan lahan itu. Suhaidi menjelaskan bahwa 200 unit di Desa Badak merupakan bagian dari rencana pembangunan 2.454 huntap di Kabupaten Gayo Lues pada 2026.",
+        "Suhaidi juga menyampaikan bahwa masih terdapat kebutuhan sekitar 1.300 huntap yang diharapkan dapat ditangani pada 2027. Ia meminta proses tender pembangunan lanjutan dipercepat agar masa tunggu masyarakat tidak semakin panjang. \"Mudah-mudahan ini juga bisa kita percepat untuk proses tendernya sehingga masyarakat kita tidak lagi berlama-lama di huntara atau di rumah saudara-saudaranya,\" ujarnya, dikutip dari Detik. Ia menyebut dukungan pemerintah pusat sangat dibutuhkan untuk membantu warga yang masih tinggal di hunian sementara maupun menumpang di rumah kerabat.",
+        "Ada beberapa tenggat yang disebut di bahan, dan cakupannya berbeda. Detik menyebut target penyelesaian huntap diharapkan Januari 2027. Sementara itu, Suhaidi menyebut kebutuhan sekitar 1.300 huntap yang diharapkan ditangani pada 2027. Pemberitaan Kumparan mencatat Tito menegaskan komitmen pemerintah memulihkan wilayah terdampak bencana di Gayo Lues hingga akhir 2028. Ketiganya tidak saling menggantikan: satu berbicara soal target serah terima hunian, satu soal rencana penanganan tambahan, dan satu soal horizon pemulihan wilayah secara keseluruhan.",
+        "Yang belum jelas cukup banyak, dan bahan tidak menjawabnya. Belum ada keterangan resmi tentang opsi mana yang dipilih antara pengembalian aliran sungai atau pelebaran jalan atas. Belum ada jadwal perbaikan, perkiraan biaya, panjang ruas yang rusak, maupun jumlah warga yang terdampak langsung oleh terputusnya jalan. Rincian bantuan juga belum diuraikan per item. Pembaca perlu menunggu pengumuman lanjutan dari pemerintah pusat atau daerah sebelum menyimpulkan bahwa salah satu opsi sudah berjalan.",
+        "Langkah berikutnya menurut bahan adalah koordinasi. Tito menyebut penanganan membutuhkan kerja bersama pemerintah daerah dan pemerintah pusat, termasuk Kementerian Pekerjaan Umum, dengan pembagian tugas antara pengelolaan aliran sungai dan perbaikan jalan. Untuk hunian, pemerintah kabupaten menyiapkan lahan sementara pembangunan dilakukan kementerian. Percepatan tender pembangunan huntap lanjutan menjadi permintaan tersendiri dari Bupati Gayo Lues, tanpa keterangan apakah permintaan itu sudah ditanggapi.",
+        "Bagi pembaca yang jarang mengikuti berita kebencanaan, konteksnya penting. Jalan yang amblas bukan sekadar kerusakan fisik, tetapi memutus akses warga antarwilayah. Karena itu, perbaikan menyangkut dua hal sekaligus: mengembalikan fungsi jalan dan memastikan permukiman kembali layak huni. Bahan menyebut sebagian warga masih tinggal di huntara atau menumpang di rumah kerabat. Dengan demikian, pemulihan mencakup pekerjaan teknis di lapangan dan penyediaan rumah yang processnya bergantung pada lahan, tender, dan anggaran.",
+        "Secara ringkas, angka dan nama yang tersedia di bahan adalah sebagai berikut. Kerusakan terjadi di jalan provinsi penghubung Gayo Lues dan Aceh Barat Daya, ditinjau Rabu, 2 Desember 2026. Bantuan disebut senilai Rp693 juta dengan ekskavator dan kendaraan water supply, serta 32 alat berat. Huntap yang dibangun mencakup 200 unit di Desa Badak dari rencana 2.454 unit pada 2026, dengan kebutuhan sekitar 1.300 unit lagi untuk 2027 dan target penyelesaian huntap Januari 2027. Pemulihan wilayah disebut berlanjut hingga akhir 2028.",
+        "Perlu dicatat, sebagian besar pernyataan dalam bahan berasal dari keterangan pejabat di lokasi, bukan dari dokumen keputusan. Karena itu, dua opsi perbaikan sebaiknya dibaca sebagai usulan yang sedang dibahas, bukan sebagai rencana yang sudah pasti. Begitu pula angka bantuan dan target waktu, yang bisa berubah mengikuti hasil koordinasi pusat dan daerah. Membaca berita ini dengan kesadaran itu membantu membedakan antara yang sudah diputuskan dan yang masih dalam proses.",
+        "Apa yang bisa dilakukan pembaca? Menunggu keterangan resmi berikutnya adalah sikap yang paling masuk akal, sambil mencermati apakah pemerintah menyebut opsi yang dipilih beserta jadwal dan anggarannya. Bila hunian tetap menjadi perhatian, perkembangan tender dan serah terima unit di Gayo Lues layak dipantau, termasuk apakah kebutuhan tambahan pada 2027 benar-benar masuk perencanaan. Tanpa rincian itu, gambaran pemulihan masih tersusun dari pernyataan di lapangan, bukan dari capaian yang terukur."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Tito Karnavian dalam pemerintahan?",
+          "a": "Bahan latar menyebut Muhammad Tito Karnavian menjabat Menteri Dalam Negeri sejak 23 Oktober 2019 dan pernah menjadi Kepala Kepolisian Negara Republik Indonesia; dalam kunjungan ini ia disebut sebagai Kasatgas PRR.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Tito_Karnavian"
+          }
+        },
+        {
+          "q": "Apa tugas Kemendagri yang relevan dengan bencana daerah?",
+          "a": "Bahan latar menyebut Kemendagri mengurus anggaran daerah, pilkada, dan hubungan pusat-daerah, yang menjelaskan mengapa kapasitas fiskal provinsi dan kabupaten ikut dibahas saat menangani jalan rusak.",
+          "source": {
+            "outlet": "Kemendagri",
+            "url": "https://www.kemendagri.go.id/"
+          }
+        },
+        {
+          "q": "Lembaga mana yang menangani bencana dan peringatan dini?",
+          "a": "Bahan latar menyebut BNPB di tingkat nasional dan BPBD di daerah, sedangkan peringatan dini gempa dan cuaca berasal dari BMKG.",
+          "source": {
+            "outlet": "BNPB",
+            "url": "https://bnpb.go.id/"
+          }
+        },
+        {
+          "q": "Apa inti peninjauan Tito menurut bahan latar berita?",
+          "a": "Bahan latar menyebut Tito meninjau jalan putus di Aceh akibat banjir dan mengusulkan dua alternatif perbaikan untuk memulihkan konektivitas daerah.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261202150605-25-1434155/kasatgas-prr-usulkan-dua-opsi-penanganan-jalan-putus-di-gayo-lues"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi soal opsi yang dipilih dan jadwal perbaikan ruas jalan Gayo Lues–Aceh Barat Daya.",
+      "image": {
+        "url": "assets/1b9ee77d4e.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Tito Usul Dua Opsi Pulihkan Jalan Aceh yang Amblas"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261202150605-25-1434155/kasatgas-prr-usulkan-dua-opsi-penanganan-jalan-putus-di-gayo-lues",
+          "published_at": "2026-12-02T15:33:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kasatgas-prr-tinjau-jalan-putus-di-gayo-lues-usul-2-opsi-solusi-ieqA",
+          "published_at": "2026-12-02T15:51:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/tinjau-pembangunan-huntap-di-gayo-lues-kasatgas-prr-tito-apresiasi-dukungan-pemkab-28ghch3ErTM",
+          "published_at": "2026-12-02T20:51:12+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8780246/kasatgas-prr-apresiasi-percepatan-pembangunan-200-huntap-di-gayo-lues",
+          "published_at": "2026-12-02T17:20:59+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Tinjau Pembangunan Huntap di Gayo Lues, Kasatgas PRR Tito Apresiasi Dukungan Pemkab",
+          "url": "https://kumparan.com/kumparannews/tinjau-pembangunan-huntap-di-gayo-lues-kasatgas-prr-tito-apresiasi-dukungan-pemkab-28ghch3ErTM",
+          "at": "2026-12-02T20:51:12+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Kasatgas PRR Apresiasi Percepatan Pembangunan 200 Huntap di Gayo Lues",
+          "url": "https://news.detik.com/berita/d-8780246/kasatgas-prr-apresiasi-percepatan-pembangunan-200-huntap-di-gayo-lues",
+          "at": "2026-12-02T17:20:59+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Kasatgas PRR Tinjau Jalan Putus di Gayo Lues, Usul 2 Opsi Solusi",
+          "url": "https://tirto.id/kasatgas-prr-tinjau-jalan-putus-di-gayo-lues-usul-2-opsi-solusi-ieqA",
+          "at": "2026-12-02T15:51:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_satu_dekade_reuni_212_di_monas_8380",
+      "angle": "Panitia meminta kasus makar diusut tuntas; Prabowo dan Kapolri tidak hadir.",
+      "kicker": "Budaya",
+      "title": "Reuni 212 Satu Dekade: Dukungan untuk Prabowo, Presiden Tak Hadir",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Ketua SC Reuni 212 Ahmad Sobri Lubis mendukung Prabowo mengusut tuntas kasus dugaan makar, sementara Prabowo tidak hadir karena kunjungan di Lombok.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "Reuni Akbar 212 bertajuk Satu Dekade digelar di kawasan Monumen Nasional, Jakarta Pusat, pada Rabu malam, 2 Desember 2026. Massa memadati kawasan Monas, dan Republika menyebut ribuan peserta datang dari berbagai daerah sejak sore. Acara ini menandai sepuluh tahun rangkaian aksi 212 yang pertama kali digelar pada Desember 2016, meski bahan tidak merinci rangkaian kegiatan selain konferensi pers dan penyampaian pernyataan politik. Sampai laporan malam itu, tidak ada angka resmi jumlah peserta: dua media hanya memakai kata massa memadati dan ribuan peserta, sehingga ukuran kerumunan belum bisa dipastikan dan tidak bisa dibandingkan dengan tahun-tahun sebelumnya. Pembaca yang ingin angka pasti harus menunggu keterangan panitia atau kepolisian, dan sampai berita ini disusun keduanya belum tersedia.",
+        "Panggung utama acara ini adalah pernyataan Ketua Steering Committee Satu Dekade Reuni 212, Ahmad Sobri Lubis. Ia menyatakan dukungan penuh kepada Presiden Prabowo Subianto untuk melakukan bersih-bersih di lingkungan pemerintahan dari pihak-pihak yang ia sebut pengkhianat NKRI. Pernyataan itu disampaikan dalam konferensi pers di sela-sela acara, bukan dari mimbar utama yang dijelaskan secara rinci. Beberapa media mengutipnya dengan panjang berbeda: Sindonews memuat satu kalimat ringkas, sementara Okezone menurunkan kutipan langsung lengkap. Perbedaan panjang kutipan ini penting dicatat karena menentukan seberapa keras nada tuntutan yang sampai ke pembaca, dan karena kutipan pendek bisa menghilangkan bagian yang paling keras dari pernyataan.",
+        "Inti permintaan panitia bukan sekadar dukungan politik. Sobri meminta kasus dugaan makar yang belakangan ditangani aparat penegak hukum diusut tuntas, tanpa berhenti di tengah jalan. Ia juga berharap tidak ada pihak yang dilindungi, termasuk partai politik yang menurutnya terlibat. Detik menuliskan permintaan agar seluruh pihak yang diduga terlibat diproses hukum tanpa terkecuali, senada dengan kutipan Okezone. Namun bahan tidak menyebut kasus makar mana yang dimaksud, siapa yang sudah ditetapkan sebagai tersangka, atau di wilayah hukum mana perkara itu berjalan, sehingga pembaca belum bisa menautkan tuntutan ini ke peristiwa hukum tertentu. Tanpa rujukan perkara, frasa kasus makar hanya berfungsi sebagai penanda sikap, bukan keterangan tentang proses hukum yang sedang berlangsung.",
+        "Bagian paling keras dari pernyataan itu adalah seruan agar partai-partai yang disebut ikut serta dalam makar dibubarkan, dan agar siapa pun yang menjadi corongnya dituntaskan. Perlu ditekankan, bahan tidak menyebut nama partai mana pun, tidak menyebut jumlah orang yang diperiksa, dan tidak merinci perbuatan yang dikategorikan sebagai makar. Dengan begitu, sasaran konkret seruan ini masih kabur: yang tersedia hanya rumusan umum seperti pengkhianat dan corong. Pembaca yang ingin menilai apakah tuntutan itu beralasan tidak akan menemukan dasar hukum atau bukti apa pun di dalam pemberitaan yang terkumpul malam itu, dan tidak ada satu pun pejabat yang dikutip menanggapi seruan pembubaran partai tersebut.",
+        "Presiden Prabowo Subianto tidak hadir dalam acara tersebut. Menurut Aziz Yanuar dari DPP Advokat Persaudaraan Islam, panitia sudah mengirim undangan kepada kepala negara, tetapi Prabowo berhalangan karena sedang melakukan kunjungan di Lombok. Keterangan itu disampaikan dalam konferensi pers di lokasi acara, bukan melalui pernyataan resmi istana. Sampai pemberitaan disusun, tidak ada bahan yang mengutip penjelasan Istana mengenai jadwal, agenda, atau durasi kunjungan di Lombok tersebut. Artinya, alasan ketidakhadiran baru bersumber dari pihak penyelenggara, dan belum ada konfirmasi dari pemerintah yang bisa dibandingkan. Pembaca perlu menyimpan keterangan ini sebagai klaim panitia, bukan sebagai keterangan resmi yang sudah terverifikasi.",
+        "Bukan hanya Presiden yang absen. Panitia juga mengundang sejumlah jajaran Kabinet Merah Putih, termasuk Kapolri Jenderal Suyudi Ario Seto. Kapolri tidak dapat hadir karena mendampingi Presiden. Bahan tidak menyebut pejabat lain yang diminta hadir, tidak menyebut siapa yang akhirnya mewakili pemerintah, dan tidak menjelaskan apakah undangan itu bersifat resmi kenegaraan atau undangan biasa dari panitia. Ketidakhadiran dua pejabat tertinggi itu, ditambah tidak adanya keterangan resmi, bisa menimbulkan tafsir yang berbeda-beda di kalangan peserta, tetapi bahan tidak memuat reaksi peserta atas hal tersebut. Tidak ada juga laporan tentang suasana panggung ketika nama Presiden disebut, sehingga kesan hadirin tidak bisa digambarkan.",
+        "Meski tidak hadir, Presiden dikabarkan menitipkan pesan singkat terkait penyelenggaraan acara. Okezone menyebut adanya pesan itu, tetapi tidak mengutip isinya dan tidak menjelaskan siapa yang menyampaikannya di lokasi. Ini celah informasi yang cukup penting: tanpa isi pesan, sulit menilai apakah pemerintah memberi dukungan, sekadar menyapa, atau menjaga jarak dari tuntutan panitia. Pesan singkat juga bisa dibaca sebagai isyarat politik, tetapi karena teksnya tidak tersedia, penilaian semacam itu masih dugaan dan tidak bisa dijadikan dasar menyimpulkan sikap resmi pemerintah. Satu-satunya hal yang bisa dicatat adalah pesan itu ada menurut penyelenggara, dan isinya belum diumumkan kepada publik melalui pemberitaan yang terkumpul.",
+        "Di sisi lain, sejumlah pejabat dilaporkan hadir. Republika menyebut Menteri Lingkungan Hidup Moch Jumhur Hidayat berada di lokasi, lalu memotong daftar itu dengan kata Menteri dan titik-titik, sehingga nama-nama berikutnya tidak terbaca dalam bahan. Artinya, komposisi pejabat yang datang belum bisa disusun utuh, dan tidak ada bahan yang menyebut menteri mana pun berbicara dari panggung atau menanggapi tuntutan panitia. Kehadiran sebagian pejabat ini menunjukkan acara tidak sepenuhnya dihindari pemerintah, tetapi tanpa daftar lengkap, sulit mengukur seberapa besar bobot resmi yang diberikan. Bisa saja daftar itu panjang, bisa juga hanya beberapa nama; bahan tidak memberi petunjuk yang cukup untuk memutuskan.",
+        "Bahan memakai beberapa nama untuk acara yang sama: Reuni Akbar 212, Satu Dekade Reuni 212, dan 1 Dekade Reuni Akbar 212. Perbedaan penamaan ini terlihat kecil, tetapi berpengaruh pada cara membaca peristiwa: sebagai reuni rutin tahunan atau peringatan sepuluh tahun yang lebih seremonial. Tidak ada bahan yang menjelaskan sejak kapan acara ini disebut satu dekade, siapa saja penceramahnya, dan apa rangkaian kegiatan selain konferensi pers serta penyampaian dukungan kepada Presiden. Ketiadaan rincian acara membuat laporan malam itu lebih banyak berbicara tentang pesan politik daripada tentang jalannya pertemuan, dan pembaca tidak mendapat gambaran tentang urutan acara dari sore hingga malam.",
+        "Ada satu hal yang perlu dinyatakan terus terang: bahan yang terkumpul tidak memuat seruan untuk mengadili Presiden ke-7 Joko Widodo, dan juga tidak menyebut kasus KM 50. Dua hal itu muncul dalam kerangka sudut pemberitaan, tetapi tidak ditemukan dalam kutipan pernyataan panitia maupun dalam laporan suasana di lokasi. Bila di lapangan memang ada tuntutan semacam itu, isi tuntutan, penyampainya, dan respons pemerintah belum tersedia di bahan ini. Pembaca sebaiknya tidak menganggap kedua hal itu sebagai bagian dari pernyataan resmi panitia sebelum ada kutipan atau laporan yang jelas. Ketidakjelasan ini juga berarti dua versi cerita bisa beredar, dan yang paling aman dipegang adalah kutipan yang benar-benar tercatat.",
+        "Untuk memahami latar acara, bahan latar menyebut Muhammad Rizieq Shihab sebagai pendiri dan pemimpin Front Pembela Islam, organisasi yang ditetapkan sebagai organisasi terlarang oleh pemerintah pada Desember 2020. Bahan itu juga menyebut Rizieq pernah ditetapkan sebagai buronan Polda Metro Jaya dalam kasus percakapan mesum pada 2017. Namun tidak ada bahan yang menyebut Rizieq hadir, berbicara, atau mengirim pesan dalam acara 2 Desember 2026 ini. Menautkan acara dengan tokoh tersebut sepenuhnya berdasarkan latar historis, bukan berdasarkan laporan tentang kehadirannya malam itu. Karena itu, pembaca perlu membedakan antara nama yang menjadi konteks sejarah gerakan dan nama yang benar-benar muncul dalam peristiwa yang dilaporkan.",
+        "Bahan latar lain menyebut Prabowo Subianto sebagai presiden kedelapan yang menjabat sejak 2024, setelah sebelumnya menjadi Menteri Pertahanan di bawah Presiden Joko Widodo pada 2019 sampai 2024. Latar itu membantu membaca posisi politik acara: panitia menaruh harapan pada presiden yang sedang menjabat, bukan menyerukan perlawanan terhadapnya. Dapat dibaca sebagai upaya menempatkan tuntutan hukum sebagai agenda pemerintah, bukan agenda oposisi. Namun bahan tidak memuat pernyataan pemerintah yang menerima atau menolak penempatan itu, sehingga arah politiknya masih terbuka. Pembaca juga tidak mendapat keterangan apakah hubungan historis antara panitia dan presiden sebelumnya ikut memengaruhi nada dukungan malam itu.",
+        "Langkah berikutnya belum jelas. Bahan tidak menyebut apakah aparat menanggapi seruan pengusutan kasus makar, apakah ada laporan baru setelah acara, atau apakah panitia akan menempuh jalur resmi seperti audiensi dan surat terbuka. Tidak ada pula keterangan tentang jumlah massa versi kepolisian, jumlah peserta versi panitia, dan siapa yang membiayai penyelenggaraan. Yang bisa dipastikan, pernyataan panitia sudah masuk ruang publik sejak malam 2 Desember, sementara tanggapan pemerintah yang dikutip media belum ada. Detail-detail itu masih menunggu pemberitaan lanjutan, dan bisa berubah bila penyelenggara merilis keterangan resmi dalam beberapa hari setelah acara.",
+        "Bagi pembaca yang jarang membuka media sosial, inti peristiwa ini sederhana: sebuah pertemuan massa di Monas memakai momentum sepuluh tahun untuk menuntut pemerintah bertindak keras terhadap apa yang disebut makar, sementara presiden yang menjadi sasaran dukungan justru tidak hadir. Yang belum sederhana adalah detailnya, yakni nama partai yang dimaksud, angka peserta, isi pesan presiden, dan dasar hukum tuntutan, semuanya belum tersedia. Membaca peristiwa ini dengan hati-hati berarti memisahkan apa yang benar-benar dikatakan panitia dari apa yang baru berupa dugaan tentang arah politik acara. Tanpa pemisahan itu, sebuah konferensi pers di sela acara bisa dengan mudah berubah menjadi kesimpulan yang lebih besar dari isi pernyataannya."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Front Pembela Islam dan mengapa organisasi ini dilarang?",
+          "a": "FPI adalah organisasi yang didirikan dan dipimpin Muhammad Rizieq Shihab, lalu ditetapkan sebagai organisasi terlarang oleh pemerintah pada Desember 2020; Rizieq juga pernah ditetapkan sebagai buronan Polda Metro Jaya dalam kasus percakapan mesum pada 2017.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Muhammad_Rizieq_Shihab"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto dalam pemerintahan saat ini?",
+          "a": "Ia presiden kedelapan Indonesia sejak 2024, sebelumnya menjabat Menteri Pertahanan pada 2019 sampai 2024 di bawah Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Siapa Ahmad Sobri Lubis dalam acara ini?",
+          "a": "Ia Ketua Steering Committee Satu Dekade Reuni 212 yang menyampaikan dukungan kepada Presiden Prabowo agar membersihkan pemerintahan dari pihak yang disebut pengkhianat NKRI.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/02/337/3257617/reuni-212-sobri-lubis-dukung-prabowo-bersih-bersih-pemerintahan-dari-pengkhianat-nkri"
+          }
+        }
+      ],
+      "action": "Periksa isi pernyataan panitia dan alasan ketidakhadiran Presiden sebelum menyimpulkan arah politik acara.",
+      "image": {
+        "url": "assets/8ca18ed06c.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Reuni 212 Satu Dekade: Dukungan untuk Prabowo, Presiden Tak Hadir"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261202204957-22-1434338/foto-satu-dekade-reuni-aksi-212-massa-padati-monas-malam-ini",
+          "published_at": "2026-12-02T21:10:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/02/337/3257617/reuni-212-sobri-lubis-dukung-prabowo-bersih-bersih-pemerintahan-dari-pengkhianat-nkri",
+          "published_at": "2026-12-02T20:59:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1778957/12/reuni-212-dukung-prabowo-bersih-bersih-dari-para-pengkhianat-usut-tuntas-kasus-makar-1796220720",
+          "published_at": "2026-12-02T21:37:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8780731/reuni-akbar-212-dukung-prabowo-bersih-bersih-usut-tuntas-kasus-makar",
+          "published_at": "2026-12-02T22:29:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpfd9j484/menteri-jumhur-menkop-ferry-hingga-habiburokhman-hadiri-reuni-akbar-212-di-monas",
+          "published_at": "2026-12-02T22:48:55+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Menteri Jumhur, Menkop Ferry, Hingga Habiburokhman Hadiri Reuni Akbar 212 di Monas",
+          "url": "https://news.republika.co.id/berita/tpfd9j484/menteri-jumhur-menkop-ferry-hingga-habiburokhman-hadiri-reuni-akbar-212-di-monas",
+          "at": "2026-12-02T22:48:55+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Reuni Akbar 212 Dukung Prabowo Bersih-bersih: Usut Tuntas Kasus Makar",
+          "url": "https://news.detik.com/berita/d-8780731/reuni-akbar-212-dukung-prabowo-bersih-bersih-usut-tuntas-kasus-makar",
+          "at": "2026-12-02T22:29:33+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Reuni 212 Dukung Prabowo Bersih-bersih dari Para Pengkhianat: Usut Tuntas Kasus Makar",
+          "url": "https://nasional.sindonews.com/read/1778957/12/reuni-212-dukung-prabowo-bersih-bersih-dari-para-pengkhianat-usut-tuntas-kasus-makar-1796220720",
+          "at": "2026-12-02T21:37:33+07:00",
+          "owner": "MNC",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_kpk_gelar_hakordia_2026_di_lim_65fc",
+      "angle": "Hakordia 9 Desember digelar di lima provinsi; kehadiran Prabowo belum pasti.",
+      "kicker": "Nasional",
+      "title": "KPK Gelar Puncak Hakordia 2026 di Lima Provinsi, Prabowo Diundang",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Puncak Hakordia 2026 dijadwalkan pada 9 Desember 2026 di lima provinsi dan Presiden Prabowo Subianto diundang, meski kehadirannya belum dipastikan.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi akan menggelar puncak peringatan Hari Antikorupsi Sedunia atau Hakordia 2026 pada 9 Desember 2026. Berbeda dari tahun-tahun sebelumnya, acara itu tidak dipusatkan di satu kota, melainkan berlangsung serentak di lima provinsi: Jambi, DKI Jakarta, Jawa Tengah, Sulawesi Tengah, dan Maluku Utara. Rencana ini disampaikan Plt Deputi Bidang Penindakan dan Eksekusi KPK, Asep Guntur Rahayu, di Gedung Merah Putih KPK, Jakarta, Rabu, 2 Desember 2026. Sejumlah pemberitaan pada hari yang sama memuat inti yang sama, dengan penekanan berbeda: ada yang menyorot lokasi penyelenggaraan, ada yang menyorot undangan kepada Presiden. Sampai pengumuman itu, KPK belum merinci bentuk kegiatan di masing-masing daerah.",
+        "Pilihan format itu dijelaskan KPK sebagai upaya memperluas jangkauan pesan antikorupsi. Dengan menggelar acara di daerah, KPK ingin pesan pemberantasan korupsi tidak berhenti di ibu kota dan tidak hanya menjadi urusan aparat penegak hukum. Pemerintah provinsi di lima wilayah tersebut dilibatkan langsung, bukan sekadar menjadi penonton. Menurut keterangan KPK, keterlibatan itu penting agar setiap daerah punya ruang menampilkan apa yang sudah dan belum mereka kerjakan. Format lima titik juga membuat peringatan tahun ini berbeda dari pola lama yang memusatkan seluruh rangkaian di satu lokasi, sebagaimana disorot pemberitaan hari itu. Namun, sampai berita ini ditulis, belum ada penjelasan rinci mengapa tepat lima provinsi itu yang dipilih dan apakah daerah lain akan menggelar kegiatan serupa.",
+        "Tema yang diusung tahun ini adalah \"Berantas Korupsi untuk Negeri\". Menurut Asep Guntur Rahayu, tema itu menegaskan bahwa pemberantasan korupsi bukan semata-mata tugas KPK dan aparat penegak hukum. Ia menyebut pemberantasan korupsi sebagai tanggung jawab bersama, dengan alasan dampak korupsi dirasakan langsung oleh masyarakat dan menghambat kemajuan bangsa. Pernyataan itu disampaikannya di Gedung Merah Putih KPK, Jakarta, pada Rabu, 2 Desember 2026, dalam pengarahan kepada wartawan. Dalam rumusan KPK, tema bukan sekadar slogan upacara, melainkan pengingat bahwa hasil pemberantasan korupsi bergantung pada banyak pihak, termasuk pemerintah daerah dan warga.",
+        "Asep juga menjabarkan bahwa pemberantasan korupsi tidak dapat hanya mengandalkan penindakan. Ia menyebut perlunya pendekatan menyeluruh yang mencakup perbaikan tata kelola pemerintahan, penguatan integritas penyelenggara negara, pendidikan antikorupsi, dan partisipasi aktif masyarakat. Penyebutan empat hal itu penting karena menunjukkan cara KPK membingkai acara tahun ini: bukan hanya soal penangkapan atau persidangan, tetapi juga soal pencegahan. Dalam kalimat KPK sendiri, penindakan adalah satu bagian, bukan satu-satunya jalan. Karena itu, rangkaian Hakordia di daerah diarahkan pada hal-hal yang bisa ditindaklanjuti pemerintah daerah, bukan hanya seremoni setahun sekali.",
+        "Menurut Asep, penyelenggaraan di lima provinsi bertujuan membuka ruang dialog langsung sekaligus mendorong komitmen pemerintah daerah untuk menindaklanjuti upaya pencegahan korupsi. Ia menyebut acara di berbagai wilayah memberi kesempatan bagi setiap daerah menampilkan capaian, inovasi, praktik baik, maupun tantangan tata kelola pemerintahan sesuai karakteristik masing-masing. Artinya, panggung tidak hanya diisi KPK, tetapi juga pemerintah provinsi yang menjadi tuan rumah. Bagi pembaca, bagian ini menjelaskan mengapa lokasi acara tersebar: KPK ingin mendengar dan memamerkan pengalaman daerah, bukan hanya menyampaikan pesan satu arah dari pusat.",
+        "KPK berharap rangkaian kegiatan itu tidak berhenti pada acara seremonial. Asep menyatakan harapannya agar peringatan tersebut menjadi komitmen dan tindak lanjut yang berkelanjutan. Harapan itu belum disertai rincian bentuk tindak lanjut, tenggat, atau cara mengukur keberhasilannya. Dalam pemberitaan yang tersedia, tidak ada penjelasan apakah akan ada kesepakatan tertulis antara KPK dan pemerintah provinsi, atau apakah komitmen daerah akan dipantau setelah 9 Desember. Karena itu, gagasan \"tindak lanjut berkelanjutan\" masih berupa pernyataan pejabat, bukan program yang sudah diumumkan secara rinci.",
+        "Antara memberitakan bahwa berbagai rangkaian acara Hakordia 2026 diharapkan dapat menggerakkan masyarakat untuk berpartisipasi dalam pemberantasan korupsi. Harapan itu sejalan dengan tema yang diusung KPK dan dengan penjelasan bahwa korupsi berdampak langsung pada masyarakat. Namun, pemberitaan tersebut tidak memerinci bentuk partisipasi yang dimaksud, apakah berupa pelaporan dugaan korupsi, pengawasan anggaran desa, atau kegiatan pendidikan antikorupsi. Pembaca yang jarang membuka media sosial perlu menandai hal ini: imbauan partisipasi sudah ada, tetapi salurannya belum dijelaskan dalam bahan yang tersedia.",
+        "Soal kehadiran Presiden, satu pemberitaan menyebut KPK mengundang Presiden Prabowo Subianto ke puncak Hakordia 2026. Pemberitaan lain, yang juga mengutip Asep, menyatakan KPK tengah mematangkan persiapan puncak peringatan yang direncanakan dihadiri Presiden Prabowo Subianto. Dua rumusan itu memakai kata \"mengundang\" dan \"direncanakan dihadiri\", bukan pernyataan bahwa Presiden sudah memastikan datang. Sampai berita ini disusun, belum ada keterangan resmi yang dikutip media mengenai kepastian kehadiran kepala negara. Karena itu, undangan dan kehadiran sebaiknya dibaca sebagai dua hal berbeda.",
+        "Banyak detail teknis belum jelas. Bahan yang tersedia belum memuat jadwal per provinsi, lokasi atau gedung masing-masing acara, jam mulai, susunan pembicara, maupun anggaran penyelenggaraan. Tidak ada pula keterangan tentang jumlah peserta yang ditargetkan atau apakah acara terbuka untuk umum. Soal kehadiran Presiden, belum ada pengumuman resmi yang dikutip media. KPK juga belum merinci apakah kelima provinsi akan menggelar format acara yang sama atau menyesuaikan dengan kondisi daerah. Semua kekosongan informasi itu perlu disebut apa adanya agar pembaca tidak menyimpulkan lebih jauh daripada yang sudah diumumkan.",
+        "Pemilihan lima lokasi tersebar di empat pulau: Jambi dan Jakarta di Sumatra dan Jawa, Jawa Tengah di Jawa, Sulawesi Tengah di Sulawesi, serta Maluku Utara di Maluku. Penyebaran itu dapat dibaca sebagai penanda bahwa KPK ingin menjangkau wilayah di luar pusat kekuasaan dan pusat pemberitaan. Namun, bahan yang ada tidak memuat pernyataan resmi KPK tentang dasar pemilihan wilayah, sehingga kaitan antara sebaran geografis dan strategi pemberantasan korupsi masih berupa pembacaan, bukan penjelasan lembaga.",
+        "Langkah berikutnya yang bisa ditunggu adalah pengumuman resmi KPK mengenai susunan acara di tiap provinsi dan kepastian kehadiran Presiden Prabowo Subianto. Setelah 9 Desember, yang perlu diperiksa adalah apakah pemerintah provinsi benar-benar menindaklanjuti komitmen pencegahan, sesuai harapan yang disampaikan KPK. Tanpa rincian sebelum acara dan tanpa laporan sesudahnya, Hakordia berisiko dinilai hanya sebagai rangkaian seremoni. Pembaca dapat memantau kanal resmi KPK dan pemerintah provinsi terkait untuk melihat jadwal, dokumentasi, dan pernyataan pasca-acara.",
+        "Bagi pembaca yang jarang membuka media sosial, inti peringatan tahun ini sederhana: puncak Hakordia 2026 dijadwalkan 9 Desember 2026 di lima provinsi, bukan di satu kota, dengan tema \"Berantas Korupsi untuk Negeri\". KPK menyatakan pemberantasan korupsi membutuhkan perbaikan tata kelola, penguatan integritas, pendidikan antikorupsi, dan partisipasi masyarakat, bukan hanya penindakan. Presiden Prabowo Subianto diundang, tetapi kehadirannya belum dinyatakan pasti dalam pemberitaan yang ada. Rincian per daerah, termasuk jadwal dan bentuk kegiatannya, masih menunggu penjelasan lebih lanjut dari KPK."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK dan apa perannya?",
+          "a": "KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Prabowo Subianto Djojodhadikusumo adalah Presiden Indonesia kedelapan sejak 2024, sebelumnya Menteri Pertahanan 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa itu Hakordia?",
+          "a": "Hakordia adalah peringatan Hari Antikorupsi Sedunia; bahan menyebut puncak Hakordia 2026 digelar pada 9 Desember.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/hakordia-2026-digelar-di-5-provinsi-kpk-undang-presiden-prabowo-ieri"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi KPK soal jadwal per provinsi dan kepastian kehadiran Presiden sebelum 9 Desember.",
+      "image": {
+        "url": "assets/f4af42632d.webp",
+        "credit": "okezone.com",
+        "alt": "KPK Gelar Puncak Hakordia 2026 di Lima Provinsi, Prabowo Diundang"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/02/337/3257604/kpk-gelar-hakordia-2026-di-lima-provinsi-usung-tema-berantas-korupsi-untuk-negeri",
+          "published_at": "2026-12-02T22:10:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8780519/puncak-hakordia-2026-digelar-serentak-di-5-provinsi-pada-9-desember",
+          "published_at": "2026-12-02T19:25:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5894927/kpk-bakal-gelar-peringatan-hakordia-2026-di-5-provinsi",
+          "published_at": "2026-12-02T22:51:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/hakordia-2026-digelar-di-5-provinsi-kpk-undang-presiden-prabowo-ieri",
+          "published_at": "2026-12-02T19:08:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "KPK bakal gelar peringatan Hakordia 2026 di 5 provinsi",
+          "url": "https://www.antaranews.com/video/5894927/kpk-bakal-gelar-peringatan-hakordia-2026-di-5-provinsi",
+          "at": "2026-12-02T22:51:23+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "KPK Gelar Hakordia 2026 di Lima Provinsi, Usung Tema amp;quot;Berantas Korupsi untuk Negeriamp;quot;",
+          "url": "https://news.okezone.com/read/2026/12/02/337/3257604/kpk-gelar-hakordia-2026-di-lima-provinsi-usung-tema-berantas-korupsi-untuk-negeri",
+          "at": "2026-12-02T22:10:02+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Puncak Hakordia 2026 Digelar Serentak di 5 Provinsi pada 9 Desember",
+          "url": "https://news.detik.com/berita/d-8780519/puncak-hakordia-2026-digelar-serentak-di-5-provinsi-pada-9-desember",
+          "at": "2026-12-02T19:25:52+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Hakordia 2026 Digelar di 5 Provinsi, KPK Undang Presiden Prabowo",
+          "url": "https://tirto.id/hakordia-2026-digelar-di-5-provinsi-kpk-undang-presiden-prabowo-ieri",
+          "at": "2026-12-02T19:08:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_pembiayaan_flyover_sitinjau_la_52c5",
+      "angle": "Rp850 miliar dari Rp2,79 triliun nilai proyek, dibiayai sindikasi sejak 2025.",
+      "kicker": "Ekonomi",
+      "title": "PT SMI Sebut Kucurkan Rp850 Miliar untuk Flyover Sitinjau Lauik",
+      "status": "sebagian",
+      "truth": {
+        "claim": "PT SMI menyatakan kontribusi sekitar Rp850 miliar dari total nilai proyek Rp2,79 triliun untuk Flyover Sitinjau Lauik.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "PT Sarana Multi Infrastruktur (Persero) menyatakan ikut membiayai pembangunan Flyover Sitinjau Lauik di Sumatra Barat. Direktur Utama PT SMI Reynaldi Hermansjah mengatakan kontribusi perseroan sekitar Rp850 miliar dari total nilai proyek Rp2,79 triliun. Pembiayaan itu diberikan melalui skema sindikasi bersama sejumlah perbankan dan, menurut Reynaldi, sudah berjalan sejak 2025. Angka tersebut disampaikan dalam kunjungan media ke lokasi proyek di Padang pada Selasa, 1 Desember 2026.",
+        "Proyek yang juga disebut Flyover Panorama I ini berupa jalan layang yang menghubungkan Kota Padang dan Kabupaten Solok. Panjangnya disebut 2,8 kilometer oleh CNN Indonesia dan 2,829 kilometer oleh CNBC Indonesia. Pembangunannya memakai skema Kerja Sama Pemerintah dengan Badan Usaha (KPBU) dengan mekanisme availability payment. Hingga akhir November 2026, progres konstruksinya dilaporkan mencapai 42,68 persen, dengan target selesai dan beroperasi sekitar pertengahan 2028.",
+        "Ada beberapa angka yang tidak sepenuhnya seragam dalam pemberitaan. Dalam kutipan CNBC Indonesia, Reynaldi menyebut porsi SMI sekitar Rp850 miliar dari nilai Rp2,2 triliun, sementara keterangan lain di laporan yang sama dan laporan CNN Indonesia memakai nilai proyek Rp2,79 triliun. Soal jadwal, CNN Indonesia menulis pertengahan 2028, sedangkan CNBC Indonesia menyebut Mei 2028. Perbedaan itu belum dijelaskan pihak proyek, sehingga angka dan tanggal mana yang menjadi acuan resmi masih belum pasti.",
+        "Menurut Reynaldi, jalan layang ini dibangun karena jalur lama menantang, dengan tikungan tajam dan tanjakan curam, sehingga rawan kecelakaan. Ia menyebut proyek ini sebagai bentuk dukungan APBN untuk melindungi keselamatan masyarakat, dan berharap arus lalu lintas serta perekonomian setempat ikut membaik. Dari sisi pelaksanaan, Direktur PT Hutama Panorama Sitinjau Lauik Muhammad Razi menyebut kondisi alam sebagai tantangan terberat: perbukitan tinggi, lembah, dan curah hujan tinggi, dengan komitmen nihil kecelakaan kerja dan nihil korban jiwa.",
+        "Yang belum jelas, susunan lengkap sindikasi dan porsi masing-masing bank tidak disebutkan. Rincian availability payment, termasuk besaran pembayaran tahunan dan masa kerja samanya, juga belum diumumkan. Reynaldi hanya menyatakan proyek diharapkan segera beroperasi, tanpa memerinci syarat apa yang harus rampung lebih dulu. Sebagai gambaran lingkup pembiayaan SMI, perseroan menyebut jalan, sekolah, dan rumah sakit sebagai tiga sektor prioritas pembiayaan daerah; di Padang, SMI menyalurkan pinjaman hampir Rp60 miliar untuk 13 SD dan satu SMP, dengan sisa pinjaman sekitar Rp5,3 miliar yang ditargetkan lunas pada 2027."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud dengan Flyover Sitinjau Lauik?",
+          "a": "Jalan layang sepanjang 2,8 kilometer yang menghubungkan Kota Padang dan Solok.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261201161024-532-1433735/pt-smi-kucur-pembiayaan-rp850-m-bangun-psn-flyover-sitinjau-lauik"
+          }
+        },
+        {
+          "q": "Mengapa jalur lama di kawasan itu dipermasalahkan?",
+          "a": "Bahan menyebut jalur tersebut sebagai salah satu titik rawan kecelakaan, tanpa merinci angka kejadiannya.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261201161024-532-1433735/pt-smi-kucur-pembiayaan-rp850-m-bangun-psn-flyover-sitinjau-lauik"
+          }
+        },
+        {
+          "q": "Berapa panjang jalan layang yang dibangun?",
+          "a": "Bahan menyebut 2,8 kilometer; laporan lain menuliskan 2,829 kilometer.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261201161024-532-1433735/pt-smi-kucur-pembiayaan-rp850-m-bangun-psn-flyover-sitinjau-lauik"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi PT SMI soal susunan sindikasi dan jadwal operasi flyover sebelum menyimpulkan proyek sudah rampung.",
+      "image": {
+        "url": "assets/ce9b9b1096.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "PT SMI Sebut Kucurkan Rp850 Miliar untuk Flyover Sitinjau Lauik"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261202120712-4-790443/proyek-flyover-sitinjau-lauik-rp279-t-pt-smi-kucurkan-rp850-miliar",
+          "published_at": "2026-12-02T13:00:13+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261201161024-532-1433735/pt-smi-kucur-pembiayaan-rp850-m-bangun-psn-flyover-sitinjau-lauik",
+          "published_at": "2026-12-02T07:06:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_03",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah soal Keputusan Lembaga dan Figur Publik",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 3 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar. Klaim pertama menyebut AFC memutuskan Indonesia menggantikan Arab Saudi sebagai tuan rumah Piala Asia 2027. Klaim kedua menyebut Megawati mengajak Gibran kembali ke PDIP. Klaim ketiga menyebut Prabowo menunjuk Kaesang menggantikan Zulhas sebagai Ketua Satgas Kopdes Merah Putih. Ketiganya dinyatakan salah.",
+        "Ketiganya sama-sama menyangkut keputusan atau penunjukan oleh lembaga dan figur publik. Namun, tidak ditemukan informasi valid, pernyataan resmi, maupun bukti yang dapat diverifikasi untuk mendukung klaim tersebut. Tidak ada satu pun yang disertai sumber resmi. Alasan yang dicatat TurnBackHoax menunjuk pada hal yang sama: klaim tidak didukung pemberitaan kredibel, pernyataan resmi, atau bukti resmi.",
+        "Pembaca sebaiknya memeriksa pengumuman resmi lembaga atau pihak yang disebut sebelum mempercayai dan menyebarkan klaim semacam ini. Jangan meneruskan pesan yang tidak menyertakan tautan atau bukti yang bisa diverifikasi. Menunggu konfirmasi resmi lebih aman daripada ikut menyebarkan klaim yang belum terbukti."
+      ],
+      "action": "Periksa pengumuman resmi lembaga atau pihak yang disebut sebelum menyebarkan klaim tentang keputusan atau penunjukan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "AFC Putuskan Indonesia Gantikan Arab Saudi Jadi Tuan Rumah Piala Asia 2027",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid atau pemberitaan kredibel yang membenarkan klaim tersebut.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37586-salah-afc-putuskan-indonesia-gantikan-arab-saudi-jadi-tuan-rumah-piala-asia-2027"
+        },
+        {
+          "claim": "Megawati Mengajak Gibran Kembali ke PDIP",
+          "verdict": "salah",
+          "reason": "Klaim bahwa Megawati menawarkan Gibran untuk kembali menjadi kader PDIP setelah pengunduran dirinya sebagai wakil presiden tidak didukung pernyataan resmi maupun bukti yang dapat diverifikasi.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37587-salah-megawati-mengajak-gibran-kembali-ke-pdip"
+        },
+        {
+          "claim": "Prabowo Tunjuk Kaesang Gantikan Zulhas Menjadi Ketua Satgas Kopdes Merah Putih",
+          "verdict": "salah",
+          "reason": "Klaim bahwa Presiden Prabowo telah menunjuk Kaesang Pangarep menggantikan Zulkifli Hasan sebagai Ketua Satgas Kopdes Merah Putih tidak didukung bukti resmi.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37588-salah-prabowo-tunjuk-kaesang-gantikan-zulhas-menjadi-ketua-satgas-kopdes-merah-putih"
+        }
+      ],
+      "pattern": "Ketiga klaim sama-sama menyebut keputusan atau penunjukan oleh lembaga dan figur publik, tetapi tidak disertai informasi valid, pernyataan resmi, atau bukti yang dapat diverifikasi."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_pdip_usul_negara_tanggung_iura_1989",
+      "angle": "Sorotan 54 juta peserta nonaktif di balik usul PDIP soal iuran JKN.",
+      "kicker": "Satu hal baik",
+      "title": "PDIP Usul Negara Menanggung Iuran JKN bagi Nonpekerja",
+      "status": "sebagian",
+      "truth": {
+        "claim": "PDIP mengusulkan negara mengambil alih biaya iuran JKN masyarakat di luar kelompok pekerja, sambil menyoroti 54 juta peserta nonaktif per Oktober 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-03T00:53:44+07:00"
+      },
+      "body": [
+        "Partai Demokrasi Indonesia Perjuangan (PDIP) menggelar Focus Group Discussion bertema \"Keberlanjutan JKN: Menuju Sehat Untuk Seluruh Rakyat\" di Kantor Sekolah Partai PDIP, Lenteng Agung, Jakarta Selatan, Rabu (2/12). Dalam forum itu PDIP menyoroti 54 juta peserta JKN yang berstatus nonaktif hingga Oktober 2026 dan mengusulkan negara mengambil alih biaya iuran JKN masyarakat di luar kelompok pekerja. Usul tersebut muncul sebagai sorotan dalam diskusi partai, bukan keputusan pemerintah, dan belum ada keterangan resmi dari penyelenggara program mengenai tanggapan mereka.",
+        "Angka yang dipakai PDIP datang dari Ketua DPP PDIP Bidang Jaminan Sosial, Charles Honoris. Menurut dia, sekitar 54 juta dari total 285 juta peserta berstatus nonaktif berdasarkan data terbaru hingga Oktober 2026, meski cakupan kepesertaan JKN kerap diklaim mencapai 98 persen. Charles menilai keberhasilan Universal Health Coverage tidak boleh diukur dari jumlah peserta yang terdaftar di atas kertas, melainkan dari kepastian warga mendapat layanan medis saat sakit. Ia juga menyebut ketidakakuratan pendataan desil kesejahteraan sebagai kendala serius di lapangan; bagian uraian soal desil itu tidak terbaca utuh dalam bahan yang tersedia.",
+        "Dari sisi partai, Sekretaris Jenderal DPP PDIP Hasto Kristiyanto menegaskan BPJS Kesehatan merupakan wujud tanggung jawab negara dalam menjamin hak rakyat atas pelayanan kesehatan. Ia menyampaikan salam dari Megawati Soekarnoputri dan menyebut lahirnya undang-undang jaminan sosial nasional sebagai buah perjuangan politik pada awal era reformasi, bukan hasil kemudahan. Hasto juga menegaskan hak negara memberi layanan kesehatan tidak boleh dikomersialkan dan efisiensi anggaran BPJS, yang sempat ia diskusikan dengan Dirut BPJS Kesehatan, harus tetap berpihak pada pemenuhan hak warga.",
+        "Direktur Utama BPJS Kesehatan Prihati Pujowaskito menempatkan diskusi itu dalam sejarah panjang program. Ia menyebut Megawati menandatangani Undang-Undang Nomor 40 Tahun 2004 sebagai fondasi, lalu pemerintah menerbitkan UU Nomor 24 Tahun 2011 tentang BPJS, dan JKN mulai diselenggarakan 1 Januari 2014 hingga berlanjut pada masa pemerintahan Presiden Prabowo Subianto. Prihati berharap pembiayaan kesehatan berjalan berimbang dengan penguatan fasilitas layanan, seraya menyoroti fokus anggaran pada 10.000 puskesmas, 400 rumah sakit, dan teknologi robotik di RS Harapan Kita yang tetap harus melewati Health Technology Assessment sebelum masuk skema BPJS. Ia juga menyebut angka persalinan sesar 51 persen, jauh di atas anjuran WHO 10–15 persen, dan belanja kesehatan ke luar negeri Rp200 triliun.",
+        "Yang belum jelas justru isi usulnya. Bahan yang tersedia tidak memuat besaran iuran yang akan diambil alih, batas kelompok \"di luar pekerja\", sumber anggaran, maupun mekanisme hukum untuk menjalankannya. Tidak ada pula pernyataan pemerintah atau keterangan resmi BPJS Kesehatan yang menanggapi usul tersebut, sehingga statusnya masih sebatas usulan dalam forum partai. Langkah berikutnya belum diumumkan: belum ada keterangan apakah usul ini akan dibawa ke DPR, diserahkan sebagai kajian, atau dibahas dengan penyelenggara JKN."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu BPJS Kesehatan?",
+          "a": "Lembaga negara yang bertanggung jawab langsung kepada Presiden dan bertugas menyelenggarakan jaminan kesehatan nasional bagi seluruh rakyat Indonesia, khususnya PNS, penerima pensiun PNS serta TNI dan Polri, veteran, perintis kemerdekaan beserta anggota keluarganya, dan badan usaha.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Badan_Penyelenggara_Jaminan_Sosial_Kesehatan"
+          }
+        },
+        {
+          "q": "Kepada siapa BPJS Kesehatan bertanggung jawab?",
+          "a": "BPJS Kesehatan bertanggung jawab langsung kepada Presiden.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Badan_Penyelenggara_Jaminan_Sosial_Kesehatan"
+          }
+        },
+        {
+          "q": "Apa usul yang disorot PDIP dalam pemberitaan ini?",
+          "a": "Negara mengambil alih biaya iuran JKN masyarakat di luar kelompok pekerja, dengan sorotan 54 juta peserta JKN yang berstatus nonaktif hingga Oktober 2026.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8780438/pdip-usul-negara-ambil-alih-biaya-iuran-jkn-di-luar-kelompok-pekerja"
+          }
+        }
+      ],
+      "action": "Telusuri keterangan resmi pemerintah atau BPJS Kesehatan sebelum menyimpulkan usul ini sudah menjadi kebijakan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8780438/pdip-usul-negara-ambil-alih-biaya-iuran-jkn-di-luar-kelompok-pekerja",
+          "published_at": "2026-12-02T18:51:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/pdip-gelar-fgd-keberlanjutan-jkn-bahas-peran-megawati-hingga-54-juta-peserta-nonaktif-28ghydnNGaT",
+          "published_at": "2026-12-02T21:18:15+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-03T00:53:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-03",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "PDIP Gelar FGD Keberlanjutan JKN, Bahas Peran Megawati hingga 54 Juta Peserta Nonaktif",
+          "url": "https://kumparan.com/kumparannews/pdip-gelar-fgd-keberlanjutan-jkn-bahas-peran-megawati-hingga-54-juta-peserta-nonaktif-28ghydnNGaT",
+          "at": "2026-12-02T21:18:15+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "PDIP Usul Negara Ambil Alih Biaya Iuran JKN di Luar Kelompok Pekerja",
+          "url": "https://news.detik.com/berita/d-8780438/pdip-usul-negara-ambil-alih-biaya-iuran-jkn-di-luar-kelompok-pekerja",
+          "at": "2026-12-02T18:51:18+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
