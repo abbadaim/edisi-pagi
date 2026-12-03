@@ -1,0 +1,821 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-04",
+  "scope": "nasional",
+  "published_at": "2026-12-04T04:51:24+07:00",
+  "coverage": {
+    "from": "2026-12-03T04:51:24+07:00",
+    "to": "2026-12-04T04:51:24+07:00"
+  },
+  "generated_at": "2026-12-04T04:51:24+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 25,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_momen_prabowo_jabat_tangan_gib_acb8",
+      "angle": "Paradoks yang diakui Prabowo: ekonomi tumbuh 5 persen, tapi rakyat miskin tak berkurang.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Sebut Warga RI Paling Bahagia meski Hidup Sulit",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut pertumbuhan ekonomi sekitar 5 persen selama 7 tahun tidak menurunkan jumlah penduduk miskin.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-04T04:51:24+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memakai panggung New Asia Forum 2026 di Badung, Bali, Kamis (3/12), untuk membicarakan sesuatu yang jarang masuk pidato ekonomi: senyum warga. Menurut laporan CNN Indonesia, ia menyebut masyarakat Indonesia tetap bisa tersenyum meski hidupnya sulit. Pernyataan itu bukan satu kalimat lepas; ia muncul setelah Prabowo mengakui bahwa banyak warga hidup sangat sederhana. Dalam bahan yang sama, ia bahkan menyebut ada warga yang masih hidup di bawah garis kemiskinan. Dari situ ia membangun argumen bahwa Indonesia adalah semacam paradoks: secara materi sulit, secara suasana batin disebut bahagia.",
+        "Inti klaimnya ada pada satu kata: indikator. Prabowo mengatakan, dari berbagai indikator yang ada, masyarakat Indonesia justru disebut sebagai orang paling bahagia di dunia. Ia sendiri menyebut keadaan itu sebagai paradoks, karena menurutnya banyak warga yang hidupnya masih sangat sederhana. Dalam pemberitaan yang sama, ia menegaskan bahwa hal itu harus diakui: ada warga yang masih di bawah garis kemiskinan. Yang tidak disebut adalah indikator mana yang ia pakai, lembaga mana yang menyusunnya, dan tahun berapa datanya. Bahan yang tersedia hanya memuat klaim itu, tanpa rincian metodologi.",
+        "Prabowo memberi satu penjelasan yang ia letakkan pada latar budaya. Ia menyebut dirinya sebagai orang Indonesia yang percaya pada hal-hal bersifat spiritual, dan dari situ ia mencoba memahami mengapa suasana batin warga dianggap tidak sejalan dengan keadaan ekonominya. Kalimat itu penting dicatat sebagai pandangan pribadi, bukan temuan penelitian. Dalam bahan yang tersedia, tidak ada survei, sampel, atau perbandingan antarnegara yang dikutip untuk mendukungnya. Penjelasan kultural itu muncul berdampingan dengan pengakuan tentang kemiskinan, dan justru di situlah ia menyebut Indonesia sebagai negara yang penuh paradoks.",
+        "Untuk menggambarkan perbandingan itu, Prabowo memakai contoh Bhutan. Ia berkelakar bahwa Indonesia mungkin hanya kalah dari Bhutan, yang menurutnya memiliki penduduk paling bahagia di dunia. Ia menyebut hal itu bisa dimaklumi karena warga Bhutan tinggal di bagian bumi yang indah, masyarakatnya cinta damai, dikelilingi tetangga yang baik, dan hidup di tempat yang benar-benar bagaikan surga. Kalimat itu disampaikan sebagai candaan, dan bahan tidak memuat data peringkat kebahagiaan yang ia rujuk. Pembaca perlu membedakan bagian guyon dari bagian yang ia maksud serius, karena keduanya muncul dalam satu rangkaian kalimat.",
+        "Bagian yang lebih terukur muncul ketika Prabowo membahas pertumbuhan ekonomi. Menurutnya, ekonomi Indonesia tumbuh sekitar 5 persen secara konsisten, dan ia menyebut rentang 7 hingga 9 tahun terakhir dalam kalimat pengantarnya. Namun kutipan langsung yang dimuat memakai angka 7 tahun: ia berbicara tentang pertumbuhan yang terjadi terus-menerus selama 7 tahun, lalu mendapati jumlah penduduk kelompok miskin tidak berkurang. Perbedaan penyebutan 7–9 tahun dan 7 tahun itu perlu dicatat apa adanya, karena bahan tidak menjelaskan tahun mana yang jadi patokan. Sorotannya bukan pada besaran pertumbuhan, melainkan pada ketidaksesuaian antara angka itu dan keadaan warga miskin.",
+        "Ia lalu menyoroti kelompok menengah. Prabowo mengatakan kelompok ekonomi kelas menengah ikut masuk dalam kelompok miskin. Dari situ ia melempar pertanyaan retoris kepada timnya: sistem ekonomi seperti apa yang mampu mencatatkan pertumbuhan 5 persen selama 7 tahun berturut-turut, tetapi masyarakatnya tidak menikmati manfaat pertumbuhan itu. Pertanyaan itu ia sampaikan sebagai kritik terhadap cara kerja ekonomi, bukan sebagai temuan baru. Bahan tidak memuat angka jumlah orang yang berpindah kelas, tidak ada data pendapatan, dan tidak ada rincian wilayah. Semua yang tersedia adalah rangkuman pidato, bukan laporan statistik.",
+        "Jawaban yang ia tawarkan adalah korupsi. Prabowo menyebut masalah Indonesia adalah korupsi yang kronis, dan ia mengaku sudah cukup lama bersikap terbuka soal itu. Kalimat tersebut muncul sebagai diagnosis, bukan sebagai hasil audit. Bahan tidak menyebut lembaga mana yang mengukur tingkat korupsi, tidak ada angka kerugian negara, dan tidak ada nama kasus. Karena itu, hubungan antara korupsi dan kemiskinan yang tidak berkurang di sini adalah pernyataan pembicara, bukan kesimpulan yang sudah diuji dalam bahan. Pembaca sebaiknya memperlakukannya sebagai klaim yang menuntut bukti tersendiri.",
+        "Di forum yang sama, Prabowo berbicara soal uang. Ia mengajak investor swasta membangun pelabuhan laut, bandara, dan jalan tol, dan mengatakan semua itu dibuka untuk sektor swasta. Alasan yang ia berikan adalah efisiensi: menurutnya swasta bisa menjalankan pembangunan jauh lebih efisien dan lebih hemat biaya. Ajakan itu disampaikan di hadapan publik internasional di Badung, Bali. Bahan tidak memuat nilai proyek, skema kerja sama, masa konsesi, atau daftar proyek yang ditawarkan. Yang ada hanya pernyataan pembukaan sektor, dan itu pun belum berupa peraturan atau penawaran resmi yang bisa dibaca publik.",
+        "Ia juga menyentuh aset negara yang biasa jarang dibahas: hotel milik BUMN. Prabowo mengatakan sebagian besar hotel pemerintah akan dijual, dengan alasan pemerintah tidak seharusnya mengelola hotel dan swasta lebih paham mengurusnya. Ia menambahkan bahwa kepemilikan hotel oleh pemerintah berpotensi menimbulkan konflik kepentingan. Sebagai gambaran, ia menyebut temuan bahwa posisi manajer diisi sepupu dari CEO, sementara bagian makanan dan minuman dipegang menantu, hingga hotel berubah menjadi perusahaan keluarga dan akhirnya merugi. Bahan tidak menyebut hotel mana, berapa nilainya, atau siapa pembelinya.",
+        "Angka yang paling spesifik dalam rangkaian ini menyangkut BUMN. Prabowo mengungkap bahwa per 2 Desember sudah ada 400 badan usaha milik negara yang ditutup dari total 1.074 perusahaan negara, dan pada akhir tahun ada 250 perusahaan lagi yang menyusul. Dari angka itu, bahan tidak memuat daftar nama perusahaan, bidang usahanya, jumlah tenaga kerja yang terdampak, atau kriteria penutupan. Tidak ada pula penjelasan apakah penutupan berarti pembubaran, penggabungan, atau pengalihan. Pembaca yang ingin menelusuri dampaknya belum bisa berpegangan pada bahan ini, karena pidato itu hanya memberi hitungan besar.",
+        "Proyek besar lain ia umumkan di kesempatan tersebut: tanggul laut di Pantura sepanjang 575 kilometer dan lima kota pintar. Bahan menyebut dua hal itu tanpa rincian. Tidak ada keterangan soal biaya, sumber dana, jadwal, lokasi lima kota yang dimaksud, atau siapa yang akan mengerjakan. Karena itu, angka 575 kilometer adalah satu-satunya besaran yang bisa dipegang dari bahan ini. Bagi pembaca yang jarang mengikuti berita infrastruktur, penting dicatat bahwa pengumuman proyek di forum investasi tidak sama dengan proyek yang sudah mulai dibangun.",
+        "Pertanyaan yang tersisa justru paling penting. Klaim bahwa warga Indonesia paling bahagia berdiri di atas berbagai indikator yang tidak disebutkan namanya. Bahan tidak menyebut lembaga penyusun, metode, jumlah responden, maupun tahun survei. Klaim tentang kemiskinan yang tidak berkurang juga tidak disertai angka jumlah orang miskin atau persentasenya. Artinya, dua sisi argumen Prabowo, yaitu kebahagiaan dan kemiskinan yang stagnan, sama-sama disampaikan tanpa data pendukung di dalam bahan. Yang bisa dicatat hanyalah bahwa keduanya diucapkan dalam satu pidato yang sama pada 3 Desember 2026.",
+        "Langkah berikutnya juga belum jelas dari bahan. Untuk korupsi, tidak ada penjelasan kebijakan apa yang akan diambil setelah diagnosis itu. Untuk penjualan hotel BUMN, tidak ada tenggat. Untuk penutupan 400 perusahaan negara, tidak ada rincian apakah 250 perusahaan berikutnya sudah ditetapkan atau baru berupa rencana. Untuk tawaran infrastruktur, tidak ada bentuk kerja sama yang disebut. Bahan juga tidak memuat tanggapan pihak lain, misalnya serikat pekerja, ekonom, atau perwakilan investor. Karena itu, kelanjutan dari semua pernyataan ini belum bisa dipastikan dari bahan yang tersedia.",
+        "Jika diletakkan berdampingan, rangkaian pernyataan itu memperlihatkan satu pola yang dapat dibaca sebagai pengakuan sekaligus tawaran. Prabowo mengakui pertumbuhan tidak otomatis menyejahterakan, menyebut korupsi sebagai penyebab, lalu menawarkan peran swasta yang lebih besar di infrastruktur dan aset negara. Apakah penawaran itu jawaban atas diagnosisnya, bahan tidak menyatakan secara eksplisit. Pernyataan bahwa swasta lebih efisien adalah pendapat yang ia sampaikan, bukan hasil perbandingan yang dipaparkan dalam bahan. Pembaca perlu memisahkan tiga hal: pengakuan atas masalah, penjelasan sebab, dan resep yang diajukan.",
+        "Bagi pembaca yang tidak mengikuti politik harian, godaan terbesar adalah memilih salah satu sisi saja. Bisa terasa sinis jika hanya membaca kalimat tentang senyum, dan bisa terasa kosong jika hanya membaca angka 5 persen. Bahan ini memuat keduanya dalam satu pidato, dengan urutan yang jelas: pengakuan kesulitan lebih dulu, baru kemudian klaim kebahagiaan. Namun keduanya tetap pernyataan pejabat, bukan data yang sudah diverifikasi. Sikap yang paling aman adalah mencatat klaimnya, lalu menunggu angka resmi dan dokumen kebijakan yang bisa diperiksa siapa saja.",
+        "Yang bisa dipastikan dari bahan ini hanyalah peristiwanya: sebuah pidato di New Asia Forum 2026 di Badung, Bali, pada Kamis, 3 Desember 2026, yang memuat pengakuan tentang kemiskinan, klaim tentang kebahagiaan, kritik soal korupsi, dan tawaran kepada investor. Selebihnya, mulai dari indikator kebahagiaan sampai nasib 250 perusahaan negara yang disebut akan ditutup, masih berupa pernyataan tanpa rincian. Detail itu belum diumumkan dalam bahan yang tersedia, dan belum ada keterangan kapan akan dijelaskan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Presiden Indonesia kedelapan yang menjabat sejak 2024; sebelumnya Menteri Pertahanan ke-26 pada 2019–2024 dan presiden ketiga berlatar belakang militer setelah Soeharto.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Indikator apa yang dipakai untuk menyebut warga Indonesia paling bahagia?",
+          "a": "Bahan tidak menyebutkannya; klaim itu hanya merujuk 'berbagai indikator' tanpa nama lembaga, metode, atau tahun data.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261203100228-532-1434428/prabowo-saya-bangga-warga-ri-masih-bisa-senyum-meski-hidup-sulit"
+          }
+        },
+        {
+          "q": "Mengapa pernyataan ini disebut klaim, bukan temuan?",
+          "a": "Karena kalimatnya dirumuskan sebagai penilaian pembicara atas sejumlah indikator, dan bahan tidak memuat data pendukung yang bisa diperiksa.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Baca pernyataan Prabowo sebagai klaim yang perlu diuji: bandingkan angka pertumbuhan dengan data kemiskinan resmi terbaru.",
+      "image": {
+        "url": "assets/cf765e993e.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Sebut Warga RI Paling Bahagia meski Hidup Sulit"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261203100228-532-1434428/prabowo-saya-bangga-warga-ri-masih-bisa-senyum-meski-hidup-sulit",
+          "published_at": "2026-12-03T10:12:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 9,
+      "first_seen": "2026-11-13",
+      "previous_edition": "2026-12-03",
+      "changes": []
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_kpk_tahan_ppk_suap_proyek_kere_0a7f",
+      "angle": "KPK menahan eks PPK BTP Surabaya atas dugaan suap Rp19,3 miliar dari 13 paket.",
+      "kicker": "Kriminal",
+      "title": "KPK Tahan Mantan PPK BTP Surabaya atas Dugaan Suap Tender Kereta",
+      "status": "sebagian",
+      "truth": {
+        "claim": "KPK menahan Reza Maullana Maghribi untuk 20 hari pertama, 3-22 Desember 2026, atas dugaan menerima minimal Rp19,3 miliar dari 13 paket pekerjaan.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-04T04:51:24+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi (KPK) menahan Reza Maullana Maghribi, mantan Pejabat Pembuat Komitmen (PPK) di Balai Teknik Perkeretaapian (BTP) Kelas I Wilayah Jawa Timur, pada Kamis, 3 Desember 2026. Penahanan dilakukan di Gedung Merah Putih KPK, Jakarta. Menurut Direktur Penyidikan KPK Achmad Taufik Husein dalam konferensi pers hari itu, Reza menjalani penahanan 20 hari pertama di Rumah Tahanan Negara Kelas I Jakarta Timur Cabang KPK, terhitung 3 sampai 22 Desember 2026. Reza adalah tersangka dalam kasus dugaan korupsi pembangunan dan pemeliharaan jalur kereta di wilayah Jawa Timur. Ia disebut sudah lama berstatus tersangka, bukan ditetapkan baru pada hari penahanan. Status tersangka dan penahanan ini belum merupakan putusan pengadilan.",
+        "Dua angka perlu dibedakan agar tidak tertukar. Menurut penyidik, Reza diduga menerima uang sekurang-kurangnya Rp19,3 miliar dari pengondisian 13 paket pekerjaan. Angka itu disebut sebagai batas minimal, bukan jumlah final, dan penyidikan masih mungkin menemukan angka lain. Sementara itu, sebagai PPK di BTP Kelas I Surabaya pada 2021-2022, ia bertanggung jawab atas 16 paket pekerjaan dengan nilai total mencapai Rp1,10 triliun. Jadi, Rp19,3 miliar adalah dugaan penerimaan dari 13 paket, sedangkan Rp1,10 triliun adalah nilai 16 paket yang menjadi cakupan tanggung jawabnya. Bahan tidak menyebut apakah kedua hitungan itu saling terkait secara resmi atau apakah 13 paket termasuk di dalam 16 paket tersebut.",
+        "Objek perkara adalah proyek pembangunan dan pemeliharaan jalur kereta api di lingkungan Direktorat Jenderal Perkeretaapian (DJKA) Kementerian Perhubungan. Wilayahnya di Jawa Timur, di bawah BTP Kelas I Surabaya, tempat Reza bertugas sebagai PPK periode 2021-2022. Menurut penyidik, ia bertanggung jawab atas 16 paket pekerjaan konstruksi dengan nilai total Rp1,10 triliun. Penyidik menduga pengaturan terjadi sejak tahap pengadaan dan tender. Pengaturan itu diduga mencakup tata cara pengadaan, harga penawaran, dan pemenang. Namun rincian tiap paket, lokasi proyek, dan nama penyedia jasa tidak diuraikan dalam bahan yang tersedia.",
+        "Modus yang diduga dipakai adalah mengatur tata cara pengadaan barang dan jasa serta proses tender agar penyedia jasa tertentu menang. Menurut penyidik, pengaturan itu dimulai dari penunjukan Ketua Pokja, Hardho, oleh Harno Trimadi, yang saat itu menjabat Kepala Biro LPP BMN pada Sekretariat Jenderal Kementerian Perhubungan. Hardho disebut sebagai orang kepercayaan Harno dan Reza yang menjalankan perintah untuk mengatur tender. Perlu ditegaskan, penyidik menyebut kedua nama itu sebagai pihak dalam dugaan modus, bukan sebagai tersangka. Bahan tidak menyebut status hukum Hardho maupun Harno, dan tidak menyatakan keduanya telah diperiksa atau ditetapkan sebagai tersangka. Semua keterangan ini tetap melekat pada pernyataan penyidik, bukan penilaian redaksi.",
+        "Salah satu bentuk arahan yang diduga diberikan Reza adalah meminta penyedia jasa mengajukan penawaran harga 80 persen dari harga perkiraan sendiri (HPS). Menurut penyidik dalam konferensi pers 3 Desember 2026, arahan itu ditujukan kepada penyedia jasa yang pemenangnya sudah ditentukan. Penyidik menduga arahan itu bagian dari pengondisian agar penyedia tertentu menang. Penyidik juga menyoroti praktik pemecahan paket pekerjaan. Menurutnya, pemecahan paket sudah diindikasikan untuk menghindari tender yang bebas dan terbuka. Paket yang dipersempit itu kemudian diduga diberikan kepada pihak swasta yang sudah dikondisikan sejak awal atau terafiliasi dengan pihak tertentu. Bahan tidak merinci paket mana yang dipecah dan berapa nilai masing-masing.",
+        "Pertanyaan tentang siapa yang diduga memberi suap belum terjawab lengkap. Penyidik hanya menyebut uang itu berasal dari para pihak, yakni pihak swasta yang telah dikondisikan atau terafiliasi dengan pihak tertentu. Tidak ada nama perusahaan, pemilik, atau perantara yang disebut dalam bahan. Begitu pula tidak ada keterangan tentang cara uang diserahkan atau rekening yang dipakai. Dengan demikian, identitas pemberi suap masih menjadi bagian yang belum diumumkan. Penyidik menyatakan pengembangan penyidikan masih berjalan dan tidak menutup kemungkinan adanya pihak lain yang diduga terlibat. Bahan juga tidak menyebut apakah uang Rp19,3 miliar sudah disita atau apakah ada barang bukti lain yang diamankan.",
+        "Untuk penahanan, Reza disangkakan melanggar Pasal 12 huruf a atau huruf b atau Pasal 11 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001. Penyidik menggabungkannya dengan Pasal 55 ayat (1) ke-1 KUHP yang mengatur penyertaan. Penahanan dijalani di Rutan Kelas I Jakarta Timur Cabang KPK selama 20 hari pertama, 3-22 Desember 2026. Bahan tidak menyebut apakah penahanan dapat diperpanjang, apakah Reza mengajukan keberatan, atau apakah ia menyiapkan praperadilan. Semua itu belum diumumkan, dan status penahanan masih dapat berubah.",
+        "Penahanan ini bukan awal dari perkara. Menurut penyidik, laporan pengembangan penyidikan dibuat pada 28 Maret 2024 dan surat perintah penyidikan atas nama Reza terbit pada tahun 2024 juga. Penetapan tersangka dilakukan melalui pengembangan penyidikan yang sudah berjalan, bukan penyelidikan baru. Penyidik menyebut adanya peristiwa tertangkap tangan pada tahun 2023, lalu dalam proses penyidikan ditemukan pihak lain yang diduga terlibat dan menikmati. Penetapan tersangka mengacu pada KUHAP lama dan Pasal 44 UU KPK, yang menurut penyidik membolehkan penetapan bila ada dua alat bukti cukup. Bahan tidak menjelaskan perkara tertangkap tangan 2023 itu secara rinci, termasuk siapa yang tertangkap dan apa barang buktinya.",
+        "Nama pejabat dan tersangka ditulis berbeda oleh media. Satu media menulis Direktur Penyidikan KPK Achmad Taufik Husein, media lain menulis Ahmad Taufik Husein. Nama Reza muncul sebagai Reza Maulana Maghribi di satu bahan dan Reza Maullana Maghribi di bahan lain. Keduanya merujuk pada orang dan jabatan yang sama, dengan kutipan pernyataan yang isinya serupa. Bahan tidak menjelaskan ejaan baku; perbedaan itu dicatat apa adanya. Tanggal terbit bahan juga berbeda: ada yang 3 Desember 2026 malam dan ada yang 4 Desember 2026 dini hari, tetapi peristiwanya sama, yakni konferensi pers pada 3 Desember 2026. Perbedaan ini tidak mengubah substansi dugaan.",
+        "Bahan yang tersedia tidak memuat bantahan dari Reza atau kuasa hukumnya. Tidak ada pernyataan yang membantah dugaan penerimaan Rp19,3 miliar, tidak ada penjelasan alternatif tentang pengaturan tender, dan tidak ada tanggapan atas penyebutan nama Hardho maupun Harno. Dengan demikian, sikap pihak yang disebut belum bisa dilaporkan. Ketidakadaan bantahan bukan bukti kesalahan; itu hanya berarti keterangan dari sisi lain belum tersedia dalam bahan ini. Pembaca perlu menunggu perkembangan berikutnya untuk mengetahui jawaban atas tuduhan tersebut. Bahan juga tidak menyebut apakah Reza akan mengajukan permohonan penangguhan penahanan.",
+        "Status tersangka bukan berarti terbukti bersalah. Seseorang ditetapkan tersangka oleh penyidik berdasarkan minimal dua alat bukti, dan putusan tetap berada di pengadilan. Hal ini penting: perkara masih berjalan dan penahanan baru memasuki 20 hari pertama. Dalam perkara ini, penyidik menyatakan punya dua alat bukti cukup, tetapi alat bukti tersebut tidak diuraikan secara rinci kepada publik. Pembaca sebaiknya membedakan antara tuduhan penyidik dan fakta yang nantinya diuji di persidangan. Bahan tidak memuat keterangan dari pihak Reza yang bisa menjadi penyeimbang.",
+        "Beberapa hal masih belum jelas. Bahan tidak menyebut apakah ada tersangka lain selain Reza, apakah Harno Trimadi dan Hardho telah diperiksa atau ditetapkan sebagai tersangka, dan apakah uang Rp19,3 miliar sudah disita. Rincian 13 paket yang diduga menghasilkan uang juga tidak diuraikan, begitu pula identitas penyedia jasa pemenang. Bahan tidak menjelaskan apakah nilai kerugian negara dihitung terpisah dari nilai suap. Semua detail itu belum diumumkan; laporan ini tidak bisa memastikannya. Pembaca sebaiknya tidak mengisi kekosongan itu dengan dugaan sendiri.",
+        "Perkara ini menyoroti cara pengadaan infrastruktur perkeretaapian dijalankan. Dengan 16 paket senilai Rp1,10 triliun dalam tanggung jawab satu PPK, keputusan tentang paket, peserta tender, dan harga menjadi titik rawan. Penyidik menduga ada arahan harga 80 persen dari harga perkiraan sendiri dan pemecahan paket untuk menghindari tender terbuka. Bila dugaan itu terbukti, dampaknya tidak hanya pada satu proyek, tetapi pada cara proyek sejenis dipersiapkan. Namun seluruh dugaan itu masih harus diuji, dan bahan belum memuat putusan pengadilan apa pun. Bahan juga tidak menyebut berapa nilai proyek yang terdampak.",
+        "Urutan waktu membantu memahami mengapa penahanan baru dilakukan sekarang. Menurut penyidik, ada peristiwa tertangkap tangan pada 2023, laporan pengembangan penyidikan dibuat pada 28 Maret 2024, dan surat perintah penyidikan terbit pada 2024. Penetapan tersangka datang lewat pengembangan perkara yang sedang berjalan. Bahan tidak menjelaskan mengapa penahanan baru dijalankan pada Desember 2026, apakah ada pemeriksaan tambahan, penambahan alat bukti, atau alasan lain. Celah waktu itu belum diumumkan, dan pembaca tidak bisa menyimpulkan sendiri penyebabnya. Yang tercatat, penahanan diumumkan pada konferensi pers 3 Desember 2026.",
+        "KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi. Dalam perkara ini, KPK yang melakukan penyidikan, penetapan tersangka, dan penahanan. Namun status tersangka belum berarti bersalah, dan putusan tetap berada di pengadilan. Pembaca yang jarang mengikuti media sosial dapat memantau perkembangan lewat keterangan resmi lembaga dan proses pengadilan, bukan lewat potongan pesan yang beredar. Bahan tidak menyebut jadwal pemeriksaan berikutnya atau agenda persidangan. Dengan demikian, informasi baru sebaiknya diperiksa ke sumber resmi, bukan disimpulkan dari potongan percakapan."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran KPK dalam perkara ini?",
+          "a": "KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi; dalam perkara ini KPK melakukan penyidikan, penetapan tersangka, dan penahanan.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti; status ini belum berarti bersalah dan putusan tetap berada di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Siapa yang ditahan dan apa dugaan utamanya menurut bahan latar?",
+          "a": "Reza Maulana Maghribi, PPK BTP Surabaya, terkait suap jalur kereta api DJKA Kemenhub; ia diduga menerima minimal Rp19,3 miliar dari 13 paket.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/kasus-suap-djka-jalur-kereta-kpk-tahan-ppk-btp-kelas-i-surabaya-ietE"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi KPK dan proses pengadilan; status tersangka belum berarti bersalah.",
+      "image": {
+        "url": "assets/550cad7f37.webp",
+        "credit": "kumparan.com",
+        "alt": "KPK Tahan Mantan PPK BTP Surabaya atas Dugaan Suap Tender Kereta"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kasus-suap-djka-jalur-kereta-kpk-tahan-ppk-btp-kelas-i-surabaya-ietE",
+          "published_at": "2026-12-03T18:13:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/kpk-tahan-ppk-btp-surabaya-diduga-terima-rp-19-3-m-dari-pengaturan-tender-proyek-jalur-ka-jatim-28hBBCZ60GG",
+          "published_at": "2026-12-04T04:30:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/03/337/3257831/kpk-tahan-eks-ppk-btp-jatim-diduga-terima-rp19-3-miliar-dari-proyek-kereta",
+          "published_at": "2026-12-03T23:10:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-04",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "KPK Tahan PPK BTP Surabaya, Diduga Terima Rp 19,3 M dari Pengaturan Tender Proyek Jalur KA Jatim",
+          "url": "https://kumparan.com/kumparannews/kpk-tahan-ppk-btp-surabaya-diduga-terima-rp-19-3-m-dari-pengaturan-tender-proyek-jalur-ka-jatim-28hBBCZ60GG",
+          "at": "2026-12-04T04:30:01+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "KPK Tahan Eks PPK BTP Jatim, Diduga Terima Rp19,3 Miliar dari Proyek Kereta",
+          "url": "https://news.okezone.com/read/2026/12/03/337/3257831/kpk-tahan-eks-ppk-btp-jatim-diduga-terima-rp19-3-miliar-dari-proyek-kereta",
+          "at": "2026-12-03T23:10:05+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Kasus Suap DJKA Jalur Kereta, KPK Tahan PPK BTP Kelas I Surabaya",
+          "url": "https://tirto.id/kasus-suap-djka-jalur-kereta-kpk-tahan-ppk-btp-kelas-i-surabaya-ietE",
+          "at": "2026-12-03T18:13:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_menhan_bantah_isu_pergantian_p_7ddb",
+      "angle": "Panglima dan Kapolri tinjau Wamena; belasan ribu personel tersebar di 16 kabupaten/kota.",
+      "kicker": "Nasional",
+      "title": "13.751 Personel Disebut Disiagakan di Papua, Wamena Ditinjau",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Sebanyak 13.751 prajurit disebut disiagakan di 16 kabupaten/kota, dan Wamena ditinjau Menhan bersama Panglima TNI serta Kapolri.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-04T04:51:24+07:00"
+      },
+      "body": [
+        "Angka 13.751 prajurit disebut sebagai kekuatan yang disiagakan di Papua. Kepala Penerangan Kodam (Kapendam) XVII/Cenderawasih Kolonel Inf Tri Purwanto menyebut personel itu terdiri atas prajurit organik dan yang diperbantukan (BKO) serta tersebar di 16 kabupaten/kota. CNN Indonesia menulisnya sebagai “belasan ribu personel”, sehingga angka pastinya masih perlu dikonfirmasi ke pihak berwenang. Selain kekuatan Kodam, pengamanan diperkuat satu Satuan Setingkat Kompi (SSK) dari Mabes Polri. Purwanto menyatakan kesiapan itu sebagai bentuk komitmen TNI AD membantu menciptakan rasa aman, melindungi masyarakat, dan bersinergi dengan Polri serta pemerintah daerah.",
+        "Peninjauan ke Wamena, Kabupaten Jayawijaya, Papua Pegunungan, dilakukan Menteri Pertahanan Sjafrie Sjamsoeddin setelah kerusuhan. Ia hadir bersama Panglima TNI Jenderal Agus Subiyanto, Kapolri Jenderal Suyudi Ario Seto, Kepala BIN Muhammad Herindra, dan Kepala Staf Angkatan Darat Jenderal Tandyo Budi. Bahan tidak menyebut siapa yang secara resmi memimpin rombongan; yang tercatat hanya bahwa Sjafrie meninjau langsung dan sejumlah pejabat tinggi mendampinginya. Kehadiran Panglima TNI dan Kapolri di lokasi membuat peninjauan ini dibaca sebagai penanda masuknya fase pemulihan setelah gelombang kerusuhan di sejumlah wilayah.",
+        "Di lapangan, gambaran keamanan tidak seragam. Liputan6.com menulis situasi keamanan di Papua “terpantau semakin aman dan terkendali”, tetapi tidak merinci indikator maupun lokasi yang dimaksud. Pada Kamis (3/12) dini hari, personel TNI di Nabire, Papua Tengah, mendapat lemparan batu dan tembakan saat patroli yang dimulai pukul 01.00 WIT; dua kendaraan taktis ditembaki. Dandim 1705/Nabire Letkol Arh Dwi Palwanto Tirtamentari menyebut kemungkinan keterlibatan kelompok bersenjata masih terbuka, meski pelakunya belum pasti. Ratusan warga meninggalkan rumah; 419 orang mengungsi ke Markas Yonif 753/AVT, terdiri atas 194 perempuan, 107 anak, 18 balita, delapan lansia, lima ibu hamil, dan 97 laki-laki. Tim gabungan juga mengevakuasi 10 warga yang terjebak di belakang gedung DPRK Nabire.",
+        "Polda Papua menduga gejolak dipicu informasi hoaks soal 18 mahasiswa yang tewas dalam bentrokan di Kendari, Sulawesi Tenggara. Dugaan itu muncul dari hasil patroli siber kepolisian yang menemukan provokasi di media sosial, kata Kabid Humas Polda Papua Kombes Cahyo Sukarnito. Ia menyebut gejolak terjadi di banyak tempat: Sorong, Manokwari, Kaimana, Sorong Selatan, Nabire, Pegunungan Bintang, Jayapura, Nduga, dan Wamena. Informasi bahwa Polres Sorong Selatan dibakar disebutnya sebagai bagian dari laporan yang ia terima. Perlu dicatat, dugaan ini merupakan penilaian kepolisian, bukan hasil penyelidikan yang sudah final.",
+        "Soal bantuan, bahan yang tersedia belum merinci jenis bantuan logistik, kesehatan, atau hunian yang disalurkan. Yang tercatat adalah pengamanan lokasi pengungsian dan evakuasi 10 warga ke kawasan kota. Kapendam mengimbau masyarakat tetap tenang, tidak mudah terprovokasi, dan tidak menyebarkan informasi yang belum dipastikan kebenarannya. Ia juga meminta warga memberi kepercayaan kepada aparat yang diminta mengedepankan pendekatan persuasif. Kapan operasi pemulihan resmi dimulai belum diumumkan; bahan hanya menyebut kericuhan berlangsung sejak Rabu (2/12) dan patroli di Nabire pada Kamis (3/12) pukul 01.00 WIT. Pemerintah belum merilis jadwal maupun tahapan operasi tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut Undang-Undang Nomor 2 Tahun 2002?",
+          "a": "Polri adalah alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan demi terpeliharanya keamanan dalam negeri.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Mengapa Polri disebut alat negara, bukan lembaga biasa?",
+          "a": "Sebutan itu berasal langsung dari rumusan undang-undang yang mengatur kepolisian nasional sebagai lembaga penegak hukum di Indonesia.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud frasa “situasi aman dan terkendali” dalam pemberitaan ini?",
+          "a": "Itu frasa yang dipakai sumber untuk menggambarkan keamanan di Papua; bahan tidak menyebut indikator, wilayah, atau data yang menjadi dasarnya.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8347490/percepat-pemulihan-papua-ribuan-personel-tni-polri-disiagakan"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi soal jumlah pengungsi dan jangan sebarkan kabar yang belum terverifikasi.",
+      "image": {
+        "url": "assets/9074aa5351.webp",
+        "credit": "liputan6.com",
+        "alt": "13.751 Personel Disebut Disiagakan di Papua, Wamena Ditinjau"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8347490/percepat-pemulihan-papua-ribuan-personel-tni-polri-disiagakan",
+          "published_at": "2026-12-03T11:52:28+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261203143347-12-1434605/tni-siagakan-13751-prajurit-antisipasi-situasi-panas-di-papua",
+          "published_at": "2026-12-03T15:06:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/04/340/3257849/kkb-diduga-dalang-penembakan-2-rantis-tni-saat-kerusuhan-di-nabire",
+          "published_at": "2026-12-04T01:00:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-11-20",
+      "previous_edition": "2026-12-03",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "KKB Diduga Dalang Penembakan 2 Rantis TNI saat Kerusuhan di Nabire",
+          "url": "https://news.okezone.com/read/2026/12/04/340/3257849/kkb-diduga-dalang-penembakan-2-rantis-tni-saat-kerusuhan-di-nabire",
+          "at": "2026-12-04T01:00:34+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "TNI Siagakan 13.751 Prajurit Antisipasi Situasi Panas di Papua",
+          "url": "https://www.cnnindonesia.com/nasional/20261203143347-12-1434605/tni-siagakan-13751-prajurit-antisipasi-situasi-panas-di-papua",
+          "at": "2026-12-03T15:06:27+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Percepat Pemulihan Papua, Ribuan Personel TNI-Polri Disiagakan",
+          "url": "https://www.liputan6.com/news/read/8347490/percepat-pemulihan-papua-ribuan-personel-tni-polri-disiagakan",
+          "at": "2026-12-03T11:52:28+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_as_minta_pusat_keuangan_di_bat_54f5",
+      "angle": "Permintaan perusahaan AS jadi alasan Batam-Bintan masuk opsi, tanpa keputusan resmi",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Sebut Perusahaan AS Minta Pusat Keuangan di Batam atau Bintan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut perusahaan AS meminta pusat keuangan internasional dibangun di Batam atau Bintan agar dekat Singapura, dan lokasinya belum dipilih.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-04T04:51:24+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyebut ada perusahaan asal Amerika Serikat yang meminta Indonesia membangun pusat keuangan internasional di Batam atau Bintan. Permintaan itu disampaikannya dalam acara New Asia Forum 2026 di Badung, Bali, Kamis (3/12), seperti diberitakan CNN Indonesia. Menurut Prabowo, perusahaan-perusahaan AS tersebut ingin lokasinya dekat dengan Singapura karena negara itu menawarkan akses yang lebih mudah ke berbagai hal. Yang disebut Prabowo adalah permintaan perusahaan, bukan permintaan resmi pemerintah Amerika Serikat, dan bahan tidak menyebut nama perusahaan mana pun.",
+        "Soal lokasi, Prabowo menyebut dua opsi: Batam atau Bintan. Pemerintah, katanya, masih mencari di antara keduanya mana yang paling kondusif. Artinya belum ada lokasi yang dipilih, apalagi ditetapkan. Ia juga tidak merinci apa yang dimaksud kondusif, apakah soal ketersediaan lahan, aturan, atau kedekatan dengan jalur pelayaran. Sampai pernyataan itu disampaikan, tidak ada pengumuman resmi mengenai lahan atau kawasan mana yang akan dipakai di kedua wilayah tersebut.",
+        "Pernyataan ini muncul sebagai bagian dari rencana yang lebih luas. Prabowo mengatakan sudah ada undang-undang yang memungkinkan pemerintahannya membuka pusat keuangan internasional di lebih dari satu lokasi. Salah satu lokasi yang disebut adalah Bali, dengan perkiraan pembangunan sekitar tiga tahun. Selama menunggu Bali rampung, pemerintah menyiapkan pusat keuangan internasional di Jakarta. Batam atau Bintan kemudian disebut sebagai rencana lanjutan bila pusat keuangan itu menarik minat besar.",
+        "Hingga berita ini ditulis, belum ada kesepakatan resmi yang diumumkan soal proyek di Batam atau Bintan. Bahan yang ada juga tidak memuat tanggapan dari pemerintah daerah, Badan Pengusahaan Batam, atau otoritas Bintan. Karena itu, bentuk kerja samanya belum jelas: apakah berupa investasi, lisensi, atau kemitraan dengan perusahaan AS tersebut. Begitu pula nilai investasi, jadwal, dan nama perusahaan yang disebut berminat tidak diumumkan.",
+        "Dampak bagi ekonomi dan tenaga kerja juga belum dijelaskan secara angka. Prabowo hanya menyampaikan bahwa Batam dan Bintan masuk pertimbangan karena permintaan perusahaan AS yang ingin dekat Singapura. Belum ada perkiraan berapa lapangan kerja yang tercipta atau berapa penerimaan yang diharapkan. Pembaca perlu membedakan dua hal: permintaan perusahaan yang dikutip presiden, dan keputusan pemerintah yang belum dibuat. Sampai ada pengumuman resmi, proyek ini masih berupa wacana."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dalam konteks pernyataan ini?",
+          "a": "Ia adalah Presiden Indonesia kedelapan yang menjabat sejak 2024, sebelumnya Menteri Pertahanan pada 2019-2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud Amerika Serikat dalam pemberitaan ini?",
+          "a": "AS adalah negara republik konstitusional federal berisi lima puluh negara bagian dan satu distrik federal, beribu kota Washington, D.C.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Apa inti permintaan yang diungkap Prabowo?",
+          "a": "Ada perusahaan asal Amerika Serikat yang menginginkan Indonesia membangun pusat keuangan internasional di Batam atau Bintan.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261203115349-532-1434503/prabowo-ungkap-as-minta-pusat-keuangan-dibangun-di-batam-atau-bintan"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi pemerintah dan otoritas Batam-Bintan sebelum menyimpulkan ada kesepakatan.",
+      "image": {
+        "url": "assets/7c01596ea5.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Sebut Perusahaan AS Minta Pusat Keuangan di Batam atau Bintan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261203115349-532-1434503/prabowo-ungkap-as-minta-pusat-keuangan-dibangun-di-batam-atau-bintan",
+          "published_at": "2026-12-03T12:02:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-04",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_polemik_ijazah_jokowi_di_penga_bdaf",
+      "angle": "Kesaksian Rektor UGM dan teguran hakim kepada pengacara Dokter Tifa di PN Jaktim.",
+      "kicker": "Kriminal",
+      "title": "Rektor UGM Yakin Jokowi Lulus meski Tak Melihat Ijazah Asli",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pada sidang 3 Desember 2026, Rektor UGM Ova Emilia menyatakan yakin Jokowi lulus meski tak pernah melihat ijazah aslinya.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-04T04:51:24+07:00"
+      },
+      "body": [
+        "Rektor Universitas Gadjah Mada, Ova Emilia, bersaksi sebagai saksi di Pengadilan Negeri Jakarta Timur pada Kamis, 3 Desember 2026, dalam perkara tudingan ijazah palsu yang menjerat Tifauzia Tyassuma alias Dokter Tifa. Dalam kesaksiannya, Ova menyatakan yakin Joko Widodo lulus dari UGM, meski ia mengaku tidak pernah melihat ijazah asli mantan presiden itu. Sidang itu juga diwarnai ketegangan antara majelis hakim dan pihak terdakwa, ketika Hakim Ketua Christina Endarwati menegur pengacara Dokter Tifa, Abdullah Alkatiri, karena pernyataannya dianggap melecehkan.",
+        "Ketegangan muncul saat Alkatiri meminta Ova maju ke meja majelis hakim karena kubunya ingin memperlihatkan ijazah pembanding dengan ijazah Jokowi. Ia bertanya apakah dokumen itu produk yang dikeluarkan UGM, lalu mengulang pertanyaan yang sama ketika jawaban sang rektor dianggap belum memuaskan. Ova menjawab bahwa yang tertulis di situ sesuai dengan data yang dimiliki Jokowi. Ia menjelaskan ijazah alumni UGM hanya dicetak satu kali dan langsung diserahkan usai prosesi wisuda, sehingga universitas tidak memiliki datanya dan ia menilai bukan kewenangannya untuk menjawab. Alkatiri kemudian membandingkan ijazah Jokowi dengan sejumlah ijazah pembanding dan meminta Ova memperhatikan posisi huruf A pada tulisan “Sarjana”, hal yang sebelumnya juga disorot tim hukum Roy Suryo.",
+        "Dari sisi terdakwa, Dokter Tifa menilai perkara ini melibatkan tiga alumni UGM, yakni dirinya, Jokowi, dan Roy Suryo. Ia mempertanyakan mengapa Ova tidak berinisiatif memanggil dan mempertemukan ketiganya untuk menyelesaikan polemik di lingkungan kampus. Menurutnya, rektor dapat menjadi fasilitator agar persoalan ini tidak berlarut-larut, terlebih karena perkara yang sudah bergulir di persidangan berdampak pada penggunaan dana APBN. Dalam pertanyaannya, ia menyebut polemik itu menghabiskan dana APBN miliaran, namun angka tersebut disebut tanpa rincian perhitungan dalam bahan yang tersedia.",
+        "Selain berselisih dengan majelis hakim, Dokter Tifa juga adu argumen dengan Wakil Rektor UGM Bidang Pendidikan dan Pengajaran, Wening Udasmoro, menurut laporan Sindonews. Bahan yang tersedia hanya menyebut peristiwa itu tanpa menjelaskan pokok perselisihan, urutan kejadian, maupun isi pertukaran argumennya. Karena itu belum bisa dipastikan apakah adu argumen tersebut terjadi sebelum atau sesudah teguran hakim, dan apakah keduanya membahas hal yang sama, yakni ijazah pembanding yang diperlihatkan di ruang sidang. Rincian itu belum tersedia dalam bahan.",
+        "Yang belum jelas adalah langkah berikutnya. Bahan tidak menyebutkan jadwal sidang lanjutan, agenda pemeriksaan saksi berikutnya, maupun kemungkinan pemanggilan pihak lain, termasuk Jokowi. Tidak ada pula keterangan resmi UGM di luar ruang sidang mengenai sikap universitas atas polemik ini, dan tidak dijelaskan apakah majelis hakim akan menindaklanjuti teguran kepada pengacara terdakwa. Yang tercatat hanya jalannya persidangan pada 3 Desember 2026, kesaksian rektor, pertanyaan pihak terdakwa, serta teguran hakim. Semua itu masih berlangsung, dan belum ada putusan atas perkara tudingan ijazah palsu tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Joko Widodo?",
+          "a": "Politikus dan pengusaha yang menjabat Presiden Indonesia ketujuh pada 2014–2024, sebelumnya anggota PDI-P, dan presiden pertama yang bukan berasal dari elite politik atau militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Joko_Widodo"
+          }
+        },
+        {
+          "q": "Apa itu Universitas Gadjah Mada?",
+          "a": "Perguruan tinggi negeri di Kabupaten Sleman, Daerah Istimewa Yogyakarta, yang resmi didirikan 19 Desember 1949; pada Peringkat universitas dunia QS 2026 ia berada di peringkat ke-2 Indonesia dan ke-224 dunia.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Universitas_Gadjah_Mada"
+          }
+        },
+        {
+          "q": "Apa inti kesaksian rektor UGM dalam perkara ini?",
+          "a": "Ova Emilia bersaksi di PN Jakarta Timur dan menyatakan yakin Jokowi lulus, meski ia tidak pernah melihat ijazah asli yang bersangkutan.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/tak-pernah-lihat-ijazah-asli-rektor-ugm-yakin-jokowi-lulus-ietN"
+          }
+        }
+      ],
+      "action": "Pantau jadwal sidang lanjutan di PN Jakarta Timur untuk tahu apakah rektor UGM dan pihak terkait dipanggil lagi.",
+      "image": {
+        "url": "assets/1f7bdb2711.webp",
+        "credit": "sindonews.com",
+        "alt": "Rektor UGM Yakin Jokowi Lulus meski Tak Melihat Ijazah Asli"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/tak-pernah-lihat-ijazah-asli-rektor-ugm-yakin-jokowi-lulus-ietN",
+          "published_at": "2026-12-03T19:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1779415/13/sidang-ijazah-jokowi-memanas-dokter-tifa-tak-terima-disebut-mem-bully-ugm-1796321543",
+          "published_at": "2026-12-04T01:09:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/03/337/3257814/hakim-tegur-kubu-dokter-tifa-karena-dianggap-melecehkan-rektor-ugm-ova-emilia",
+          "published_at": "2026-12-03T19:31:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-04",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Sidang Ijazah Jokowi Memanas, Dokter Tifa Tak Terima Disebut Mem-bully UGM",
+          "url": "https://nasional.sindonews.com/read/1779415/13/sidang-ijazah-jokowi-memanas-dokter-tifa-tak-terima-disebut-mem-bully-ugm-1796321543",
+          "at": "2026-12-04T01:09:54+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Tak Pernah Lihat Ijazah Asli, Rektor UGM Yakin Jokowi Lulus",
+          "url": "https://tirto.id/tak-pernah-lihat-ijazah-asli-rektor-ugm-yakin-jokowi-lulus-ietN",
+          "at": "2026-12-03T19:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_prabowo_bangun_kdmp_dan_kampun_a836",
+      "angle": "Target koperasi dan kampung nelayan sampai 2029, plus 20 sekolah berasrama standar IB.",
+      "kicker": "Nasional",
+      "title": "Prabowo Patok Target 80.000 Koperasi dan 5.000 Kampung Nelayan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut target 80.000 koperasi dan 5.000 kampung nelayan hingga 2029, serta 20 sekolah berasrama berstandar IB.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-04T04:51:24+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memaparkan sejumlah target pembangunan besar dalam pidatonya di acara New Asia Forum di Bali, Kamis (3/12/2026). Mengutip pemberitaan CNBC Indonesia, pemerintah membidik 80.000 koperasi dan 5.000 kampung nelayan hingga 2029. Dalam kesempatan yang sama, menurut pemberitaan kumparan, ia juga menyebut rencana membangun 20 sekolah berasrama baru berstandar International Baccalaureate (IB). Ketiga program itu digambarkan sebagai upaya memperkuat ekonomi rakyat, rantai pasok dan distribusi barang, kawasan pesisir, serta pendidikan. Bahan yang tersedia belum memuat rincian anggaran maupun sebaran lokasi tiap program.",
+        "Untuk koperasi, Prabowo menyebut pemerintah akan membangun 25.000 unit secara fisik hingga akhir tahun ini. Setiap koperasi direncanakan memiliki gudang, toko, bengkel, dan fasilitas pendukung lain. Menurutnya, koperasi itu akan menyalurkan barang bersubsidi langsung kepada masyarakat yang berhak menerimanya, dan digitalisasi diharapkan menghemat sekitar 40% dari potensi inefisiensi. Ia memasang target 40.000 koperasi beroperasi pada akhir 2027, lalu 80.000 koperasi pada akhir 2028 atau pertengahan 2029. Karena dua batas waktu terakhir disebut bergantian dalam pidato yang sama, tanggal pasti tercapainya target 80.000 belum tunggal.",
+        "Untuk kampung nelayan, Prabowo mengatakan Indonesia memiliki 12 juta nelayan dan keluarga nelayan yang, menurutnya, selama 81 tahun Indonesia merdeka belum tersentuh berbagai program pemerintah. Ia menyebut saat ini sudah ada 1.319 kampung nelayan yang beroperasi dan sedang dibangun hingga akhir tahun, ditambah 1.300 kapal nelayan modern. Targetnya 3.000 kampung nelayan pada akhir 2027 dan 5.000 pada akhir 2029. Dari temuan awal, pendapatan nelayan di kampung yang sudah beroperasi naik 15–20%, bahkan ada yang 60–70%. Kementerian Kelautan dan Perikanan mencatat contoh di KNMP Tongke-Tongke, Sinjai: pendapatan naik dari Rp4 juta ke Rp7 juta per bulan dan harga ikan naik 50% menjadi Rp45.000 per kilogram.",
+        "Di bidang pendidikan, Prabowo menyebut pada 2029 akan ada 514 sekolah berasrama, ditambah sekolah unggulan di 514 kabupaten dan kota. Program itu dilengkapi 20 sekolah berasrama baru berstandar IB yang lulusannya disiapkan menembus universitas terbaik dunia. Sekolah unggulan daerah disebut sebagai lapisan kedua dengan mutu yang tetap diperkuat, meski sasarannya tidak setinggi sekolah berstandar IB. Pemerintah juga menyiapkan sekolah bagi masyarakat kurang mampu dan pelatihan kerja untuk mengisi lowongan di luar negeri, seperti tukang las, anjungan minyak lepas pantai, dan pabrik.",
+        "Yang belum jelas, bahan tidak memuat anggaran, sumber dana, sebaran lokasi, maupun nama lembaga pelaksana untuk ketiga program itu. Bahan juga tidak menjelaskan asal singkatan KDMP yang dipakai pada topik, atau apakah istilah itu merujuk pada program koperasi yang sama. Keterangan soal tenggat resmi pun belum tunggal, karena target 80.000 koperasi disebut untuk akhir 2028 atau pertengahan 2029. Langkah berikutnya yang bisa dipantau adalah realisasi 25.000 koperasi fisik hingga akhir tahun serta perkembangan 1.319 kampung nelayan yang disebut sudah beroperasi atau sedang dibangun."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer Indonesia yang menjabat Presiden Indonesia kedelapan sejak 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Prabowo sebelum menjadi presiden?",
+          "a": "Menteri Pertahanan ke-26 pada 2019–2024 di bawah Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa target besar yang diringkas dalam bahan pendukung?",
+          "a": "Pembangunan 80.000 koperasi dan 5.000 kampung nelayan hingga 2029.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261203130744-4-790834/prabowo-mau-bangun-80000-kdmp-5000-kampung-nelayan-ini-alasannya"
+          }
+        }
+      ],
+      "action": "Catat tenggat tiap program dan pantau realisasi 25.000 koperasi fisik hingga akhir tahun.",
+      "image": {
+        "url": "assets/5f99e8b6f8.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Patok Target 80.000 Koperasi dan 5.000 Kampung Nelayan"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261203130744-4-790834/prabowo-mau-bangun-80000-kdmp-5000-kampung-nelayan-ini-alasannya",
+          "published_at": "2026-12-03T13:28:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/prabowo-mau-bangun-20-sekolah-asrama-berstandar-internasional-28gzhvpj4k2",
+          "published_at": "2026-12-04T03:00:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-04",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Prabowo Mau Bangun 20 Sekolah Asrama Berstandar Internasional",
+          "url": "https://kumparan.com/kumparanbisnis/prabowo-mau-bangun-20-sekolah-asrama-berstandar-internasional-28gzhvpj4k2",
+          "at": "2026-12-04T03:00:06+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Mau Bangun 80.000 KDMP dan 5.000 Kampung Nelayan, Ini Alasannya",
+          "url": "https://www.cnbcindonesia.com/news/20261203130744-4-790834/prabowo-mau-bangun-80000-kdmp-5000-kampung-nelayan-ini-alasannya",
+          "at": "2026-12-03T13:28:31+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_momen_prabowo_jabat_tangan_gib_acb8",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Prabowo Soal Senyum di Tengah Kesulitan",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 290 komentar di reddit untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “https://i.redd.it/mz1a6hu1od5i1.jpeg” “Sama, langsung di remove + diwarning.” “Entah kenapa yang modelan gini tuh malah panjang umur biasanya. I really hope the universe”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261203100228-532-1434428/prabowo-saya-bangga-warga-ri-masih-bisa-senyum-meski-hidup-sulit",
+          "published_at": "2026-12-03T10:12:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261203101424-536-1434433/prabowo-sebut-rakyat-ri-salah-satu-warga-paling-bahagia-di-dunia",
+          "published_at": "2026-12-03T10:35:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ybve1q/prabowo_minta_waktu_2_tahun_lagi_buktikan/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ybtnoq/prabowo_sebut_rakyat_indonesia_adalah_orang/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-04",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "reddit",
+        "count": 290
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "DealApprehensive9745",
+          "platform": "reddit",
+          "text": "https://i.redd.it/mz1a6hu1od5i1.jpeg",
+          "score": 11
+        },
+        {
+          "author": "Equivalent-Dingo8309",
+          "platform": "reddit",
+          "text": "Sama, langsung di remove + diwarning.",
+          "score": 5
+        },
+        {
+          "author": "PeonyBerryBliss",
+          "platform": "reddit",
+          "text": "Entah kenapa yang modelan gini tuh malah panjang umur biasanya. I really hope the universe proves me wrong tho.. pls",
+          "score": 3
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di reddit (290); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo Sebut Rakyat RI Salah Satu Warga Paling Bahagia di Dunia",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261203101424-536-1434433/prabowo-sebut-rakyat-ri-salah-satu-warga-paling-bahagia-di-dunia",
+          "at": "2026-12-03T10:35:50+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ybve1q/prabowo_minta_waktu_2_tahun_lagi_buktikan/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_04",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah Diperiksa, Dua Menyangkut Nama Tokoh",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada pemeriksaan 4 Desember 2026, tiga klaim beredar dinyatakan salah oleh TurnBackHoax. Klaim pertama menyebut Indonesia resmi mundur dan memboikot SEA Games 2027; faktanya Indonesia tidak menyatakan mundur ataupun memboikot ajang tersebut. Klaim kedua berupa foto kartu tanda anggota PSI atas nama Dian Sastro; nama Dian Sastro tidak tercantum dalam struktur DPP PSI. Klaim ketiga menyeret Listyo Sigit dalam kasus pemberantasan mafia solar bersubsidi; tidak ditemukan informasi valid dari sumber kredibel maupun pernyataan resmi yang menyatakan keterlibatan itu.",
+        "Pola yang terlihat: dua dari tiga klaim menempelkan nama figur publik ke entitas atau perkara yang tidak terkait. Nama Dian Sastro dipasangkan dengan keanggotaan partai, sedangkan nama Listyo Sigit dipasangkan dengan kasus penyelundupan solar bersubsidi. Sisanya menyangkut kebijakan olahraga nasional, yakni SEA Games 2027. Ketiganya sama-sama berlabel salah dan berasal dari satu media pemeriksa fakta yang sama.",
+        "Sebaiknya pembaca menahan diri sebelum meneruskan pesan semacam ini. Periksa apakah klaim menyebut pernyataan resmi atau sumber kredibel, lalu bandingkan dengan keterangan lembaga terkait dan hasil pemeriksaan fakta. Nama tokoh yang dikenal luas bukan bukti kebenaran isi pesan."
+      ],
+      "action": "Periksa klaim ke sumber resmi dan media pemeriksa fakta sebelum meneruskannya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-04T04:51:24+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-04",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Indonesia Resmi Mundur dan Memboikot SEA Games 2027",
+          "verdict": "salah",
+          "reason": "Indonesia tidak menyatakan mundur ataupun memboikot SEA Games 2027.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37598-salah-indonesia-resmi-mundur-dan-memboikot-sea-games-2027"
+        },
+        {
+          "claim": "Foto Kartu Tanda Anggota PSI atas Nama Dian Sastro",
+          "verdict": "salah",
+          "reason": "Nama Dian Satro tidak tercantum dalam struktur DPP PSI.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37606-salah-foto-kartu-tanda-anggota-psi-atas-nama-dian-sastro"
+        },
+        {
+          "claim": "Listyo Sigit Terseret dalam Kasus Pemberantasan Mafia Solar Bersubsidi",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid dari sumber kredibel ataupun pernyataan resmi yang menyatakan bahwa Listyo Sigit terlibat dalam penyelundupan solar bersubsidi.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37609-salah-listyo-sigit-terseret-dalam-kasus-pemberantasan-mafia-solar-bersubsidi"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim menempelkan nama figur publik ke entitas atau perkara yang tidak terkait, sehingga pesan tampak kredibel."
+    }
+  ]
+}
