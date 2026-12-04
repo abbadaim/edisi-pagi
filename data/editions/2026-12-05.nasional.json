@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-05",
+  "scope": "nasional",
+  "published_at": "2026-12-05T05:46:09+07:00",
+  "coverage": {
+    "from": "2026-12-04T05:46:09+07:00",
+    "to": "2026-12-05T05:46:09+07:00"
+  },
+  "generated_at": "2026-12-05T05:46:09+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 17,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_jokowi_bantah_kasus_makar_deb7",
+      "angle": "Bareskrim sita 14 kendaraan, periksa ulang Tedjo dalam kasus dugaan makar",
+      "kicker": "Kriminal",
+      "title": "Bareskrim Sita 14 Kendaraan dan Puluhan Ponsel Kasus Dugaan Makar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bareskrim Polri menyita 14 kendaraan dan puluhan ponsel serta memeriksa ulang Brigjen Tedjo Kusumo pada 4 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-05T05:46:09+07:00"
+      },
+      "body": [
+        "Pada Jumat, 4 Desember 2026, Direktorat Tindak Pidana Umum Bareskrim Polri menyita sejumlah kendaraan yang disebut digunakan kelompok dugaan makar untuk melakukan pengintaian. Kendaraan itu telah tiba di Gedung Bareskrim, Mabes Polri, Jakarta. Penyitaan ini menjadi bagian dari kasus yang lebih besar: enam anggota polisi telah ditetapkan sebagai tersangka, dan salah satunya, Brigjen Tedjo Kusumo, kembali diperiksa pada hari yang sama. Bareskrim juga menyita 14 kendaraan serta puluhan ponsel. Namun, hingga keterangan terbaru, asal barang bukti dan lokasi penyitaan belum diuraikan secara rinci. Bareskrim belum memerinci berapa banyak ponsel dan laptop yang disita. Keterangan resmi lengkap dijanjikan dalam konferensi pers.",
+        "Direktur Tindak Pidana Umum Bareskrim Polri, Brigjen Susatyo Purnomo Condro, mengatakan kendaraan tersebut dipakai untuk surveillance. “Barang bukti kendaraan surveillance yang digunakan oleh kelompok makar sudah disita dan tiba di Bareskrim Polri,” kata Susatyo kepada wartawan, Jumat (4/12). Ia belum menjelaskan dari siapa kendaraan itu disita dan mengapa kendaraan itu penting bagi penyidikan. Jawaban atas pertanyaan itu dijanjikannya pada konferensi pers. Sumber lain menyebut kendaraan itu diduga dipakai untuk pembuntutan dan pengintaian terhadap pihak tertentu, tetapi tidak merinci siapa yang dimaksud.",
+        "Kasus ini bermula dari dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto. Bareskrim menyebut perkara makar sebagai pengembangan dari kasus tersebut. Enam anggota polisi ditetapkan sebagai tersangka. Empat di antaranya disebut sebagai pelaku penyadapan: eks Kapolri Jenderal Listyo Sigit Prabowo, eks Kadiv TIK Irjen Slamet Uliandi, eks Kadivkum Polri Irjen Ahrie Sonta Nasution, dan eks Direktur Tindak Pidana Narkoba Bareskrim Polri Irjen Eko Hadi Santoso. Dua tersangka lain adalah eks Direktur Intelijen Densus 88 Antiteror Polri Brigjen Tedjo Kusumo dan eks Direktur Kriminal Umum Polda Metro Jaya Kombes Iman Imanuddin. Semua nama dan jabatan itu disebut dalam keterangan Bareskrim yang dikutip media.",
+        "Hubungan antara penyadapan dan dugaan makar belum dijelaskan secara rinci. Bareskrim menyebut perkara makar sebagai pengembangan dari penyadapan ilegal, tetapi bahan tidak menguraikan bagaimana temuan penyadapan mengarah ke dugaan perencanaan makar. Empat tersangka disebut sebagai pelaku penyadapan, sedangkan dua lainnya berasal dari Densus 88 dan Polda Metro Jaya. Penyidik belum membeberkan pembagian peran atau bukti yang menghubungkan kedua kelompok. Rangkaian peristiwanya masih berupa garis besar. Bahan juga tidak menjelaskan apakah penyadapan dan dugaan makar akan disidangkan sebagai satu perkara atau dipisah.",
+        "Selain menetapkan tersangka, Polri menjatuhkan sanksi Pemberhentian Tidak Dengan Hormat (PTDH) kepada enam anggota polisi tersebut. Mereka adalah Listyo, Ahrie Sonta, Eko Hadi, Slamet, Iman, dan Tedjo. Dua anggota Densus 88 Antiteror Polri, Kombes Chairul Anam dan AKBP Guntur Yayus Putra, juga di-PTDH. Menurut keterangan Bareskrim, keduanya membantu Tedjo melakukan pengintaian terhadap pejabat negara yang tidak terkait terorisme. Bahan tidak menjelaskan apakah pengintaian yang dilakukan Tedjo dan dua anggota Densus 88 itu merupakan bagian dari dugaan makar atau tindakan terpisah. Namun, bahan belum memuat rincian peran masing-masing tersangka.",
+        "Bareskrim menyebut aksi makar itu telah direncanakan sejak Presiden Prabowo Subianto belum dilantik. Tujuannya, menurut penyidik, adalah mempertahankan jabatan Kapolri. Pernyataan itu disampaikan sebagai bagian dari konstruksi kasus, bukan putusan pengadilan. Bahan yang tersedia belum memuat bukti apa pun yang diajukan penyidik untuk mendukung klaim tersebut, misalnya dokumen, komunikasi, atau keterangan saksi. Publik belum bisa menilai seberapa kuat dugaan itu. Yang tercatat dalam bahan hanyalah pernyataan Bareskrim bahwa perencanaan berlangsung sebelum pelantikan Prabowo. Bahan juga tidak menjelaskan siapa yang dimaksud dengan “kelompok makar” selain enam tersangka.",
+        "Rincian barang bukti kendaraan cukup spesifik. Bareskrim menyita 14 kendaraan: lima mobil dan sembilan sepeda motor. Lima mobil itu adalah Toyota Rush, Toyota Corolla Altis, Daihatsu Terios, Nissan Kicks, dan Honda HRV. Sembilan sepeda motor terdiri dari empat Yamaha Aerox dan lima Vario Evo. Selain kendaraan, penyidik menyita puluhan ponsel yang disebut digunakan tim surveillance untuk memetakan kelompok yang menurut mereka perlu diprofilkan. Susatyo menyebutnya “handphone kerja”. Laptop juga termasuk barang yang disita. Lokasi penyitaan belum dirinci; sebagian kendaraan sempat dibawa dengan towing dan disebut tidak berada di Jakarta.",
+        "Angka-angka dalam bahan perlu dibaca berlapis. Satu kendaraan disebut khusus sebagai kendaraan surveillance yang tiba di Bareskrim. Secara keseluruhan, penyidik menyebut 14 kendaraan yang terdiri dari lima mobil dan sembilan sepeda motor. Bahan latar merangkumnya sebagai lima mobil dan sembilan motor, sedangkan laporan lain menampilkan deretan kendaraan itu di Gedung Bareskrim. Tidak ada pertentangan angka di sini: yang satu menyoroti fungsi kendaraan, yang lain menghitung total barang bukti. Yang belum dijelaskan adalah kendaraan mana yang dipakai untuk pengintaian dan siapa pemiliknya.",
+        "Pada Jumat sore, Tedjo Kusumo kembali menjalani pemeriksaan. Ia tiba di Gedung Bareskrim sekitar pukul 17.09 WIB dengan pengawalan ketat personel Brimob bersenjata lengkap. Tedjo dibawa menggunakan kendaraan taktis Brimob, mengenakan topi dan masker, dengan tangan terborgol. Susatyo membenarkan pemeriksaan itu. “Pemeriksaan kembali tsk TK,” katanya singkat. Tidak ada keterangan tentang materi pemeriksaan, daftar pertanyaan, atau apakah Tedjo akan ditahan. Bahan juga tidak memuat pernyataan Tedjo atau kuasa hukumnya. Alasan pasti pemeriksaan ulang belum bisa dijelaskan dari bahan yang ada.",
+        "Untuk memahami konteks penyadapan, bahan latar menyebut aturan dasarnya. Penyadapan hanya sah jika dilakukan aparat penegak hukum dengan izin pengadilan dalam perkara tertentu, seperti korupsi dan narkotika. Penyadapan tanpa dasar hukum dapat dipidana. Dalam kasus ini, Bareskrim menuding penyadapan dilakukan secara ilegal terhadap Presiden. Namun, bahan belum memuat putusan pengadilan atau hasil pemeriksaan yang menyimpulkan siapa yang secara hukum terbukti bersalah. Yang ada adalah status tersangka dan proses penyidikan. Bahan ini belum bisa dipakai untuk menyimpulkan siapa yang terbukti bersalah.",
+        "Listyo Sigit Prabowo adalah eks Kapolri yang masuk daftar tersangka. Bahan latar menyebutnya sebagai jenderal polisi yang menjabat Kapolri sejak 2021 dan mantan ajudan Presiden Joko Widodo. Ia pernah memimpin Bareskrim. Pada November 2026, ia ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal. Latar belakang itu menjelaskan posisi Listyo dalam daftar tersangka: ia bukan hanya perwira lain, tetapi juga mantan Kapolri. Meski begitu, bahan tidak memuat pembelaan atau bantahan dari Listyo, dan tidak menjelaskan kapan tepatnya ia berhenti dari jabatan Kapolri.",
+        "Nama Jokowi juga muncul dalam bahan, tetapi bukan sebagai pihak yang dimintai tanggapan. Bahan latar menyebut Joko Widodo sebagai Presiden Indonesia periode 2014–2024 dan politikus PDI-P. Keterangan lain menyebut Listyo sebagai mantan ajudannya. Namun, bahan yang tersedia tidak memuat pernyataan Jokowi yang membantah keterlibatan dalam penyadapan atau dugaan makar. Klaim bahwa Jokowi telah membantah keterlibatan tidak dapat diverifikasi dari bahan ini. Kalimat itu sebaiknya tidak dibaca sebagai dukungan atau penolakan terhadap klaim apa pun; ia hanya menunjukkan batas informasi yang tersedia.",
+        "Keterangan resmi menjadi penting: bahan yang ada sebagian besar berupa kutipan singkat. Beberapa laporan hanya memuat satu atau dua kalimat, seperti keterangan bahwa kendaraan diduga dipakai untuk pembuntutan. Laporan lain memuat rincian barang bukti, tetapi tidak menyebut lokasi penyitaan. Perbedaan kelengkapan itu bukan pertentangan, melainkan tanda bahwa informasi masih berkembang. Pembaca sebaiknya membandingkan beberapa laporan dan menunggu konferensi pers sebelum menarik kesimpulan. Tanpa dokumen atau keterangan saksi yang dibuka, rangkaian peristiwa masih sulit dipastikan urutannya.",
+        "Yang belum jelas masih panjang. Bareskrim belum mengungkap dari siapa kendaraan dan ponsel disita, di mana lokasi penyitaan, dan bagaimana barang bukti itu terhubung dengan masing-masing tersangka. Penyidik juga belum merinci peran enam tersangka dalam dugaan perencanaan makar. Apakah ada tersangka lain dan apakah Jokowi akan dimintai keterangan, tidak dijawab dalam bahan. Bahan hanya menyebut bahwa perkembangan lengkap akan disampaikan dalam konferensi pers. Sampai saat itu, sebagian besar informasi publik masih berupa pernyataan lisan pejabat kepolisian, bukan dokumen atau putusan. Beberapa pertanyaan itu baru bisa dijawab jika penyidik membuka dokumen atau keterangan saksi.",
+        "Langkah berikutnya adalah menunggu konferensi pers Bareskrim dan kelanjutan pemeriksaan Tedjo. Bareskrim juga masih perlu merampungkan konstruksi kasus, termasuk menghubungkan barang bukti dengan dugaan peran para tersangka. Publik dapat memantau apakah penyidik akan membeberkan lokasi penyitaan, asal barang, dan pihak yang dimintai keterangan. Untuk sementara, yang bisa dipastikan dari bahan adalah: 14 kendaraan dan puluhan ponsel disita, enam anggota polisi menjadi tersangka, dan Tedjo diperiksa ulang pada 4 Desember 2026. Selebihnya, termasuk soal klaim bantahan Jokowi, masih menunggu keterangan resmi."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo dalam kasus ini?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021, mantan ajudan Presiden Joko Widodo, dan pernah memimpin Bareskrim; pada November 2026 ia ditetapkan sebagai tersangka dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa syarat penyadapan yang sah menurut bahan latar?",
+          "a": "Penyadapan hanya sah bila dilakukan aparat penegak hukum dengan izin pengadilan dalam perkara tertentu, seperti korupsi dan narkotika; penyadapan tanpa dasar hukum dapat dipidana.",
+          "source": {
+            "outlet": "UU ITE",
+            "url": "https://www.kominfo.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Joko Widodo?",
+          "a": "Politikus dan pengusaha yang menjabat Presiden Indonesia 2014–2024; sebelumnya anggota PDI-P dan presiden pertama yang bukan berasal dari elite politik atau militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Joko_Widodo"
+          }
+        }
+      ],
+      "action": "Pantau konferensi pers Bareskrim dan keterangan resmi berikutnya sebelum menyimpulkan keterlibatan pihak mana pun.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8348318/bareskrim-sita-5-mobil-dan-9-motor-terkait-kasus-makar",
+          "published_at": "2026-12-04T14:20:53+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261204125619-12-1434941/bareskrim-sita-5-mobil-pengintai-dan-9-motor-terkait-kasus-makar",
+          "published_at": "2026-12-04T13:04:38+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/04/337/3257988/dikawal-brimob-dan-tangan-terborgol-brigjen-tedjo-kembali-diperiksa-bareskrim",
+          "published_at": "2026-12-04T17:46:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Bareskrim menyita 14 kendaraan dan puluhan ponsel tim surveillance, sementara pemeriksaan ulang Brigjen Tedjo Kusumo berlanjut.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "3",
+          "label": "halaman"
+        },
+        {
+          "value": "3",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Dikawal Brimob dan Tangan Terborgol, Brigjen Tedjo Kembali Diperiksa Bareskrim",
+          "url": "https://news.okezone.com/read/2026/12/04/337/3257988/dikawal-brimob-dan-tangan-terborgol-brigjen-tedjo-kembali-diperiksa-bareskrim",
+          "at": "2026-12-04T17:46:30+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Bareskrim Sita 5 Mobil dan 9 Motor Terkait Kasus Makar",
+          "url": "https://www.liputan6.com/news/read/8348318/bareskrim-sita-5-mobil-dan-9-motor-terkait-kasus-makar",
+          "at": "2026-12-04T14:20:53+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Bareskrim Sita 5 Mobil Pengintai dan 9 Motor Terkait Kasus Makar",
+          "url": "https://www.cnnindonesia.com/nasional/20261204125619-12-1434941/bareskrim-sita-5-mobil-pengintai-dan-9-motor-terkait-kasus-makar",
+          "at": "2026-12-04T13:04:38+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_selain_gibran_ini_daftar_pemim_8cc6",
+      "angle": "Lima ketetapan disiapkan untuk paripurna 11 Desember; satu di antaranya soal Gibran.",
+      "kicker": "Nasional",
+      "title": "MPR Disebut Finalisasi TAP Pemberhentian Gibran, Dibacakan 11 Desember",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Rancangan TAP pemberhentian Gibran dijadwalkan dibacakan pada rapat paripurna MPR 11 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 5,
+          "independent_owners": 5,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-05T05:46:09+07:00"
+      },
+      "body": [
+        "MPR menyiapkan ketetapan khusus untuk menindaklanjuti surat pengunduran diri Gibran Rakabuming Raka dari kursi wakil presiden. Ketetapan itu dijadwalkan dibacakan pada 11 Desember 2026. Isi rancangannya disebut sudah dirumuskan oleh tim perumus Panitia Ad Hoc dalam rapat pada Kamis malam, 3 Desember 2026. Ketetapan ini menjadi satu dari lima ketetapan yang sedang disiapkan MPR untuk rapat paripurna pemilihan wakil presiden pada tanggal yang sama. Menurut pemberitaan, isi ketetapan selanjutnya akan dibawa ke rapat paripurna untuk dibacakan. Sampai bahan ini disusun, belum ada keterangan bahwa ketetapan tersebut sudah dibacakan atau disahkan.",
+        "Sudding, dikutip dari CNN Indonesia, mengatakan bahwa mundurnya Gibran bukan semata-mata karena keikhlasan atau kesadaran sendiri. Menurutnya, ada banyak hal yang melatarbelakangi keputusan itu. Karena itu, MPR perlu mencatat rentetan peristiwa ke dalam pertimbangan ketetapan. Ia menyebut dinamika hukum, dinamika politik, dan dimensi sosial sebagai bagian dari latar yang harus dimuat. Pernyataan itu disampaikan kepada wartawan pada Jumat, 4 Desember 2026. Bahan tidak memuat uraian lengkap Sudding tentang setiap dimensi tersebut, sehingga rincian alasannya belum diketahui.",
+        "Rentetan itu dimulai dari Putusan Mahkamah Konstitusi nomor 01/PHPU.PRES-XXIV/2026. Putusan tersebut menyatakan tidak ditemukan bukti Gibran memiliki ijazah setara SMA sebagai persyaratan Pilpres 2024. Putusan kasasi Mahkamah Agung nomor 742 K/TUN/2026 kemudian memperkuat putusan MK. Dalam amar putusan MA, surat keterangan penyetaraan ijazah Gibran yang menjadi syarat pencalonan dinyatakan batal. Panitia Ad Hoc MPR akan memasukkan putusan MK hingga MA ke dalam rancangan ketetapan. Bahan tidak memuat salinan lengkap kedua putusan, jadi pertimbangan hakim secara rinci belum dapat diuraikan.",
+        "Rentetan berikutnya adalah pencabutan surat keterangan penyetaraan pendidikan setingkat SMA milik Gibran oleh Kementerian Pendidikan Dasar dan Menengah. Setelah itu, muncul gejolak politik di DPR. Sebanyak 120 anggota DPR dari berbagai fraksi meneken dokumen Hak Menyatakan Pendapat untuk memakzulkan Gibran. Sehari setelah dokumen itu ditandatangani, Gibran menyerahkan surat pengunduran diri kepada pimpinan MPR pada Kamis, 12 November 2026. MPR kemudian menjadikan peristiwa-peristiwa itu bagian dari pertimbangan ketetapan. Bahan tidak menjelaskan isi lengkap dokumen HMP maupun proses penandatanganannya.",
+        "Bahan tidak menjelaskan kaitan antara dokumen HMP dan TAP pemberhentian. Dalam rentetan yang disebut Sudding, HMP dari 120 anggota DPR muncul sebelum surat pengunduran diri Gibran, sedangkan TAP disiapkan setelah surat itu. Bahan tidak menyebut apakah HMP menjadi dasar TAP, apakah TAP merespons HMP, atau apakah keduanya berjalan sebagai dua jalur terpisah. Bahan juga tidak menyebut status HMP setelah Gibran mengundurkan diri. Karena itu, kaitan formal antara HMP dan TAP belum dapat dipastikan dari bahan ini.",
+        "Selain ketetapan tentang pemberhentian Gibran, MPR menyiapkan empat rancangan ketetapan lain. Keempatnya adalah ketetapan tentang penetapan dua nama calon wakil presiden, tata cara dan mekanisme pemilihan wakil presiden, ketetapan wakil presiden terpilih, serta pelantikan wakil presiden terpilih. Semua rancangan itu disiapkan menjelang rapat paripurna 11 Desember. Dengan demikian, pembacaan TAP Gibran berjalan bersamaan dengan agenda pemilihan wakil presiden. Bahan tidak merinci isi keempat rancangan lain, termasuk siapa calon yang akan ditetapkan.",
+        "Dengan demikian, paripurna 11 Desember bukan hanya agenda tentang Gibran. Ada empat rancangan ketetapan lain yang ikut disiapkan, mulai dari penetapan calon wakil presiden hingga pelantikan wakil presiden terpilih. Bahan tidak menjelaskan urutan pembahasan kelima ketetapan tersebut. Bahan juga tidak menyebut apakah pembacaan TAP pemberhentian dilakukan sebelum atau sesudah pemilihan wakil presiden. Posisi TAP Gibran dalam keseluruhan agenda paripurna masih belum jelas. Yang disebut hanya bahwa kelima ketetapan sedang dirancang untuk paripurna pada tanggal tersebut.",
+        "Sudding menegaskan Gibran tidak perlu datang ke rapat paripurna dan tidak perlu menandatangani ketetapan itu. Alasannya, ketetapan dibuat untuk menjawab pernyataan dalam surat pengunduran diri Gibran. Surat bertanggal 12 November itu memohon kepada MPR agar permohonan Gibran ditindaklanjuti. Menurut Sudding, MPR menjawab surat itu melalui ketetapan, bukan melalui kehadiran atau tanda tangan Gibran. Bahan tidak memuat salinan surat pengunduran diri, sehingga bunyi permohonan Gibran tidak dapat dikutip secara lengkap.",
+        "Ketua Pelaksana Harian Panitia Ad Hoc, Benny K. Harman, mengatakan ketetapan ini merupakan produk hukum. Karena itu, ketetapan harus memuat alasan sosio-politis, sosio-historis, filosofis, dan yuridis. Ia menyampaikan hal itu dalam rapat pada Senin, 30 November 2026. Sebelumnya, isi ketetapan tentang pemberhentian Gibran juga sudah disampaikan dalam rapat tersebut. Pernyataan itu dapat dibaca sebagai penegasan bahwa MPR ingin membangun dasar pertimbangan yang lebih luas daripada sekadar surat pengunduran diri. Bahan tidak memuat bunyi lengkap pertimbangan tersebut.",
+        "Mengenai dokumen yang diverifikasi tim MPR, bahan tidak merinci prosedur atau daftar dokumennya. Bahan juga tidak menyebut siapa pihak yang menandatangani ketetapan, selain penegasan bahwa Gibran tidak diminta menandatanganinya. Yang tercatat adalah tim perumus Panitia Ad Hoc merumuskan isi TAP pada rapat 3 Desember, sementara Benny K. Harman menyampaikan isi ketetapan dalam rapat 30 November. Rincian mengenai verifikasi dokumen dan daftar penanda tangan dengan demikian belum jelas. Bahan hanya menyebut surat pengunduran diri, putusan MK, putusan MA, pencabutan surat keterangan, dan dokumen HMP sebagai bagian dari rentetan peristiwa.",
+        "Jadwal pembacaan disebut 11 Desember 2026. Tanggal itu sama dengan rapat paripurna pemilihan wakil presiden yang sedang disiapkan MPR. Satu bahan menyebut ketetapan dijadwalkan dibacakan pada 11 Desember 2026, sedangkan bahan lain menyebut rapat paripurna pemilihan wakil presiden 11 Desember mendatang. Keduanya merujuk pada tanggal yang sama, tanpa perbedaan angka atau bulan. Bahan tidak menyebut jam atau urutan pembacaan TAP dalam paripurna. Bahan juga tidak menyebut apakah pembacaan dilakukan sebelum atau sesudah pemilihan wakil presiden.",
+        "Soal dasar hukum, bahan menyebut dua putusan pengadilan sebagai bagian pertimbangan, yaitu Putusan MK nomor 01/PHPU.PRES-XXIV/2026 dan Putusan MA nomor 742 K/TUN/2026. Bahan juga menyebut pencabutan surat keterangan penyetaraan ijazah oleh Kemendikdasmen dan dokumen HMP dari 120 anggota DPR. Akan tetapi, bahan tidak menyebut pasal tertentu dalam UUD 1945 atau pasal Tata Tertib MPR yang dipakai untuk menyusun TAP. Bahan lain menyebut UU MD3 dan Tata Tertib MPR, tetapi hanya dalam konteks dorongan voting tertutup oleh pimpinan DPD, bukan sebagai dasar pasal TAP. Karena itu, dasar hukum berupa pasal belum dapat dipastikan dari bahan ini.",
+        "Bahan tidak memuat pernyataan sikap Gibran maupun kuasa hukumnya. Yang tercatat hanyalah bahwa Gibran menyerahkan surat pengunduran diri kepada pimpinan MPR pada 12 November 2026. Sudding juga mengatakan Gibran tidak perlu hadir atau menandatangani ketetapan. Namun, pernyataan itu adalah keterangan Sudding, bukan pernyataan sikap Gibran atau tim kuasa hukumnya. Bahan tidak memuat kutipan langsung dari Gibran, kuasa hukum, atau juru bicaranya. Sampai bahan ini disusun, tanggapan resmi Gibran dan kuasa hukumnya belum tersedia.",
+        "Putusan MK yang menjadi dasar pemberhentian menyatakan tidak ditemukan bukti Gibran memiliki ijazah setara SMA sebagai syarat Pilpres 2024. Putusan itu kemudian diperkuat oleh putusan kasasi MA. Amar MA menyatakan surat keterangan penyetaraan ijazah Gibran sebagai syarat pencalonan batal. Setelah itu, Kemendikdasmen mencabut surat keterangan penyetaraan pendidikan setingkat SMA milik Gibran. Rangkaian putusan dan pencabutan itu disebut akan masuk ke dalam pertimbangan TAP MPR. Bahan tidak memuat amar lengkap atau pertimbangan hukum hakim secara terperinci.",
+        "Agenda 11 Desember juga diwarnai dorongan agar pemilihan wakil presiden dilakukan melalui voting tertutup. Pimpinan DPD mendorong mekanisme itu dengan alasan sesuai dengan Konstitusi, UU MD3, dan Tata Tertib MPR. Dorongan tersebut menyinggung polemik Gibran. Bahan tidak menjelaskan apakah voting tertutup itu akan dipakai dalam paripurna atau bagaimana kaitannya dengan pembacaan TAP pemberhentian. Informasi itu masih berupa dorongan, bukan keputusan yang sudah final. Bahan juga tidak menyebut siapa saja pihak di DPD yang mendorong mekanisme tersebut.",
+        "Dengan demikian, yang bisa dipastikan dari bahan adalah tahap penyiapan, bukan hasil akhir. MPR menyiapkan rancangan TAP, isinya dirumuskan tim perumus, dan pembacaan direncanakan pada 11 Desember 2026. Bahan tidak menyebut apakah TAP sudah disetujui dalam rapat paripurna, berapa lama pembahasannya, atau apakah ada kemungkinan jadwal bergeser. Bahan juga tidak memuat daftar penanda tangan dan tidak memuat pernyataan Gibran atau kuasa hukumnya. Semua rincian itu masih menunggu keterangan resmi berikutnya. Pembaca perlu membedakan antara rancangan yang sedang disiapkan dan ketetapan yang sudah dibacakan.",
+        "Yang paling konkret dari pemberitaan ini adalah rangkaian peristiwa yang akan dicatat MPR: putusan MK, putusan MA, pencabutan surat keterangan penyetaraan ijazah, dokumen HMP dari 120 anggota DPR, dan surat pengunduran diri Gibran. Rentetan itu disebut menjadi bahan pertimbangan ketetapan yang akan dibacakan pada 11 Desember. Namun, belum ada keterangan bahwa ketetapan sudah disahkan, dan belum ada pernyataan resmi Gibran atau kuasa hukumnya. Karena itu, perkembangan berikutnya yang perlu dipantau adalah pembacaan di paripurna dan penjelasan resmi mengenai isi serta penanda tangan ketetapan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Gibran Rakabuming Raka?",
+          "a": "Gibran Rakabuming Raka adalah Wakil Presiden RI sejak 2024. Sebelumnya ia Wali Kota Surakarta dan pengusaha, serta disebut sebagai putra Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wapres RI",
+            "url": "https://www.wapresri.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu MPR?",
+          "a": "MPR adalah lembaga negara yang terdiri dari anggota DPR dan DPD. Bahan latar menyebut MPR berperan sebagai pemegang kekuasaan tertinggi, khususnya pada era sebelum amendemen UUD 1945.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Majelis_Permusyawaratan_Rakyat_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Pantau rapat paripurna MPR 11 Desember untuk melihat apakah TAP pemberhentian Gibran benar-benar dibacakan.",
+      "image": {
+        "url": "assets/950c24be2f.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "MPR Disebut Finalisasi TAP Pemberhentian Gibran, Dibacakan 11 Desember"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261204195901-32-1435182/alasan-mpr-susun-tap-pemberhentian-gibran",
+          "published_at": "2026-12-04T20:24:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8348557/tinggal-hitungan-hari-tap-mpr-gibran-dibacakan",
+          "published_at": "2026-12-04T17:17:00+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/05/337/3258037/putusan-ma-dan-mk-soal-ijazah-dimasukan-ke-tap-mpr-pemberhentian-gibran",
+          "published_at": "2026-12-05T00:49:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1779757/12/masukan-putusan-ma-mk-ke-tap-mpr-pemberhentian-gibran-mpr-karena-bukan-kesadaran-diri-1796389971",
+          "published_at": "2026-12-04T20:52:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/isi-tap-mpr-soal-gibran-mundur-wapres-putusan-mk-hingga-hmp-ievT",
+          "published_at": "2026-12-04T17:53:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/pimpinan-dpd-dorong-pemilihan-wapres-lewat-voting-tertutup-singgung-polemik-gibran-28hcbnEVWNe",
+          "published_at": "2026-12-05T05:30:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-11-15",
+      "previous_edition": "2026-12-04",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-11-25",
+          "title": "Perdebatan TAP Pemberhentian Gibran"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "MPR siapkan TAP pemberhentian Gibran"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "TAP MPR Pemberhentian Gibran"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Pimpinan DPD Dorong Pemilihan Wapres Lewat Voting Tertutup, Singgung Polemik Gibran",
+          "url": "https://kumparan.com/kumparannews/pimpinan-dpd-dorong-pemilihan-wapres-lewat-voting-tertutup-singgung-polemik-gibran-28hcbnEVWNe",
+          "at": "2026-12-05T05:30:05+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "Putusan MA dan MK soal Ijazah Dimasukan ke TAP MPR Pemberhentian Gibran",
+          "url": "https://news.okezone.com/read/2026/12/05/337/3258037/putusan-ma-dan-mk-soal-ijazah-dimasukan-ke-tap-mpr-pemberhentian-gibran",
+          "at": "2026-12-05T00:49:19+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Alasan MPR Susun TAP Pemberhentian Gibran",
+          "url": "https://www.cnnindonesia.com/nasional/20261204195901-32-1435182/alasan-mpr-susun-tap-pemberhentian-gibran",
+          "at": "2026-12-04T20:24:07+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Isi TAP MPR soal Gibran Mundur Wapres: Putusan MK hingga HMP",
+          "url": "https://tirto.id/isi-tap-mpr-soal-gibran-mundur-wapres-putusan-mk-hingga-hmp-ievT",
+          "at": "2026-12-04T17:53:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Tinggal Hitungan Hari, TAP MPR Gibran Dibacakan",
+          "url": "https://www.liputan6.com/news/read/8348557/tinggal-hitungan-hari-tap-mpr-gibran-dibacakan",
+          "at": "2026-12-04T17:17:00+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_korban_dan_pengungsi_kerusuhan_d31b",
+      "angle": "Angka resmi belum jelas; bahan menyebut puluhan meninggal dan ribuan mengungsi",
+      "kicker": "Nasional",
+      "title": "Puan: Kerusuhan Papua, Puluhan Meninggal dan Ribuan Mengungsi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bahan menyebut puluhan orang meninggal, ratusan terluka, dan sekitar ribuan warga mengungsi akibat kerusuhan di sembilan kabupaten/kota di Papua pada 1 Desember",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-05T05:46:09+07:00"
+      },
+      "body": [
+        "Kerusuhan yang terjadi pada 1 Desember 2026 di sejumlah daerah di Tanah Papua disebut sebagai rentetan dari kericuhan di Kendari, Sulawesi Tenggara. Menurut keterangan Ketua DPR RI Puan Maharani, Jumat (4/12/2026), kerusuhan sedikitnya terjadi di sembilan kabupaten/kota, yaitu Kota Jayapura, Manokwari, Sorong, Wamena, Nabire, Nduga, Timika/Mimika, Paniai, dan Merauke. Bahan yang dihimpun tidak menunjuk satu wilayah sebagai yang paling parah, sehingga wilayah paling terdampak belum bisa ditentukan dari keterangan ini. Puan meminta semua pihak menahan diri dan mencegah konflik meluas, dengan mengedepankan dialog serta semangat kebersamaan.",
+        "Soal korban, bahan menyebut puluhan orang meninggal dunia dan ratusan warga terluka akibat kerusuhan di Papua. Sekitar ribuan warga, yang mayoritas pendatang, mengungsi ke kantor polisi, markas TNI, gereja, serta sejumlah fasilitas umum lain. Namun angka pasti korban meninggal maupun jumlah pengungsi belum tersedia dalam bahan yang dihimpun. Bahan hanya memakai kata “puluhan” dan “ribuan”, tanpa rincian angka seperti yang beredar di sejumlah kanal. Bahan juga tidak menyebut instansi mana yang merilis angka korban, tidak menyebut kapan angka itu dikeluarkan, dan tidak merinci jumlah korban per kabupaten/kota.",
+        "Pemerintah menyatakan memiliki lima prioritas untuk mengatasi konflik sosial di Papua: pemulihan keamanan dan perlindungan masyarakat, penguatan deteksi dini dan pencegahan konflik, penegakan hukum yang tegas dan berkeadilan, penguatan sinergi pemerintah daerah dengan elemen masyarakat, serta penanganan korban dan pemulihan aktivitas masyarakat. Puan meminta pemerintah menjamin warga kembali hidup normal, memastikan korban luka mendapat perawatan dengan biaya ditanggung negara, serta memenuhi kebutuhan pengungsi di tempat penampungan. Ia juga mendorong pendataan dampak kesehatan, keamanan, psikososial, dan ekonomi, lalu bantuan yang tepat sasaran, pemulihan layanan dasar, dan dukungan agar kegiatan ekonomi warga terdampak berjalan lagi. Untuk Kendari, ia meminta keamanan mahasiswa Papua yang masih berlindung di Polda Sulawesi Tenggara tetap dijamin, termasuk tempat tinggal sementara dan akses pembelajaran.",
+        "Penegakan hukum tetap diminta berjalan, tetapi dengan pendekatan humanis dan tanpa tindakan balas membalas yang bisa memperpanjang konflik. Puan juga menekankan pentingnya informasi yang jelas bagi warga soal bantuan, layanan, dan perkembangan pemulihan. Yang masih terbuka adalah soal angka dan sumbernya: bahan tidak memuat keterangan resmi yang memverifikasi jumlah korban meninggal dan pengungsi. Dengan begitu, bagian angka dalam laporan ini belum bisa disebut terverifikasi, dan pembaca sebaiknya mengecek kanal resmi seperti BNPB, BPBD, atau kepolisian setempat, bukan pesan singkat yang beredar. Situasi pasca-kerusuhan disebut menuntut koordinasi pemerintah daerah, pemerintah pusat, aparat keamanan, dan masyarakat."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Puan Maharani dalam bahan ini?",
+          "a": "Ketua DPR RI periode 2024–2029 dari PDI-P; dalam bahan ia menyampaikan desakan kepada pemerintah soal penanganan korban, pengungsi, dan pemulihan pasca-kerusuhan.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Ke mana angka korban dan pengungsi sebaiknya dicek?",
+          "a": "Informasi resmi berasal dari BMKG, BNPB, BPBD, atau kepolisian setempat, jadi angka dari grup pesan singkat sebaiknya diverifikasi ke kanal itu.",
+          "source": {
+            "outlet": "BNPB",
+            "url": "https://bnpb.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran Polri dalam penanganan keamanan?",
+          "a": "Menurut UU Nomor 2 Tahun 2002, Polri memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi BNPB, BPBD, atau kepolisian setempat untuk angka korban dan lokasi pengungsian terbaru.",
+      "image": {
+        "url": "assets/ba4a9f6364.webp",
+        "credit": "liputan6.com",
+        "alt": "Puan: Kerusuhan Papua, Puluhan Meninggal dan Ribuan Mengungsi"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8348651/puan-desak-pemerintah-pulihkan-kehidupan-warga-terdampak-kerusuhan-papua",
+          "published_at": "2026-12-04T19:54:40+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/puan-minta-pemulihan-pasca-kerusuhan-di-papua-jamin-hidup-masyarakat-kembali-aman-28hcWm4MvFG",
+          "published_at": "2026-12-05T04:32:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Puan Minta Pemulihan Pasca Kerusuhan di Papua Jamin Hidup Masyarakat Kembali Aman",
+          "url": "https://kumparan.com/kumparannews/puan-minta-pemulihan-pasca-kerusuhan-di-papua-jamin-hidup-masyarakat-kembali-aman-28hcWm4MvFG",
+          "at": "2026-12-05T04:32:11+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Puan Desak Pemerintah Pulihkan Kehidupan Warga Terdampak Kerusuhan Papua",
+          "url": "https://www.liputan6.com/news/read/8348651/puan-desak-pemerintah-pulihkan-kehidupan-warga-terdampak-kerusuhan-papua",
+          "at": "2026-12-04T19:54:40+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_finalisasi_dim_ruu_aceh_4246",
+      "angle": "Pemerintah menyatukan sikap lewat DIM sebelum pembahasan di Baleg DPR",
+      "kicker": "Nasional",
+      "title": "Mendagri Pimpin Finalisasi DIM Revisi UU Pemerintahan Aceh",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Mendagri Muhammad Tito Karnavian memimpin rapat finalisasi DIM RUU Perubahan UU Pemerintahan Aceh di Kemendagri pada 4 Desember 2026, dan pembahasan bersama Bal",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-05T05:46:09+07:00"
+      },
+      "body": [
+        "Menteri Dalam Negeri Muhammad Tito Karnavian memimpin rapat penyelesaian akhir Daftar Inventarisasi Masalah (DIM) untuk Rancangan Undang-Undang tentang Perubahan atas UU Nomor 11 Tahun 2006 tentang Pemerintahan Aceh. Rapat digelar di Kantor Pusat Kemendagri, Jakarta, Jumat (4/12/2026), dan ditutup dengan pembubuhan paraf pada DIM oleh para wakil pemerintah. DIM adalah daftar catatan serta usulan tanggapan pemerintah atas isi rancangan aturan. Menurut pemberitaan, langkah ini dimaksudkan menyatukan sikap pemerintah sebelum masuk ke pembahasan bersama DPR, agar pandangan lintas kementerian selaras saat masuk ke meja legislatif.",
+        "RUU ini berasal dari usul inisiatif DPR. Presiden Prabowo Subianto menugaskan lima menteri mewakili pemerintah, yaitu Mendagri, Menteri Keuangan, Menteri PPN/Kepala Bappenas, Menteri Sekretaris Negara, dan Menteri Hukum. Tito bertindak sebagai koordinator. Pembahasan bersama Badan Legislasi DPR dijadwalkan mulai Senin (7/12/2026). Namun, butir-butir DIM yang masih dibahas belum diuraikan secara rinci dalam bahan yang tersedia, dan belum ada keterangan soal tenggat resmi rampungnya finalisasi maupun keseluruhan pembahasan RUU tersebut.",
+        "Salah satu fokus perubahan UU Pemerintahan Aceh adalah penguatan kapasitas fiskal, yaitu kemampuan keuangan dan anggaran pemerintah Aceh. Dukungan anggaran itu diharapkan membantu pemerintah daerah menjalankan kewenangannya serta mempercepat pemulihan pascabencana. Tito menyebut dampak bencana masih sangat terasa di Aceh. Meski begitu, bahan tidak memerinci pasal atau angka anggaran yang diubah, sehingga perbandingan rinci dengan UU Nomor 11 Tahun 2006 belum bisa dijelaskan. Yang dapat dikatakan, revisi ini menyasar sisi keuangan daerah, bukan sekadar penyesuaian tata kelola.",
+        "Selama menyusun DIM, pemerintah menjaring masukan dari anggota DPR dan DPD asal Aceh, Pemerintah Aceh, serta DPRA. Masukan itu dipakai memetakan poin kesepakatan agar pembahasan berjalan lancar. Rapat juga dihadiri Wakil Menteri Keuangan Luky Alfirman, Wakil Menteri Kelautan dan Perikanan Didit Herdiawan Ashaf, dan Wakil Menteri ESDM Yuliot Tanjung. Soal keberatan Pemerintah Aceh atau fraksi di DPR, bahan yang ada belum memuat pernyataan resmi apa pun. Karena itu, belum bisa dipastikan apakah ada poin yang ditolak atau masih diperdebatkan menjelang pembahasan di Baleg."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud Pemerintahan Aceh?",
+          "a": "Pemerintahan provinsi dalam sistem NKRI berdasarkan UUD 1945 yang menyelenggarakan urusan pemerintahan melalui Pemerintah Daerah Aceh dan DPRA sesuai fungsi dan kewenangannya, setingkat dengan pemerintahan provinsi lain.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pemerintah_Aceh"
+          }
+        },
+        {
+          "q": "Siapa yang menjalankan urusan pemerintahan Aceh sehari-hari?",
+          "a": "Pemerintah Daerah Aceh bersama Dewan Perwakilan Rakyat Aceh, masing-masing sesuai fungsi dan kewenangan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pemerintah_Aceh"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud penguatan kapasitas fiskal dalam revisi ini?",
+          "a": "Penguatan kemampuan keuangan dan anggaran pemerintah Aceh, yang menurut bahan menjadi salah satu fokus perubahan UU Pemerintahan Aceh.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261204143526-25-1435032/mendagri-finalisasi-dim-revisi-uu-aceh-fokus-perkuat-anggaran"
+          }
+        }
+      ],
+      "action": "Pantau pembahasan RUU Pemerintahan Aceh di Baleg DPR mulai 7 Desember 2026 untuk melihat butir DIM yang disepakati.",
+      "image": {
+        "url": "assets/903868c9ec.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Mendagri Pimpin Finalisasi DIM Revisi UU Pemerintahan Aceh"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261204160056-4-791222/mendagri-pimpin-finalisasi-dim-ruu-perubahan-uu-pemerintahan-aceh",
+          "published_at": "2026-12-04T16:08:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261204143526-25-1435032/mendagri-finalisasi-dim-revisi-uu-aceh-fokus-perkuat-anggaran",
+          "published_at": "2026-12-04T14:53:15+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/mendagri-bahas-finalisasi-dim-ruu-perubahan-uu-pemerintahan-aceh-ievq",
+          "published_at": "2026-12-04T15:42:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Mendagri Pimpin Finalisasi DIM RUU Perubahan UU Pemerintahan Aceh",
+          "url": "https://www.cnbcindonesia.com/news/20261204160056-4-791222/mendagri-pimpin-finalisasi-dim-ruu-perubahan-uu-pemerintahan-aceh",
+          "at": "2026-12-04T16:08:45+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Mendagri Bahas Finalisasi DIM RUU Perubahan UU Pemerintahan Aceh",
+          "url": "https://tirto.id/mendagri-bahas-finalisasi-dim-ruu-perubahan-uu-pemerintahan-aceh-ievq",
+          "at": "2026-12-04T15:42:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_tvs_motor_investasi_rp800_mili_e522",
+      "angle": "Investasi 50 juta dolar AS untuk menggandakan kapasitas jadi 500 ribu unit",
+      "kicker": "Ekonomi",
+      "title": "TVS Motor Klaim Gandakan Kapasitas Pabrik Indonesia",
+      "status": "sebagian",
+      "truth": {
+        "claim": "TVS Motor menyatakan akan menggandakan kapasitas pabriknya di Indonesia menjadi 500 ribu unit pada 2026 dengan investasi lebih dari 50 juta dolar AS.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-05T05:46:09+07:00"
+      },
+      "body": [
+        "TVS Motor Company, jenama otomotif asal India, menyatakan akan menggandakan kapasitas produksi pabriknya di Indonesia menjadi 500 ribu unit pada 2026. Komitmen itu disertai investasi lebih dari 50 juta dolar AS, yang oleh Republika disebut setara lebih dari Rp800 miliar. Pernyataan tersebut disampaikan Chairman TVS Motor Company Sudarshan Venu dalam pernyataan resmi di Jakarta, Jumat, seperti dikutip Antara dan Republika. Menurut kedua laporan, Indonesia disebut telah menjadi bagian penting dalam perjalanan perusahaan selama lebih dari dua dekade. Perlu dicatat, angka Rp800 miliar adalah konversi yang ditulis Republika, sedangkan Antara hanya menyebut nilai dalam dolar AS.",
+        "Menurut Sudarshan, pertumbuhan perusahaan lahir dari investasi berkelanjutan pada produk, kapabilitas, dan manufaktur di berbagai negara. Ia menyebut hubungan yang kuat dengan lebih dari 60 pemasok lokal dan kandungan lokal di atas 45 persen. Investasi ini tidak hanya diarahkan untuk memenuhi permintaan pasar domestik, tetapi juga mendukung pengiriman kendaraan ke Afrika, Amerika Latin, dan ASEAN. Karena itu, fasilitas di Indonesia diproyeksikan mengambil peran lebih besar dalam jaringan produksi global perusahaan. Bahan tidak memerinci berapa porsi produksi yang dialokasikan untuk ekspor dibanding pasar dalam negeri.",
+        "TVS Motor telah mengoperasikan fasilitas manufaktur di Indonesia selama lebih dari 20 tahun. Pabriknya disebut telah menghasilkan lebih dari satu juta unit kendaraan, mencakup model TVS iQube, TVS Callisto, TVS NTORQ, dan TVS Ronin. Perusahaan mempekerjakan lebih dari 950 orang dari sejumlah daerah, antara lain Sumatra, Jawa Barat, Jawa Tengah, Karawang, dan Padang. Kedua laporan memakai angka yang sama untuk jumlah pekerja, jumlah pemasok, dan kandungan lokal, sehingga tidak ada perbedaan angka yang perlu disandingkan. Yang belum disebut adalah lokasi persis pabrik dan kapasitas terpasang sebelum ekspansi; angka 500 ribu unit hanya dijelaskan sebagai hasil penggandaan.",
+        "Soal tenaga kerja, TVS memperkirakan penambahan kapasitas akan membuka ratusan lapangan kerja langsung serta peluang kerja tidak langsung melalui rantai pasok dan industri pendukung. Angka itu masih proyeksi perusahaan, bukan jumlah pasti yang sudah dijanjikan. Bahan juga tidak menyebut berapa bagian investasi yang dialokasikan untuk mesin, bangunan, atau pengembangan produk. Selain itu, tidak ada keterangan apakah ekspansi dilakukan dengan membangun fasilitas baru, menambah lini di pabrik yang sudah ada, atau keduanya. Detail soal upah, jenis posisi, dan waktu perekrutan juga belum tersedia.",
+        "Yang belum jelas, pengumuman ini belum memerinci jadwal tahapan sepanjang 2026, lokasi perluasan, dan bentuk kerja sama baru dengan pemasok lokal. Tidak ada pula keterangan resmi mengenai dampaknya terhadap harga kendaraan atau ketersediaan model di pasar Indonesia. Pembaca perlu menunggu keterangan lanjutan dari perusahaan atau pemerintah daerah setempat. Sampai itu ada, angka 500 ribu unit dan investasi lebih dari 50 juta dolar AS sebaiknya dibaca sebagai rencana yang baru diumumkan, bukan kapasitas yang sudah berjalan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu TVS Motor Company?",
+          "a": "Jenama otomotif asal India yang menaruh komitmen besar pada pasar otomotif Indonesia melalui peningkatan kapasitas produksi.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://otomotif.antaranews.com/berita/5900135/tvs-motor-tingkatkan-kapasitas-produksi-pabriknya-di-indonesia"
+          }
+        },
+        {
+          "q": "Apa inti komitmen yang diberitakan?",
+          "a": "Peningkatan kapasitas produksi pabrik TVS Motor di Indonesia, sebagaimana disebut dalam bahan latar.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://otomotif.antaranews.com/berita/5900135/tvs-motor-tingkatkan-kapasitas-produksi-pabriknya-di-indonesia"
+          }
+        },
+        {
+          "q": "Mengapa asal perusahaan perlu diketahui pembaca?",
+          "a": "Karena TVS disebut sebagai jenama otomotif asal India, sehingga ekspansi ini dapat dibaca sebagai investasi perusahaan asing di Indonesia.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://otomotif.antaranews.com/berita/5900135/tvs-motor-tingkatkan-kapasitas-produksi-pabriknya-di-indonesia"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi TVS Motor soal lokasi, tahap, dan jadwal penambahan kapasitas 500 ribu unit itu.",
+      "image": {
+        "url": "assets/64a72e8fbb.webp",
+        "credit": "republika.co.id",
+        "alt": "TVS Motor Klaim Gandakan Kapasitas Pabrik Indonesia"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpjh0h1030000/tvs-motor-siapkan-investasi-rp800-miliar-lebih-kapasitas-pabrik-di-indonesia-jadi-500-ribu-unit",
+          "published_at": "2026-12-05T04:00:17+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://otomotif.antaranews.com/berita/5900135/tvs-motor-tingkatkan-kapasitas-produksi-pabriknya-di-indonesia",
+          "published_at": "2026-12-05T03:56:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "TVS Motor Siapkan Investasi Rp800 Miliar Lebih, Kapasitas Pabrik di Indonesia Jadi 500 Ribu Unit",
+          "url": "https://news.republika.co.id/berita/tpjh0h1030000/tvs-motor-siapkan-investasi-rp800-miliar-lebih-kapasitas-pabrik-di-indonesia-jadi-500-ribu-unit",
+          "at": "2026-12-05T04:00:17+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "TVS Motor tingkatkan kapasitas produksi pabriknya di Indonesia",
+          "url": "https://otomotif.antaranews.com/berita/5900135/tvs-motor-tingkatkan-kapasitas-produksi-pabriknya-di-indonesia",
+          "at": "2026-12-05T03:56:42+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_lifting_minyak_tembus_600_ribu_e620",
+      "angle": "Lifting minyak-kondensat disebut 600 ribu barel per hari, 98 persen target APBN 2026",
+      "kicker": "Ekonomi",
+      "title": "Lifting Minyak Disebut Capai 600 Ribu Barel per Hari hingga November",
+      "status": "sebagian",
+      "truth": {
+        "claim": "SKK Migas menyebut lifting minyak dan kondensat hingga November 2026 sekitar 600 ribu barel per hari, atau 98 persen dari target APBN 2026.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-05T05:46:09+07:00"
+      },
+      "body": [
+        "Kepala Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi (SKK Migas) Djoko Siswanto menyebut lifting minyak dan kondensat nasional hingga November 2026 berada di kisaran 600 ribu barel per hari. Ia memakai frasa \"kurang lebih\" saat menyampaikan angka tersebut ketika dihubungi dari Jakarta, Jumat (4/12). Menurut catatan SKK Migas, capaian itu setara 98 persen dari target APBN 2026 yang ditetapkan 610 ribu barel minyak per hari.",
+        "Bahan menyebut angka itu sebagai kenaikan dari capaian 2025 sebesar 606.000 barel per hari, meski 600 ribu secara aritmetika lebih rendah dari 606.000. Bahan tidak menjelaskan dasar penyebutan kenaikan tersebut. Kedua artikel juga mencatat bahwa berdasarkan data Kementerian Energi dan Sumber Daya Mineral, lifting minyak Indonesia tidak pernah mencapai target APBN selama sembilan tahun terakhir. Ada satu perbedaan lain: SKK Migas menyebut realisasi 98 persen dari target, sedangkan praktisi dan pengamat energi Tumbur Parlindungan berbicara tentang capaian hingga 95 persen. Bahan tidak memerinci mengapa kedua persentase itu berbeda.",
+        "Tumbur menilai produksi hingga Oktober 2026 cukup baik dibandingkan periode sebelumnya. Menurut dia, capaian itu didorong aktivitas eksplorasi dan pengembangan proyek baru dalam tiga hingga empat tahun terakhir, pemanfaatan teknologi, optimalisasi sumur lama, serta penyusunan target yang lebih rasional oleh Kontraktor Kontrak Kerja Sama (KKKS). Ia juga menyebut evaluasi target secara berkala membantu menjaga proyeksi tetap terukur sejak awal. \"Ini pencapaian yang cukup bagus ya. Apakah bisa sampai 100 persen? Ya, mudah-mudahan bisa tercapai ya,\" ucapnya.",
+        "Di sisi lain, Tumbur mengingatkan bahwa tambahan produksi harus melampaui laju penurunan alamiah. Menurut dia, bukan hanya lapangan tua yang menyusut, lapangan baru pun mengalami penurunan alami, sehingga teknologi tambahan atau kegiatan eksplorasi diperlukan untuk menahan laju itu. Ia menilai target APBN 2027 sebesar 612.500 barel per hari sangat mungkin diupayakan seiring eksplorasi yang bertransisi ke tahap pengembangan dan percepatan pengembangan lapangan. Namun, ia menekankan kenaikan produksi hanya bisa terjadi jika eksplorasi dan investasi berjalan konsisten.",
+        "Yang belum jelas, bahan tidak menyebut realisasi resmi setahun penuh 2026, rincian lapangan penyumbang, atau apakah target 100 persen akan tercapai. Angka 600 ribu masih disampaikan sebagai perkiraan \"kurang lebih\", dan belum ada pengumuman resmi mengenai capaian Desember. Langkah berikutnya adalah evaluasi menuju target APBN 2027 sebesar 612.500 barel per hari, dengan catatan Tumbur bahwa eksplorasi dan investasi harus konsisten. Bahan juga tidak menyebut tanggal rilis data resmi maupun nama pejabat lain yang terlibat."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu SKK Migas?",
+          "a": "Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi, lembaga yang kepalanya, Djoko Siswanto, menyampaikan angka lifting dalam bahan.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5900087/skk-migas-catat-lifting-minyak-dan-kondensat-600-ribu-barel-per-hari"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud minyak bumi dalam bahan latar?",
+          "a": "Bahan latar menjelaskan minyak sebagai istilah umum untuk cairan organik yang tidak larut dalam air; dalam arti sempit, kata ini mengacu ke minyak bumi (petroleum) atau produk olahannya.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Minyak"
+          }
+        }
+      ],
+      "action": "Pantau rilis data resmi SKK Migas dan target APBN 2027 untuk melihat apakah lifting benar-benar menembus target.",
+      "image": {
+        "url": "assets/4815da03ff.webp",
+        "credit": "antaranews.com",
+        "alt": "Lifting Minyak Disebut Capai 600 Ribu Barel per Hari hingga November"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5900087/skk-migas-catat-lifting-minyak-dan-kondensat-600-ribu-barel-per-hari",
+          "published_at": "2026-12-05T01:50:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpjc5q6330000/skk-migas-lifting-minyak-2026-tembus-600-ribu-bph-hampir-capai-target-apbn",
+          "published_at": "2026-12-05T02:15:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "SKK Migas: Lifting Minyak 2026 Tembus 600 Ribu Bph, Hampir Capai Target APBN",
+          "url": "https://news.republika.co.id/berita/tpjc5q6330000/skk-migas-lifting-minyak-2026-tembus-600-ribu-bph-hampir-capai-target-apbn",
+          "at": "2026-12-05T02:15:26+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "SKK Migas catat lifting minyak dan kondensat 600 ribu barel per hari",
+          "url": "https://www.antaranews.com/berita/5900087/skk-migas-catat-lifting-minyak-dan-kondensat-600-ribu-barel-per-hari",
+          "at": "2026-12-05T01:50:33+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_jokowi_bantah_kasus_makar_deb7",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Jokowi Bantah Kasus Makar",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 382 komentar di reddit untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “orang\" pada lupa jokowi bisa cepet banget naiknya karena dia tau grassroot maunya apa dan ” “kayaknya gak ada pilihan itu jokowi. dia tahu prabowo jahat, termasuk pendukungnya. sekara” “Lah anjir gua kira elo sarkas bercanda ternyata nyawit beneran smh 🤦🤦🤦”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261204125619-12-1434941/bareskrim-sita-5-mobil-pengintai-dan-9-motor-terkait-kasus-makar",
+          "published_at": "2026-12-04T13:04:38+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8348318/bareskrim-sita-5-mobil-dan-9-motor-terkait-kasus-makar",
+          "published_at": "2026-12-04T14:20:53+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ycqw01/jokowi_klarifikasi_isu_tuduhan_makar_sadapan/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ych9i6/petani_makmur_di_era_prabowo/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "reddit",
+        "count": 382
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "PiscesSoedroen",
+          "platform": "reddit",
+          "text": "orang\" pada lupa jokowi bisa cepet banget naiknya karena dia tau grassroot maunya apa dan beneran mau ngasih yg mereka perlukan. makanya orang cepet banget ngelupain semua red flag",
+          "score": 20
+        },
+        {
+          "author": "ProcessOld9230",
+          "platform": "reddit",
+          "text": "kayaknya gak ada pilihan itu jokowi. dia tahu prabowo jahat, termasuk pendukungnya. sekarang baru keliatan kan belangnya kayak zulhas dan terutama muhaimin. muhaimin aja terang-ter",
+          "score": 17
+        },
+        {
+          "author": "kaori_cicak990",
+          "platform": "reddit",
+          "text": "Lah anjir gua kira elo sarkas bercanda ternyata nyawit beneran smh 🤦🤦🤦",
+          "score": 12
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di reddit (382); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Bareskrim Sita 5 Mobil dan 9 Motor Terkait Kasus Makar",
+          "url": "https://www.liputan6.com/news/read/8348318/bareskrim-sita-5-mobil-dan-9-motor-terkait-kasus-makar",
+          "at": "2026-12-04T14:20:53+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Bareskrim Sita 5 Mobil Pengintai dan 9 Motor Terkait Kasus Makar",
+          "url": "https://www.cnnindonesia.com/nasional/20261204125619-12-1434941/bareskrim-sita-5-mobil-pengintai-dan-9-motor-terkait-kasus-makar",
+          "at": "2026-12-04T13:04:38+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ycqw01/jokowi_klarifikasi_isu_tuduhan_makar_sadapan/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_05",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah Seputar Puan, Kapolri, dan Demo Papua",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini ada tiga klaim yang diperiksa dan seluruhnya berputusan salah menurut TurnBackHoax. Klaim pertama menyebut MPR menetapkan Puan Maharani sebagai Wakil Presiden pengganti Gibran. Faktanya, pimpinan MPR RI menetapkan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden untuk mengisi kekosongan jabatan sisa masa jabatan 2024–2029. Klaim kedua menyebut Kapolri Jenderal Suyudi meminta uji forensik ulang ijazah Jokowi; tidak ditemukan informasi valid atau pemberitaan kredibel yang membenarkannya. Klaim ketiga berupa video yang diklaim menampilkan warga Papua berdemonstrasi menuntut Prabowo mundur karena Gibran berhenti.",
+        "Pola yang terlihat dari ketiganya cukup jelas. Dua klaim pertama menempelkan keputusan atau pernyataan pada institusi dan pejabat besar, padahal tidak ada pemberitaan kredibel yang mendukungnya. Klaim ketiga memakai video berlabel arsip dari akun Facebook “Herman Klorovers” yang diunggah Selasa (17/11/2026), berisi sekumpulan massa dengan bendera bintang fajar, lalu disertai narasi mengenai demo besar-besaran di Papua dan Gibran. Dengan kata lain, rekaman yang sudah ada diberi bingkai cerita baru sehingga tampak sebagai peristiwa terkini.",
+        "Sebaiknya pembaca berhenti sejenak sebelum meneruskan klaim semacam ini. Periksa apakah keputusan atau pernyataan yang disebut benar-benar ada di pemberitaan kredibel, dan telusuri tanggal unggah video aslinya sebelum menilai isinya sebagai peristiwa hari ini. Tautan pemeriksaan ketiga klaim tersedia di TurnBackHoax bila ingin membaca rinciannya."
+      ],
+      "action": "Periksa sumber resmi dan artikel fact-check sebelum meneruskan klaim seperti ini.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-05T05:46:09+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-05",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "MPR Tetapkan Puan Maharani sebagai Wakil Presiden Pengganti Gibran",
+          "verdict": "salah",
+          "reason": "Pimpinan MPR RI menetapkan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden Republik Indonesia untuk mengisi kekosongan jabatan Wakil Presiden sisa masa jabatan 2024–2029.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37615-salah-mpr-tetapkan-puan-maharani-sebagai-wakil-presiden-pengganti-gibran"
+        },
+        {
+          "claim": "Kapolri Jenderal Suyudi Meminta Uji Forensik Ulang Ijazah Jokowi",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid atau pemberitaan kredibel yang membenarkan klaim.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37617-salah-kapolri-jenderal-suyudi-meminta-uji-forensik-ulang-ijazah-jokowi"
+        },
+        {
+          "claim": "Video “Warga Papua Demonstrasi Tuntut Prabowo Mundur karena Gibran Berhenti”",
+          "verdict": "salah",
+          "reason": "Beredar video [ arsip] dari akun Facebook “Herman Klorovers” pada Selasa (17/11/2026) yang menampilkan sekumpulan massa warga Papua dengan bendera bintang fajar. Unggah disertai narasi: demo besar-besaran di Papua Demi mas Gibran Prabowo hanya duduk di istana yg AC nya dingin Hingga Jumat",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37620-salah-video-warga-papua-demonstrasi-tuntut-prabowo-mundur-karena-gibran-berhenti"
+        }
+      ],
+      "pattern": "Klaim ditempelkan pada institusi besar tanpa pemberitaan kredibel, dan video berlabel arsip beredar ulang dengan narasi baru."
+    }
+  ]
+}
