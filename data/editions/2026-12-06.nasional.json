@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-06",
+  "scope": "nasional",
+  "published_at": "2026-12-06T05:45:56+07:00",
+  "coverage": {
+    "from": "2026-12-05T05:45:56+07:00",
+    "to": "2026-12-06T05:45:56+07:00"
+  },
+  "generated_at": "2026-12-06T05:45:56+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 11,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_kebakaran_tangki_kilang_balikp_fd8a",
+      "angle": "Tangki idle R3 terbakar saat hujan; operasi disebut normal, penyebab belum jelas.",
+      "kicker": "Bencana",
+      "title": "Tangki R3 Kilang Balikpapan Terbakar, Api Padam pada 13.30 WITA",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pertamina menyatakan api di Tangki R3 Kilang Balikpapan padam pada 13.30 WITA dan insiden itu tidak mengganggu operasional kilang maupun stok BBM nasional.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:45:56+07:00"
+      },
+      "body": [
+        "Kebakaran terjadi pada Tangki R3 di kawasan Kilang Balikpapan, Sabtu, 5 Desember 2026. Menurut keterangan PT Pertamina Patra Niaga, api mulai berkobar sekitar pukul 11.45 WITA ketika hujan lebat mengguyur area kilang. Tangki itu disebut sedang tidak beroperasi alias idle, meski di dalamnya masih tersisa minyak mentah yang tidak dapat dipompa atau unpumpable crude. Tim pemadam bersama petugas di lapangan langsung melakukan penanganan, dan api dinyatakan padam pada pukul 13.30 WITA. Perusahaan menyebut proses pemadaman berlangsung cepat serta terkoordinasi dengan tetap mengutamakan keselamatan.",
+        "Jika dihitung dari jam yang disebutkan, jeda antara api mulai berkobar dan padam sekitar satu jam 45 menit. Namun satu keterangan menyebut insiden itu berhasil ditangani dua jam usai api mulai berkobar. Perbedaan ini muncul dari dua pemberitaan pada hari yang sama, sementara jam mulai dan jam padam yang dipakai tetap sama, yakni 11.45 dan 13.30 WITA. Soal kapasitas Tangki R3, bahan yang tersedia belum menyebutkan angkanya, baik dalam satuan barel maupun liter. Penyebab kebakaran juga belum dijelaskan; keterangan resmi hanya menyebut peristiwa terjadi saat hujan lebat mengguyur kawasan kilang.",
+        "Pertamina menyatakan insiden tersebut tidak mengganggu kegiatan Kilang Balikpapan. Corporate Secretary PT Pertamina Patra Niaga Roberth MV Dumatubun, dalam keterangan yang dikutip CNBC Indonesia dan CNN Indonesia, menyebut kilang tetap beroperasi normal sesuai rencana. Persediaan bahan bakar minyak nasional juga disebut berada dalam kondisi aman dan tidak terdampak kejadian itu. Perusahaan menambahkan akan terus memantau kondisi di lokasi dan memastikan seluruh aktivitas berjalan dengan memperhatikan keselamatan, keandalan, serta keberlangsungan pasokan energi bagi masyarakat.",
+        "Mengenai korban, dua pemberitaan menyebut Pertamina memastikan tidak ada korban jiwa dalam kejadian di Kilang Balikpapan tersebut. Penanganan dilakukan tim pemadam bersama petugas di lapangan. Namun bahan yang ada belum merinci instansi mana saja yang terlibat, termasuk apakah dinas pemadam kebakaran daerah ikut diterjunkan. Jumlah personel dan peralatan yang dikerahkan juga belum disebutkan, begitu pula perkiraan luas area yang terdampak. Perusahaan hanya menyatakan fokus pada keselamatan masyarakat dan lingkungan sekitar lokasi.",
+        "Sebagai konteks, Kilang Balikpapan dikelola Pertamina, badan usaha milik negara di sektor energi yang juga menangani kilang, distribusi BBM, dan jaringan SPBU. Harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan, sehingga pernyataan bahwa stok aman tidak otomatis berarti harga eceran ikut berubah. Pemerintah sendiri memegang mayoritas saham PT Pertamina (Persero) melalui Danantara. Sampai keterangan terakhir pada Sabtu sore, belum ada penjelasan resmi soal penyebab kebakaran maupun hasil pemeriksaan lanjutan atas tangki yang terbakar itu."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud tangki idle dan unpumpable crude?",
+          "a": "Tangki idle berarti tangki sedang tidak dioperasikan, sedangkan unpumpable crude adalah sisa minyak mentah di dalamnya yang tidak dapat dipompa keluar.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261205130843-4-791332/pertamina-pastikan-insiden-tangki-r3-kilang-balikpapan-sudah-padam"
+          }
+        },
+        {
+          "q": "Apa peran Pertamina Patra Niaga dalam rantai energi?",
+          "a": "Pertamina adalah badan usaha milik negara di sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU; harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Siapa pemilik PT Pertamina (Persero)?",
+          "a": "Pemerintah Indonesia memegang mayoritas saham perusahaan ini melalui Danantara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pertamina"
+          }
+        },
+        {
+          "q": "Lembaga mana yang biasa menangani bencana di daerah?",
+          "a": "BNPB di tingkat nasional dan BPBD di daerah, sementara peringatan dini gempa dan cuaca berasal dari BMKG.",
+          "source": {
+            "outlet": "BNPB",
+            "url": "https://bnpb.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Pertamina soal penyebab kebakaran sebelum menyimpulkan ada gangguan pasokan BBM.",
+      "image": {
+        "url": "assets/cdc326af16.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Tangki R3 Kilang Balikpapan Terbakar, Api Padam pada 13.30 WITA"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261205130843-4-791332/pertamina-pastikan-insiden-tangki-r3-kilang-balikpapan-sudah-padam",
+          "published_at": "2026-12-05T13:30:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/sempat-terbakar-saat-hujan-lebat-api-di-kilang-balikpapan-padam-iew7",
+          "published_at": "2026-12-05T15:45:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261205134032-85-1435311/tangki-terbakar-di-kilang-balikpapan-status-idle-tak-ganggu-operasi",
+          "published_at": "2026-12-05T13:46:58+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Sempat Terbakar saat Hujan Lebat, Api di Kilang Balikpapan Padam",
+          "url": "https://tirto.id/sempat-terbakar-saat-hujan-lebat-api-di-kilang-balikpapan-padam-iew7",
+          "at": "2026-12-05T15:45:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Tangki Terbakar di Kilang Balikpapan Status Idle, Tak Ganggu Operasi",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261205134032-85-1435311/tangki-terbakar-di-kilang-balikpapan-status-idle-tak-ganggu-operasi",
+          "at": "2026-12-05T13:46:58+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "deep_dive",
+      "topic_id": "t_dirut_pertamina_hulu_energi_di_78e1",
+      "angle": "Penangkapan Dirut PHE berinisial S dan penahanannya; status tersangka belum resmi",
+      "kicker": "Kriminal",
+      "title": "Dirut PHE Berinisial S Ditahan Polda Metro Jaya dalam Kasus UU ITE",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Direktur Utama PT Pertamina Hulu Energi berinisial S ditahan di Rumah Tahanan Polda Metro Jaya sejak 3 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:45:56+07:00"
+      },
+      "body": [
+        "Polda Metro Jaya menangkap Direktur Utama PT Pertamina Hulu Energi (PHE) berinisial S di Bandara Soekarno-Hatta pada Rabu, 2 Desember 2026. Penangkapan dilakukan penyidik Direktorat Reserse Siber Polda Metro Jaya dan baru disampaikan kepada wartawan pada Sabtu, 5 Desember 2026 oleh Kabid Humas Polda Metro Jaya Kombes Budi Hermanto. Dua media, detik.com dan CNBC Indonesia, mengutip keterangan Budi dengan rumusan yang hampir sama: penyidik “mengamankan” S di bandara. Kata “mengamankan” itulah yang dipakai kepolisian dalam kutipan resminya, sementara beberapa media memakai kata “menangkap” untuk peristiwa yang sama. Perbedaan pilihan kata itu tidak mengubah inti keterangan, tetapi penting dicatat karena menentukan seberapa tegas pernyataan resmi yang beredar.",
+        "Siapa sebenarnya S? Bahan yang tersedia hanya menyebut inisial. Baik keterangan Budi Hermanto yang dikutip detik.com maupun CNBC Indonesia tidak memuat nama lengkap, usia, atau jabatan lain selain Direktur Utama PHE. Belum ada keterangan resmi dari kepolisian yang membuka identitas lengkap, dan tidak ada dokumen penangkapan atau surat perintah yang dipublikasikan. Karena itu, nama direktur utama yang ditangkap belum bisa dipastikan dari bahan ini; yang beredar baru inisial S. Pembaca sebaiknya menunggu konfirmasi resmi sebelum mengaitkan inisial itu dengan nama tertentu, karena penyebutan nama tanpa dasar hanya menambah kebisingan, bukan pemahaman.",
+        "PT Pertamina Hulu Energi disingkat PHE, dan dalam semua bahan ia disebut sebagai tempat S menjabat Direktur Utama. Bahan tidak merinci bidang usaha PHE, struktur kepemilikan, atau hubungannya dengan PT Pertamina (Persero). Yang tersedia hanya latar bahwa PT Pertamina (Persero) adalah badan usaha milik negara di bidang minyak dan gas, dengan mayoritas saham dipegang pemerintah melalui Danantara, serta bahwa badan usaha negara di sektor energi itu mengelola kilang, distribusi bahan bakar minyak, dan jaringan stasiun pengisian bahan bakar. Rincian soal PHE karena itu masih gelap, dan pemberitaan hari ini tidak mengisinya. Ketidakjelasan ini layak diingat sebelum menarik kesimpulan tentang dampak perkara bagi sektor energi.",
+        "Urutan peristiwanya cukup jelas dari keterangan polisi. Penangkapan terjadi Rabu, 2 Desember 2026 di Bandara Soekarno-Hatta. Setelah itu S menjalani pemeriksaan, dan pada Kamis, 3 Desember 2026 penyidik melakukan penahanan. S kini ditahan di Rumah Tahanan Polda Metro Jaya. Budi Hermanto menyampaikan hal itu dalam keterangan yang dikutip beberapa media pada Sabtu, 5 Desember 2026. Artinya, jeda antara penangkapan dan penahanan sekitar satu hari, dan sampai pengumuman itu S masih berada di rumah tahanan Polda. Tidak ada keterangan apakah S didampingi penasihat hukum saat pemeriksaan, atau bagaimana ia menanggapi sangkaan yang disampaikan penyidik.",
+        "Dugaan yang disangkakan menyangkut dua hal yang dirumuskan bersamaan. Pertama, transmisi dokumen elektronik milik orang lain tanpa hak. Kedua, perekaman, kepemilikan, serta penyebarluasan gambar yang diduga diperoleh secara melawan hukum. Polisi menyebut peristiwa itu terjadi pada November 2026 di Jakarta Pusat. Rumusan “dan/atau” menandakan penyidik belum memilih satu perbuatan saja; keduanya bisa dikenakan bersamaan atau salah satunya. Bahan tidak menyebut dokumen apa yang dimaksud, gambar siapa yang direkam, atau kepada siapa materi itu disebarkan. Tanpa rincian itu, publik hanya bisa menilai bentuk sangkaannya, bukan perbuatannya, dan itu keterbatasan yang perlu disadari saat membaca berita hari ini.",
+        "Pertanyaan soal unggahan atau peristiwa apa yang menjadi dasar laporan justru belum terjawab oleh bahan. Tidak ada keterangan tentang identitas pelapor, tanggal laporan dibuat, atau kanal tempat dokumen dan gambar itu diduga disebarkan, apakah lewat pesan pribadi, grup percakapan, atau media sosial. Detik.com dan CNBC Indonesia hanya mengutip rumusan polisi tanpa merinci objek perkara, sedangkan Liputan6.com menulis singkat bahwa S diduga menyebarkan dokumen milik orang lain. Karena itu, detail pemicu kasus ini belum tersedia. Yang bisa dipegang pembaca: polisi menyebut ada dokumen elektronik dan gambar yang diduga diperoleh secara melawan hukum, dengan lokasi kejadian Jakarta Pusat pada November 2026.",
+        "Bagian kedua sangkaan menyangkut gambar. Polisi menyebut “perekaman, kepemilikan, serta penyebarluasan gambar yang diduga diperoleh secara melawan hukum”. Tiga kata kerja itu menunjukkan rentetan perbuatan yang berbeda: merekam, menyimpan, lalu menyebarkan. Bahan tidak menjelaskan gambar seperti apa yang dimaksud, siapa yang ada di dalamnya, atau apakah rekaman itu dibuat oleh S sendiri. Tidak ada pula keterangan apakah gambar tersebut berkaitan dengan dokumen elektronik pada sangkaan pertama atau merupakan perkara terpisah yang disatukan dalam satu penyidikan. Ketidakjelasan ini membuat publik sulit menilai apakah perkara berporos pada pelanggaran data, pelanggaran privasi, atau keduanya sekaligus.",
+        "Pasal yang disangkakan adalah Pasal 48 juncto Pasal 32 Undang-Undang Nomor 1 Tahun 2024, yaitu perubahan kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik. Penyidik juga menerapkan dan/atau Pasal 259 Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana. Dua dasar hukum itu dirumuskan dengan kata “dan/atau”, sehingga belum pasti keduanya dipakai pada akhirnya. Perlu ditegaskan, penyebutan pasal adalah rumusan sangkaan, bukan pembuktian, dan bukan pula putusan. Bahan tidak memuat uraian unsur pasal, ancaman pidana, atau penjelasan penyidik soal alasan memilih kombinasi pasal tersebut, sehingga pembaca belum bisa menilai berat ringannya perkara dari sisi ancaman hukuman.",
+        "Apakah S sudah berstatus tersangka? Bahan tidak memuat pernyataan eksplisit soal itu. Keterangan polisi memakai kata “diduga”, “mengamankan”, dan “menahan”, bukan “menetapkan tersangka”. Penahanan sendiri adalah tindakan proses hukum yang berbeda dari penetapan status tersangka, meski dalam praktik keduanya sering berjalan berdekatan. Dalam latar yang disediakan, tersangka dijelaskan sebagai seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti, dan status itu belum berarti bersalah karena putusan tetap di pengadilan. Karena itu, status formal S per Sabtu, 5 Desember 2026 belum bisa dipastikan dari bahan, dan perbedaan antara “ditahan” dan “tersangka” bukan sekadar soal istilah.",
+        "Sikap perusahaan disampaikan oleh Corporate Secretary PHE Hermansyah Y Nasroen. Ia mengatakan perusahaan menghormati proses hukum yang tengah berlangsung dan menyerahkan sepenuhnya penanganan perkara kepada pihak yang berwenang. Hermansyah juga menyatakan seluruh kegiatan bisnis dan operasional, termasuk produksi minyak dan gas bumi, tetap berjalan dengan baik. Pernyataan itu dikutip CNN Indonesia pada hari yang sama. Tidak ada dalam pernyataan tersebut pembelaan atas tuduhan, penjelasan soal dokumen yang dimaksud, atau keterangan apakah S masih menjabat selama proses hukum berjalan. Perusahaan memilih berbicara soal kelangsungan operasi, bukan soal substansi perkara.",
+        "PHE menambahkan komitmennya soal tata kelola. Menurut Hermansyah, seluruh jajaran perusahaan berfokus menjalankan tugas dan tanggung jawab secara profesional dengan mengedepankan keselamatan kerja, keandalan operasional, serta dukungan terhadap ketahanan energi nasional. Perusahaan juga menyatakan berkomitmen menjalankan kegiatan usaha berdasarkan prinsip tata kelola perusahaan yang baik, integritas, dan kepatuhan terhadap ketentuan hukum yang berlaku. Rumusan semacam ini lazim dalam pernyataan korporasi ketika ada perkara hukum, dan isinya belum menjawab substansi tuduhan. Bahan juga tidak memuat pernyataan dari PT Pertamina (Persero), sehingga sikap resmi di tingkat yang lebih tinggi belum diketahui.",
+        "Langkah hukum berikutnya menurut Polda Metro Jaya belum diumumkan. Bahan hanya menyebut penyelidikan dan penyidikan berjalan secara profesional, proporsional, dan akuntabel, tanpa menjelaskan tahap berikutnya. Tidak ada keterangan apakah berkas perkara akan dilimpahkan ke kejaksaan, kapan pemeriksaan lanjutan dilakukan, atau apakah S akan mengajukan upaya hukum. Polisi juga tidak menyebut apakah ada pihak lain yang diperiksa atau diperiksa sebagai saksi. Karena itu, soal apa yang terjadi setelah penahanan masih terbuka, dan pembaca perlu menunggu keterangan resmi berikutnya. Kalimat “profesional, proporsional, dan akuntabel” adalah penegasan prosedural, bukan penjelasan tentang arah perkara.",
+        "Pola pemberitaan hari itu juga memberi petunjuk soal sumber informasi. Detik.com menurunkan laporan pukul 11.59 WIB, CNBC Indonesia pukul 13.00 WIB, Liputan6.com pukul 14.14 WIB, CNN Indonesia pukul 14.36 WIB, lalu detik.com dan CNBC Indonesia kembali memperbarui laporan pada pukul 15.04–15.21 WIB. Hampir semua mengutip keterangan Budi Hermanto yang sama, dan CNBC Indonesia menyebut laporannya sebagaimana dilaporkan detik.com. Artinya, yang beredar bukan beberapa temuan independen, melainkan satu keterangan polisi yang disalin dan diringkas oleh beberapa ruang redaksi. Membaca banyak judul sekaligus karena itu tidak menambah fakta baru, hanya menambah keyakinan bahwa sumbernya satu.",
+        "Kasus ini penting bukan hanya karena pasalnya, tetapi karena posisinya. Yang ditahan adalah direktur utama sebuah perusahaan yang namanya memuat “Pertamina Hulu Energi”, pada saat isu tata kelola uang negara menjadi perhatian. Latar yang tersedia menyebut Pertamina sebagai badan usaha milik negara di sektor energi yang mengelola kilang, distribusi bahan bakar, dan jaringan stasiun pengisian bahan bakar, dengan harga bahan bakar bersubsidi ditetapkan pemerintah, bukan perusahaan. Latar itu tidak menjelaskan apakah dugaan dalam perkara ini menyangkut aset negara, dokumen korporasi, atau urusan pribadi. Jadi klaim bahwa perkara ini berkaitan langsung dengan uang negara belum bisa dibuktikan dari bahan yang ada, sekalipun posisi jabatannya membuat publik wajar bertanya.",
+        "Merangkum yang diketahui: penangkapan Rabu, 2 Desember 2026 di Bandara Soekarno-Hatta; penahanan Kamis, 3 Desember 2026 di Rumah Tahanan Polda Metro Jaya; sangkaan Pasal 48 jo Pasal 32 Undang-Undang Nomor 1 Tahun 2024 dan/atau Pasal 259 Kitab Undang-Undang Hukum Pidana; dugaan peristiwa November 2026 di Jakarta Pusat; serta pernyataan PHE yang menghormati proses hukum. Yang belum diketahui: nama lengkap S, status tersangka secara formal, dokumen dan gambar yang dimaksud, identitas pelapor, dan langkah hukum berikutnya. Tidak ditemukan selisih versi antarbahan soal tanggal maupun pasal; semua media mengutip rumusan yang sama dari keterangan kepolisian, hanya panjang uraiannya yang berbeda.",
+        "Bagi pembaca yang jarang membuka media sosial, ada dua hal yang layak dipegang. Pertama, inisial bukan nama, dan tuduhan bukan putusan; status hukum seseorang baru final lewat pengadilan. Kedua, pernyataan korporasi soal operasional normal adalah klaim perusahaan, bukan temuan independen. Perkembangan yang perlu ditunggu adalah konfirmasi resmi soal identitas dan status tersangka, penjelasan soal dokumen yang diduga ditransmisikan, serta sikap perusahaan induk bila ada. Sampai itu muncul, bahan hari ini baru sampai pada tahap penangkapan dan penahanan, dan jarak antara keduanya dengan pembuktian di pengadilan masih panjang."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu PT Pertamina (Persero) dan siapa pemegang sahamnya?",
+          "a": "Badan usaha milik negara di bidang minyak dan gas; pemerintah memegang mayoritas saham melalui Danantara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pertamina"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka dalam hukum pidana?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti; status ini belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apakah harga bahan bakar bersubsidi ditentukan oleh Pertamina?",
+          "a": "Tidak; latar menyebut harga bahan bakar bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        }
+      ],
+      "action": "Tunggu konfirmasi resmi soal nama lengkap dan status tersangka sebelum menyimpulkan keterlibatan S dalam perkara ini.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261205125712-4-791330/polda-metro-jaya-amankan-dirut-phe-terkait-dugaan-langgar-uu-ite",
+          "published_at": "2026-12-05T13:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8784303/polda-metro-tangkap-dirut-pertamina-hulu-energi-terkait-kasus-ite",
+          "published_at": "2026-12-05T11:59:24+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261205121235-12-1435294/polda-tangkap-dirut-terkait-ite-pertamina-hulu-energi-buka-suara",
+          "published_at": "2026-12-05T14:36:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8348866/dirut-pertamina-hulu-energi-ditangkap-di-bandara-soekarno-hatta",
+          "published_at": "2026-12-05T14:14:16+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Dirut PT Pertamina Hulu Energi berinisial S ditahan Polda Metro Jaya; nama lengkap, dasar laporan, dan status tersangka belum jelas.",
+      "optional": true,
+      "read_min": 8,
+      "stats": [
+        {
+          "value": "3",
+          "label": "halaman"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Polda Tangkap Dirut Terkait ITE, Pertamina Hulu Energi Buka Suara",
+          "url": "https://www.cnnindonesia.com/nasional/20261205121235-12-1435294/polda-tangkap-dirut-terkait-ite-pertamina-hulu-energi-buka-suara",
+          "at": "2026-12-05T14:36:46+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Dirut Pertamina Hulu Energi Ditangkap di Bandara Soekarno-Hatta",
+          "url": "https://www.liputan6.com/news/read/8348866/dirut-pertamina-hulu-energi-ditangkap-di-bandara-soekarno-hatta",
+          "at": "2026-12-05T14:14:16+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_bgn_pasang_cctv_ai_di_mbg_2ec3",
+      "angle": "Rp145 triliun jadi sorotan; pos anggaran dan jumlah penerima manfaat belum jelas",
+      "kicker": "Ekonomi",
+      "title": "BGN Sebut Kebutuhan Bahan Baku MBG Capai Rp145 Triliun Setahun",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kepala BGN menyebut kebutuhan bahan baku MBG sekitar Rp145 triliun setahun, tanpa merinci pos anggaran maupun jumlah penerima manfaat.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:45:56+07:00"
+      },
+      "body": [
+        "Kepala Badan Gizi Nasional Sudaryono, yang akrab disapa Mas Dar, menyebut kebutuhan pengadaan bahan baku untuk program Makan Bergizi Gratis mencapai sekitar Rp145 triliun dalam setahun. Angka itu disampaikannya lewat keterangan tertulis pada Sabtu, 5 Desember 2026. Menurutnya, belanja sebesar itu bukan sekadar pengeluaran, melainkan peluang menggerakkan ekonomi desa, petani, dan peternak. \"Saya sebagai Kepala BGN sangat berkepentingan bagaimana Rp145 triliun ini kemudian menggerakkan ekonomi di desa, ekonomi petani kita, dan peternak kita,\" ujarnya seperti dikutip Detik.com.",
+        "Soal angka, yang disebut adalah \"sekitar\" Rp145 triliun, bukan nilai yang sudah pasti. Rincian yang lebih spesifik belum ada dalam bahan ini: tidak disebutkan pos anggaran mana yang menjadi sumber dana, tidak ada hitungan biaya per penerima manfaat, dan tidak ada angka jumlah penerima manfaat yang ditargetkan. Bahan hanya memuat pernyataan soal kebutuhan pengadaan, tanpa merinci bagaimana angka itu dihitung atau periode penghitungannya. Dengan begitu, porsi biaya per orang dan besaran target penerima manfaat masih belum jelas dan menunggu penjelasan resmi.",
+        "Yang lebih banyak dibahas adalah tata kelola harganya. Sudaryono menilai kebutuhan bahan baku sebesar itu harus diimbangi pengadaan yang menjaga keseimbangan harga di tingkat produsen maupun konsumen. Harga komoditas yang terlalu rendah dapat merugikan petani dan peternak, sedangkan harga yang terlalu tinggi berpotensi membebani konsumen. Untuk itu BGN mengupayakan Loka MBG, mekanisme yang mengatur pembelian dan penjualan komoditas ke dapur SPPG agar mengikuti harga acuan pemerintah. Rencananya Loka MBG diluncurkan pada Januari 2027, diprioritaskan di wilayah yang menjadi sentra produksi pangan.",
+        "Soal pengawasan belanja, bahan belum menjelaskan mekanisme audit atau pemeriksaan secara rinci. Yang disebut adalah peran Loka MBG dalam mengatur transaksi agar sesuai harga acuan, serta harapan agar penyerapan bahan baku bisa dikontrol. Sudaryono juga menyoroti masih adanya dapur SPPG yang membeli bahan baku dari kabupaten lain karena harganya lebih murah. Ia menyebut kondisi itu perlu diantisipasi agar hasil produksi petani dan pelaku usaha lokal terserap optimal. BGN mencatat sekitar 86 persen penyerapan bahan baku telah melibatkan UMKM, petani, dan peternak. Sisanya dikaitkan dengan komoditas yang butuh pengolahan lanjutan, seperti susu dan minyak goreng.",
+        "Ia mencontohkan Sulawesi Utara yang kebutuhan cabainya tinggi sehingga komoditas itu turut menjadi salah satu pemicu inflasi, sementara sebagian hasil hortikultura daerah itu dipasok ke Maluku, Maluku Utara, Papua, dan sejumlah provinsi lain di Sulawesi. Menurutnya, dukungan pemerintah daerah dan organisasi petani seperti HKTI diperlukan untuk mendorong produktivitas. Namun soal siapa yang mengawasi belanja sebesar itu, berapa penerima manfaat yang ditargetkan, dan dari pos anggaran mana dananya berasal, belum ada jawaban dalam bahan ini."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud dapur MBG yang disebut membeli bahan dari kabupaten lain?",
+          "a": "Bahan menyebut ada dapur MBG yang mengambil bahan baku dari kabupaten lain demi harga murah; tidak dirinci jumlah, lokasi, maupun sanksinya.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/kepala-bgn-setahun-hampir-rp145-t-untuk-beli-bahan-baku-mbg-iewF"
+          }
+        },
+        {
+          "q": "Mengapa pembelian lintas kabupaten itu dipersoalkan?",
+          "a": "Menurut keterangan yang dikutip, praktik itu perlu diantisipasi agar hasil produksi petani dan pelaku usaha lokal terserap optimal, bukan karena aturan yang dilanggar.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/kepala-bgn-setahun-hampir-rp145-t-untuk-beli-bahan-baku-mbg-iewF"
+          }
+        },
+        {
+          "q": "Apa peran Loka MBG dalam rantai pasok ini?",
+          "a": "Loka MBG disiapkan sebagai mekanisme pengaturan pembelian dan penjualan komoditas ke dapur SPPG agar mengikuti harga acuan pemerintah, dengan rencana peluncuran Januari 2027.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/kepala-bgn-setahun-hampir-rp145-t-untuk-beli-bahan-baku-mbg-iewF"
+          }
+        }
+      ],
+      "action": "Cermati rincian pos anggaran dan mekanisme pengawasan sebelum menilai dampak belanja bahan baku MBG.",
+      "image": {
+        "url": "assets/8995b6cb3b.webp",
+        "credit": "detik.com",
+        "alt": "BGN Sebut Kebutuhan Bahan Baku MBG Capai Rp145 Triliun Setahun"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kepala-bgn-setahun-hampir-rp145-t-untuk-beli-bahan-baku-mbg-iewF",
+          "published_at": "2026-12-05T07:45:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8784244/bgn-siapkan-loka-mbg-rp-145-triliun-didorong-gerakkan-ekonomi-desa",
+          "published_at": "2026-12-05T11:06:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-11-25",
+      "previous_edition": "2026-12-05",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "BGN Siapkan Loka MBG, Rp 145 Triliun Didorong Gerakkan Ekonomi Desa",
+          "url": "https://news.detik.com/berita/d-8784244/bgn-siapkan-loka-mbg-rp-145-triliun-didorong-gerakkan-ekonomi-desa",
+          "at": "2026-12-05T11:06:46+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Kepala BGN: Setahun Hampir Rp145 T untuk Beli Bahan Baku MBG",
+          "url": "https://tirto.id/kepala-bgn-setahun-hampir-rp145-t-untuk-beli-bahan-baku-mbg-iewF",
+          "at": "2026-12-05T07:45:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_prabowo_temui_presiden_sierra_d3da",
+      "angle": "Pertemuan di sela NAF 2026 di Bali membahas pertanian, energi, konektivitas, dan SDM.",
+      "kicker": "Nasional",
+      "title": "Prabowo dan Bio Disebut Sepakat Perkuat Pertanian-Energi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo dan Julius Maada Bio bertemu di sela NAF 2026 di Bali dan disebut sepakat memperkuat kerja sama di empat sektor, tanpa rincian bentuk atau nilainya.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:45:56+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menerima Presiden Sierra Leone Julius Maada Bio di sela penyelenggaraan New Asia Forum (NAF) 2026 di The Mulia, Nusa Dua, Bali, Sabtu (5/12/2026). Pertemuan itu dilaporkan melalui unggahan akun Instagram resmi Sekretariat Kabinet yang dikutip sejumlah media. Menurut laporan tersebut, kedua pemimpin bersepakat memperkuat kerja sama bilateral pada sejumlah sektor strategis untuk meningkatkan kemitraan ekonomi kedua negara. Keduanya juga menegaskan komitmen mempererat persahabatan, memperluas kemitraan strategis, dan mendorong kerja sama yang memberi manfaat bagi masyarakat kedua negara.",
+        "Kerja sama yang dibahas mencakup empat bidang: perkebunan dan pertanian, energi dan sumber daya mineral, konektivitas, serta pengembangan sumber daya manusia. Laporan menyebut kesepakatan itu sebagai peningkatan kerja sama konkret, tetapi tidak merinci bentuknya. Tidak dijelaskan apakah kerja sama itu berupa penandatanganan nota kesepahaman, kerja sama antarpemerintah, atau keterlibatan perusahaan swasta. Rincian soal komoditas, volume, nilai investasi, maupun jangka waktu juga tidak disebutkan dalam bahan yang tersedia.",
+        "Pertemuan itu ditempatkan sebagai kelanjutan kedekatan sejarah Indonesia dengan negara-negara Afrika yang dilandasi Semangat Bandung 1955. Menurut laporan, semangat Konferensi Asia-Afrika itu menjadi salah satu fondasi pengembangan kerja sama ekonomi yang konkret dan saling menguntungkan. Selain urusan ekonomi, kedua pemimpin bertukar pandangan soal ketahanan nasional dan demokrasi di tengah dinamika global yang penuh ketidakpastian. Laporan juga menyoroti kesamaan latar belakang militer keduanya sebagai salah satu konteks pertemuan, tanpa menjelaskan apakah hal itu membahas kerja sama pertahanan.",
+        "Tidak ada angka, nilai transaksi, atau tenggat yang disebut dalam pemberitaan. Satu-satunya keterangan waktu adalah tanggal pertemuan, Sabtu 5 Desember 2026, dan lokasinya di Nusa Dua, Bali. Nama lengkap Presiden Sierra Leone disebut sebagai Julius Maada Bio. Bahan juga tidak menyebut berapa lama pertemuan berlangsung, siapa saja pejabat yang mendampingi, atau apakah ada dokumen yang ditandatangani pada kesempatan itu. Karena itu, besaran dan bentuk kerja sama masih belum jelas.",
+        "Langkah berikutnya belum diumumkan. Bahan tidak memuat jadwal kunjungan lanjutan, rencana penandatanganan perjanjian, atau mekanisme pemantauan kerja sama yang disepakati. Belum ada keterangan pula soal kementerian atau lembaga yang akan menjalankan kerja sama di masing-masing sektor. Publikasi resmi Istana dan kementerian terkait masih diperlukan untuk memastikan apakah pembicaraan itu berlanjut menjadi kesepakatan tertulis atau berhenti pada pernyataan niat. Sampai keterangan itu ada, isi pertemuan baru diketahui dari ringkasan unggahan Sekretariat Kabinet."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dalam konteks jabatannya?",
+          "a": "Ia adalah presiden kedelapan Indonesia sejak 2024, sebelumnya Menteri Pertahanan ke-26 pada 2019–2024, dan berlatar belakang militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa itu New Asia Forum 2026 dalam pemberitaan ini?",
+          "a": "Forum tempat pertemuan berlangsung; bahan hanya menyebut lokasi dan waktunya, tanpa menjelaskan agenda atau peserta lain.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8784936/prabowo-dan-presiden-sierra-leone-sepakat-perkuat-kerja-sama-pertanian-energi"
+          }
+        },
+        {
+          "q": "Sektor apa saja yang disebut dalam ringkasan pertemuan?",
+          "a": "Pertanian dan perkebunan, energi dan sumber daya mineral, konektivitas, serta pengembangan sumber daya manusia.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8784936/prabowo-dan-presiden-sierra-leone-sepakat-perkuat-kerja-sama-pertanian-energi"
+          }
+        }
+      ],
+      "action": "Pantau rilis resmi Istana untuk memastikan apakah kerja sama ini berlanjut menjadi kesepakatan tertulis.",
+      "image": {
+        "url": "assets/c8ad4f1f06.webp",
+        "credit": "detik.com",
+        "alt": "Prabowo dan Bio Disebut Sepakat Perkuat Pertanian-Energi"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8784936/prabowo-dan-presiden-sierra-leone-sepakat-perkuat-kerja-sama-pertanian-energi",
+          "published_at": "2026-12-05T21:14:43+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5901407/prabowo-dan-presiden-sierra-leone-sepakati-penguatan-kerja-sama",
+          "published_at": "2026-12-05T22:33:59+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Prabowo dan Presiden Sierra Leone sepakati penguatan kerja sama",
+          "url": "https://www.antaranews.com/berita/5901407/prabowo-dan-presiden-sierra-leone-sepakati-penguatan-kerja-sama",
+          "at": "2026-12-05T22:33:59+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Prabowo dan Presiden Sierra Leone Sepakat Perkuat Kerja Sama Pertanian-Energi",
+          "url": "https://news.detik.com/berita/d-8784936/prabowo-dan-presiden-sierra-leone-sepakat-perkuat-kerja-sama-pertanian-energi",
+          "at": "2026-12-05T21:14:43+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_waspada_bencana_dan_hoaks_akhi_6063",
+      "angle": "Kesiapsiagaan bencana dan peringatan hoaks akhir tahun dari Kepala Bakom",
+      "kicker": "Nasional",
+      "title": "Kepala Bakom ajak warga waspada bencana dan hoaks akhir tahun",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kepala Bakom Syahganda Nainggolan meminta masyarakat dan pemerintah daerah meningkatkan kesiapsiagaan menghadapi potensi bencana akhir tahun.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:45:56+07:00"
+      },
+      "body": [
+        "Kepala Badan Komunikasi Pemerintah (Bakom) RI Syahganda Nainggolan mengajak masyarakat dan pemerintah daerah meningkatkan kesiapsiagaan menghadapi potensi bencana akhir tahun. Ajakan itu disampaikannya dalam Lokakarya Komunikasi Publik Pemerintah bersama Elemen Masyarakat di Ambon, Maluku, Sabtu (5/12/2026), di hadapan jajaran pemerintah daerah, TNI-Polri, dan organisasi masyarakat. Menurutnya, karhutla, banjir, serta bencana di Nusa Tenggara Timur menjadi pelajaran untuk memperkuat langkah antisipasi. Ia mengakui koordinasi antarkementerian dan lembaga masih perlu diperbaiki karena ego sektoral membuat informasi yang disampaikan tidak sinkron. Persoalan jaringan komunikasi di daerah yang masih blank spot, yang dapat menghambat koordinasi saat darurat, disebutnya sudah disampaikan kepada Direktur Utama Telkomsel. Telkomsel, katanya, menyatakan siap mendukung pemerintah daerah lewat dashboard berbasis kecerdasan buatan yang memungkinkan informasi dipantau secara waktu nyata.",
+        "Pada forum yang sama, Syahganda meminta masyarakat mewaspadai hoaks dan disinformasi yang menurutnya meningkat menjelang akhir tahun seiring bertambahnya aktivitas warga. Ia mencontohkan kerusuhan di Kendari, Sulawesi Tenggara, dan sejumlah daerah di Papua yang menurutnya dipicu informasi hoaks di media sosial tentang kematian 18 orang di Kendari. Contoh lain, kabar rupiah melemah ke Rp18.800 per dolar AS pada Kamis (3/12) malam; menurutnya informasi itu ternyata hoaks, sebab pada Jumat (4/12) rupiah justru menguat 13 poin atau 0,07 persen ke Rp18.420, dari penutupan Kamis di Rp18.433 per dolar AS. Yang belum jelas, bahan tidak merinci langkah lanjutan resmi maupun tenggat penanganan hoaks, dan mekanisme kerja dashboard tersebut belum diuraikan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Bakom?",
+          "a": "Badan Komunikasi Pemerintah RI, lembaga pemerintah pusat yang kepalanya dalam bahan ini disebut mengajak masyarakat dan pemerintah daerah memperkuat koordinasi serta komunikasi antarpemangku kepentingan.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5901339/kepala-bakom-ajak-masyarakat-waspadai-potensi-bencana-akhir-tahun"
+          }
+        },
+        {
+          "q": "Siapa Syahganda Nainggolan dalam bahan ini?",
+          "a": "Ia disebut sebagai Kepala Badan Komunikasi Pemerintah (Bakom) RI yang menyampaikan ajakan itu di Ambon, Maluku, dan dikutip dari keterangan tertulis Bakom di Jakarta.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5901339/kepala-bakom-ajak-masyarakat-waspadai-potensi-bencana-akhir-tahun"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud konten disinformasi, fitnah, dan kebencian?",
+          "a": "Bahan menyebutnya sebagai jenis konten yang dinilai meningkat menjelang akhir tahun seiring banyaknya aktivitas masyarakat, tanpa merinci kategori atau contoh bentuknya lebih jauh.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5901339/kepala-bakom-ajak-masyarakat-waspadai-potensi-bencana-akhir-tahun"
+          }
+        }
+      ],
+      "action": "Cek ulang informasi yang mengejutkan ke kanal resmi pemerintah daerah sebelum meneruskannya ke orang lain.",
+      "image": {
+        "url": "assets/fbb09be374.webp",
+        "credit": "antaranews.com",
+        "alt": "Kepala Bakom ajak warga waspada bencana dan hoaks akhir tahun"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5901339/kepala-bakom-ajak-masyarakat-waspadai-potensi-bencana-akhir-tahun",
+          "published_at": "2026-12-05T21:45:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_mu_menang_perdana_di_era_poche_05e4",
+      "angle": "MU menang 3-1 atas Coventry usai bus pemain diadang suporter, kickoff tertunda 90 menit.",
+      "kicker": "Olahraga",
+      "title": "MU Menang 3-1 atas Coventry, Kemenangan Perdana Pochettino",
+      "status": "sebagian",
+      "truth": {
+        "claim": "MU menang 3-1 atas Coventry City di Old Trafford pada 5 Desember 2026, kemenangan pertama Pochettino setelah lima laga.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:45:56+07:00"
+      },
+      "body": [
+        "Manchester United mengalahkan Coventry City 3-1 di Old Trafford pada pekan ke-14 Liga Inggris 2026/2027, Sabtu (5/12), menurut laporan ANTARA dan Republika. Laga ini semula dijadwalkan pukul 22.00 WIB, tetapi sepak mula tertunda karena bus pemain terhambat aksi protes suporter di pusat latihan Carrington. Laporan awal ANTARA menyebut belum ada informasi resmi soal waktu pengganti, sedangkan laporan pertandingan sesudahnya menyebut kickoff mundur sekitar 90 menit. Aksi itu disebut sebagai bentuk kekecewaan terhadap kepemilikan klub, performa buruk tim, dan rencana penggantian Old Trafford. Pelatih Mauricio Pochettino terlihat berdiskusi dengan petugas kepolisian di lokasi, dan Kepolisian Greater Manchester mengerahkan petugas untuk menjaga fasilitas latihan serta keselamatan warga.",
+        "Di lapangan, Matheus Cunha mencetak dua gol pada menit ke-8 dan ke-10, lalu Bruno Fernandes menambah satu gol pada menit ke-30. Coventry memperkecil lewat penalti Jack Rudoni pada menit ke-53 setelah Cunha melanggar Rudoni di kotak terlarang. Bek MU Leny Yoro cedera pada menit keempat dan digantikan Matthijs de Ligt. Menurut laporan yang sama, ini kemenangan pertama Pochettino setelah lima laga dan mengakhiri penantian 16 pertandingan tanpa kemenangan. MU naik dari peringkat 19 ke 18, tetapi posisi itu belum pasti karena Sunderland baru menghadapi Newcastle pada Minggu (6/12) malam WIB. Jadwal laga berikutnya MU dan dampak hasil ini pada posisi Pochettino belum disebut dalam bahan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Mauricio Pochettino?",
+          "a": "Pelatih kepala Manchester United asal Argentina, mantan pemain profesional yang kini menangani tim di Liga Utama Inggris.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Mauricio_Pochettino"
+          }
+        },
+        {
+          "q": "Seberapa besar Manchester United di Liga Utama Inggris?",
+          "a": "Liga sepak bola tertinggi Inggris; MU memiliki 20 gelar liga, 13 di antaranya di era Liga Utama, terbanyak sepanjang masa.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Manchester_United_F.C."
+          }
+        },
+        {
+          "q": "Kapan laga ini semula dijadwalkan?",
+          "a": "Semula pukul 22.00 WIB, sebelum akhirnya tertunda akibat aksi protes suporter.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5901423/bus-pemain-diadang-suporter-sepak-mula-mu-vs-coventry-ditunda"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi MU soal jadwal pengganti dan hasil laga Sunderland versus Newcastle.",
+      "image": {
+        "url": "assets/12bb172709.webp",
+        "credit": "republika.co.id",
+        "alt": "MU Menang 3-1 atas Coventry, Kemenangan Perdana Pochettino"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://en.republika.co.id/berita/tplazn4830000/mu-raih-kemenangan-perdana-era-pochettino-usai-tekuk-coventry-31",
+          "published_at": "2026-12-06T03:45:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5901423/bus-pemain-diadang-suporter-sepak-mula-mu-vs-coventry-ditunda",
+          "published_at": "2026-12-05T22:52:22+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "MU Raih Kemenangan Perdana Era Pochettino Usai Tekuk Coventry 3-1",
+          "url": "https://en.republika.co.id/berita/tplazn4830000/mu-raih-kemenangan-perdana-era-pochettino-usai-tekuk-coventry-31",
+          "at": "2026-12-06T03:45:23+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Bus pemain diadang suporter, sepak mula MU vs Coventry ditunda",
+          "url": "https://www.antaranews.com/berita/5901423/bus-pemain-diadang-suporter-sepak-mula-mu-vs-coventry-ditunda",
+          "at": "2026-12-05T22:52:22+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_jokowi_bantah_kasus_makar_deb7",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Tuduhan End User Makar Memanas",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 65 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Justru habib palsu ini yg menantang mengajak perang dialah yg mau makar sekalian bikin khi” “JELAS2 JOKOWI. Kenapa kalian tutup2i???” “Ingat apa yg di katakan Mulyono adalah kebalikannya. Jika dia bilang tidak itu artinya iya”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8784104/anggota-dpr-soal-end-user-makar-disegani-listyo-sigit-hingga-patuh",
+          "published_at": "2026-12-05T08:50:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/05/337/3258137/kepala-bappisus-sebut-listyo-sigit-operator-penyadapan-dan-makar-bukan-end-user",
+          "published_at": "2026-12-05T16:37:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 65
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Ben Bergas",
+          "platform": "detik.com",
+          "text": "Justru habib palsu ini yg menantang mengajak perang dialah yg mau makar sekalian bikin khilafah di nkri...usir saja wna ini slalau bikin kisruh !",
+          "score": 8
+        },
+        {
+          "author": "Juangkrik Sujangkrik",
+          "platform": "detik.com",
+          "text": "JELAS2 JOKOWI. Kenapa kalian tutup2i???",
+          "score": 1
+        },
+        {
+          "author": "Kevin Setyawan",
+          "platform": "detik.com",
+          "text": "Ingat apa yg di katakan Mulyono adalah kebalikannya. Jika dia bilang tidak itu artinya iya. Sein kanan tapi belok kiri.",
+          "score": 1
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di detik.com (65); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Kepala Bappisus Sebut Listyo Sigit Operator Penyadapan dan Makar, Bukan End User!",
+          "url": "https://news.okezone.com/read/2026/12/05/337/3258137/kepala-bappisus-sebut-listyo-sigit-operator-penyadapan-dan-makar-bukan-end-user",
+          "at": "2026-12-05T16:37:02+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Anggota DPR soal End User Makar: Disegani Listyo Sigit hingga Patuh",
+          "url": "https://news.detik.com/berita/d-8784104/anggota-dpr-soal-end-user-makar-disegani-listyo-sigit-hingga-patuh",
+          "at": "2026-12-05T08:50:08+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_06",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Palsu soal Pejabat Negara Diperiksa Hari Ini",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pemeriksaan fakta pada 6 Desember 2026 mencakup tiga klaim yang beredar dan semuanya berstatus salah menurut TurnBackHoax. Klaim pertama menyebut Presiden Prabowo Subianto mengancam tidak mau lagi menjadi presiden jika rakyat menolak program Makan Bergizi Gratis. Klaim kedua menyatakan MPR menetapkan Puan Maharani sebagai Wakil Presiden pengganti Gibran, padahal pemeriksa fakta mencatat MPR menetapkan Andi Amran Sulaiman dan Sugiono sebagai calon wakil presiden untuk mengisi kekosongan jabatan. Klaim ketiga menyebut Kapolri Jenderal Suyudi meminta uji forensik ulang ijazah Jokowi.",
+        "Pola yang terlihat adalah klaim palsu yang menempelkan nama pejabat atau lembaga negara pada pernyataan dan keputusan yang tidak sesuai fakta. Dua dari tiga klaim menyentuh jabatan presiden atau wakil presiden, sementara satu klaim menyangkut Kapolri dan ijazah mantan presiden. Ketiganya sama-sama dinyatakan salah, dan untuk klaim tentang Kapolri, pemeriksa fakta menyebut tidak ditemukan informasi valid atau pemberitaan kredibel yang membenarkannya.",
+        "Pembaca sebaiknya tidak menyebarkan klaim semacam ini sebelum memeriksa sumbernya. Buka tautan pemeriksa fakta yang disertakan, bandingkan dengan keterangan resmi, dan hindari meneruskan pesan yang hanya mengandalkan tangkapan layar atau potongan video tanpa konteks."
+      ],
+      "action": "Periksa tautan pemeriksa fakta dan sumber resmi sebelum menyebarkan klaim apa pun.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:45:56+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Prabowo Ancam Tidak Mau Jadi Presiden Lagi jika Rakyat Tolak MBG",
+          "verdict": "salah",
+          "reason": "Tidak ada bukti Presiden Prabowo Subianto pernah menyampaikan pernyataan tidak mau lagi menjadi Presiden jika program Makan Bergizi Gratis (MBG) ditolak rakyat.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37631-salah-prabowo-ancam-tidak-mau-jadi-presiden-lagi-jika-rakyat-tolak-mbg"
+        },
+        {
+          "claim": "MPR Tetapkan Puan Maharani sebagai Wakil Presiden Pengganti Gibran",
+          "verdict": "salah",
+          "reason": "Pimpinan MPR RI menetapkan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden Republik Indonesia untuk mengisi kekosongan jabatan Wakil Presiden sisa masa jabatan 2024–2029.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37615-salah-mpr-tetapkan-puan-maharani-sebagai-wakil-presiden-pengganti-gibran"
+        },
+        {
+          "claim": "Kapolri Jenderal Suyudi Meminta Uji Forensik Ulang Ijazah Jokowi",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid atau pemberitaan kredibel yang membenarkan klaim.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37617-salah-kapolri-jenderal-suyudi-meminta-uji-forensik-ulang-ijazah-jokowi"
+        }
+      ],
+      "pattern": "Klaim palsu hari ini menempelkan nama pejabat atau lembaga negara pada pernyataan dan keputusan yang tidak sesuai fakta, dengan dua dari tiga klaim menyentuh jabatan presiden atau wakil presiden."
+    }
+  ]
+}
