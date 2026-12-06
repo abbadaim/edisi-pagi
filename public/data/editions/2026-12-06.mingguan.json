@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-06",
+  "scope": "mingguan",
+  "published_at": "2026-12-06T05:00:00+07:00",
+  "coverage": {
+    "from": "2026-11-29T05:00:00+07:00",
+    "to": "2026-12-06T05:00:00+07:00"
+  },
+  "generated_at": "2026-12-06T05:00:00+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 35,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "rules",
+      "model": "evidence-class"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 5,
+  "truncated_reason": "Korpus terbatas: 5 thread dengan >=2 media",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_polri_ungkap_dugaan_makar_peny_0dcb",
+      "angle": "Rekap 5 hari",
+      "kicker": "Rekap pekan",
+      "title": "Prabowo Sebut Listyo Sigit Ingin Membunuhnya, Singgung Jalur Pemilu",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyampaikan tuduhan terhadap Listyo Sigit dalam pidato HUT ke-62 Golkar, dan Listyo diberitakan dipecat dari Kepolisian pada 30 November 2026.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:00:00+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memakai puncak perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center, Kabupaten Bogor, Jawa Barat, Minggu malam 29 November 2026, untuk menyerang mantan Kapolri Jenderal Listyo Sigit Prabowo. Ia menyebut Listyo dan sejumlah pihak lain sebagai orang-orang jahat. Dalam pidato yang dikutip sejumlah media, Prabowo bahkan mengatakan Listyo ingin membunuh dirinya. Tuduhan itu disampaikan di panggung politik, bukan dalam putusan pengadilan, dan sampai bahan ini disusun tidak ada tanggapan dari pihak Listyo yang tercatat di dalamnya.",
+        "Pidato itu memuat lebih dari satu tuduhan. Menurut rekonstruksi pemberitaan, Prabowo menyinggung dugaan rencana pembunuhan, dugaan permufakatan sebelum pelantikannya, dan tuduhan bahwa ada kelompok yang tidak menginginkan pemerintahannya bekerja untuk rakyat. Ia menyebut sebuah pertemuan pada 3 Oktober 2024, sebelum ia dilantik pada 20 Oktober 2024, sebagai bagian dari rencana menurunkan dirinya. Prabowo juga mengatakan kelompok itu ingin melindungi tambang ilegal, judi daring, penyelundupan, dan narkoba. Rangkaian tuduhan itu disampaikan berturut-turut dalam satu pidato, tanpa pemisahan yang jelas antara klaim pidana dan penilaian politik.",
+        "Lokasi pidato ikut menentukan bobotnya. Acara itu adalah puncak ulang tahun partai, dan menurut keterangan foto salah satu media, Prabowo hadir didampingi Ketua Umum Partai Golkar Bahlil Lahadalia, Ketua DPR Puan Maharani, dan Wakil Ketua DPR Sari Yuliati. Artinya, pernyataan itu disampaikan di depan elite partai dan pimpinan lembaga legislatif, bukan di forum tertutup. Pernyataan di acara partai itu kemudian diliput media nasional, sehingga jangkauannya meluas ke publik. Konteks ini membantu menjelaskan mengapa satu pidato malam itu bisa menjadi berita selama beberapa hari berikutnya.",
+        "Bagian lain pidato itu berbicara tentang cara memperoleh kekuasaan. Prabowo mengatakan tidak mempermasalahkan pihak yang ingin merebut kekuasaan, asalkan lewat mekanisme konstitusional, yaitu membentuk partai, mengikuti pemilu, dan maju di pilkada. Ia lalu menambahkan bahwa orang yang tidak pernah maju dalam pemilihan tidak mengerti pengorbanan yang dibutuhkan. Kalimat itu dapat dibaca sebagai upaya memindahkan sengketa dari ruang pengadilan ke pertanyaan tentang legitimasi: siapa yang berhak memerintah dan melalui jalan apa. Bahan tidak memuat penjelasan resmi mengenai maksud kalimat tersebut, jadi tafsir ini tetap pembacaan atas teks pidato.",
+        "Di jalur hukum, pemberitaan menyebut Direktorat Tindak Pidana Umum Bareskrim Polri menetapkan Listyo dan lima petinggi Polri lainnya sebagai tersangka kasus dugaan makar yang berkaitan dengan dugaan penyadapan ilegal terhadap presiden. Bahan latar menambahkan bahwa Listyo menjabat Kapolri sejak 2021, pernah memimpin Bareskrim, dan pada November 2026 ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal. Tanggal pastinya tidak disebut. Bahan juga tidak memuat pasal yang dipakai, isi berkas, atau penjelasan bagaimana dugaan makar dan penyadapan dihubungkan. Pembaca perlu menyimpan catatan itu: status tersangka adalah awal proses, bukan akhir, dan rinciannya belum terbuka.",
+        "Sehari setelah pidato, muncul perkembangan lain: Listyo diberitakan resmi dipecat dari Kepolisian. Berita itu terbit pada 30 November 2026 sore. Judulnya tidak menjelaskan dasar pemecatan, prosedur yang ditempuh, atau apakah pemecatan berkaitan langsung dengan perkara yang sedang berjalan. Yang bisa dipastikan dari bahan hanyalah bahwa pidato presiden dan pemecatan Listyo muncul dalam rentang waktu berdekatan dan menyangkut institusi yang sama. Hubungan sebab-akibat antara keduanya tidak dinyatakan, sehingga menyimpulkan bahwa pemecatan itu akibat pidato akan melampaui apa yang tertulis.",
+        "Pertanyaan apa yang berubah selama sepekan harus dijawab dengan batas yang jelas. Materi yang tersedia hanya menjangkau sekitar 29–30 November 2026: pidato Minggu malam, lalu gelombang pemberitaan Senin dari dini hari hingga sore. Dalam rentang itu, yang tercatat adalah munculnya tuduhan publik dari presiden, pemberitaan tentang status tersangka, dan pemberitaan tentang pemecatan Listyo. Perkembangan sesudah 30 November, termasuk kemungkinan pemeriksaan lanjutan, tanggapan resmi, atau langkah hukum dari pihak Listyo, tidak tercakup. Karena itu, gambaran sepekan penuh belum bisa disusun dari bahan ini, dan kekosongan itu sebaiknya disebut apa adanya.",
+        "Mengapa peristiwa ini penting? Salah satu alasannya adalah posisi para pihak. Prabowo adalah presiden yang sedang menjabat, sedangkan Listyo adalah mantan Kapolri yang belakangan berstatus tersangka. Ketika seorang presiden berbicara tentang dugaan pembunuhan dan makar di depan publik, persoalannya tidak berhenti pada dua orang. Pernyataan itu menyentuh pertanyaan tentang netralitas penegakan hukum dan tentang seberapa jauh bahasa politik bercampur dengan proses pidana. Itu bacaan yang mungkin atas situasinya, bukan kesimpulan yang sudah dibuktikan oleh bahan. Bahan tidak memuat pernyataan pihak kepolisian atau pemerintah yang menanggapi hal ini secara khusus.",
+        "Alasan kedua berkaitan dengan kata pemilu dalam pidato. Dengan menyebut partai, pemilu, dan pilkada sebagai jalan yang sah, Prabowo tampak membingkai konflik ini sebagai soal legitimasi kekuasaan, bukan hanya soal dugaan tindak pidana. Bagi pembaca yang jarang mengikuti politik, perbedaan ini penting: tuduhan pidana diperiksa lewat bukti di pengadilan, sedangkan legitimasi kekuasaan diuji lewat suara pemilih. Dua ranah itu bisa berjalan bersamaan, tetapi tidak saling menggantikan. Bahan tidak menjelaskan apakah ada kaitan resmi antara keduanya, sehingga hubungan itu belum bisa dipastikan.",
+        "Pidato itu juga menyasar kalangan pengusaha. Prabowo meminta korporasi dan konglomerat membantu membangun Indonesia, dan menyerukan agar mereka tidak membantu Listyo. Ia mengingatkan bahwa kekayaan mereka diperoleh di Indonesia, lalu meminta mereka tidak membawa uang ke luar negeri. Seruan itu menyasar pihak swasta, bukan hanya aparat atau politisi. Namun bahan tidak menyebut apakah seruan tersebut disertai langkah konkret, misalnya pemeriksaan, sanksi, atau aturan baru. Tanpa keterangan itu, dampaknya terhadap dunia usaha belum bisa diukur, dan pembaca sebaiknya menahan kesimpulan.",
+        "Pihak yang paling langsung terdampak adalah Listyo sendiri. Namanya disebut sebagai tersangka, lalu diberitakan dipecat dari institusi tempat ia berkarier. Institusi kepolisian juga terkena imbas, karena kepercayaan publik bergantung pada anggapan bahwa lembaga itu bekerja berdasarkan hukum, bukan tekanan politik. Menurut bahan latar, Polri bertugas memelihara keamanan, menegakkan hukum, serta melindungi dan melayani masyarakat; persoalan di puncak lembaga itu pun menyangkut kepentingan banyak orang. Dampak berikutnya dirasakan partai politik dan pendukung yang mengikuti pidato, serta kalangan pengusaha yang diserukan tanpa disebut namanya satu per satu.",
+        "Yang belum jelas justru banyak. Bahan tidak memuat pernyataan Listyo, kuasa hukumnya, atau pihak kepolisian yang menanggapi tuduhan itu. Dasar dan prosedur pemecatan tidak diuraikan. Tidak ada penjelasan apakah tuduhan ingin membunuh menjadi bagian dari perkara resmi atau hanya bagian dari retorika pidato. Tanggal penetapan tersangka hanya disebut November 2026, tanpa hari. Rincian perkara makar dan penyadapan, termasuk pasal dan alat bukti, juga tidak ada. Semua kekosongan ini sebaiknya disebut sebagai kekosongan, bukan diisi dengan dugaan, karena justru di situlah letak hal yang belum terjawab.",
+        "Ada satu ketegangan yang perlu dibaca hati-hati. Pidato yang dikutip menyebut rencana pembunuhan, sedangkan kasus hukum yang digambarkan dalam pemberitaan adalah dugaan makar dan penyadapan ilegal. Bahan tidak menjelaskan bagaimana kedua hal itu dihubungkan, apakah keduanya merujuk pada peristiwa yang sama atau berbeda. Pembaca sebaiknya tidak menyatukan keduanya menjadi satu fakta tunggal. Uraian yang tersedia memuat dua tanggal yang konsisten, yaitu pertemuan 3 Oktober 2024 dan pelantikan 20 Oktober 2024, tetapi tidak ada dokumen atau keterangan pihak lain yang memverifikasi isi pertemuan itu. Klaim tetap klaim sampai ada pembuktian.",
+        "Perhatian media asing tercatat, meski hanya dalam satu kalimat berita: media asing menyoroti pernyataan presiden yang menyebut adanya rencana pembunuhan oleh mantan Kapolri. Bahan tidak menyebut media mana, dari negara mana, atau bagaimana isi sorotannya. Karena itu, satu-satunya hal yang bisa dikatakan adalah bahwa pernyataan itu mendapat liputan di luar negeri. Selebihnya, termasuk kemungkinan dampaknya terhadap citra Indonesia di mata pembaca asing, belum bisa dinilai dari bahan yang tersedia. Menyebut lebih jauh dari itu berarti menambah keterangan yang tidak ada.",
+        "Yang perlu dipantau berikutnya ada beberapa hal. Pertama, perkembangan perkara dugaan makar dan penyadapan, termasuk apakah ada pemeriksaan lanjutan atau tersangka baru. Kedua, tanggapan resmi dari Listyo atau tim hukumnya. Ketiga, penjelasan mengenai pemecatannya, termasuk dasar hukum dan kemungkinan upaya keberatan. Keempat, reaksi partai politik dan publik terhadap pidato itu, serta apakah isu ini terbawa ke agenda politik berikutnya. Bahan ini tidak memprediksi arah mana pun. Daftar tersebut hanya menunjukkan titik-titik yang masih terbuka dan layak diperiksa sendiri oleh pembaca.",
+        "Yang bisa dipegang dari rangkaian ini adalah pemisahan dua jalur. Jalur pertama adalah pidato politik di panggung partai, tempat tuduhan disampaikan dengan bahasa keras tanpa bukti yang dipaparkan. Jalur kedua adalah proses hukum, yang berjalan dengan alat bukti dan prosedur, dan dalam bahan ini baru sampai pada tahap pemberitaan tentang status tersangka serta pemecatan. Keduanya saling memengaruhi secara politik, tetapi tidak otomatis sama. Membacanya sebagai satu kebenaran tunggal akan membuat kita melewatkan bagian yang justru belum terjawab, yaitu apa yang sebenarnya terjadi dan apa yang bisa dibuktikan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo menurut bahan latar?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021, mantan ajudan Presiden Joko Widodo, pernah memimpin Bareskrim, dan pada November 2026 ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut bahan latar?",
+          "a": "Menurut Undang-Undang Nomor 2 Tahun 2002, Polri adalah alat negara yang memelihara keamanan dan ketertiban, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Sejak kapan Prabowo menjabat presiden dan apa latar sebelumnya?",
+          "a": "Ia menjabat Presiden Indonesia kedelapan sejak 2024, setelah sebelumnya menjadi Menteri Pertahanan pada 2019–2024; ia presiden ketiga berlatar militer setelah Soeharto dan Susilo.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/29/337/3256977/prabowo-singgung-listyo-sigit-cs-kalau-mau-jadi-presiden-ikut-pemilu",
+          "published_at": "2026-11-29T22:15:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5886971/prabowo-listyo-sigit-mau-bunuh-saya",
+          "published_at": "2026-11-29T23:22:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261130060142-32-1433022/prabowo-sebut-listyo-sigit-rancang-makar-sebelum-pelantikan-presiden",
+          "published_at": "2026-11-30T06:12:57+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261130142432-4-789747/media-asing-sorot-prabowo-bicara-rencana-pembunuhannya-oleh-listyo-cs",
+          "published_at": "2026-11-30T17:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Dalam pidato HUT ke-62 Golkar, Prabowo menuduh Listyo Sigit ingin membunuhnya dan menegaskan kekuasaan hanya sah lewat pemilu.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "8",
+          "label": "media"
+        },
+        {
+          "value": "5 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "deep_dive",
+      "topic_id": "t_selain_gibran_ini_daftar_pemim_8cc6",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "Rancangan Tap MPR soal Pernyataan Berhenti Wakil Presiden Dibahas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Rancangan Tap MPR disebut akan memuat tiga pertimbangan: putusan MK, putusan MA, dan dinamika hak menyatakan pendapat di DPR.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:00:00+07:00"
+      },
+      "body": [
+        "Panitia Ad Hoc MPR sedang menyusun rancangan ketetapan yang akan memuat pernyataan berhenti Gibran Rakabuming Raka dari jabatan Wakil Presiden. Dalam rapat pada 30 November 2026, panitia membahas empat rancangan ketetapan dan dua rancangan keputusan, termasuk soal pemberhentian itu. Pembahasan tersebut menjadi perkembangan baru setelah sepekan sebelumnya panitia mendengar keterangan sejumlah pakar. Ketua Pelaksana Panitia Ad Hoc MPR, Benny K Harman, menyebut ketetapan itu nantinya akan dibacakan dalam Paripurna pada 11 Desember mendatang. Hingga bahan ini disusun, naskah lengkap rancangan ketetapan belum dipublikasikan, sehingga rumusan pasal per pasal belum dapat dipastikan.",
+        "Rangkaian rapatnya dapat dirunut dari keterangan para anggota panitia. Pada Rabu, 25 November, panitia mengundang sejumlah pakar, antara lain Jimly Asshiddiqie. Menurut keterangan Hindun Anisah, Jimly memaparkan bahwa rakyat Indonesia harus mengetahui kronologi mundurnya Gibran Rakabuming Raka dari jabatan Wakil Presiden dan hal itu perlu dituangkan dalam Tap MPR. Pada Minggu, 29 November, Hindun yang menjabat Wakil Sekretaris Panitia Ad Hoc MPR menegaskan perlunya ketetapan tersebut. Dua hari kemudian, Senin, 30 November, Benny K Harman menyampaikan arah isi rancangan ketetapan seusai rapat panitia di kompleks parlemen.",
+        "Menurut Benny, bagian menimbang rancangan ketetapan tidak hanya akan memuat surat pernyataan berhenti yang disampaikan wakil presiden pada 12 November 2026. Panitia, katanya, meminta agar beberapa kondisi pendahuluan ikut dimasukkan ke bagian itu. Ia menyebut tiga pertimbangan yang akan dimasukkan. Pertama, pengunduran diri yang didahului putusan Mahkamah Konstitusi. Kedua, pengunduran diri yang didahului putusan Mahkamah Agung. Ketiga, dinamika politik di DPR terkait usulan hak menyatakan pendapat yang diteken semua fraksi. Benny menyatakan ketiga pertimbangan tersebut merujuk pada aturan penyusunan undang-undang.",
+        "Karena akan menjadi produk hukum, Benny menyatakan ketetapan itu harus memuat alasan sosio-politis, sosio-historis, filosofis, dan yuridis. Ia menyebutnya tiga alasan, meski merinci empat kategori, dan menilai semuanya wajib dimasukkan ke bagian menimbang dalam setiap peraturan, baik yang berbentuk undang-undang maupun peraturan yang berbentuk ketetapan majelis. Penjelasan tersebut memberi gambaran bahwa yang sedang disusun bukan sekadar catatan politik, melainkan dokumen yang berupaya menjelaskan dasar dan latar keputusan. Meski begitu, bahan yang tersedia belum menguraikan isi masing-masing alasan tersebut.",
+        "Dalam keterangannya, Hindun menekankan bahwa seseorang yang menyatakan mundur dari jabatan tertentu pasti memiliki latar atau asbabunnuzul, dan tidak mungkin berhenti tiba-tiba. Karena itu, menurutnya, harus ada Tap MPR yang memuat pernyataan berhenti dari jabatan wakil presiden. Ia menyebut konsideran atau bagian pertimbangan ketetapan itu perlu menjelaskan peristiwa-peristiwa yang melatarbelakangi pernyataan berhenti tersebut. Hindun juga menilai pernyataan berhenti itu harus ditempatkan dalam kerangka hukum tata negara, sebab jabatan wakil presiden diperoleh melalui proses konstitusional dan setiap perubahan statusnya memiliki konsekuensi terhadap keberlangsungan pemerintahan.",
+        "Ia berpandangan pengaturan soal itu tidak boleh semata-mata didasarkan pada kebutuhan politik sesaat. Ketentuan, katanya, harus disusun sebagai bagian dari upaya memperkuat sistem ketatanegaraan dan memastikan adanya kepastian hukum dalam setiap proses pergantian pejabat negara. Hindun mengingatkan agar publik tidak terlena dengan proses pemilihan dan pelantikan wakil presiden baru, tetapi juga memastikan kejelasan posisi hukum Gibran. Menurutnya, dinamika politik bisa berubah-ubah, namun negara harus tetap berdiri kokoh dan kekuatannya ditopang konstitusi yang jelas. Pernyataan itu ia sampaikan kepada wartawan pada Minggu, 29 November 2026.",
+        "Bagi pembaca yang jarang mengikuti berita parlemen, perdebatan ini menyangkut cara negara mencatat dan menjelaskan berhentinya seorang pejabat tinggi. Bahan latar dari Wikipedia menyebut MPR sebagai lembaga negara yang memiliki wewenang dan fungsi sebagai pemegang kekuasaan tertinggi dalam sistem ketatanegaraan Indonesia, khususnya pada era sebelum amendemen UUD 1945. Bahan itu juga menyebut MPR terdiri dari anggota DPR dan DPD yang dipilih melalui pemilihan umum. Namun, bahan tersebut tidak merinci kedudukan MPR saat ini setelah amendemen; uraian tentang posisi konstitusionalnya kini belum bisa dijelaskan dari bahan yang ada. Yang dapat dipastikan, rancangan ketetapan itu disebut akan dibacakan dalam Paripurna 11 Desember.",
+        "Yang paling langsung terdampak adalah Gibran Rakabuming Raka. Bahan latar menyebut ia menjabat Wakil Presiden RI sejak 2024 dan sebelumnya merupakan Wali Kota Surakarta serta pengusaha; ia juga disebut sebagai putra Presiden Joko Widodo. Dampak berikutnya menyentuh proses di MPR dan DPR, termasuk mekanisme pemilihan wakil presiden pengganti. Dua nama yang disebut menerima surat keputusan tentang penetapan sebagai calon wakil presiden adalah Sugiono dan Andi Amran Sulaiman. Masyarakat luas juga berkepentingan: keputusan ini menyangkut keberlangsungan pemerintahan dan kepastian hukum pergantian pejabat negara.",
+        "MPR juga membahas mekanisme pemilihan wakil presiden pengganti Gibran. Menurut laporan Tirto, voting tertutup dinilai ideal untuk menjaga independensi suara, meski celah lobi tetap diwaspadai. Bahan tidak menyebut apakah pilihan itu sudah diputuskan atau masih dalam pembahasan, dan tidak merinci siapa yang mengusulkan atau menolaknya. Karena itu, belum bisa dipastikan apakah pemilihan nanti benar-benar memakai voting tertutup atau terbuka. Yang tercatat hanya penilaian bahwa voting tertutup dinilai ideal, disertai peringatan bahwa lobi tetap menjadi celah yang perlu diawasi.",
+        "Hal lain yang muncul adalah soal anggaran. Ketua MPR Ahmad Muzani angkat suara mengenai anggaran Rp54 miliar yang dialokasikan untuk Paripurna pemilihan wakil presiden pengganti Gibran. Bahan tidak memuat rincian penggunaan anggaran itu, tidak menyebut sumber dananya, dan tidak menjelaskan apakah angka tersebut sudah final. Karena itu, pembaca belum bisa mengetahui peruntukan per pos maupun dasar perhitungannya. Yang tercatat hanya bahwa angka itu menjadi sorotan dan mendapat tanggapan dari pimpinan MPR. Keterangan lengkap mengenai dasar anggaran itu belum tersedia dalam bahan.",
+        "Antar bahan terdapat perbedaan penekanan yang perlu dicatat. Antara memberitakan bahwa MPR akan memasukkan sejumlah peristiwa yang mendahului pernyataan mundur wakil presiden, tanpa merinci peristiwa apa saja. CNN Indonesia merinci tiga pertimbangan, yaitu putusan Mahkamah Konstitusi, putusan Mahkamah Agung, dan dinamika hak menyatakan pendapat di DPR. Sementara itu, judul Liputan6 menyebut putusan ijazah dan dinamika politik bakal masuk ke ketetapan, tetapi isi atau penjelasan mengenai putusan ijazah tidak tersedia dalam bahan. Perbedaan penekanan ini menunjukkan bahwa rincian isi ketetapan masih berkembang dan belum seragam di pemberitaan.",
+        "Beberapa hal masih belum jelas dan perlu dinyatakan sebagai keterbatasan bahan. Isi lengkap surat pernyataan berhenti tanggal 12 November 2026 tidak dipaparkan. Substansi putusan Mahkamah Konstitusi dan Mahkamah Agung yang disebut menjadi pertimbangan juga tidak diuraikan. Belum diketahui pula apakah jadwal Paripurna 11 Desember sudah final, bagaimana rumusan akhir bagian menimbang, dan apakah mekanisme pemungutan suara sudah ditetapkan. Bahan juga tidak menjelaskan sikap resmi Gibran atas proses ini. Selain itu, tidak ada keterangan tentang jumlah pasti rancangan yang dibahas maupun tenggat penyelesaiannya. Semua detail itu belum tersedia atau belum diumumkan.",
+        "Langkah berikutnya yang perlu dipantau adalah Paripurna yang disebut akan digelar pada 11 Desember. Sebelum itu, MPR mengundang Sugiono dan Andi Amran Sulaiman untuk menerima surat keputusan tentang penetapan sebagai calon wakil presiden. Setelah penetapan, pemilihan wakil presiden pengganti akan menjadi tahap berikutnya, dengan mekanisme yang masih dibahas. Publik juga perlu mengikuti apakah rancangan ketetapan benar-benar memuat tiga pertimbangan yang disebut Benny dan bagaimana bagian menimbang itu dirumuskan. Selain itu, perlu dipantau apakah pembahasan anggaran Rp54 miliar ikut dibahas dalam paripurna atau di forum lain.",
+        "Perlu ditegaskan bahwa sejumlah pernyataan dalam bahan masih berupa keterangan anggota panitia, bukan keputusan akhir lembaga. Klaim bahwa Tap MPR harus memuat pernyataan berhenti datang dari Hindun Anisah, yang dalam bahan latar disebut sebagai Wakil Sekretaris Panitia Ad Hoc MPR. Rincian tiga pertimbangan disampaikan Benny K Harman sebagai Ketua Pelaksana Panitia Ad Hoc. Sampai bahan ini disusun, belum ada teks resmi ketetapan yang bisa dibaca publik. Karena itu, judul berita yang menyebut sesuatu bakal masuk ketetapan sebaiknya dibaca sebagai rencana yang masih berjalan, bukan sebagai keputusan yang sudah selesai.",
+        "Perubahan lain yang perlu dicatat adalah meluasnya bahasan panitia. Tirto melaporkan panitia mulai membahas empat rancangan ketetapan dan dua rancangan keputusan, termasuk soal pemberhentian Gibran. Dalam perkembangan lain, MPR juga membahas mekanisme pemilihan wakil presiden pengganti. Dua hal itu menunjukkan bahwa pekerjaan panitia tidak berhenti pada pernyataan berhenti, tetapi merambat ke tata cara penggantian. Namun, bahan tidak menjelaskan urutan pembahasan, siapa saja yang terlibat dalam penyusunan tiap rancangan, dan apakah semua rancangan itu akan dibahas dalam paripurna yang sama.",
+        "Dengan demikian, perubahan utama sepekan ini adalah peralihan dari mendengar keterangan pakar menuju penyusunan rancangan ketetapan. Perubahan itu penting: menyangkut kejelasan posisi hukum seorang wakil presiden yang berhenti dan akan menjadi rujukan bagi proses pergantian pejabat. Yang paling terdampak adalah Gibran, lembaga MPR dan DPR, para calon pengganti, serta masyarakat yang membutuhkan kepastian. Namun isi surat berhenti, substansi putusan pengadilan, dan rumusan akhir ketetapan masih belum terjawab. Karena itu, pantauan berikutnya adalah Paripurna 11 Desember dan penetapan calon wakil presiden pengganti."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Gibran Rakabuming Raka menurut bahan latar?",
+          "a": "Bahan latar menyebut ia menjabat Wakil Presiden RI sejak 2024, sebelumnya Wali Kota Surakarta dan pengusaha, serta putra Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wapres RI",
+            "url": "https://www.wapresri.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu MPR dalam bahan latar?",
+          "a": "Bahan latar menggambarkan MPR sebagai lembaga negara dengan wewenang dan fungsi pemegang kekuasaan tertinggi dalam sistem ketatanegaraan Indonesia, khususnya sebelum amendemen UUD 1945; anggotanya berasal dari DPR dan DPD.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Majelis_Permusyawaratan_Rakyat_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Siapa Hindun Anisah dalam bahan latar?",
+          "a": "Ia disebut sebagai Wakil Sekretaris Panitia Ad Hoc MPR yang menegaskan perlunya Tap MPR untuk pengunduran diri Gibran.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8774874/panitia-ad-hoc-pernyataan-berhenti-wakil-presiden-harus-dinyatakan-dalam-tap-mpr"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud keputusan yang mengikat warga?",
+          "a": "Bahan latar menyebut keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri, dan dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8774874/panitia-ad-hoc-pernyataan-berhenti-wakil-presiden-harus-dinyatakan-dalam-tap-mpr",
+          "published_at": "2026-11-29T08:49:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/mpr-bahas-rancangan-ketetapan-berhentinya-gibran-sebagai-wapres-iel2",
+          "published_at": "2026-11-30T16:12:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261130185639-32-1433398/mpr-siapkan-tap-mpr-pengunduran-diri-gibran-buntut-putusan-mk-dan-ma",
+          "published_at": "2026-11-30T19:11:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8345593/mpr-ungkap-rangkaian-peristiwa-yang-bakal-masuk-tap-pemberhentian-gibran",
+          "published_at": "2026-11-30T20:40:34+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5889327/mpr-sebut-akan-masukkan-putusan-ma-dan-mk-ke-tap-pemberhentian-gibran",
+          "published_at": "2026-11-30T22:36:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Panitia Ad Hoc MPR mulai merancang ketetapan pernyataan berhenti Gibran, dengan tiga pertimbangan yang belum final.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "8",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_normalisasi_sungai_pascabencan_172f",
+      "angle": "Rekap 2 hari",
+      "kicker": "Rekap pekan",
+      "title": "Dari tanggul jebol Tukka ke huntap Gayo Lues: sepekan pemulihan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Satgas PRR menyebut tanggul sementara berbahan jumbo bag di Tukka jebol pada 28 November 2026 dan mendorong pembangunan sabo dam serta tanggul permanen.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:00:00+07:00"
+      },
+      "body": [
+        "Pada Sabtu malam, 28 November 2026, air Sungai Bonalumban di Kecamatan Tukka, Kabupaten Tapanuli Tengah, Sumatera Utara, meluap dan merendam permukiman di Lingkungan I sampai IV. Laporan menyebut ketinggian air mencapai lutut orang dewasa. Yang jebol adalah tanggul sementara berbahan karung jumbo atau jumbo bag, sekitar pukul 18.39 WIB. Sebelumnya hujan deras mengguyur wilayah hulu di perbatasan Tapanuli Tengah dan Tapanuli Utara pada sore hari, meski kawasan Bonalumban sendiri hanya diguyur hujan ringan. Selisih antara hujan ringan di permukiman dan debit besar dari hulu itu menjadi latar bencana, dan menjelaskan mengapa warga di hilir bisa terkejut.",
+        "Penanganan di lapangan dikoordinasikan Ketua Satuan Tugas Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Sumatera, Muhammad Tito Karnavian, yang juga menjabat Menteri Dalam Negeri. Menurut laporan, ia mengoordinasikan Kementerian Pekerjaan Umum, BNPB, dan Kementerian Sosial untuk mengambil langkah segera: memperbaiki tanggul jebol, mengevakuasi warga, menyalurkan bantuan logistik, hingga mempercepat pembangunan pengendali aliran sungai permanen. \"Saya sampaikan kepada Menteri PU, Kepala BNPB dan Menteri Sosial, segera tindaklanjuti secepatnya kejadian ini,\" kata Tito melalui pesan tertulis, Minggu (29/11). Koordinasi lintas kementerian itu diperlukan karena penanganan menyentuh pekerjaan umum, logistik, dan evakuasi sekaligus.",
+        "Kegagalan tanggul sementara menjadi titik yang disorot. Menteri Pekerjaan Umum Dody Hanggodo menjelaskan bahwa tanggul berbahan jumbo bag tidak mampu menahan derasnya gerusan air. \"Perlu pembangunan sabo dam di hulu dan tanggul permanen di aliran sungainya. Tanggul sementara menggunakan jumbo bag yang kami kerjakan tidak kuat menahan derasnya arus air yang mengikis tanggul,\" kata Dody, seperti dikutip dalam laporan yang sama. Artinya, perbaikan darurat hanya menambal sebagian persoalan; beban utama ada pada bangunan pengendali yang belum dibangun, dan solusi permanen itu menuntut perencanaan serta anggaran tersendiri.",
+        "Sejumlah langkah darurat berjalan sejak malam kejadian. PT Wijaya Karya mulai memperbaiki tanggul yang terkikis sejak Sabtu pukul 19.50 WIB untuk mencegah luapan susulan. Pada Minggu (29/11), BPBD mendata warga, Dinas Sosial menyalurkan 250 paket makanan siap saji, Dinas Kesehatan membuka layanan kesehatan, dan Polres Tapanuli Tengah membagikan 200 bungkus nasi serta 40 dus air mineral. Tim gabungan dari BPBD, TNI, Polri, serta pemerintah kecamatan dan kelurahan mengevakuasi warga, terutama anak-anak, lansia, dan kelompok rentan. Pendataan warga menjadi kunci karena menjadi dasar penyaluran bantuan berikutnya.",
+        "Peringatan cuaca sebenarnya sudah dikeluarkan. BMKG memberi peringatan dini potensi hujan sedang hingga lebat di Kecamatan Tukka sejak Sabtu pagi, lalu memperbaruinya pada pukul 14.50 WIB dan 18.10 WIB. Sejak 28 November, BMKG juga menjalankan dua kali penerbangan Operasi Modifikasi Cuaca dari Posko Bandara Silangit dengan 2.000 kilogram bahan semai natrium klorida. Pemantauan mencakup Tapanuli Tengah, Tapanuli Utara, Humbang Hasundutan, dan Pakpak Bharat. Seberapa besar operasi itu menahan hujan tidak dijelaskan dalam bahan, sehingga efeknya terhadap banjir susulan belum bisa diukur dari laporan ini.",
+        "Di tingkat pusat, Tito menyebut instruksi mengantisipasi banjir susulan merupakan tindak lanjut rapat terbatas yang dipimpin Presiden Prabowo Subianto pada 9 November 2026. Ada empat arahan. Kementerian Pertahanan diminta menyiapkan tenda, velbed, sarana prasarana, alat transportasi, hingga helikopter. Kepolisian diminta menyiagakan personel dan peralatan seperti perahu karet, helikopter, dan kapal. Kementerian Kesehatan diminta memastikan fasilitas kesehatan di daerah rawan siap dipakai. Perum Bulog diminta memperkuat stok beras dan pangan lain di wilayah yang berpotensi terisolasi. Keempat arahan itu menyiratkan logika kesiapan, bukan sekadar respons setelah bencana terjadi.",
+        "Perubahan penting pekan ini bukan sekadar banjir yang surut, melainkan pergeseran fokus dari tanggap darurat ke pemulihan. Pemerintah menyatakan memedomani Rencana Induk Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Sumatera 2026–2028. Dokumen itu mengusung prinsip membangun kembali secara lebih baik, lebih aman, dan berkelanjutan, serta memadukan rencana nasional dan kebutuhan daerah. Karena itu, perbaikan tanggul sementara hanya bagian kecil dari kerangka yang lebih luas. Kerangka tiga tahun itu juga menjelaskan mengapa keputusan soal hunian dan akses jalan menjadi penentu, bukan pelengkap.",
+        "Yang paling terdampak di Tukka adalah warga yang tinggal paling dekat aliran sungai, yakni di Lingkungan I sampai IV. Laporan menyebut evakuasi memprioritaskan anak-anak, lansia, dan kelompok rentan, yang paling sulit menyelamatkan diri saat air naik cepat pada malam hari. Di Gayo Lues, kelompok yang paling merasakan dampak adalah penyintas yang masih tinggal di hunian sementara atau menumpang di rumah kerabat. Bagi mereka, lamanya masa tunggu menentukan seberapa cepat kehidupan bisa ditata kembali, termasuk kembalinya anak ke sekolah dan anggota keluarga ke pekerjaan.",
+        "Pergeseran perhatian itu terlihat dalam kunjungan kerja pada Rabu, 2 Desember 2026. Tito mengecek kondisi kerusakan jalan akibat banjir dan longsor susulan di Kabupaten Gayo Lues, Aceh. Kunjungan ini menunjukkan bahwa perhatian Satgas PRR tidak berhenti di Tapanuli Tengah, tetapi menyebar ke titik-titik pemulihan lain di Sumatera. Bahan tidak memerinci panjang atau tingkat kerusakan jalan yang ditinjau, sehingga skala persoalannya belum bisa digambarkan. Namun disebutkan bahwa banjir dan longsor susulan masih terjadi, yang berarti ancaman belum sepenuhnya berakhir.",
+        "Di Gayo Lues, Tito meninjau pembangunan hunian yang memakai sistem Rumah Instan Sederhana Sehat atau RISHA. Pembangunan dikerjakan Kementerian Perumahan dan Kawasan Permukiman, sementara pemerintah kabupaten menyiapkan lahan. Menurut Bupati Gayo Lues Suhaidi, 200 unit di Desa Badak merupakan bagian dari rencana 2.454 huntap di kabupaten itu pada 2026. Tito menyampaikan apresiasi atas dukungan lahan tersebut. \"Alhamdulillah, saya lihat berjalan lancar di sini. Kita melihat ada beberapa tipe yang sudah berdiri, bangunan sistem RISHA,\" katanya dalam keterangan tertulis.",
+        "Namun kebutuhan belum selesai. Suhaidi menyebut masih ada sekitar 1.300 huntap yang diharapkan ditangani pada 2027. Ia meminta proses tender pembangunan lanjutan dipercepat agar warga tidak berlama-lama tinggal di huntara atau di rumah saudara. Ini menunjukkan bahwa bagi penyintas, ukuran pemulihan bukan hanya berapa unit yang berdiri, tetapi juga berapa lama mereka harus menunggu. Bahan tidak menyebutkan di mana saja 1.300 unit itu akan dibangun, kapan tender dimulai, atau apakah lahannya sudah tersedia seperti di Desa Badak.",
+        "Bantuan peralatan juga mengalir. Satu laporan menyebut Tito menyalurkan ekskavator, kendaraan water supply, dan bantuan logistik senilai Rp693 juta untuk mempercepat pemulihan Gayo Lues. Laporan lain menyebut bantuan berupa 32 alat berat dan logistik. Perbedaan angka ini perlu dicatat: bahan tidak menjelaskan apakah keduanya merujuk pada pengiriman yang sama atau tahap yang berbeda. Pembaca sebaiknya tidak menyimpulkan salah satu versi tanpa konfirmasi lanjutan. Yang jelas, alat berat dibutuhkan untuk membuka akses dan membersihkan material agar pemulihan tidak tertahan.",
+        "Selain hunian, akses menjadi sorotan. Tito mendorong percepatan pembangunan Jembatan Natam di Aceh Tenggara agar akses penghubung warga pulih pada 2027. Jembatan itu disebut penting untuk akses masyarakat pascabencana. Sama seperti huntap, tenggat 2027 berarti masih ada masa tunggu bagi warga yang bergantung pada jalur tersebut. Bahan tidak menyebutkan kondisi jembatan saat ini, apakah masih bisa dilalui, atau seberapa jauh jalur alternatif yang tersedia. Tanpa rincian itu, sulit menilai seberapa besar hambatan yang dialami warga sehari-hari.",
+        "Beberapa hal belum jelas dari bahan yang ada. Jumlah warga yang mengungsi akibat luapan di Bonalumban tidak disebutkan, begitu pula ada tidaknya korban jiwa. Rincian biaya dan jadwal pembangunan sabo dam serta tanggul permanen juga belum diumumkan. Untuk Gayo Lues, bahan tidak memerinci lokasi 1.300 huntap yang masih dibutuhkan. Perbedaan jumlah alat berat, antara ekskavator dan kendaraan water supply dengan 32 alat berat, juga belum dijelaskan sumbernya. Bahan pun tidak menyebut apakah peringatan BMKG sampai ke warga sebelum tanggul jebol.",
+        "Yang perlu dipantau dalam beberapa pekan ke depan: apakah perbaikan tanggul oleh PT Wijaya Karya tuntas sebelum hujan berikutnya, dan kapan pembangunan sabo dam serta tanggul permanen dimulai. Di Aceh, percepatan tender huntap dan realisasi 1.300 unit pada 2027 akan menentukan lama warga tinggal di huntara. Jembatan Natam menjadi penanda pulihnya akses. Di sisi kesiapsiagaan, stok pangan Bulog di wilayah rawan terisolasi dan hasil operasi modifikasi cuaca layak diikuti. Semua itu menunjukkan bahwa pemulihan pascabencana di Sumatera berjalan sebagai rangkaian panjang, bukan peristiwa tunggal."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Tito Karnavian dan mengapa ia terlibat dalam penanganan bencana ini?",
+          "a": "Ia politikus dan tokoh kepolisian yang menjabat Menteri Dalam Negeri sejak 23 Oktober 2019 dan pernah menjadi Kepala Kepolisian Negara RI ke-23; dalam penanganan ini ia juga disebut sebagai Ketua Satgas PRR.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Tito_Karnavian"
+          }
+        },
+        {
+          "q": "Apa peran Satgas PRR dalam banjir susulan di Tapanuli Tengah?",
+          "a": "Satgas PRR mengoordinasikan penanganan banjir susulan di Tapanuli Tengah serta mempercepat perbaikan tanggul dan pembangunan infrastruktur pengendali sungai.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/banjir-susulan-terjang-tukka-tapteng-kasatgas-prr-dan-menteri-pu-rumuskan-langkah-cepat-28gKlaQz09v"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/banjir-susulan-terjang-tukka-tapteng-kasatgas-prr-dan-menteri-pu-rumuskan-langkah-cepat-28gKlaQz09v",
+          "published_at": "2026-12-01T22:32:41+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kasatgas-prr-tinjau-jalan-putus-di-gayo-lues-usul-2-opsi-solusi-ieqA",
+          "published_at": "2026-12-02T15:51:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8780246/kasatgas-prr-apresiasi-percepatan-pembangunan-200-huntap-di-gayo-lues",
+          "published_at": "2026-12-02T17:20:59+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261202202454-25-1434324/tito-salurkan-alat-berat-percepat-pemulihan-pascabencana-di-gayo-lues",
+          "published_at": "2026-12-02T20:44:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Banjir susulan di Tukka menyingkap batas tanggul sementara, sementara di Aceh pemulihan bergerak ke hunian dan akses.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        },
+        {
+          "value": "2 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "deep_dive",
+      "topic_id": "t_respons_ri_atas_tarif_as_18_pe_b2aa",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "Tarif 18% AS: Optimisme Mendag dan Peringatan 25%",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kartu ini mencatat tarif 18% versi Menteri Perdagangan dan peringatan tarif alternatif hingga 25% yang muncul pada pekan yang sama.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:00:00+07:00"
+      },
+      "body": [
+        "Sepanjang pekan terakhir, isu tarif Amerika Serikat terhadap Indonesia bergerak dalam tiga lapis yang saling bertaut. Pada 30 November, tirto.id menurunkan peringatan bahwa pemerintah perlu mewaspadai kemungkinan AS menerapkan tarif alternatif hingga 25 persen bila komitmen Indonesia dianggap belum memadai. Sehari kemudian, Menteri Perdagangan Budi Santoso justru menyatakan optimistis ekspor Indonesia ke AS akan meningkat meski ada tarif 18 persen. Pada 2 Desember, perhatian pasar bergeser ke rupiah yang disebut analis berpotensi melemah terhadap dolar AS setelah data lowongan pekerjaan AS atau JOLTS tercatat lebih kuat dari perkiraan. Tiga pernyataan itu belum tentu saling bertentangan, tetapi menunjukkan bahwa gambaran dampak tarif masih tersusun dari potongan-potongan.",
+        "Perubahan pertama yang bisa dicatat adalah pergeseran nada. Peringatan pada 30 November berbicara tentang risiko kenaikan ke 25 persen, angka yang lebih tinggi dari tarif 18 persen yang disebut pemerintah. Keesokan harinya, pernyataan Menteri Perdagangan memilih nada optimistis: ekspor ke AS diyakini tetap naik, dan Indonesia disebut memiliki tarif terendah di ASEAN, yang menurut pernyataan itu mendukung daya saing. Dalam bahan yang sama tidak dijelaskan apakah optimisme itu didasarkan pada hitungan volume ekspor, nilai, atau proyeksi sektor tertentu. Karena itu, yang benar-benar berubah selama sepekan adalah cara isu dibingkai, belum tentu bukti bahwa dampaknya sudah terukur.",
+        "Peringatan tentang tarif alternatif 25 persen perlu dibaca apa adanya. Bahan dari tirto.id menyebut pemerintah dinilai perlu mewaspadai AS menerapkan tarif alternatif hingga 25 persen apabila komitmen Indonesia dianggap belum memadai. Kalimat itu tidak menyebut produk apa yang terkena, kapan berlaku, atau siapa yang menilai komitmen tersebut. Yang tersirat, ada syarat yang harus dipenuhi agar tarif tidak naik. Namun bahan tidak merinci isi syarat itu, sehingga pembaca belum bisa mengetahui apakah syaratnya menyangkut investasi, pembelian barang, aturan perdagangan, atau hal lain. Ketidakjelasan ini penting karena besaran tarif dan cakupan produk sama-sama menentukan dampak.",
+        "Di sisi lain, angka 18 persen muncul dari pernyataan Menteri Perdagangan Budi Santoso yang dikutip CNBC Indonesia. Ia optimistis ekspor RI ke AS akan meningkat meski ada tarif 18 persen, dan menempatkan Indonesia sebagai pemilik tarif terendah di ASEAN. Dua klaim itu bersifat pernyataan pejabat, bukan hasil penghitungan independen yang dipaparkan dalam bahan. Bahan juga tidak memuat daftar tarif negara ASEAN lain sebagai pembanding, sehingga klaim “terendah di ASEAN” belum bisa diverifikasi dari materi yang tersedia. Pembaca sebaiknya menyimpannya sebagai posisi pemerintah, bukan angka final yang sudah disepakati semua pihak.",
+        "Ketegangan antara 18 persen dan 25 persen dapat dibaca sebagai perbedaan skenario, bukan pertentangan langsung. Angka 18 persen muncul dalam konteks tarif yang berlaku, sedangkan 25 persen disebut sebagai tarif alternatif bila komitmen dinilai kurang. Dengan begitu, keduanya bisa hidup berdampingan: satu menggambarkan keadaan sekarang, satu menggambarkan risiko bila syarat tidak dipenuhi. Namun bahan tidak memberi penjelasan resmi tentang urutan keduanya. Karena itu, kesimpulan bahwa tarif bisa naik dari 18 ke 25 persen adalah kemungkinan yang perlu dikonfirmasi, bukan kepastian yang sudah diumumkan.",
+        "Mengapa perubahan ini penting? Bahan menempatkan daya saing sebagai salah satu pertimbangan: Indonesia disebut memiliki tarif terendah di ASEAN, sementara peringatan tentang tarif alternatif 25 persen menunjukkan adanya risiko kenaikan. Bila tarif benar-benar berada di 18 persen dan pesaing dari negara ASEAN lain dikenai tarif lebih tinggi, Indonesia bisa menikmati posisi relatif yang menguntungkan, seperti logika yang dipakai Menteri Perdagangan. Sebaliknya, bila tarif alternatif 25 persen diterapkan, keunggulan itu bisa menyusut. Bahan tidak menyediakan angka ekspor, nilai dagang, atau pangsa pasar untuk menguji kedua kemungkinan tersebut. Jadi pentingnya isu ini terletak pada arah kebijakan, sementara besar dampaknya masih menunggu data.",
+        "Dimensi kedua adalah nilai tukar. Analis yang dikutip CNN Indonesia menyebut rupiah berpotensi melemah terhadap dolar AS setelah data JOLTS AS tercatat lebih kuat dari perkiraan. Bahan tidak menyatakan bahwa pelemahan itu disebabkan langsung oleh tarif; kaitannya baru sebatas waktu dan arah. Data pasar tenaga kerja AS yang kuat dapat menjaga daya tarik dolar, dan itu dapat menekan mata uang negara berkembang, termasuk rupiah. Namun kalimat itu adalah pembacaan umum, bukan isi bahan. Yang pasti dari bahan hanyalah bahwa potensi pelemahan rupiah muncul sebagai peringatan analis pada pekan yang sama.",
+        "Isu tarif juga tidak berdiri sendiri. Bahan dari CNBC Indonesia menyebut adanya perjanjian dagang resiprokal antara Indonesia dan AS, yang disebut Agreement on Reciprocal Trade, dan menautkannya dengan rencana penggunaan teknologi AS dan Jepang untuk pembangkit listrik tenaga nuklir berkapasitas 500 MW. Tautan itu menunjukkan bahwa hubungan dagang kedua negara mencakup lebih dari sekadar tarif. Namun bahan tidak menjelaskan pasal-pasal perjanjian, apakah tarif 18 persen bagian dari kesepakatan itu, atau bagaimana mekanisme penilaian komitmen dijalankan. Keterangan yang ada hanya menyebut perjanjian dan salah satu tindak lanjutnya.",
+        "Siapa yang paling terdampak? Bahan tidak menyebut sektor atau perusahaan tertentu, sehingga jawabannya harus dibatasi. Pihak yang paling langsung merasakan tarif adalah eksportir yang menjual barang ke pasar AS; dampak itu dapat dibaca sebagai tambahan biaya di pintu masuk. Namun bahan tidak memuat daftar komoditas, nilai ekspor per sektor, atau wilayah produksi yang bergantung pada pasar AS. Karena itu, pernyataan bahwa sektor tertentu paling terpukul akan menjadi tambahan fakta yang tidak ada dasarnya. Yang bisa dikatakan, dampak paling langsung berada pada rantai ekspor, sementara dampak ke pekerja dan konsumen membutuhkan data yang belum tersedia.",
+        "Pertanyaan berikutnya adalah bagaimana efek itu merambat ke dalam negeri. Bila ekspor melambat, perusahaan mungkin mengurangi produksi, dan pada akhirnya berpengaruh pada tenaga kerja. Namun rantai seperti itu tidak diuraikan dalam bahan, sehingga hanya bisa disebut sebagai kemungkinan. Hal serupa berlaku bagi konsumen: bahan tidak menjelaskan apakah tarif AS akan membuat barang impor tertentu lebih mahal di Indonesia, atau justru mendorong pengalihan pasar. Tanpa rincian produk dan volume, pembaca belum bisa menakar siapa yang menanggung biaya paling besar. Itu sebabnya pertanyaan siapa terdampak belum bisa dijawab tuntas dari bahan sepekan ini.",
+        "Ada beberapa hal yang belum jelas dan perlu dinyatakan terbuka. Pertama, status angka 18 persen: bahan menyebutnya sebagai tarif yang ada, sementara topik yang dibahas menyebut usulan tarif tambahan. Bahan tidak memuat dokumen resmi yang memastikan mana yang berlaku. Kedua, cakupan produk: tidak ada daftar barang yang dikenai tarif. Ketiga, definisi komitmen Indonesia yang menjadi syarat dalam peringatan tarif 25 persen. Keempat, tenggat atau tanggal berlakunya tarif alternatif. Tanpa keempat hal itu, pembaca hanya bisa memahami arah isu, belum besaran dampaknya.",
+        "Perbedaan angka juga perlu disebut agar tidak menyesatkan. Dalam bahan yang sama, muncul angka 18 persen dan hingga 25 persen. Keduanya tidak dijelaskan sebagai dua tahap resmi yang sudah diumumkan, melainkan sebagai tarif yang disebut berlaku dan tarif alternatif yang mungkin diterapkan. Bahan juga tidak memberi tanggal pasti kapan angka 25 persen itu bisa berlaku. Sikap yang aman adalah mencatat keduanya sebagai rentang yang dibicarakan, bukan memilih salah satu tanpa penjelasan. Jika nanti ada pengumuman resmi, angka itulah yang seharusnya menjadi rujukan, bukan kutipan berita pada pekan ini.",
+        "Perbedaan nada antara pemerintah dan analis juga layak dicatat. Pemerintah, melalui Menteri Perdagangan, menekankan peluang: ekspor naik, tarif relatif rendah, daya saing terjaga. Analis, melalui pemberitaan tentang rupiah, menekankan risiko: dolar menguat dan mata uang lokal tertekan. Keduanya tidak harus saling membatalkan, karena berbicara tentang variabel yang berbeda, yakni ekspor dan nilai tukar. Namun pembaca perlu waspada ketika satu pernyataan optimistis dipakai untuk menutup peringatan yang lebih teknis. Bahan tidak memuat sanggahan resmi atas peringatan tarif 25 persen, sehingga isu itu tetap terbuka.",
+        "Langkah berikutnya yang perlu dipantau adalah kejelasan resmi. Pertama, apakah AS benar-benar menilai komitmen Indonesia memadai, sehingga tarif alternatif 25 persen tidak diterapkan. Kedua, apakah ada dokumen atau pengumuman yang merinci cakupan produk dan tanggal berlaku tarif 18 persen. Ketiga, pergerakan rupiah setelah data pasar tenaga kerja AS, karena arah nilai tukar dapat memengaruhi harga bahan baku dan daya saing ekspor. Keempat, data ekspor bulanan ke AS, yang bisa menunjukkan apakah optimisme pemerintah terwujud. Bahan tidak menyebut jadwal pasti untuk keempat hal itu, jadi pemantauan harus menunggu keterangan berikutnya.",
+        "Secara keseluruhan, pekan ini belum menghasilkan jawaban final tentang dampak tarif AS bagi ekonomi Indonesia. Yang terbaca adalah tiga sinyal: peringatan tentang risiko 25 persen, optimisme pemerintah pada tarif 18 persen, dan tekanan kurs yang muncul dari data AS. Ketiganya relevan, tetapi belum cukup untuk menghitung dampak bersih terhadap ekspor, lapangan kerja, atau harga di dalam negeri. Pembaca yang ingin memahami isu ini sebaiknya menahan kesimpulan sampai ada rincian resmi. Catatan ini mencatat apa yang berubah, mengapa penting, siapa yang mungkin terdampak, apa yang belum jelas, dan apa yang perlu dipantau berikutnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Amerika Serikat yang menjadi mitra dagang dalam isu ini?",
+          "a": "AS adalah negara republik konstitusional federal yang terdiri dari lima puluh negara bagian dan satu distrik federal, dengan ibu kota Washington, D.C.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud tarif alternatif dalam bahan?",
+          "a": "Bahan hanya menyebut tarif alternatif hingga 25 persen sebagai kemungkinan bila komitmen Indonesia dinilai belum memadai; mekanisme dan rinciannya tidak dijelaskan.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/menakar-dampak-usulan-tarif-tambahan-18-persen-as-ke-ekonomi-ri-iejf"
+          }
+        },
+        {
+          "q": "Apa yang belum dijelaskan tentang komitmen Indonesia?",
+          "a": "Bahan tidak merinci isi komitmen, tenggat, atau pihak yang menilainya, sehingga syarat yang menentukan tarif masih kabur.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/menakar-dampak-usulan-tarif-tambahan-18-persen-as-ke-ekonomi-ri-iejf"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/menakar-dampak-usulan-tarif-tambahan-18-persen-as-ke-ekonomi-ri-iejf",
+          "published_at": "2026-11-30T10:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261130184849-4-789851/mau-bangun-pembangkit-nuklir-ri-bakal-pakai-teknologi-as-dan-jepang",
+          "published_at": "2026-11-30T19:05:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261202090207-78-1433967/rupiah-loyo-ke-level-rp18397-per-dolar-as-pagi-ini",
+          "published_at": "2026-12-02T09:26:59+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Pemerintah optimistis ekspor RI ke AS tetap tumbuh meski tarif 18%, tetapi peringatan tarif alternatif 25% dan tekanan rupiah membayangi.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "21",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "deep_dive",
+      "topic_id": "t_dpr_minta_polisi_tak_beri_perl_e185",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "DPR Minta Polisi Tak Beri Keistimewaan bagi Pelaku Perundungan Malang",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Ketua Komisi III DPR Habiburokhman meminta Kapolda Jawa Timur dan kepolisian Malang tidak memberi keistimewaan kepada para pelaku, termasuk kesempatan mengikuti",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-06T05:00:00+07:00"
+      },
+      "body": [
+        "Kematian seorang siswi SMA di Malang memantik reaksi dari Senayan. Ketua Komisi III DPR RI Habiburokhman meminta jajaran kepolisian menindak tegas anak-anak yang berhadapan dengan hukum dalam kasus kekerasan terhadap anak di Malang, Jawa Timur, dan tidak memberikan perlakuan istimewa kepada para pelaku selama menjalani proses hukum. Permintaan itu datang saat penyidikan masih berjalan dan belum ada keputusan pengadilan. Pernyataan tersebut disampaikan setelah ia berkomunikasi dengan Kapolda Jawa Timur dan kepala kepolisian di Malang. Bagian yang paling spesifik menyangkut ujian sekolah: para pelaku, yang masih berstatus anak, diminta tidak diberi kelonggaran untuk mengikutinya.",
+        "Peristiwanya sendiri terjadi beberapa hari sebelumnya. Silva Nur Intania Putri, siswi kelas XII SMAN 7 Malang yang berusia 17 tahun, meninggal dunia setelah diduga menjadi korban pengeroyokan sejumlah remaja di kawasan Perumahan Bulan Terang Utama, Kota Malang, pada Rabu malam, 25 November 2026. Sumber lain menyebut kejadian itu sebagai dugaan penganiayaan yang menyebabkan seorang siswi berinisial SN meninggal dunia. Dua penyebutan tersebut merujuk pada peristiwa yang sama, meski satu media memakai nama lengkap dan media lain memakai inisial. Bahan tidak memuat kronologi rinci, jumlah pelaku, maupun hasil pemeriksaan awal kepolisian.",
+        "Dalam rentang sepekan yang tercatat pada bahan, perubahan yang paling terlihat bukan pada status hukum para pelaku, melainkan pada masuknya tekanan politik ke ruang penyidikan. Pernyataan itu muncul setelah komunikasi dengan Kapolda Jawa Timur Irjen Pol Dekananto dan Kapolres Malang, lalu diikuti rencana kunjungan ke Malang untuk memastikan keadilan bagi keluarga korban dan agar para pelaku dihukum berat. Bahan tidak memuat keterangan tentang perubahan lain, seperti penahanan, penetapan tersangka baru, atau keputusan resmi soal ujian. Sampai di sini, gambaran tentang apa yang berubah pekan ini masih terbatas pada dua hal tersebut.",
+        "Urutan waktunya membantu memahami konteksnya. Peristiwa yang menimpa Silva terjadi pada Rabu malam, 25 November 2026. Tiga hari kemudian, Sabtu, 28 November, Habiburokhman menyampaikan permintaan itu setelah berkomunikasi dengan Kapolda Jawa Timur dan Kapolres Malang. Pada Minggu, 29 November, pernyataan yang sama dikutip kembali oleh media lain, disertai keterangan bahwa ia akan berkunjung ke Malang. Bahan lain pada periode 1 sampai 6 Desember tidak membahas kasus ini, sehingga tidak ada catatan perkembangan sesudah rencana kunjungan tersebut. Tanggal-tanggal itu penting: pernyataan politik bisa berubah cepat, sedangkan proses hukum bergerak lebih lambat.",
+        "Permintaan itu penting karena bersinggungan dengan fungsi pengawasan DPR terhadap aparat penegak hukum. DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah, dengan anggota yang dipilih lewat pemilu dan menjabat lima tahun. Komisi III membidangi hukum. Pernyataan ketuanya lebih tepat dibaca sebagai sinyal politik daripada instruksi operasional kepada penyidik. Pernyataan itu juga tidak menyebut pasal atau instrumen hukum tertentu. Bahan tidak menjelaskan mekanisme formal apa pun yang menyertai permintaan tersebut, misalnya rapat kerja, surat resmi, atau pemanggilan pihak kepolisian. Yang tercatat hanya komunikasi langsung dengan dua pejabat kepolisian dan rencana kunjungan lapangan.",
+        "Permintaan soal ujian menjadi bagian yang paling menonjol. Habiburokhman secara khusus meminta kepolisian tidak memberikan kesempatan kepada para pelaku untuk mengikuti ujian, dengan alasan agar tidak mengganggu proses hukum yang sedang berjalan. Ia juga menekankan bahwa rasa keadilan bagi korban dan keluarganya harus sudah terlihat sejak tahap awal penyidikan. Dalam rumusan yang dikutip sejumlah media, penegakan keadilan bagi korban dan keluarganya disebut sebagai prinsip utama penanganan perkara. Bahan tidak menyebutkan ujian apa yang dimaksud, kapan jadwalnya, atau apakah para pelaku benar-benar telah mengajukan permohonan izin untuk mengikutinya. Bahan juga tidak memuat pernyataan siapa pun tentang bagaimana ujian bagi para pelaku seharusnya diatur, misalnya lewat penjadwalan ulang atau jalur khusus.",
+        "Argumen kedua menyangkut usia pelaku. Menurut Habiburokhman, status para pelaku yang masih di bawah umur tidak boleh menjadi alasan untuk memberikan keistimewaan, dan keadilan jangan sampai tidak terwujud hanya karena pelaku masih berusia anak-anak. Ia membandingkannya dengan praktik di Amerika Serikat, yang menurutnya tetap memproses pelaku kejahatan serius seperti pembunuhan layaknya orang dewasa meskipun masih di bawah umur. Perbandingan itu adalah klaim yang ia sampaikan sendiri, bukan temuan penelitian yang diverifikasi dalam bahan. Bahan tidak menjelaskan apakah perbandingan itu disampaikan sebagai argumentasi resmi komisi atau sebagai pandangan pribadi ketuanya.",
+        "Yang paling langsung terdampak adalah keluarga korban, karena tuntutan keadilan sejak penyidikan menyangkut posisi mereka dalam proses hukum. Dampak berikutnya menyentuh para pelaku dan keluarganya: permintaan agar mereka tidak mengikuti ujian mempertemukan dua hal sekaligus, yaitu proses hukum yang berjalan dan kesempatan bersekolah. Sekolah berada di titik itu: ujian berlangsung di lingkungan pendidikan, bukan di ruang penyidikan. Namun bahan tidak memuat keterangan dari pihak sekolah, keluarga pelaku, atau kuasa hukum mana pun. Sampai di sini, bagaimana permintaan tersebut diterima di Malang belum dapat diketahui dari bahan yang tersedia.",
+        "Ada satu hal prosedural yang perlu dipisahkan dari sorotan politik. Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti berstatus tersangka. Status itu belum berarti bersalah, dan putusan tetap berada di pengadilan. Bahan menyebut para pelaku sebagai anak yang berhadapan dengan hukum dan menyatakan penyidikan sedang berlangsung, tetapi tidak merinci status formal masing-masing anak, jumlahnya, atau pasal yang disangkakan. Bahan juga tidak menyebut apakah ada pelaku yang sudah ditahan atau apakah berkas perkara telah dilimpahkan ke kejaksaan. Tanpa rincian itu, permintaan agar mereka tidak mendapat keistimewaan belum bisa dinilai terhadap praktik penanganan perkara anak yang berlaku.",
+        "Bahan juga menyimpan beberapa perbedaan yang sebaiknya tidak dilebur. Satu media menyebut jabatan Kapolres Malang dengan nama Kombes Pol Danang Setyo, sedangkan media lain menyebut Kapolresta Malang dengan nama Kombes Danang Setiyo Pambudi. Penyebutan tempat kejadian pun bervariasi, dari Malang, Jawa Timur, hingga Kota Malang. Dari sisi waktu, satu sumber menyebut pernyataan disampaikan Sabtu, 28 November 2026, sementara sumber lain mengutipnya pada Minggu, 29 November 2026. Perbedaan ini tidak mengubah substansi permintaan, tetapi menunjukkan bahwa rincian nama, jabatan, dan tanggal belum seragam antarpemberitaan. Perbedaan itu juga membuat pembaca sulit memastikan apakah yang dimaksud satu pejabat yang sama atau dua pejabat berbeda.",
+        "Yang belum jelas justru bagian yang paling menentukan. Bahan tidak menjelaskan berapa pelaku yang dimaksud, berapa usia mereka, apakah ada yang ditahan, dan apa tanggapan kepolisian atas permintaan tersebut. Tidak ada keterangan apakah ujian sekolah sudah berlangsung, akan berlangsung, atau belum ada pengajuan izin sama sekali. Tidak ada pula penjelasan tentang aturan yang dipakai kepolisian untuk memutuskan hal itu, termasuk aturan perlindungan anak yang berlaku. Kunjungan ke Malang juga baru disebut sebagai rencana, tanpa tanggal, tanpa hasil, dan tanpa keterangan siapa yang akan ditemui. Semua pertanyaan itu belum terjawab dalam bahan yang tersedia.",
+        "Ketidakjelasan itu penting karena permintaan DPR menyentuh dua ranah sekaligus, hukum dan pendidikan. Tanpa mengetahui status hukum para pelaku, sulit menilai apakah permintaan agar mereka tidak mengikuti ujian merupakan bagian dari proses penyidikan atau justru bentuk hukuman tambahan. Bahan tidak memuat penjelasan tentang aturan perlindungan anak, sehingga belum jelas bagaimana kedua hal itu akan disandingkan dalam praktik. Yang tercatat hanya pernyataan politik dan rencana kunjungan. Pembaca yang ingin menilai kasus ini secara utuh perlu menunggu rincian dari kepolisian, sekolah, atau pihak keluarga.",
+        "Langkah berikutnya yang perlu dipantau ada tiga. Pertama, hasil kunjungan ke Malang, apakah benar terjadi dan apa yang disampaikan di sana. Kedua, perkembangan penyidikan, termasuk kemungkinan penetapan tersangka, penahanan, atau penjadwalan pemeriksaan lanjutan. Ketiga, keputusan soal ujian; di titik itu permintaan DPR diuji dalam praktik, bukan lagi dalam pernyataan. Bahan tidak menyebutkan tenggat apa pun untuk ketiganya, sehingga yang bisa dilakukan pembaca adalah mengikuti pemberitaan lanjutan dari sumber yang sama. Tanpa ketiganya, perdebatan hanya akan berhenti pada kutipan pejabat yang isinya mirip antara satu media dan media lain.",
+        "Secara lebih luas, pernyataan itu memperlihatkan tarikan antara dua hal yang sama-sama penting: keadilan bagi korban dan perlakuan terhadap anak yang berhadapan dengan hukum. DPR menempatkan keadilan korban di depan, sementara proses hukum tetap harus berjalan dengan aturan yang ada. Bahan tidak memuat penjelasan tentang aturan perlindungan anak yang berlaku, sehingga belum jelas bagaimana kedua hal itu akan disandingkan. Yang tercatat baru permintaan politik dan rencana kunjungan. Bagi pembaca, yang bisa dipegang saat ini adalah rangkaian pernyataan pejabat beserta tanggalnya, bukan hasil akhir sebuah proses hukum."
+      ],
+      "explain": [
+        {
+          "q": "Apa fungsi DPR dalam sistem ketatanegaraan?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun, sehingga pengawasan dijalankan lewat jabatan politik, bukan lewat penyidikan.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Tersangka adalah orang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status itu belum berarti bersalah; putusan akhir tetap berada di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Dari mana anggota DPR berasal?",
+          "a": "DPR terdiri atas anggota partai politik yang dipilih melalui pemilu setiap lima tahun. Bersama Dewan Perwakilan Daerah, keduanya membentuk Majelis Permusyawaratan Rakyat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tp8mkb409/dpr-minta-polisi-tak-beri-perlakuan-istimewa-pelaku-bullying-di-malang-termasuk-ujian-sekolah",
+          "published_at": "2026-11-29T07:26:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/11/29/337/3256841/komisi-iii-dpr-minta-polisi-tak-beri-izin-pelaku-pengeroyokan-silva-ikut-ujian",
+          "published_at": "2026-11-29T08:50:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8775303/kawal-kasus-penganiayaan-tewaskan-silva-komisi-iii-dpr-ke-malang-besok",
+          "published_at": "2026-11-29T15:53:53+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-06T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-06",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Ketua Komisi III DPR meminta polisi tidak memberi keistimewaan kepada pelaku perundungan di Malang, termasuk kesempatan mengikuti ujian sekolah.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "21",
+          "label": "artikel"
+        },
+        {
+          "value": "9",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    }
+  ]
+}
