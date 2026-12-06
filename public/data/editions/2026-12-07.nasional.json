@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-07",
+  "scope": "nasional",
+  "published_at": "2026-12-07T05:46:07+07:00",
+  "coverage": {
+    "from": "2026-12-06T05:46:07+07:00",
+    "to": "2026-12-07T05:46:07+07:00"
+  },
+  "generated_at": "2026-12-07T05:46:07+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 14,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_prabowo_hubungi_bos_msci_8f26",
+      "angle": "Klaim cadangan US$200 miliar dan wacana pusat keuangan dekat Singapura.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Sebut Harta Karun Rp3.680 Triliun, Singgung Pusat Keuangan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut temuan cadangan senilai lebih dari US$200 miliar atau sekitar Rp3.680 triliun, dan membuka kemungkinan pusat keuangan internasional di Batam-Bi",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-07T05:46:07+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyebut Indonesia baru menemukan cadangan kekayaan alam yang nilainya diperkirakan lebih dari US$200 miliar, atau setara Rp3.680 triliun dengan kurs Rp18.400 per dolar AS. Angka itu disampaikannya dalam pidato di New Asia Forum 2026 di Nusa Dua, Bali, Kamis (3/12/2026), dan dikutip kembali CNBC Indonesia pada Minggu (6/12/2026). Menurut Prabowo, temuan itu mencakup emas, tembaga, logam tanah jarang atau rare earth, antimon, dan gas. Ia menyebut satu temuan saja baru-baru ini bernilai lebih dari US$200 miliar, lalu menambahkan bahwa cadangan tembaga dan emas di lokasi lain bernilai US$300 miliar. Kedua angka disebut terpisah, sehingga Rp3.680 triliun merujuk pada temuan US$200 miliar, bukan gabungan keduanya.",
+        "Rincian pembagian nilai per komoditas tidak dijelaskan dalam bahan. Bahan hanya menyebut jenis komoditas yang masuk hitungan, tanpa menyebut lokasi temuan, volume cadangan, atau apakah angka US$200 miliar itu sudah tergolong cadangan terbukti atau baru perkiraan awal. Konteks yang diberikan adalah posisi Indonesia dalam daftar pemilik sumber daya alam: emas peringkat keempat dunia, timah kedua, batu bara ketujuh, dan nikel pertama. Bahan juga menyebut Badan Industri Mineral menyiapkan pilot plant kedua untuk mengolah logam tanah jarang di Bangka Belitung, setelah fasilitas pertama di Mamuju, Sulawesi Barat, dimulai. Kepala BIM Brian Yuliarto, dikutip dari CNBC Indonesia, mengatakan pengolahan bijih menjadi mixed rare earth carbonate adalah pengolahan tahap pertama. Ia menempatkan kenaikan nilai jual hingga sepuluh kali lipat pada tahap lanjutan, yaitu pemisahan MREC menjadi elemen tunggal, yang ditargetkan berjalan pada 2027.",
+        "Di bagian lain paparannya, Prabowo membahas rencana Pusat Finansial International Indonesia (PFII). Ia mulai melirik Batam dan Bintan sebagai lokasi pengembangan, dengan alasan sejumlah perusahaan Amerika Serikat meminta lokasi yang lebih dekat dengan Singapura. Rencana awal pemerintah adalah membangun PFII di Bali, yang menurut Prabowo membutuhkan waktu sekitar tiga tahun. Selain Bali, pemerintah sudah memiliki pusat keuangan di Jakarta. Prabowo mengatakan pemerintah masih mencari lokasi paling kondusif, dan salah satu pertimbangan utamanya adalah permintaan perusahaan AS tersebut. Ia menilai kedekatan dengan Singapura menjadi daya tarik karena negara itu memiliki akses luas terhadap layanan bisnis global.",
+        "Soal siapa penyusun rencana pusat keuangan dekat Singapura, bahan hanya menyebut bahwa usulan itu datang dari sejumlah perusahaan Amerika Serikat. Tidak ada keterangan tentang kementerian atau lembaga yang menyusun kajian teknisnya, bentuk insentif yang ditawarkan, aturan yang akan dipakai, maupun tenggat pembangunan di Batam atau Bintan. Untuk Bali, satu-satunya patokan waktu yang disebut adalah perkiraan tiga tahun. Apakah Batam dan Bintan akan menjadi lokasi utama atau tambahan juga belum jelas, karena Prabowo hanya membuka kemungkinan perluasan ke kawasan itu. Status lahan dan skema kerja sama dengan investor belum tersedia dalam bahan.",
+        "Tanggapan ekonom terhadap klaim nilai Rp3.680 triliun belum ada dalam bahan, sehingga angka itu belum bisa dibandingkan dengan penilaian independen. Yang tersedia adalah pembelaan Prabowo atas capaian dua tahun pemerintahannya. Dalam kutipan yang sama ia menyebut telah memimpin baru dua tahun kurang dua bulan, lalu mengatakan baru dua tahun dua bulan; dua penyebutan durasi yang berbeda dan bahan tidak menjelaskan mana yang dimaksud. Ia menegaskan prestasi pemerintahannya bisa diukur, bisa dilihat, dan bisa dipegang secara fisik, bukan prestasi yang ia sebut abal-abal. Ia juga menyatakan pemerintah harus terus bekerja keras karena masih banyak rakyat yang hidup dalam kemiskinan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Prabowo sebelum menjadi presiden?",
+          "a": "Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo, menjabat 2019 hingga 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud PFII?",
+          "a": "Pusat Finansial International Indonesia, pusat keuangan internasional yang pemerintah kembangkan; rencana awalnya di Bali, dan Batam-Bintan mulai dilirik sebagai lokasi lain.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261206065653-4-791410/didukung-as-prabowo-mau-bangun-pusat-keuangan-ri-dekat-singapura"
+          }
+        }
+      ],
+      "action": "Periksa dasar hitungan dan rincian komoditas di balik angka Rp3.680 triliun sebelum mengutipnya sebagai nilai pasti.",
+      "image": {
+        "url": "assets/ef19886364.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Sebut Harta Karun Rp3.680 Triliun, Singgung Pusat Keuangan"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261206065653-4-791410/didukung-as-prabowo-mau-bangun-pusat-keuangan-ri-dekat-singapura",
+          "published_at": "2026-12-06T09:30:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261206123714-20-1435531/prabowo-sebut-baru-2-tahun-pimpin-ri-prestasi-bukan-abal-abal",
+          "published_at": "2026-12-06T12:45:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-11-24",
+      "previous_edition": "2026-12-06",
+      "changes": []
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_prabowo_bentuk_badan_pengadaan_7216",
+      "angle": "Sentralisasi pengadaan untuk menekan kebocoran anggaran hingga Rp 400 triliun per tahun.",
+      "kicker": "DIY",
+      "title": "Prabowo Disebut Akan Bentuk Badan Pengadaan Belanja Negara",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bahan menyebut pelantikan Badan Pengadaan Belanja Negara ditargetkan pada pekan ini, sementara dasar hukum dan nama pemimpinnya belum diumumkan.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-07T05:46:07+07:00"
+      },
+      "body": [
+        "Rencana pembentukan Badan Pengadaan Belanja Negara menyentuh cara pemerintah daerah membelanjakan uang, dan bagi Sleman hal itu berarti perubahan pada proses pengadaan barang serta jasa yang selama ini berjalan sendiri-sendiri. Bahan yang ada belum memerinci dampak khusus bagi pemerintah kabupaten di DIY, sehingga besaran belanja Sleman yang akan terkena kebijakan ini masih belum jelas. Presiden Prabowo Subianto disebut berencana membentuk badan tersebut untuk mengurangi pemborosan anggaran, dengan pembentukan dan pelantikannya ditargetkan pada pekan ini.",
+        "Menurut pemberitaan, badan ini disiapkan untuk menyatukan sistem belanja pemerintah yang selama ini tersebar di berbagai kementerian, 38 pemerintah provinsi, sampai 514 pemerintah kabupaten. Sentralisasi dinilai dibutuhkan untuk memangkas ketidakefisienan yang muncul karena belanja dikelola terpisah antar-entitas birokrasi. Contoh yang disorot adalah harga obat di lebih dari 500 rumah sakit pemerintah yang punya patokan berbeda, sehingga standardisasi satu harga dipandang penting. Badan ini digambarkan sebagai peningkatan status struktural dari Lembaga Kebijakan Pengadaan Barang dan Jasa Pemerintah (LKPP).",
+        "Angka yang dipakai bahan cukup besar, tetapi tidak sepenuhnya seragam. Satu pemberitaan menyebut total belanja negara setiap tahun sekitar USD 70 miliar atau melampaui Rp 1.000 triliun, dengan potensi kebocoran diproyeksikan 40 persen, setara USD 28 miliar atau mendekati Rp 400 triliun per tahun. Pemberitaan lain langsung menyebut pengurangan pemborosan hingga Rp 400 triliun per tahun, tanpa memakai istilah proyeksi kebocoran. Perbedaan ini dapat dibaca sebagai cara dua media merumuskan hal yang sama, bukan dua angka yang benar-benar berbeda.",
+        "Beberapa hal penting justru belum ada dalam bahan. Dasar hukum pembentukan badan belum disebutkan, begitu pula rincian tugas dan batas kewenangannya di luar urusan sentralisasi pengadaan. Nama orang yang akan memimpin badan itu belum diumumkan, meski pelantikan disebut dijadwalkan pekan ini; tanggal pasti mulai beroperasinya juga belum jelas. Daftar kementerian dan lembaga yang tercakup belum dirinci, karena bahan hanya menyebut lingkup umum: kementerian, 38 provinsi, dan 514 kabupaten."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dalam pemerintahan Indonesia?",
+          "a": "Ia adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024 dan merupakan presiden ketiga dengan latar belakang militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang diberitakan soal rencana badan pengadaan ini?",
+          "a": "Presiden Prabowo Subianto berencana membentuk Badan Pengadaan Belanja Negara untuk mengurangi pemborosan anggaran hingga Rp 400 triliun per tahun.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://www.detik.com/jogja/berita/d-8785886/prabowo-bentuk-badan-pengadaan-belanja-negara-cegah-kebocoran-anggaran"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi soal dasar hukum dan nama kepala badan sebelum menyimpulkan kebijakan ini sudah berjalan.",
+      "image": {
+        "url": "assets/49fd3117ee.webp",
+        "credit": "kumparan.com",
+        "alt": "Prabowo Disebut Akan Bentuk Badan Pengadaan Belanja Negara"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://www.detik.com/jogja/berita/d-8785886/prabowo-bentuk-badan-pengadaan-belanja-negara-cegah-kebocoran-anggaran",
+          "published_at": "2026-12-06T17:12:25+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/populer-prabowo-bentuk-badan-pengadaan-klaim-buka-5-juta-lapangan-kerja-28iEtZ5pX8F",
+          "published_at": "2026-12-07T05:00:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "place": "lokal",
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Populer: Prabowo Bentuk Badan Pengadaan; Klaim Buka 5 Juta Lapangan Kerja",
+          "url": "https://kumparan.com/kumparanbisnis/populer-prabowo-bentuk-badan-pengadaan-klaim-buka-5-juta-lapangan-kerja-28iEtZ5pX8F",
+          "at": "2026-12-07T05:00:02+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Prabowo Bentuk Badan Pengadaan Belanja Negara Cegah Kebocoran Anggaran",
+          "url": "https://www.detik.com/jogja/berita/d-8785886/prabowo-bentuk-badan-pengadaan-belanja-negara-cegah-kebocoran-anggaran",
+          "at": "2026-12-06T17:12:25+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_bentrok_petani_aceh_timur_brim_b995",
+      "angle": "Bentrok agraria Aceh Timur menewaskan petani; personel Brimob di patsus Propam.",
+      "kicker": "Kriminal",
+      "title": "Bentrok Brimob dan Petani Aceh Timur: Satu Tewas, Personel Diperiksa",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polri menyatakan seorang petani bernama Bakhtiar tewas dan seorang personel Brimob luka dalam bentrokan di PT Bumi Flora, Aceh Timur.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-07T05:46:07+07:00"
+      },
+      "body": [
+        "Bentrokan terjadi pada Sabtu (5/12) sekitar pukul 10.00 WIB di kawasan Camp Simpang Buket Ule, Desa Seunebok Buya, Aceh Timur. Menurut kronologi Polda Aceh, personel Brimob sedang melakukan patroli untuk membersihkan akses jalan yang sempat terblokir. Di lokasi itu terjadi perselisihan dengan warga yang tergabung dalam Serikat Petani Aceh Timur (SPAT), lalu situasi memanas. Polisi menyebut seorang warga menyiramkan air panas ke arah personel, dan petugas membalas dengan gas air mata serta peluru karet. Lima warga dilaporkan luka: Mawaddah (33), Bakhtiar (47), Bahrum Sahridin (56), Tarmizi (53), dan Idris Tayeb (45). Bakhtiar kemudian meninggal dunia, sehingga korban tewas tercatat satu orang. Seorang anggota Brimob juga luka akibat siraman air panas dan masih dirawat.",
+        "Polri menyatakan personel Brimob yang terlibat telah diamankan dan ditempatkan di tempat khusus (patsus) Propam untuk menjalani pemeriksaan. Senjata dinas dan amunisi yang dipakai dalam kegiatan itu juga disita guna kepentingan pengusutan dugaan pelanggaran standar operasional prosedur. Karo Penmas Divisi Humas Polri Brigjen Trunoyudo Wisnu Andiko menyebut pemeriksaan mencakup aspek administrasi, peran masing-masing personel, serta kesesuaian pelaksanaan tugas dengan SOP. Jika ditemukan pelanggaran, Polri menjanjikan tindak lanjut lewat mekanisme penegakan disiplin maupun Kode Etik Profesi Polri. Namun, bahan yang tersedia tidak menyebut angka 10 anggota maupun siapa yang secara resmi menetapkan jumlah itu; yang disebut hanya personel yang terlibat tanpa rincian jumlah.",
+        "Menurut Polri, akar persoalan adalah sengketa lahan atau konflik agraria antara masyarakat dan PT Bumi Flora. Trunoyudo mendorong penyelesaian lewat jalur hukum keperdataan, dengan meminta warga yang mengklaim hak atas lahan mengajukan bukti dan dasar kepemilikan sesuai peraturan. Ia juga menyatakan Polda Aceh siap memfasilitasi dialog antara masyarakat dan perusahaan, didukung pemerintah daerah dan instansi terkait. Polri berharap upaya itu tidak hanya menyelesaikan persoalan jangka pendek, tetapi juga mencegah peristiwa serupa. Sampai saat ini, belum ada keterangan dari PT Bumi Flora dalam bahan yang tersedia, sehingga sikap perusahaan belum bisa diuraikan.",
+        "Sejumlah hal penting belum terjawab dari bahan yang ada. Tuntutan Serikat Petani Aceh Timur tidak disebutkan sama sekali, begitu pula rincian tuntutan mereka terkait status lahan maupun proses hukum. Bahan juga tidak memuat pernyataan resmi PT Bumi Flora, sehingga belum jelas apakah perusahaan membantah atau menanggapi klaim warga. Selain itu, tidak ada keterangan tentang berapa lama pemeriksaan terhadap personel Brimob akan berlangsung atau kapan hasilnya diumumkan. Detail soal identitas lengkap personel yang diperiksa, jumlah pasti yang ditempatkan di patsus, serta perkembangan kondisi korban luka juga belum tersedia. Semua informasi itu masih menunggu keterangan resmi lebih lanjut."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut Undang-Undang Nomor 2 Tahun 2002?",
+          "a": "Polri adalah alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa yang diungkap Mabes Polri sebagai penyebab konflik?",
+          "a": "Mabes Polri mengungkap bahwa konflik berujung bentrokan maut antara personel Brimob dan kelompok masyarakat Serikat Petani Aceh Timur.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Polri dan Polda Aceh soal hasil pemeriksaan personel Brimob serta tanggapan PT Bumi Flora.",
+      "image": {
+        "url": "assets/158b54f5bb.webp",
+        "credit": "okezone.com",
+        "alt": "Bentrok Brimob dan Petani Aceh Timur: Satu Tewas, Personel Diperiksa"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/06/337/3258299/brimob-yang-terlibat-penembakan-petani-hingga-tewas-dipatsus",
+          "published_at": "2026-12-06T19:25:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria",
+          "published_at": "2026-12-06T11:20:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Brimob yang Terlibat Penembakan Petani hingga Tewas Dipatsus",
+          "url": "https://news.okezone.com/read/2026/12/06/337/3258299/brimob-yang-terlibat-penembakan-petani-hingga-tewas-dipatsus",
+          "at": "2026-12-06T19:25:33+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Polri Ungkap Akar Masalah Bentrok Maut di Aceh, Dipicu Konflik Agraria",
+          "url": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria",
+          "at": "2026-12-06T11:20:02+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_jet_f_16_jatuh_di_selat_hormuz_1f67",
+      "angle": "Klaim friendly fire Komando Khatam al-Anbiya berbeda dengan laporan Mehr soal pertahanan",
+      "kicker": "Nasional",
+      "title": "Iran Sebut F-16 AS Jatuh di Selat Hormuz karena Tembakan Jet AS Lain",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Komando Khatam al-Anbiya Iran menyebut F-16 AS jatuh karena rudal dari F-16 AS lain, sementara Mehr menyebut pertahanan udara Iran yang menembaknya.",
+        "status": "sebagian",
+        "confidence": 0.52,
+        "band": "diragukan",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-07T05:46:07+07:00"
+      },
+      "body": [
+        "Komando Militer Khatam al-Anbiya Iran menyatakan bahwa jet tempur F-16 milik Amerika Serikat yang jatuh di dekat Selat Hormuz terkena rudal yang ditembakkan oleh pesawat tempur F-16 AS lainnya. Pernyataan itu disiarkan televisi pemerintah Iran dan menyebut insiden tersebut sebagai tembakan dari pihak sendiri atau friendly fire. Komando tersebut mengklaim kesimpulannya bersandar pada informasi dan data terdokumentasi yang diterima dari sistem pertahanan udara Iran. Kutipan pernyataan itu dilansir trtworld dan dimuat okezone.com. Sampai bahan ini disusun, belum ada keterangan resmi dari pihak Amerika Serikat yang ikut dimuat, sehingga yang tersedia baru klaim satu pihak.",
+        "Versi yang beredar tidak tunggal. Kantor berita semi-resmi Iran, Mehr, sebelumnya melaporkan bahwa jet F-16 AS itu ditembak jatuh oleh sistem pertahanan udara militer Iran pada Jumat. Laporan itu menempatkan pertahanan udara Iran sebagai pihak yang menembak, sedangkan pernyataan Komando Khatam al-Anbiya menyebut pelakunya pesawat tempur AS lain. Kedua versi sama-sama bersumber dari dalam Iran, dan bahan yang tersedia tidak memuat penjelasan mengapa keterangan berubah. Perbedaan ini membuat penyebab insiden belum bisa dipastikan hanya dari pemberitaan yang ada.",
+        "Soal waktu, bahan memuat beberapa penanda yang tidak sepenuhnya sejalan. Artikel okezone.com bertanggal 6 Desember 2026, tetapi kutipan pernyataan komando merujuk laporan trtworld edisi Sabtu, 5 Desember 2026, sementara peristiwa penembakan oleh pertahanan udara disebut terjadi pada Jumat. Selisih itu bisa berasal dari perbedaan zona waktu atau waktu penulisan, namun bahan tidak menjelaskannya secara eksplisit. Selain itu, tidak ada angka pasti soal jumlah awak, korban, nomor ekor pesawat, maupun titik koordinat jatuhnya jet. Semua rincian teknis itu masih kosong dalam pemberitaan yang tersedia.",
+        "Bagian yang paling menentukan justru belum jelas: penyebab jatuhnya pesawat belum dipastikan pihak independen. Bahan tidak memuat konfirmasi dari militer Amerika Serikat, tidak menyebut jenis misi jet tersebut, dan tidak menjelaskan apakah awaknya selamat. Tidak ada pula keterangan soal lokasi persis, apakah jet jatuh di perairan atau di darat, serta apakah ada pihak lain yang melihat atau merekam insiden. Tanpa rincian itu, klaim friendly fire dan klaim pertahanan udara Iran sama-sama masih berupa tuduhan yang bersaing, bukan kesimpulan bersama.",
+        "Langkah berikutnya adalah menunggu keterangan resmi dari Amerika Serikat dan verifikasi pihak ketiga, misalnya data radar, rekaman komunikasi penerbangan, atau pernyataan otoritas penerbangan sipil di kawasan. Bahan juga belum menyebut apakah Iran atau Amerika Serikat akan membuka penyelidikan bersama, sehingga prosedur lanjutannya belum dapat diketahui. Karena itu, pembaca sebaiknya memperlakukan kedua versi sebagai klaim yang belum tuntas, bukan kepastian. Perkembangan baru bisa mengubah gambaran, terutama bila salah satu pihak merilis bukti teknis."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud friendly fire dalam klaim Iran?",
+          "a": "Istilah untuk tembakan dari pihak sendiri; dalam bahan, Komando Khatam al-Anbiya menyebut insiden F-16 itu sebagai friendly fire.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/05/18/3258188/iran-dan-as-berbeda-pernyataan-soal-jet-tempur-f-16-yang-jatuh-di-selat-hormuz-ini-faktanya"
+          }
+        },
+        {
+          "q": "Negara apa yang dimaksud Iran dalam pemberitaan ini?",
+          "a": "Republik Islam Iran, negara di Asia Barat yang di dunia Barat pernah disebut Persia; istilah Iran berasal dari kata Aryan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Iran"
+          }
+        },
+        {
+          "q": "Negara mana yang memiliki jet F-16 yang jatuh itu?",
+          "a": "Amerika Serikat, republik konstitusional federal dengan lima puluh negara bagian dan satu distrik federal, beribu kota Washington, D.C.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        }
+      ],
+      "action": "Tunggu konfirmasi resmi Amerika Serikat sebelum menyimpulkan penyebab jatuhnya jet di Selat Hormuz.",
+      "image": {
+        "url": "assets/5e531c0092.webp",
+        "credit": "okezone.com",
+        "alt": "Iran Sebut F-16 AS Jatuh di Selat Hormuz karena Tembakan Jet AS Lain"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/05/18/3258188/iran-dan-as-berbeda-pernyataan-soal-jet-tempur-f-16-yang-jatuh-di-selat-hormuz-ini-faktanya",
+          "published_at": "2026-12-06T06:10:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_sekjen_partai_kim_bahas_hoaks_aabb",
+      "angle": "Pertemuan sekjen partai KIM di rumah dinas Sugiono membahas keamanan Papua dan hoaks.",
+      "kicker": "Nasional",
+      "title": "Sekjen Partai KIM Bahas Hoaks Papua, Dorong Aturan Khusus Medsos",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pertemuan para sekjen partai KIM digelar di rumah dinas Sekjen Gerindra Sugiono di Jakarta Selatan pada Minggu malam, 6 Desember 2026, dan membahas keamanan Pap",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-07T05:46:07+07:00"
+      },
+      "body": [
+        "Sejumlah sekretaris jenderal partai anggota Koalisi Indonesia Maju berkumpul di rumah dinas Sekjen DPP Partai Gerindra Sugiono di Jakarta Selatan pada Minggu malam, 6 Desember 2026. Pertemuan itu membahas kondisi keamanan dan ketertiban di Papua serta penyebaran informasi palsu yang dampaknya disebut semakin mengkhawatirkan. Mereka yang turut hadir antara lain Sekjen Partai Golkar Sarmuji, Sekjen PKB Hasanuddin Wahid, Sekjen PAN Eko Hendro Purnomo, Sekjen Partai Demokrat Herman Khaeron, Sekjen PKS Muhammad Kholid, Sekjen Partai NasDem Hermawi Taslim, serta Wakil Ketua Umum Partai Gerindra Prasetyo Hadi.",
+        "Dalam siaran pers kepada wartawan, Sugiono mengatakan partai-partai KIM menyampaikan keprihatinan dan duka cita mendalam atas gangguan keamanan dan ketertiban yang sampai menimbulkan korban jiwa di sejumlah daerah dalam beberapa hari belakangan. Ia menyebut Kendari, Sulawesi Tenggara, dan Papua sebagai wilayah yang disorot. Menurutnya, pertemuan juga membahas dampak penyebaran hoaks yang mengganggu situasi keamanan di sejumlah daerah di Papua. Sugiono menilai media sosial saat ini sudah sangat dipenuhi disinformasi, fitnah, dan kebencian.",
+        "Dari pembahasan itu, para sekjen partai koalisi menilai perlu ada peraturan khusus untuk meminimalkan dampak buruk informasi yang tidak benar dan tidak bisa dipertanggungjawabkan. Sugiono mengatakan aturan semacam itu dianggap perlu karena informasi keliru dapat mengganggu keamanan atau bahkan merenggut korban jiwa. Mereka menyatakan media sosial perlu lebih dikontrol melalui suatu aturan, dengan catatan tidak mengurangi esensi kebebasan berpendapat yang dijamin peraturan perundang-undangan. Bahan menyebut hal ini sebagai hasil pembahasan para sekjen, bukan keputusan resmi sebuah lembaga negara.",
+        "Latar persoalannya datang dari kasus hoaks yang diungkap Kapolri Jenderal Suyudi Ario Seto. Ia menyebut lima orang ditetapkan sebagai tersangka penyebaran hoaks mengenai 18 mahasiswa Papua yang dikabarkan meninggal dunia di Kendari. Hoaks itu diduga menyebabkan gangguan keamanan di Kendari dan sejumlah daerah di Papua, dengan lebih dari 60 orang meninggal dunia dan belasan ribu warga sempat mengungsi. Menurut Suyudi, kepolisian bersama TNI dan Forkopimda terus menjaga kondusivitas wilayah, dan lokasi yang sempat rusuh berangsur normal. Pada 5 Desember 2026, Menteri Komunikasi dan Digital Meutya Hafid meminta publik berhati-hati menyikapi informasi di media sosial maupun aplikasi percakapan, serta memeriksa ulang fakta dan data.",
+        "Yang belum jelas, bahan tidak menyebut bentuk aturan yang dimaksud, apakah berupa undang-undang baru, revisi aturan yang ada, atau regulasi di tingkat kementerian dan lembaga. Tidak ada keterangan pula apakah pertemuan menghasilkan keputusan resmi, siapa yang akan menyusun draf, dan kapan aturan itu dibahas bersama pemerintah atau parlemen. Mekanisme pengawasan dan sanksi juga tidak dirinci. Langkah berikutnya sejauh ini baru sebatas pembahasan antar sekjen partai koalisi; bahan tidak memuat jadwal pertemuan lanjutan maupun pernyataan partai di luar KIM."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud disinformasi dan fitnah dalam bahan ini?",
+          "a": "Bahan hanya menyebut media sosial dipenuhi disinformasi, fitnah, dan kebencian, tanpa memberikan definisi atau contoh rinci.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8349503/sekjen-partai-kim-soroti-hoaks-di-balik-kericuhan-papua-dan-kendari"
+          }
+        },
+        {
+          "q": "Siapa Sugiono dalam pemberitaan ini?",
+          "a": "Sugiono disebut sebagai Sekjen DPP Partai Gerindra yang rumah dinasnya menjadi tempat pertemuan; bahan tidak memuat keterangan lain soal jabatannya.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8349503/sekjen-partai-kim-soroti-hoaks-di-balik-kericuhan-papua-dan-kendari"
+          }
+        },
+        {
+          "q": "Apakah bahan latar menjelaskan bentuk aturan yang dimaksud?",
+          "a": "Tidak. Bahan latar hanya mengutip pernyataan Sugiono soal isi media sosial, sedangkan bentuk aturan belum dijelaskan.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8349503/sekjen-partai-kim-soroti-hoaks-di-balik-kericuhan-papua-dan-kendari"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan rencana aturan khusus penangkal hoaks yang dibahas para sekjen partai KIM.",
+      "image": {
+        "url": "assets/43929f5287.webp",
+        "credit": "kumparan.com",
+        "alt": "Sekjen Partai KIM Bahas Hoaks Papua, Dorong Aturan Khusus Medsos"
+      },
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/sekjen-partai-kim-gelar-pertemuan-di-rumah-dinas-sugiono-bahas-hoaks-hingga-kondisi-papua-28iJow7pDXu",
+          "published_at": "2026-12-06T23:14:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8349503/sekjen-partai-kim-soroti-hoaks-di-balik-kericuhan-papua-dan-kendari",
+          "published_at": "2026-12-06T23:01:15+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Sekjen Partai KIM Gelar Pertemuan di Rumah Dinas Sugiono, Bahas Hoaks hingga Kondisi Papua",
+          "url": "https://kumparan.com/kumparannews/sekjen-partai-kim-gelar-pertemuan-di-rumah-dinas-sugiono-bahas-hoaks-hingga-kondisi-papua-28iJow7pDXu",
+          "at": "2026-12-06T23:14:40+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Sekjen Partai KIM Soroti Hoaks di Balik Kericuhan Papua dan Kendari",
+          "url": "https://www.liputan6.com/news/read/8349503/sekjen-partai-kim-soroti-hoaks-di-balik-kericuhan-papua-dan-kendari",
+          "at": "2026-12-06T23:01:15+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_prabowo_hadiri_wisuda_ukri_ban_3798",
+      "angle": "Prabowo berpesan kejujuran lebih penting dari gelar saat hadir di wisuda UKRI Bandung.",
+      "kicker": "Budaya",
+      "title": "Prabowo Hadiri Wisuda UKRI Bandung, Ingatkan Soal Integritas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menghadiri wisuda UKRI Bandung pada 6 Desember dan berpesan agar sarjana mengutamakan kejujuran serta integritas.",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-07T05:46:07+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menghadiri Sidang Senat Terbuka Wisuda Sarjana Universitas Kebangsaan Republik Indonesia (UKRI) di Bandung, Jawa Barat, Minggu (6/12), menurut Antara. Dalam orasinya ia mengingatkan bahwa gelar tinggi tidak berguna bagi bangsa bila tidak disertai kejujuran dan integritas, dan bahwa kecerdasan yang disalahgunakan bisa menjadi ancaman. Ia juga menyoroti hoaks yang dipakai sebagai alat politik serta kelompok korupsi yang membiayai kerusuhan. Prabowo menegaskan keberhasilan bangsa bergantung pada kualitas generasi muda yang tidak hanya menguasai ilmu, tetapi juga berkarakter. Jumlah wisudawan dilaporkan berbeda: satu laporan menyebut 428 sarjana, laporan lain 438 lulusan.",
+        "Soal gedung baru, laporan menyebut UKRI memiliki gedung dengan 75 ruang kelas dan 45 laboratorium berkapasitas hingga 10.000 mahasiswa; namun bahan tidak menjelaskan apakah gedung itu diresmikan langsung oleh Prabowo dalam acara ini. Bahan juga tidak memuat rincian jadwal, jumlah tamu, atau kutipan resmi dari pihak UKRI; detail itu belum jelas. Yang tersedia baru penekanan Prabowo agar sarjana memilih jalan lurus dan menjadikan fakta serta bukti sebagai landasan berpikir. Langkah berikutnya, penjelasan resmi UKRI atau istana soal jumlah lulusan dan status peresmian gedung masih ditunggu."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Prabowo sebelum menjadi presiden?",
+          "a": "Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo dari 2019 hingga 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang diberitakan lebih awal soal kehadiran Prabowo di UKRI?",
+          "a": "Laporan lebih awal menyebut Prabowo menghadiri wisuda 428 sarjana UKRI dan dijadwalkan menyampaikan orasi.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8349304/prabowo-hadiri-wisuda-ratusan-sarjana-ukri-di-bandung"
+          }
+        }
+      ],
+      "action": "Periksa pengumuman resmi UKRI atau Istana untuk memastikan jumlah lulusan dan status peresmian gedung.",
+      "image": {
+        "url": "assets/957af254da.webp",
+        "credit": "liputan6.com",
+        "alt": "Prabowo Hadiri Wisuda UKRI Bandung, Ingatkan Soal Integritas"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8349304/prabowo-hadiri-wisuda-ratusan-sarjana-ukri-di-bandung",
+          "published_at": "2026-12-06T13:05:39+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5902723/di-wisuda-sarjana-ukri-presiden-prabowo-orang-pintar-tapi-tidak-jujur-bencana-bagi-bangsa",
+          "published_at": "2026-12-06T21:31:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Di Wisuda Sarjana UKRI, Presiden Prabowo: Orang Pintar tapi Tidak Jujur Bencana bagi Bangsa",
+          "url": "https://www.antaranews.com/berita/5902723/di-wisuda-sarjana-ukri-presiden-prabowo-orang-pintar-tapi-tidak-jujur-bencana-bagi-bangsa",
+          "at": "2026-12-06T21:31:20+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Hadiri Wisuda Ratusan Sarjana UKRI di Bandung",
+          "url": "https://www.liputan6.com/news/read/8349304/prabowo-hadiri-wisuda-ratusan-sarjana-ukri-di-bandung",
+          "at": "2026-12-06T13:05:39+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_prabowo_hadiri_wisuda_ukri_ban_3798",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Prabowo Hadiri Wisuda UKRI Bandung",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 143 komentar di reddit untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Ga bisa moveon jadi capres wkwkwk” “![gif](giphy|jTDnz7b2a2HDdkiacy)” “Kan pas jdi cawapres udah kliatan omon\", Ehh pada makin kenceng pemilih nya wkwk”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8349304/prabowo-hadiri-wisuda-ratusan-sarjana-ukri-di-bandung",
+          "published_at": "2026-12-06T13:05:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8349364/pesan-prabowo-untuk-438-wisudawan-ukri-perjuangan-baru-dimulai",
+          "published_at": "2026-12-06T14:30:22+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ye9s6o/prabowo_kelompok_mafia_punya_uang_dari_dunia/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ye5kel/tiap_tahun_negara_belanja_rp1000_t_prabowo_40/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "reddit",
+        "count": 143
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "danielazier",
+          "platform": "reddit",
+          "text": "Ga bisa moveon jadi capres wkwkwk",
+          "score": 5
+        },
+        {
+          "author": "Mr_TrollerUR",
+          "platform": "reddit",
+          "text": "![gif](giphy|jTDnz7b2a2HDdkiacy)",
+          "score": 4
+        },
+        {
+          "author": "Sensee22",
+          "platform": "reddit",
+          "text": "Kan pas jdi cawapres udah kliatan omon\", Ehh pada makin kenceng pemilih nya wkwk",
+          "score": 3
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di reddit (143); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Pesan Prabowo untuk 438 Wisudawan UKRI: Perjuangan Baru Dimulai",
+          "url": "https://www.liputan6.com/news/read/8349364/pesan-prabowo-untuk-438-wisudawan-ukri-perjuangan-baru-dimulai",
+          "at": "2026-12-06T14:30:22+07:00",
+          "owner": "Emtek",
+          "media": 2
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ye9s6o/prabowo_kelompok_mafia_punya_uang_dari_dunia/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_07",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah Hari Ini: Video Iran hingga Puan Jadi Wakil Presiden",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 7 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar dan menyatakan ketiganya salah. Yang pertama, video yang diklaim sebagai serangan Iran terhadap radar militer Amerika Serikat di Bahrain. Yang kedua, klaim bahwa Presiden Prabowo Subianto mengancam tidak mau lagi menjadi presiden jika rakyat menolak program Makan Bergizi Gratis. Yang ketiga, klaim bahwa MPR menetapkan Puan Maharani sebagai Wakil Presiden pengganti Gibran. Ketiga klaim itu dibantah dengan alasan masing-masing, dan putusan sumber tidak diubah di sini.",
+        "Dua pola terlihat dari ketiga bahan ini. Pertama, video peristiwa lama diberi konteks baru: rekaman yang dibagikan sebagai serangan di Bahrain ternyata video kerusuhan pada demonstrasi di sekitar Gedung DPR/MPR di Jakarta pada Agustus 2026. Kedua, klaim seputar pejabat negara beredar tanpa sandaran bukti. Untuk klaim soal Prabowo, tidak ada bukti pernyataan itu pernah disampaikan. Untuk klaim soal Puan, yang benar adalah pimpinan MPR menetapkan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden untuk mengisi kekosongan jabatan sisa masa jabatan 2024–2029.",
+        "Sebaiknya pembaca membuka tautan pemeriksaan TurnBackHoax pada tiap klaim sebelum meneruskan atau mempercayainya, lalu membandingkan isi video dan pernyataan dengan peristiwanya yang sebenarnya. Untuk klaim tentang penetapan pejabat, sandarkan pada keterangan resmi lembaga yang berwenang, bukan pada potongan unggahan media sosial."
+      ],
+      "action": "Buka tautan TurnBackHoax untuk tiap klaim dan periksa peristiwanya sebelum meneruskan ke orang lain.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-07T05:46:07+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video \"Iran Menyerang Radar Militer AS di Bahrain\"",
+          "verdict": "salah",
+          "reason": "Video yang dibagikan adalah video peristiwa kerusuhan pada demonstrasi di sekitar Gedung DPR/MPR di Jakarta pada Agustus 2026.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37638-salah-video-iran-menyerang-radar-militer-as-di-bahrain"
+        },
+        {
+          "claim": "Prabowo Ancam Tidak Mau Jadi Presiden Lagi jika Rakyat Tolak MBG",
+          "verdict": "salah",
+          "reason": "Tidak ada bukti Presiden Prabowo Subianto pernah menyampaikan pernyataan tidak mau lagi menjadi Presiden jika program Makan Bergizi Gratis (MBG) ditolak rakyat.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37631-salah-prabowo-ancam-tidak-mau-jadi-presiden-lagi-jika-rakyat-tolak-mbg"
+        },
+        {
+          "claim": "MPR Tetapkan Puan Maharani sebagai Wakil Presiden Pengganti Gibran",
+          "verdict": "salah",
+          "reason": "Pimpinan MPR RI menetapkan Andi Amran Sulaiman dan Sugiono sebagai calon Wakil Presiden Republik Indonesia untuk mengisi kekosongan jabatan Wakil Presiden sisa masa jabatan 2024–2029.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37615-salah-mpr-tetapkan-puan-maharani-sebagai-wakil-presiden-pengganti-gibran"
+        }
+      ],
+      "pattern": "Rekaman peristiwa lama diberi label baru, sementara klaim tentang pernyataan dan penetapan pejabat beredar tanpa bukti."
+    }
+  ]
+}
