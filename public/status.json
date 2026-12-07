@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "checked_at": "2026-12-06T22:53:46.124Z",
+  "date": "2026-12-08",
+  "checked_at": "2026-12-07T22:57:24.975Z",
   "ok": true,
   "cards": 8,
   "providers": {
@@ -9,12 +9,12 @@
     "verify": "opencode"
   },
   "reasons": [],
-  "summary": "2026-12-07 nasional · 8 kartu · tulis: opencode · adjudikasi: opencode · sehat",
-  "latest": "2026-12-07",
+  "summary": "2026-12-08 nasional · 8 kartu · tulis: opencode · adjudikasi: opencode · sehat",
+  "latest": "2026-12-08",
   "latest_by_scope": {
-    "nasional": "2026-12-07",
+    "nasional": "2026-12-08",
     "lokal": null,
     "mingguan": "2026-12-06"
   },
-  "run_url": "https://github.com/abbadaim/edisi-pagi/actions/runs/47711976429"
+  "run_url": "https://github.com/abbadaim/edisi-pagi/actions/runs/47937343127"
 }

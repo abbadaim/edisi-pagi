@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-08",
+  "scope": "nasional",
+  "published_at": "2026-12-08T05:46:20+07:00",
+  "coverage": {
+    "from": "2026-12-07T05:46:20+07:00",
+    "to": "2026-12-08T05:46:20+07:00"
+  },
+  "generated_at": "2026-12-08T05:46:20+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 25,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_jokowi_bantah_kasus_makar_deb7",
+      "angle": "Satgas disinformasi disebut menjangkau 7.285 kecamatan, tapi dasar hukumnya belum jelas.",
+      "kicker": "Nasional",
+      "title": "Satgas Disinformasi Arahan Prabowo Disebut Menjangkau 7.285 Kecamatan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Laporan menyebut satgas bentukan arahan Prabowo akan diterjunkan ke 7.285 kecamatan mulai Januari 2027, tanpa merinci dasar hukum maupun pimpinannya.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Pada 7 Desember 2026, satu laporan menyebut sebuah satuan tugas yang dibentuk atas arahan Presiden Prabowo Subianto akan diterjunkan ke 7.285 kecamatan di seluruh Indonesia mulai Januari 2027. Itu saja yang benar-benar dinyatakan. Nama resmi satgas, bentuk aturannya, siapa yang memimpin, siapa anggotanya, apa yang boleh dan tidak boleh dilakukan, sampai bagaimana pengawasannya tidak disebutkan dalam laporan itu. Bagi pembaca yang ingin memahami, artinya kita baru memegang kerangka: ada rencana, ada sasaran wilayah, ada tenggat awal, tetapi belum ada isi. Semua pertanyaan lanjutan yang wajar muncul belum punya jawaban resmi yang bisa diperiksa, dan keadaan itu sendiri layak dicatat apa adanya, bukan diisi dengan dugaan.",
+        "Angka 7.285 kecamatan paling aman dibaca sebagai pernyataan cakupan. Laporan menyebut satgas akan diterjunkan ke kecamatan di seluruh Indonesia, jadi yang digambarkan bukan kantor pusat yang bekerja dari Jakarta, melainkan rencana kehadiran sampai tingkat yang paling dekat dengan warga. Apakah 7.285 itu jumlah seluruh kecamatan di Indonesia atau hanya kecamatan yang dipilih, tidak dijelaskan. Laporan itu juga tidak menyebut apakah setiap kecamatan akan mendapat satu petugas, satu tim, atau hanya menjadi sasaran kegiatan sosialisasi. Perbedaan itu penting karena menentukan apakah satgas ini berbentuk aparat lapangan dengan tugas harian atau jaringan koordinasi yang sesekali menggelar kegiatan. Cakupan sedetail itu juga memunculkan pertanyaan soal koordinasi dengan pemerintah kabupaten dan kecamatan, dan bentuk koordinasinya belum disebut.",
+        "Waktu pelaksanaan juga baru berupa tenggat. Pembentukan diumumkan 7 Desember 2026, sedangkan penerjunan direncanakan mulai Januari 2027, artinya hanya sekitar satu bulan untuk menyiapkan orang, anggaran, dan aturan kerja. Tidak ada keterangan soal perekrutan, pelatihan, atau siapa yang membiayai kegiatan di daerah. Kata diterjunkan dalam laporan itu mengesankan adanya orang yang dikirim ke lapangan, tetapi laporan itu tidak memastikan apakah mereka pegawai kementerian, aparat daerah, atau pihak lain. Rencana dengan cakupan sebesar itu semestinya meninggalkan jejak dokumen, dan dokumen tersebut belum tersedia dalam laporan yang ada. Laporan juga tidak menyebut apakah penerjunan Januari 2027 berlaku serentak di semua kecamatan atau bertahap menurut wilayah.",
+        "Pertanyaan yang paling sering diajukan, yaitu dasar hukum pembentukan, belum terjawab. Laporan hanya menyebut satgas dibentuk atas arahan presiden, tanpa menyebut jenis dan nomor aturannya, apakah berupa peraturan presiden, keputusan presiden, peraturan menteri, atau instruksi lain. Bedanya tidak kecil. Keputusan pemerintah yang mengikat warga bisa berbentuk undang-undang sampai peraturan menteri, dan dampaknya biasanya baru terasa setelah aturan turunan terbit. Tanpa mengetahui bentuk aturannya, sulit menilai apakah satgas punya dasar untuk bertindak terhadap konten atau akun, atau hanya untuk mengoordinasikan kampanye literasi. Sampai dokumennya terbit, dasar hukumnya harus dicatat sebagai belum jelas.",
+        "Susunan pimpinan dan keanggotaan juga belum diumumkan. Satu-satunya nama yang muncul dalam laporan adalah Presiden Prabowo Subianto sebagai pemberi arahan; tidak ada ketua pelaksana, wakil, sekretariat, atau daftar kementerian dan lembaga yang duduk di dalamnya. Prabowo sendiri dalam catatan latar digambarkan sebagai politikus dan pensiunan perwira militer yang menjabat presiden kedelapan sejak 2024, sebelumnya menteri pertahanan, tetapi itu tidak menjelaskan siapa yang akan memimpin satgas sehari-hari. Apakah satgas berada di bawah presiden langsung, di bawah sebuah kementerian, atau melekat pada pemerintah daerah, belum dapat diketahui. Tanpa nama dan struktur, publik juga tidak bisa menilai siapa yang bertanggung jawab bila terjadi kesalahan penargetan.",
+        "Kewenangan terhadap konten dan akun adalah bagian yang paling menentukan, dan justru paling gelap dalam laporan ini. Tidak ada keterangan apakah satgas boleh meminta penghapusan unggahan, menandai akun, menghentikan penyebaran, atau hanya memberi penjelasan tandingan. Tidak ada pula penjelasan soal kriteria apa yang membuat sebuah unggahan dihitung sebagai disinformasi, siapa yang memutuskan, dan apakah keputusan itu bisa dibantah. Pembaca perlu membedakan tiga hal yang sering dicampur: mengedukasi, mengoreksi, dan menindak. Ketiganya menuntut dasar hukum dan prosedur yang berbeda. Laporan hanya menyebut penerjunan ke kecamatan; belum ada bukti bahwa satgas ini memiliki kewenangan menindak, dan juga belum ada bukti sebaliknya. Pertanyaan serupa berlaku bagi warga yang kontennya kelak ditandai: apakah mereka diberi tahu alasannya dan boleh meminta peninjauan ulang. Belum ada jawaban.",
+        "Soal pengawasan agar tidak membungkam kritik, belum ada mekanisme yang diumumkan. Tidak disebut adanya saluran aduan, badan pengawas, kewajiban publikasi laporan, atau batas waktu penanganan. Bila satgas benar-benar bekerja sampai kecamatan, ia akan bertemu keluhan warga sehari-hari, termasuk keluhan terhadap kebijakan pemerintah, dan di titik itulah batas antara disinformasi dan kritik paling mudah kabur. Kekhawatiran bahwa badan semacam ini bisa dipakai membungkam suara kritis belum bisa dibuktikan maupun dibantah dari keterangan yang ada. Yang bisa dikatakan: tanpa definisi, prosedur, dan jalur koreksi yang terbuka, risiko itu tidak punya penjaga yang bisa diperiksa publik. Ini bukan tuduhan, melainkan daftar hal yang belum dijawab.",
+        "Pertanyaan tentang bedanya dengan lembaga yang sudah ada belum bisa dijawab karena laporan tidak menyebut satu pun lembaga pembanding dan juga tidak merinci tugas satgas. Tanpa dua hal itu, perbandingan hanya akan menjadi tebakan. Satu-satunya pembeda yang tampak dari laporan adalah jangkauan: rencana penerjunan ke 7.285 kecamatan memberi kesan kerja yang menyentuh desa dan kelurahan, bukan hanya ruang diskusi tingkat nasional. Apakah satgas akan mengambil alih sebagian tugas yang selama ini dipegang kementerian, kepolisian, atau pemerintah daerah, tidak dijelaskan. Pembaca sebaiknya menahan kesimpulan bahwa ini badan baru yang menggantikan yang lama, karena laporan tidak menyebutnya.",
+        "Perlu dicatat, angka 7.285 kecamatan dan tenggat Januari 2027 berasal dari satu laporan. Pemberitaan lain pada 7 Desember 2026 membahas hal yang sama sekali berbeda: target penyelesaian masalah sampah dalam tiga tahun yang disampaikan presiden saat meresmikan pabrik pengolahan sampah menjadi energi listrik di Palembang, serta penelusuran aset kasus robot trading yang disebut mencapai Rp1,5 triliun. Tidak berarti peristiwa satgas tidak terjadi; hanya saja rinciannya belum dikonfirmasi laporan kedua. Untuk angka sebesar itu, satu sumber layak diperlakukan sebagai klaim yang menunggu pemeriksaan, bukan angka final yang bisa dikutip tanpa catatan. Perbedaan fokus pemberitaan itu bukan bukti bahwa rencana satgas diabaikan, tetapi menunjukkan seberapa tipis keterangan yang beredar pada hari pengumumannya.",
+        "Kerancuan istilah juga perlu diwaspadai. Kata satgas dipakai untuk banyak hal, dari satuan tugas keamanan hingga tim penanganan sampah, dan pada 8 Desember 2026 ada pemberitaan tentang satgas TNI di bawah kendali Kogabwilhan III yang berpatroli di wilayah operasi. Satgas itu tidak ada hubungannya dengan rencana di laporan awal, meski namanya sama. Pembaca yang menemukan kata satgas di lini masa sebaiknya memeriksa konteksnya lebih dulu: siapa yang membentuk, untuk urusan apa, dan di wilayah mana. Tanpa kebiasaan itu, dua peristiwa berbeda mudah tercampur menjadi satu kesan besar yang tidak akurat. Bahkan pada hari yang sama, kata satgas juga lekat dengan program pengelolaan sampah, sehingga pencarian singkat bisa mempertemukan pembaca dengan badan yang berbeda lagi.",
+        "Begitu rincian terbit, ada beberapa hal yang bisa langsung diperiksa pembaca. Pertama, bentuk dan nomor aturan pembentuknya, karena dari situ kewenangan berasal. Kedua, nama ketua dan susunan anggota, untuk melihat siapa yang bertanggung jawab. Ketiga, definisi disinformasi yang dipakai, karena definisi yang longgar mudah melebar ke kritik. Keempat, anggaran dan sumber dayanya. Kelima, jalur aduan bagi warga yang merasa dirugikan. Keenam, apakah kewenangannya bersifat administratif atau menjangkau proses hukum, karena pembagian itu menentukan ke mana warga mengadu. Dampak sebuah kebijakan biasanya baru terasa setelah aturan turunannya keluar, sehingga dokumen pelaksana justru lebih penting daripada pengumuman pembentukannya. Sampai itu ada, daftar ini masih kosong dan sebaiknya tidak diisi dengan asumsi.",
+        "Ringkasnya, yang bisa dipegang hari ini ada tiga: satgas dibentuk atas arahan Presiden Prabowo, rencananya menjangkau 7.285 kecamatan, dan penerjunannya ditargetkan mulai Januari 2027. Di luar tiga hal itu, dasar hukum, pimpinan, anggota, kewenangan atas konten dan akun, mekanisme pengawasan, dan pembandingnya dengan lembaga yang sudah ada semuanya belum tersedia. Menyimpulkan bahwa satgas sudah punya kuasa menindak, atau sebaliknya bahwa satgas hanya sosialisasi, berarti melampaui apa yang dinyatakan. Yang jujur adalah mencatat rencananya, menandai lubang-lubangnya, lalu menunggu dokumen resmi sebelum menilai. Kekosongan keterangan ini bukan kelalaian pembaca, melainkan akibat pengumuman yang berjalan lebih dulu daripada dokumennya."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud aturan turunan, dan mengapa ia menentukan dampak sebuah kebijakan?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga bisa berbentuk undang-undang sampai peraturan menteri, dan dampaknya biasanya baru terasa setelah aturan turunan terbit. Karena itu dokumen pelaksana sering lebih menentukan daripada pengumuman pembentukannya.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto dalam catatan latar?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat presiden kedelapan sejak 2024; sebelumnya menteri pertahanan pada 2019 sampai 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa tugas pokok Polri menurut undang-undang?",
+          "a": "Memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan kepada masyarakat dalam rangka keamanan dalam negeri.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Tunggu dokumen resmi satgas, lalu periksa dasar hukum, pimpinan, dan kewenangannya sebelum menyimpulkan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/prabowo-bentuk-satgas-tim-penatar-pemerintah-lawan-disinformasi-ieyH",
+          "published_at": "2026-12-07T13:35:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261207154044-4-791720/prabowo-targetkan-masalah-sampah-di-ri-tuntas-dalam-3-tahun",
+          "published_at": "2026-12-07T15:48:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/07/340/3258535/jenderal-kopassus-lucky-avianto-rebut-markas-besar-kkb-dijadikan-pos-keamanan-tni",
+          "published_at": "2026-12-08T02:00:37+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-05",
+      "previous_edition": "2026-12-07",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Pemerintah menyiapkan satgas antidisinformasi hingga kecamatan, tetapi rincian dasar hukum dan kewenangannya belum diumumkan.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "1",
+          "label": "halaman"
+        },
+        {
+          "value": "3",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Jenderal Kopassus Lucky Avianto Rebut Markas Besar KKB, Dijadikan Pos Keamanan TNI",
+          "url": "https://news.okezone.com/read/2026/12/07/340/3258535/jenderal-kopassus-lucky-avianto-rebut-markas-besar-kkb-dijadikan-pos-keamanan-tni",
+          "at": "2026-12-08T02:00:37+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Targetkan Masalah Sampah di RI Tuntas Dalam 3 Tahun",
+          "url": "https://www.cnbcindonesia.com/news/20261207154044-4-791720/prabowo-targetkan-masalah-sampah-di-ri-tuntas-dalam-3-tahun",
+          "at": "2026-12-07T15:48:52+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Prabowo Bentuk Satgas Tim Penatar Pemerintah Lawan Disinformasi",
+          "url": "https://tirto.id/prabowo-bentuk-satgas-tim-penatar-pemerintah-lawan-disinformasi-ieyH",
+          "at": "2026-12-07T13:35:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_persiapan_transportasi_nataru_817b",
+      "angle": "Simpul padat dipetakan, WFA diusulkan, truk sumbu tiga dibatasi; stimulus belum jelas.",
+      "kicker": "Nasional",
+      "title": "Menhub Petakan Simpul Nataru, Truk Tiga Sumbu Dibatasi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Menhub memperkirakan realisasi pergerakan Nataru 2026/2027 sebanyak 118,09 juta orang, naik dari realisasi 110,43 juta orang pada periode sebelumnya.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Menteri Perhubungan Dudy Purwagandhi menyampaikan pemerintah memperkirakan realisasi pergerakan masyarakat pada angkutan Natal 2026 dan Tahun Baru 2027 mencapai 118,09 juta orang. Angka itu disampaikan dalam jumpa pers di Jakarta, Senin, 7 Desember 2026, usai rapat koordinasi kesiapan angkutan bersama pemangku kepentingan di Kantor Pusat Kementerian Perhubungan. Menurut Dudy, kesiapan seluruh pihak diperlukan karena potensi pergerakan yang terbaca dari survei lebih tinggi daripada perkiraan realisasinya. Ia menyebut hasil survei sebagai dasar pemerintah menentukan strategi pelayanan, termasuk kesiapan operasional agar perjalanan masyarakat berlangsung aman, nyaman, dan lancar. Ia juga menegaskan seluruh pihak yang terlibat memiliki tanggung jawab bersama menjaga kelancaran perjalanan sekaligus memastikan keselamatan tetap menjadi prioritas. Rapat itu, menurutnya, menjadi tempat menyatukan langkah kementerian, lembaga, badan usaha milik negara, dan asosiasi sektor transportasi.",
+        "Survei Kementerian Perhubungan bersama Kementerian Komunikasi dan Digital serta Badan Pusat Statistik mencatat potensi pergerakan 127,78 juta orang, meningkat sekitar 6,9 persen dibanding proyeksi periode sebelumnya sebesar 119,49 juta orang. Realisasi periode sebelumnya tercatat 110,43 juta orang. Dudy memakai pembanding itu untuk menunjukkan bahwa angka survei selalu lebih tinggi daripada realisasi, dan ia memperkirakan pola serupa terulang pada periode ini. Bahan memuat dua angka survei yang sedikit berbeda, 127,78 juta dan 127,79 juta; selisih 0,01 juta itu tidak dijelaskan. Untuk uraian ini dipakai 127,78 juta sebagaimana bagian yang menguraikan hasil survei. Penyebab selisih antara potensi dan realisasi juga tidak diuraikan, sehingga pembaca belum tahu berapa perjalanan yang batal atau berubah rencana.",
+        "Selain Menhub, rapat itu melibatkan kementerian, lembaga, badan usaha milik negara, dan asosiasi sektor transportasi. Dudy menyebut koordinasi nasional dilakukan untuk menyatukan langkah menghadapi peningkatan mobilitas. Survei disusun bersama Komdigi dan BPS, sedangkan pembahasan kebijakan kerja dari mana saja melibatkan Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi serta Kementerian Ketenagakerjaan. Pembatasan angkutan barang disiapkan bersama Kementerian Pekerjaan Umum dan Korlantas Polri. Rekayasa lalu lintas disebut melibatkan Korlantas Polri dan Jasa Marga. Bahan tidak memuat daftar lengkap peserta rapat maupun nama pejabat lain yang hadir selain Menhub dan Direktur Jenderal Perhubungan Darat, sehingga pembaca belum bisa mengetahui siapa saja yang menandatangani kesepakatan operasional di lapangan.",
+        "Peta simpul menunjukkan pergerakan masih terkonsentrasi di Pulau Jawa. Provinsi asal perjalanan terbesar diperkirakan Jawa Barat, Jawa Timur, Jawa Tengah, Sumatera Utara, dan Daerah Khusus Jakarta. Tujuan yang diperkirakan menerima lonjakan adalah Jawa Tengah, Jawa Timur, Jawa Barat, Daerah Istimewa Yogyakarta, dan Sumatera Utara. Sejumlah provinsi muncul sebagai asal sekaligus tujuan, tetapi bahan tidak merinci apakah arus berangkat dan kembali terjadi bersamaan. Bahan juga tidak menyebut jumlah penumpang per provinsi, sehingga besaran lonjakan antardaerah belum bisa dibandingkan dengan angka. Yang tersedia baru urutan wilayah, bukan perkiraan volume di masing-masing provinsi.",
+        "Moda yang paling banyak digunakan adalah kendaraan pribadi roda empat dengan porsi sekitar 66,15 persen atau sekitar 84,52 juta perjalanan. Dudy menyebut urutan berikutnya adalah sepeda motor, kereta api, bus, pesawat, kapal laut, dan angkutan lain. Dominasi mobil pribadi membuat rekayasa lalu lintas di jalan tol dan non-tol menjadi bagian persiapan. Bahan tidak memuat angka penumpang per moda selain mobil pribadi, sehingga kapasitas antarmoda belum bisa dihitung. Bahan juga tidak menjelaskan dasar penghitungan angka 84,52 juta itu, apakah dihitung dari potensi survei atau dari perkiraan realisasi. Tanpa rincian tersebut, porsi 66,15 persen hanya bisa dibaca sebagai gambaran umum, bukan dasar menghitung kebutuhan armada.",
+        "Pada kereta api, simpul dengan aktivitas tertinggi diperkirakan Stasiun Pasar Senen, Gambir, Bandung, Bekasi, dan Surabaya. Pada angkutan laut, kepadatan diproyeksikan di Pelabuhan Makassar, Tanjung Perak, Ende, Baubau, dan Balikpapan. Lintasan penyeberangan Merak-Bakauheni dan Ketapang-Gilimanuk diperkirakan kembali menjadi titik mobilitas tertinggi. Pemerintah menyebut menyiapkan strategi khusus untuk Ketapang-Gilimanuk, tetapi rinciannya belum termuat dalam bahan. Aktivitas penerbangan diproyeksikan terkonsentrasi di Bandara Soekarno-Hatta, Sultan Hasanuddin, Kualanamu, Juanda, dan I Gusti Ngurah Rai. Bahan tidak memuat proyeksi jumlah penumpang, kapasitas harian, atau jumlah petugas di tiap simpul, sehingga kesiapan masing-masing titik belum bisa dinilai dari angka.",
+        "Pemerintah menyiapkan posko pemantauan angkutan mulai 18 Desember 2026 hingga 5 Januari 2027. Menurut Dudy, posko itu untuk memastikan koordinasi pelayanan berjalan efektif selama libur nasional. Rentang tanggalnya sama dengan masa pembatasan angkutan barang. Bahan tidak menyebut lokasi posko, susunan petugas, atau cara masyarakat mengakses informasinya. Karena itu, posko baru bisa dipakai sebagai penanda periode pengawasan, belum sebagai rujukan operasional bagi penumpang. Bahan juga tidak menjelaskan apakah posko didirikan di semua simpul yang disebut sebelumnya atau hanya di sebagian, dan apakah posko beroperasi penuh selama rentang tanggal tersebut.",
+        "Untuk meratakan puncak perjalanan, Menhub mengusulkan kerja dari mana saja pada 23 Desember 2026 dan 4 Januari 2027. Puncak keberangkatan diperkirakan 24 Desember 2026, sedangkan arus balik diproyeksikan padat pada 2 dan 3 Januari 2027. Usulan itu dibahas dengan Kementerian PAN-RB dan Kementerian Ketenagakerjaan. Bagi aparatur pemerintah, penerapannya mengikuti kebijakan PAN-RB yang menurut Dudy telah mengeluarkan semacam surat edaran. Bagi sektor swasta, kebijakan ini disebut bersifat imbauan melalui koordinasi dengan Kementerian Ketenagakerjaan. Dudy menyebut usulan itu hanya untuk dua tanggal, tidak dalam waktu panjang, dan berharap tiap kementerian serta lembaga menerapkannya sesuai kebutuhan.",
+        "Dudy berharap WFA membuat grafik perjalanan lebih datar meski tetap tinggi, sehingga petugas lapangan tidak menghadapi lonjakan mendadak. Ia menilai pergerakan yang lebih merata memudahkan pengelolaan operasional. Namun bahan tidak memuat perkiraan berapa perjalanan yang bisa digeser, berapa perusahaan yang menyatakan ikut, atau bagaimana konsekuensi bagi yang tidak menerapkan. Dengan status imbauan untuk swasta, dampak terhadap volume kendaraan belum bisa dipastikan. Bahan juga tidak menyebut dasar hukum yang mengikat untuk penerapan pada 23 Desember 2026, sehingga belum jelas apakah tanggal itu akan benar-benar mengubah pola keberangkatan.",
+        "Pembatasan angkutan barang tidak berlaku untuk semua logistik. Kendaraan yang dibatasi meliputi angkutan dengan konfigurasi tiga sumbu atau lebih, kereta tempelan, kereta gandengan, serta pengangkut material tertentu. Hasil galian seperti tanah, pasir, dan batu, hasil tambang, dan bahan bangunan termasuk besi, semen, dan kayu juga terkena. Sebaliknya, BBM, bahan bakar gas, hewan ternak, pakan ternak, pupuk, hantaran uang, bantuan korban bencana, dan bahan pokok tetap diperbolehkan. Menhub menegaskan tidak ada larangan terhadap logistik secara umum; pengaturan menyasar jenis kendaraan dan muatan tertentu. Bahan tidak merinci daftar ruas jalan yang terkena, sehingga pengusaha angkutan belum bisa memastikan rute mana yang harus dihindari.",
+        "Direktur Jenderal Perhubungan Darat Aan Suhanan menyebut pembatasan berlaku di jalan tol dan non-tol mulai Jumat, 18 Desember 2026, pukul 00.00, hingga Selasa, 5 Januari 2027, pukul 24.00. Ia menegaskan tidak ada window time atau jeda waktu karena pembatasan dilaksanakan terus-menerus. Aturan itu dituangkan dalam Surat Keputusan Bersama yang diterbitkan November 2026 oleh Kementerian Perhubungan, Kementerian Pekerjaan Umum, dan Korlantas Polri. Bahan tidak memuat nomor SKB, lampiran ruas jalan, atau ketentuan sanksi bagi pelanggar. Bahan juga tidak menjelaskan apakah pembatasan berlaku sama di semua provinsi, termasuk daerah yang tidak dilalui arus utama Nataru.",
+        "Kendaraan yang dikecualikan boleh memakai konfigurasi dua sumbu atau tiga sumbu maupun lebih, tetapi wajib membawa surat muatan dari pemilik barang. Surat itu memuat jenis barang, tujuan pengiriman, serta nama dan alamat pemilik. Aan menyebut surat muatan harus ditempelkan pada kaca sebelah kiri kendaraan. Dokumen juga dapat diterbitkan atau disampaikan secara elektronik melalui aplikasi SUMBA di laman https://emanifesthubdat.kemenhub.go.id. Kendaraan tidak boleh melebihi batas muatan dan dimensi atau ODOL. Kepatuhan dibuktikan dengan dokumen kontrak atau perjanjian antara pemilik barang dan pengusaha angkutan. Bahan tidak menjelaskan siapa yang memeriksa surat itu di lapangan dan bagaimana pemeriksaannya dilakukan.",
+        "Selain mengatur angkutan barang, pemerintah menyiapkan rekayasa lalu lintas bersama Korlantas Polri dan Jasa Marga di jalan tol maupun non-tol. Bahan tidak merinci bentuk rekayasa seperti contraflow, ganjil-genap, atau pengalihan arus, sehingga skema yang akan dipakai belum bisa diketahui. Bahan juga tidak menyebut apakah rekayasa berlaku pada tanggal tertentu atau sepanjang periode posko. Yang jelas, rekayasa disebut sebagai bagian upaya melancarkan arus Nataru. Untuk perencanaan perjalanan, informasi ini masih perlu dilengkapi pengumuman resmi menjelang tanggal keberangkatan. Bahan tidak memuat perkiraan volume kendaraan yang akan dialihkan atau ruas yang paling terdampak.",
+        "Beberapa rencana lain baru terungkap sebagian. Pemerintah disebut menyiapkan stimulus tarif transportasi, tetapi besaran dan sasarannya belum dijelaskan. Ada pula strategi untuk mengurai kepadatan di lintasan Ketapang-Gilimanuk, dan rencana menggeser sebagian armada kapal laut, namun rincian jumlah serta jadwalnya belum termuat. Karena itu, ketiganya sebaiknya dibaca sebagai rencana yang sedang disiapkan, bukan kebijakan yang sudah final. Bahan tidak menyebut kapan pengumuman resminya akan disampaikan. Pembaca belum bisa memakai informasi ini untuk menghitung biaya perjalanan atau memilih jadwal penyeberangan, dan belum ada keterangan apakah stimulus berlaku untuk semua moda.",
+        "Langkah berikutnya adalah mengubah koordinasi menjadi tindakan operasional. Menhub berharap hasil rapat segera diterapkan agar kesiapan transportasi menghadapi peningkatan mobilitas. Pemerintah menargetkan angkutan Nataru berjalan tertib, aman, dan lancar melalui sinergi pemangku kepentingan. Namun sejumlah hal masih menunggu kepastian: rincian posko, daftar ruas jalan yang dibatasi, penerapan WFA di masing-masing instansi, serta besaran stimulus tarif. Bahan tidak memuat jadwal pengumuman lanjutan. Pembaca yang akan bepergian sebaiknya memantau kanal resmi Kementerian Perhubungan dan pemerintah daerah sebelum berangkat, karena detail operasional yang beredar sejauh ini baru sebagian."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Dudy Purwagandhi dalam bahan ini?",
+          "a": "Ia dikutip dari Antara sebagai Menteri Perhubungan yang menyampaikan perkiraan realisasi pergerakan masyarakat pada angkutan Natal dan Tahun Baru.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5905339/menhub-potensi-realisasi-pergerakan-nataru-2027-capai-118-juta-orang"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud angkutan Nataru?",
+          "a": "Istilah yang dipakai bahan untuk angkutan Natal dan Tahun Baru; dalam bahan ini periodenya Natal 2026 dan Tahun Baru 2027.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5905339/menhub-potensi-realisasi-pergerakan-nataru-2027-capai-118-juta-orang"
+          }
+        },
+        {
+          "q": "Bagaimana angka 118,09 juta orang diperoleh?",
+          "a": "Bahan menyebutnya sebagai perkiraan realisasi yang disampaikan Menhub. Rincian metode penghitungannya tidak dijelaskan dalam bahan.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5905339/menhub-potensi-realisasi-pergerakan-nataru-2027-capai-118-juta-orang"
+          }
+        }
+      ],
+      "action": "Cek tanggal keberangkatan Anda, lalu pantau pengumuman resmi Kemenhub soal posko, WFA, dan pembatasan truk sebelum berangkat.",
+      "image": {
+        "url": "assets/6109d076b2.webp",
+        "credit": "republika.co.id",
+        "alt": "Menhub Petakan Simpul Nataru, Truk Tiga Sumbu Dibatasi"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5905339/menhub-potensi-realisasi-pergerakan-nataru-2027-capai-118-juta-orang",
+          "published_at": "2026-12-07T23:02:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpp0bi6430000/menhub-siapkan-strategi-urai-kepadatan-penyeberangan-ketapanggilimanuk-nataru-2027",
+          "published_at": "2026-12-08T03:45:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Menhub Siapkan Strategi Urai Kepadatan Penyeberangan Ketapang-Gilimanuk Nataru 2027",
+          "url": "https://news.republika.co.id/berita/tpp0bi6430000/menhub-siapkan-strategi-urai-kepadatan-penyeberangan-ketapanggilimanuk-nataru-2027",
+          "at": "2026-12-08T03:45:18+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Menhub: Potensi realisasi pergerakan Nataru 2027 capai 118 juta orang",
+          "url": "https://www.antaranews.com/berita/5905339/menhub-potensi-realisasi-pergerakan-nataru-2027-capai-118-juta-orang",
+          "at": "2026-12-07T23:02:27+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_inflasi_november_turun_3_01_pe_6061",
+      "angle": "Inflasi tahunan 3,01%, bulanan deflasi; tekanan permintaan Nataru tetap diwaspadai.",
+      "kicker": "Ekonomi",
+      "title": "Inflasi November 3,01%, Mendagri minta daerah waspada Nataru",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Inflasi tahunan November 2026 tercatat 3,01 persen, turun dari 3,23 persen, sementara secara bulanan terjadi deflasi 0,04 persen.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Inflasi nasional pada November 2026 tercatat 3,01 persen secara tahunan, turun dari 3,23 persen pada periode sebelumnya. Angka itu disampaikan Menteri Dalam Negeri Muhammad Tito Karnavian dalam Rapat Koordinasi Pengendalian Inflasi Daerah di Jakarta, Senin (7/12/2026). Menurutnya, capaian tersebut relatif baik dibandingkan sejumlah negara anggota maupun ASEAN. Ia tetap mengingatkan bahwa angka nasional merupakan agregat dari kerja pusat dan daerah, sehingga kondisi tiap wilayah bisa berbeda. Rapat itu juga dihadiri Kepala Badan Pusat Statistik Amalia Adininggar Widyasanti bersama perwakilan Kantor Staf Presiden, Badan Pangan Nasional, Kementerian Perdagangan, dan Kementerian Perumahan dan Kawasan Permukiman.",
+        "Secara bulanan, arah harga justru berbalik. November 2026 mencatat deflasi 0,04 persen, setelah Oktober 2026 mengalami inflasi 0,22 persen. Kelompok makanan, minuman, dan tembakau yang sebelumnya menjadi penyumbang inflasi terbesar ikut mencatat deflasi. Meski begitu, bahan yang tersedia tidak merinci kelompok barang mana yang menjadi penyumbang utama inflasi November, sehingga susunan sumbangannya belum bisa dijelaskan lebih jauh. Angka inflasi khusus kelompok energi juga tidak disebutkan pada bahan ini; detail tersebut belum tersedia. Pembaca perlu berhati-hati menyimpulkan bahwa seluruh kelompok harga bergerak turun, karena yang dikonfirmasi hanya kelompok makanan, minuman, dan tembakau.",
+        "Meskipun angka nasional membaik, Tito meminta pemerintah daerah tetap waspada. Menurut penjelasannya, periode Natal dan Tahun Baru diikuti peningkatan mobilitas masyarakat, baik untuk mudik maupun berlibur, serta penyelenggaraan berbagai kegiatan yang menambah permintaan bahan pangan dan layanan transportasi. Ia juga menyoroti sejumlah daerah yang tengah dilanda bencana hidrometeorologi akibat hujan. Karena itu, ia mengeluarkan surat edaran agar kepala daerah tidak mengajukan izin ke luar negeri pada 20 Desember 2026 sampai 7 Januari, supaya mereka tetap berada di dalam negeri dan menjaga situasi wilayah masing-masing. Imbauan itu berlaku untuk seluruh daerah, bukan hanya wilayah dengan catatan harga tertinggi.",
+        "Untuk melihat tekanan harga di tingkat wilayah, rapat tersebut memakai Indeks Perkembangan Harga mingguan. Pada pekan sebelumnya, kenaikan harga tertinggi tercatat di Papua Selatan, diikuti Papua Barat Daya, Papua, dan Jawa Timur. Tito meminta pemerintah daerah mencermati dinamika harga di masing-masing wilayah, karena angka nasional tidak otomatis menggambarkan keadaan setempat. Adapun langkah stabilisasi harga yang konkret, termasuk bentuk intervensi yang akan dijalankan menjelang Nataru, belum disebutkan dalam bahan ini. Dengan demikian, rencana operasional pengendalian harga masih menunggu pengumuman resmi, sementara pemerintah daerah diminta menyiapkan langkah antisipatif di wilayahnya sendiri."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud dengan inflasi?",
+          "a": "Inflasi adalah proses meningkatnya harga barang secara umum dan terus-menerus; kenaikan pada satu atau dua barang saja belum disebut inflasi bila tidak meluas ke barang lain.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Inflasi"
+          }
+        },
+        {
+          "q": "Apa bedanya inflasi tahunan dan bulanan?",
+          "a": "Inflasi tahunan membandingkan harga suatu bulan dengan bulan yang sama pada tahun sebelumnya, sedangkan inflasi bulanan membandingkannya dengan bulan tepat sebelumnya. Karena itu, keduanya bisa bergerak ke arah berbeda pada periode yang sama.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Inflasi"
+          }
+        },
+        {
+          "q": "Mengapa pemerintah daerah diminta waspada menjelang Nataru?",
+          "a": "Karena permintaan barang dan jasa biasanya meningkat pada periode Natal dan Tahun Baru, sehingga stabilitas harga perlu dijaga meski inflasi nasional turun menjadi 3,01 persen.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261207212428-4-791810/inflasi-november-turun-jadi-301-mendagri-minta-pemda-tetap-waspada"
+          }
+        }
+      ],
+      "action": "Cek harga pangan dan transportasi di daerahmu menjelang Nataru, lalu laporkan lonjakan yang mencurigakan ke dinas perdagangan setempat.",
+      "image": {
+        "url": "assets/78ab4aeaf1.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Inflasi November 3,01%, Mendagri minta daerah waspada Nataru"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261207212428-4-791810/inflasi-november-turun-jadi-301-mendagri-minta-pemda-tetap-waspada",
+          "published_at": "2026-12-07T21:32:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1780747/15/inflasi-november-turun-jadi-301-persen-mendagri-minta-pemda-tetap-waspadai-tekanan-harga-jelang-nataru-1796659959",
+          "published_at": "2026-12-07T23:19:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Inflasi November Turun Jadi 3,01 Persen, Mendagri Minta Pemda Tetap Waspadai Tekanan Harga Jelang Nataru",
+          "url": "https://nasional.sindonews.com/read/1780747/15/inflasi-november-turun-jadi-301-persen-mendagri-minta-pemda-tetap-waspadai-tekanan-harga-jelang-nataru-1796659959",
+          "at": "2026-12-07T23:19:28+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Inflasi November Turun Jadi 3,01%, Mendagri Minta Pemda Tetap Waspada",
+          "url": "https://www.cnbcindonesia.com/news/20261207212428-4-791810/inflasi-november-turun-jadi-301-mendagri-minta-pemda-tetap-waspada",
+          "at": "2026-12-07T21:32:49+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_dpr_setujui_pmn_rp11_47_triliu_bf70",
+      "angle": "Komisi XI menyetujui suntikan modal ke empat BUMN, disertai sejumlah catatan.",
+      "kicker": "Ekonomi",
+      "title": "DPR Setujui PMN Rp11,47 Triliun untuk Empat BUMN, dengan Syarat",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Komisi XI DPR menyetujui PMN tunai Rp11,47 triliun untuk KAI, Len Industri, Bulog, dan SMF pada APBN 2026.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Komisi XI Dewan Perwakilan Rakyat menyetujui usulan Menteri Keuangan Suahasil Nazara soal penyertaan modal negara (PMN) tunai Rp11,47 triliun kepada empat badan usaha milik negara pada Anggaran Pendapatan dan Belanja Negara 2026. Persetujuan itu diberikan dalam rapat kerja Komisi XI pada Senin, 7 Desember 2026, seperti diberitakan CNBC Indonesia. Ketua Komisi XI DPR Mukhamas Misbakhun menyatakan komisi telah memperoleh penjelasan dan memberikan persetujuan atas kebutuhan PMN tunai tersebut. Nominal yang disetujui disebut sama dengan usulan yang disampaikan bendahara negara, tanpa perubahan angka.",
+        "Rincian alokasinya: PT Kereta Api Indonesia (Persero) Rp1,5 triliun, PT Len Industri (Persero) Rp5,37 triliun, Perum Bulog Rp1 triliun, dan PT Sarana Multigriya Finansial (Persero) Rp3,6 triliun. Len Industri menerima porsi terbesar, disusul SMF, KAI, lalu Bulog. Angka-angka itu adalah nominal PMN tunai yang dibahas Komisi XI, bukan total belanja negara atau total investasi masing-masing perusahaan, sehingga tidak bisa dibaca sebagai gambaran utuh kebutuhan modal mereka.",
+        "Syarat pertama menyangkut PT Len Industri. DPR meminta pemerintah menyempurnakan dan menyampaikan kajian kelayakan investasi yang komprehensif dan independen untuk program mobil nasional sebelum memperoleh persetujuan Komisi XI. Kajian itu dimaksudkan memastikan kelayakan finansial, manfaat ekonomi bersih, kepastian pendanaan, daya saing produk, dan kesinambungan usaha tanpa membebani fiskal secara berkelanjutan. PMN untuk Len diarahkan pada pengembangan kemandirian industri pertahanan nasional, khususnya pengadaan Propelan Merah Putih serta Brassmill dan Brasscup. DPR juga meminta kepastian kelayakan investasi, kepastian sumber pembiayaan hingga proyek beroperasi komersial, kemampuan membiayai usaha secara mandiri tanpa tambahan PMN, peningkatan TKDN lewat hilirisasi, kepastian pasar, proyeksi arus kas realistis, dan indikator kinerja terukur.",
+        "Untuk PT Kereta Api Indonesia, DPR meminta perseroan memastikan dan bertanggung jawab atas proyek KRL Jabodetabek dengan meningkatkan Benefit Cost Ratio menjadi 4,6 kali dan EIRR proyek 26,2 persen. DPR juga meminta KAI menjamin keberlangsungan operasi angkutan penumpang Kereta Commuter Indonesia dengan memenuhi aspek keamanan, kenyamanan, efisiensi angkutan massal, dan keterjangkauan wilayah. PMN untuk KAI diarahkan pula pada cost overrun LRT Jabodebek, dengan memperhatikan sisa PMN tahun anggaran 2021 sebesar Rp1,15 triliun di kas KAI sebagai pembayaran tahap awal kewajiban kepada PT Adhi Karya. Sisa pemenuhan modalitas itu digeser ke tahun anggaran 2027.",
+        "Bagi Perum Bulog, DPR meminta penguatan infrastruktur pasca panen untuk menambah kapasitas penyimpanan beras, sentra pengolahan, dan penyerapan hasil panen, serta efektivitas pengelolaan Cadangan Pemerintah. DPR menekankan cadangan beras pemerintah yang tinggi harus diterjemahkan menjadi ketersediaan pasokan di pasar dan stabilitas harga yang terasa bagi masyarakat, terutama kelompok menengah dan bawah, dengan distribusi antardaerah yang merata. Untuk PT Sarana Multigriya Finansial, DPR meminta peningkatan kinerja penyediaan fasilitas pembiayaan rumah layak dan terjangkau dengan rate kompetitif, menjaga proporsi beban pemerintah dalam KPR FLPP, dan menambah jumlah rumah yang dibiayai lewat leverage perseroan.",
+        "Soal dasar kebutuhan modal, Danantara dan BP BUMN menjelaskan PMN APBN Rp11,47 triliun hanya digunakan untuk proyek penugasan publik, sebagaimana dikutip tirto.id, setelah usulan itu menuai kritik tajam dari DPR. Bahan yang tersedia tidak memuat rincian per proyek mengenai besaran kebutuhan modal tiap BUMN di luar penugasan itu, sehingga dasar perhitungannya belum bisa diuraikan lebih jauh. Kapan pencairan dilakukan juga belum jelas: tidak ada tanggal, tahap, atau mekanisme transfer yang dirinci. Yang tercatat hanyalah persetujuan Komisi XI atas kebutuhan PMN tunai APBN 2026, sementara syarat dari DPR masih harus dipenuhi lebih dulu."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran DPR sehingga ikut menyetujui penyertaan modal negara?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Bagaimana DPR dan DPD berkaitan dalam sistem ketatanegaraan?",
+          "a": "DPR bersama Dewan Perwakilan Daerah membentuk Majelis Permusyawaratan Rakyat, dan anggotanya berasal dari partai politik yang dipilih setiap lima tahun.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa yang ditegaskan Danantara dan BP BUMN soal penggunaan dana ini?",
+          "a": "Menurut pemberitaan tirto.id, PMN APBN Rp11,47 triliun dijelaskan hanya untuk proyek penugasan publik, setelah usulan itu menuai kritik tajam dari DPR.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/danantara-punya-dana-jumbo-dpr-kritik-pmn-bumn-rp1147-triliun-ieAb"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi soal waktu pencairan dan pemenuhan syarat PMN keempat BUMN tersebut.",
+      "image": {
+        "url": "assets/5d062a3041.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "DPR Setujui PMN Rp11,47 Triliun untuk Empat BUMN, dengan Syarat"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/danantara-punya-dana-jumbo-dpr-kritik-pmn-bumn-rp1147-triliun-ieAb",
+          "published_at": "2026-12-07T18:55:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261207200310-4-791796/dpr-setuju-pmn-rp-1147-triliun-buat-4-bumn-tapi-ada-syaratnya",
+          "published_at": "2026-12-07T20:07:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "DPR Setuju PMN Rp 11,47 Triliun Buat 4 BUMN, Tapi Ada Syaratnya",
+          "url": "https://www.cnbcindonesia.com/news/20261207200310-4-791796/dpr-setuju-pmn-rp-1147-triliun-buat-4-bumn-tapi-ada-syaratnya",
+          "at": "2026-12-07T20:07:00+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Danantara Punya Dana Jumbo, DPR Kritik PMN BUMN Rp11,47 Triliun",
+          "url": "https://tirto.id/danantara-punya-dana-jumbo-dpr-kritik-pmn-bumn-rp1147-triliun-ieAb",
+          "at": "2026-12-07T18:55:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_jubir_opm_jadi_dpo_c86d",
+      "angle": "Bareskrim menetapkan dua akun hoaks sebagai DPO, salah satunya jubir TPNPB-OPM.",
+      "kicker": "Kriminal",
+      "title": "Polri Masukkan Jubir TPNPB-OPM Sebby Sambom ke DPO Hoaks Papua",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bareskrim Polri menetapkan Sebby Sambom dan pemilik akun berinisial AU sebagai DPO dalam kasus hoaks yang diduga memicu kerusuhan di Papua.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Direktorat Tindak Pidana Siber Bareskrim Polri menetapkan dua pemilik akun media sosial sebagai buron atau masuk dalam daftar pencarian orang (DPO) terkait penyebaran berita bohong yang menyertai kerusuhan di Papua. Penetapan itu diumumkan dalam konferensi pers di Gedung Bareskrim Polri, Jakarta Selatan, pada Senin, 7 Desember 2026. Kedua akun yang dimaksud adalah akun Facebook Green Papua Central Collective dengan pemilik berinisial AU, dan akun Facebook Sebby yang pemiliknya Sebby Sambom alias Sebby T. Sambom. Dalam pemberitaan, Sebby juga disebut sebagai Juru Bicara Tentara Pembebasan Nasional Papua Barat Organisasi Papua Merdeka (TPNPB-OPM).",
+        "Penetapan itu disampaikan Direktur Tindak Pidana Siber Bareskrim Polri, Brigadir Jenderal Suhermanto. Menurutnya, Sebby merupakan pihak pertama yang menyebarkan isu hoaks kematian mahasiswa Papua. Narasi itu, kata dia, kemudian menyebar luas di media sosial dan diduga memicu kerusuhan di sejumlah wilayah Papua. Namun dalam pengumuman yang sama polisi juga menyebut pemilik akun Green Papua Central Collective sebagai pihak yang menyebarkan hoaks pertama kali di grup Facebook. Dua pernyataan tentang pihak pertama itu muncul bersamaan, dan bahan tidak merinci urutan unggahan maupun hubungan antara kedua akun tersebut.",
+        "Inti hoaks yang dimaksud adalah kabar meninggalnya 18 mahasiswa Papua di Kendari, Sulawesi Tenggara. Suhermanto menyebut narasi tersebut sebagai pemicu kerusuhan yang mengakibatkan korban meninggal dunia di Papua. Dalam kutipannya, ia menyatakan: 'Narasi meninggalnya 18 mahasiswa Papua yang diduga memicu kerusuhan hingga mengakibatkan korban meninggal dunia di Papua.' Pemberitaan lain menyebut angka yang sama, yakni 18 mahasiswa, dan menempatkan peristiwa itu di Kendari. Sampai pengumuman itu, bahan tidak memuat penjelasan rinci soal bagaimana narasi tersebut bergerak dari akun Facebook ke kerusuhan di lapangan.",
+        "Selain Sebby, polisi menetapkan pemilik akun Green Papua Central Collective berinisial AU sebagai buron. Menurut Suhermanto, akun itu menyebarkan hoaks pertama kali di grup media sosial Facebook. Identitas lengkap AU belum diumumkan; bahan pemberitaan hanya menyebut inisialnya. Polisi juga tidak menjelaskan apakah AU berada di dalam negeri atau luar negeri, berbeda dengan Sebby yang menurut polisi diduga berada di Papua Nugini. Keterangan soal peran masing-masing akun masih bertumpu pada penjelasan penyidik. Bahan tidak memuat tanggapan dari AU, sementara CNNIndonesia.com menyatakan belum mendapatkan tanggapan dari Sebby Sambom.",
+        "Satu detail yang membedakan keduanya adalah lokasi. Polri menyatakan Sebby diduga berada di Papua Nugini. Karena itu, menurut Suhermanto, pihaknya berkoordinasi dengan tim Divisi Hubungan Internasional (Divhubinter) Polri untuk penerbitan red notice. 'Kami sudah koordinasikan dengan tim Divhubinter (Divisi Hubungan Internasional) Polri untuk penerbitan red notice dari tersangka SS,' katanya. Inisial SS dalam kutipan itu merujuk pada Sebby. Bahan tidak menjelaskan kapan permintaan red notice diajukan, apakah sudah diterbitkan, atau bagaimana proses penangkapan di luar negeri nanti dijalankan.",
+        "Dalam kasus ini polisi juga menetapkan delapan orang sebagai tersangka. Suhermanto menyebut penegakan hukum dilakukan Bareskrim bersama Polda jajaran pada 2–6 Desember 2026. Inisial dan usia yang disebutkan adalah ART (42 tahun), W (53 tahun), EM, FA (25l4 tahun), RVFT (38 tahun), JF (27 tahun), RAW (27 tahun), dan DNK (23 tahun). Penulisan usia FA dalam bahan pemberitaan tercatat '25l4 tahun', sehingga angkanya tidak dapat dibaca pasti dan belum ada koreksi resmi; usia EM juga tidak disebutkan. Bahan tidak merinci peran masing-masing tersangka.",
+        "Data korban yang dirilis Polri pada Jumat, 4 Desember 2026, menyebut total 64 orang meninggal dunia akibat kerusuhan di Kendari dan Papua. Dua korban berada di Kendari, masing-masing seorang warga Kendari dan seorang warga Papua, sedangkan 62 orang meninggal di wilayah Papua. Korban terbanyak di Wamena, Kabupaten Jayawijaya, Provinsi Papua Pegunungan, sebanyak 39 orang. Di Papua juga tercatat sekitar 69 orang luka-luka, terdiri atas 54 masyarakat, dua personel TNI, dan 13 personel Polri. Pengungsi di Papua tercatat 11.111 orang: sekitar 8.722 di Wamena, 448 di Kenyam, 771 di Oksibil dan Kabupaten Pegunungan Bintang, serta 1.170 di Nabire.",
+        "Polisi juga menyebut penyebaran hoaks melibatkan banyak akun. Menurut keterangan yang dikutip Tirto.id, total ada 41 akun media sosial yang menyebarkan berita bohong, dengan rincian 27 akun asli dan 14 akun anonim. Bahan tidak menyebut platform mana saja yang dimaksud, kapan akun-akun itu diidentifikasi, atau apakah seluruhnya sudah ditindaklanjuti. Angka 41 akun itu juga tidak dipecah berdasarkan keterkaitan dengan dua akun yang masuk DPO. Karena itu, pembaca belum bisa menyimpulkan berapa banyak orang yang sebenarnya berada di balik puluhan akun tersebut.",
+        "Menurut pemberitaan, gejolak keamanan di sejumlah wilayah Papua dipicu oleh dua hal yang berdekatan: penyerangan asrama mahasiswa Nduga di Kendari, Sulawesi Tenggara, pada Selasa, 1 Desember 2026 oleh sekelompok orang, dan penyebaran berita hoaks yang menyertainya. Peristiwa itu memakan korban jiwa dan luka-luka. Polisi menempatkan hoaks sebagai bagian dari rangkaian tersebut, bukan peristiwa yang berdiri sendiri. Bahan tidak memuat kronologi jam per jam, sehingga urutan pasti antara penyerangan, penyebaran hoaks, dan kerusuhan di Papua belum bisa disusun dari keterangan yang tersedia.",
+        "Beberapa hal masih terbuka. CNNIndonesia.com menyatakan belum mendapatkan tanggapan dari Sebby Sambom mengenai penetapan DPO. Bahan juga tidak memuat tanggapan dari AU maupun kuasa hukum keduanya. Status hukum keduanya saat ini adalah buron, bukan terpidana; belum ada putusan pengadilan yang menyatakan mereka bersalah. Polri belum mengumumkan kapan pemeriksaan lanjutan, penangkapan, atau pelimpahan perkara dilakukan. Rincian pasal yang disangkakan juga tidak disebutkan dalam bahan, begitu pula ancaman hukumannya.",
+        "Untuk memahami konteksnya, Organisasi Papua Merdeka (OPM) adalah nama yang diberikan kepada gerakan separatis yang bertujuan memisahkan Papua dari Indonesia dan mendirikan negara merdeka di wilayah tersebut. Wilayah itu kini terbagi menjadi enam provinsi: Papua Tengah, Papua Pegunungan, Papua, Papua Selatan, Papua Barat Daya, dan Papua Barat, yang sebelumnya dikenal sebagai Irian Jaya. Sebby disebut sebagai juru bicara TPNPB-OPM. Bahan latar tidak menjelaskan secara rinci hubungan antara TPNPB dan OPM, sehingga pembaca sebaiknya tidak menyimpulkan struktur organisasi hanya dari satu sebutan jabatan.",
+        "Polri sendiri adalah kepolisian nasional dan lembaga penegak hukum di Indonesia. Menurut Undang-Undang Nomor 2 Tahun 2002, Polri berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan dan pelayanan kepada masyarakat. Dalam kasus ini, unit yang menangani adalah Direktorat Tindak Pidana Siber Bareskrim. Daftar Pencarian Orang adalah status pencarian yang diumumkan kepolisian; bahan lain menyebut Bareskrim memasukkan Sebby ke DPO kasus dugaan hoaks kematian 18 mahasiswa di Kendari. Bahan tidak merinci prosedur internal sebelum seseorang masuk DPO.",
+        "Ada dua angka korban yang perlu dibedakan. Satu pemberitaan menyebut kerusuhan di Papua menewaskan 62 orang, sedangkan data Polri pada 4 Desember 2026 menyebut total 64 orang meninggal, termasuk dua korban di Kendari. Bila dirinci, 62 korban di Papua ditambah dua korban di Kendari menjadi 64, sehingga perbedaan itu mengikuti cakupan wilayah yang dibicarakan. Selain itu, jumlah pengungsi 11.111 orang dan korban luka 69 orang juga tercatat dalam data yang sama. Pembaca perlu memperhatikan konteks wilayah setiap kali angka disebut, karena angka total dan angka per wilayah bisa muncul berdampingan dalam pemberitaan.",
+        "Langkah berikutnya yang disebut polisi adalah koordinasi dengan Divhubinter untuk red notice Sebby dan penangkapan bila keberadaannya diketahui. Untuk delapan tersangka, proses hukum berjalan di Bareskrim dan Polda jajaran sejak 2–6 Desember 2026. Bahan tidak menyebut jadwal pemeriksaan lanjutan, apakah berkas sudah dilimpahkan ke kejaksaan, atau apakah ada tersangka lain yang menyusul. Polri juga belum merinci hasil pemeriksaan terhadap 41 akun media sosial yang disebut menyebarkan hoaks. Semua perkembangan itu belum diumumkan saat konferensi pers berlangsung.",
+        "Bagi pembaca yang jarang membuka media sosial, kasus ini menunjukkan bagaimana satu narasi bisa bergerak cepat dan berujung pada kerusuhan. Polisi menempatkan hoaks kematian 18 mahasiswa sebagai bagian dari rangkaian peristiwa yang memakan korban di Kendari dan Papua. Namun penetapan buron belum merupakan pembuktian di pengadilan, dan peran tiap akun masih dalam penyelidikan. Karena itu, sebelum membagikan klaim serupa, sebaiknya periksa sumbernya lebih dulu dan bedakan antara tuduhan penyidik, keterangan saksi, dan putusan hukum yang sudah berkekuatan tetap."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu OPM?",
+          "a": "OPM adalah nama yang diberikan kepada gerakan separatis yang bertujuan memisahkan Papua dari Indonesia dan mendirikan negara merdeka; wilayahnya kini terbagi menjadi enam provinsi.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Organisasi_Papua_Merdeka"
+          }
+        },
+        {
+          "q": "Apa peran Polri dan unit sibernya dalam kasus ini?",
+          "a": "Polri adalah kepolisian nasional yang menurut UU Nomor 2 Tahun 2002 memelihara keamanan dan menegakkan hukum; kasus hoaks ini ditangani Direktorat Tindak Pidana Siber Bareskrim.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa arti masuk DPO dalam kasus ini?",
+          "a": "DPO adalah daftar pencarian orang; Bareskrim memasukkan Sebby Sambom ke daftar itu terkait dugaan hoaks kematian 18 mahasiswa di Kendari.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261207164935-12-1435952/bareskrim-tetapkan-jubir-opm-sebby-sambom-dpo-kasus-hoaks"
+          }
+        }
+      ],
+      "action": "Periksa sumber sebelum membagikan klaim korban; status buron bukan putusan pengadilan.",
+      "image": {
+        "url": "assets/10124ae826.webp",
+        "credit": "okezone.com",
+        "alt": "Polri Masukkan Jubir TPNPB-OPM Sebby Sambom ke DPO Hoaks Papua"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/07/337/3258476/breaking-news-jubir-opm-sebby-sambom-jadi-dpo-hoaks-kerusuhan-papua",
+          "published_at": "2026-12-07T17:37:25+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261207164935-12-1435952/bareskrim-tetapkan-jubir-opm-sebby-sambom-dpo-kasus-hoaks",
+          "published_at": "2026-12-07T17:08:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261207174210-4-791774/polri-umumkan-jubir-opm-sebby-sambom-masuk-dpo-ada-di-papua-nugini",
+          "published_at": "2026-12-07T17:48:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/polri-5-akun-medsos-penyebar-hoaks-papua-yang-terafiliasi-opm-iezT",
+          "published_at": "2026-12-07T18:10:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Polri: 5 Akun Medsos Penyebar Hoaks Papua yang Terafiliasi OPM",
+          "url": "https://tirto.id/polri-5-akun-medsos-penyebar-hoaks-papua-yang-terafiliasi-opm-iezT",
+          "at": "2026-12-07T18:10:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Polri Umumkan Jubir OPM Sebby Sambom Masuk DPO, Ada di Papua Nugini",
+          "url": "https://www.cnbcindonesia.com/news/20261207174210-4-791774/polri-umumkan-jubir-opm-sebby-sambom-masuk-dpo-ada-di-papua-nugini",
+          "at": "2026-12-07T17:48:30+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "Breaking News! Jubir OPM Sebby Sambom Jadi DPO Hoaks Kerusuhan Papua",
+          "url": "https://news.okezone.com/read/2026/12/07/337/3258476/breaking-news-jubir-opm-sebby-sambom-jadi-dpo-hoaks-kerusuhan-papua",
+          "at": "2026-12-07T17:37:25+07:00",
+          "owner": "MNC",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_kpk_tahan_tersangka_bbpjn_5a12",
+      "angle": "Penahanan 20 hari pertama setelah PN Jaksel menyatakan status tersangka sah.",
+      "kicker": "Kriminal",
+      "title": "KPK Tahan Kasatker BBPJN Sumut Usai Kalah Praperadilan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dicky Erlangga ditahan KPK untuk 20 hari pertama, 7–26 Desember 2026, di Rutan KPK Cabang Rutan Kelas I Jakarta Timur.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi menahan Dicky Erlangga, Kepala Satuan Kerja Balai Besar Pelaksanaan Jalan Nasional Wilayah I Provinsi Sumatera Utara, pada Senin, 7 Desember 2026. Juru Bicara KPK Budi Prasetyo menyebut penahanan berlaku untuk 20 hari pertama, terhitung 7 hingga 26 Desember 2026, di Rutan KPK Cabang Rumah Tahanan Negara Kelas I Jakarta Timur. Dicky adalah satu dari delapan tersangka baru dalam pengembangan perkara ini. Tujuh tersangka lain sudah ditahan lebih dulu pada 22 Oktober 2026, sementara ia saat itu tidak hadir memenuhi panggilan penyidik karena sakit.",
+        "Perkara yang menjeratnya berkaitan dengan proyek jalan di lingkungan BBPJN Sumut. Menurut keterangan Budi kepada wartawan pada Senin (7/12/2026), Dicky diduga menerima hadiah atau janji serta gratifikasi terkait tugas dan kewenangannya sebagai penyelenggara negara di wilayah Sumatera Utara, khususnya di BBPJN Sumut, pada 2023–2025. Ada perbedaan penekanan antarbahan: satu laporan menyebut kasus gratifikasi periode 2023–2025, sedangkan dua laporan lain menyebut dugaan suap dan gratifikasi. Bahan yang tersedia tidak merinci peran masing-masing pihak maupun bentuk pemberian yang diduga terjadi. Nama paket pekerjaan atau ruas jalan yang disebut dalam perkara ini juga belum disebutkan.",
+        "Soal praperadilan, Dicky sempat menggugat status tersangkanya. Gugatan terdaftar dengan Nomor Perkara 195/Pid.Pra/2026/PN JKT.SEL pada 20 Oktober 2026 dan diputus Pengadilan Negeri Jakarta Selatan pada 1 Desember 2026. Putusan menyatakan penetapan Dicky sebagai tersangka sah secara hukum dan telah memenuhi ketentuan hukum acara. Satu laporan menyebut Dicky kalah dalam praperadilan itu. Bahan juga mencatat perbedaan soal ketidakhadirannya: satu laporan menyatakan ia dua kali mangkir, sementara laporan lain hanya menyebut satu ketidakhadiran pada 22 Oktober 2026 karena sakit. Kronologi lengkap ketidakhadiran tersebut belum dijelaskan.",
+        "Yang belum jelas dari bahan adalah nilai kerugian negara yang diduga timbul dalam perkara ini. Tidak ada angka yang disebutkan dalam laporan-laporan itu, sehingga besarannya belum dapat dipastikan. Langkah hukum berikutnya juga baru sebatas penahanan 20 hari pertama; bahan tidak menyebut apakah masa penahanan akan diperpanjang, kapan berkas perkara dilimpahkan ke penuntutan, atau apakah Dicky akan menempuh upaya hukum baru setelah kalah praperadilan. Perlu diingat, status tersangka belum berarti bersalah; putusan akhir tetap menjadi kewenangan pengadilan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK?",
+          "a": "Lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti; belum berarti bersalah, karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan proses hukum lanjutan kasus ini dan ingat status tersangka belum berarti bersalah.",
+      "image": {
+        "url": "assets/dc3c3d4024.webp",
+        "credit": "sindonews.com",
+        "alt": "KPK Tahan Kasatker BBPJN Sumut Usai Kalah Praperadilan"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kalah-praperadilan-kasatker-bbpjn-sumut-akhirnya-ditahan-kpk-ieAn",
+          "published_at": "2026-12-07T20:16:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1780705/13/kpk-tahan-1-tersangka-baru-kasus-suap-proyek-jalan-bbpjn-sumut-1796652745",
+          "published_at": "2026-12-07T21:14:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/07/337/3258517/kpk-tahan-tersangka-baru-kasus-suap-proyek-jalan-bbpjn-sumut",
+          "published_at": "2026-12-07T23:05:58+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "KPK Tahan Tersangka Baru Kasus Suap Proyek Jalan BBPJN Sumut",
+          "url": "https://news.okezone.com/read/2026/12/07/337/3258517/kpk-tahan-tersangka-baru-kasus-suap-proyek-jalan-bbpjn-sumut",
+          "at": "2026-12-07T23:05:58+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Kalah Praperadilan, Kasatker BBPJN Sumut Akhirnya Ditahan KPK",
+          "url": "https://tirto.id/kalah-praperadilan-kasatker-bbpjn-sumut-akhirnya-ditahan-kpk-ieAn",
+          "at": "2026-12-07T20:16:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_08",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah: Cendrawasih, Boikot Medsos, hingga Video AI",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 8 Desember 2026, tiga konten yang beredar di media sosial diperiksa oleh TurnBackHoax dan seluruhnya dinyatakan salah. Yang pertama, klaim bahwa Kementerian Lingkungan Hidup dan Kehutanan mengumumkan burung cendrawasih di Papua punah total akibat kebakaran hutan. Kedua, seruan Presiden Prabowo untuk memboikot Facebook, Threads, Instagram, dan TikTok. Ketiga, video demonstrasi di depan Gedung DPRD Kota Surabaya yang disebut meminta Gibran kembali.",
+        "Dua dari tiga klaim meminjam wibawa lembaga negara dan kepala negara: pernyataan soal kepunahan cendrawasih dilekatkan pada KLHK, sedangkan seruan boikot dilekatkan pada Presiden. Pemeriksaan menunjukkan tidak ada pernyataan resmi yang mendasarinya. Sementara itu, video demonstrasi Surabaya ternyata hasil rekayasa AI dengan tingkat probabilitas mencapai 99,9 persen, sehingga gambar bergerak pun bukan lagi bukti yang bisa diterima begitu saja.",
+        "Sebelum meneruskan, telusuri dulu apakah klaim yang mengatasnamakan lembaga atau pejabat punya rilis resmi yang bisa ditemukan. Untuk konten video, jangan berhenti pada kesan bahwa gambarnya tampak nyata, karena rekayasa AI kini cukup meyakinkan untuk membuat peristiwa yang tidak pernah terjadi."
+      ],
+      "action": "Periksa rilis resmi instansi atau pejabat sebelum meneruskan klaim yang mengatasnamakan mereka.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "KLHK Mengumumkan Burung Cendrawasih di Papua Telah Punah Total Akibat Kebakaran Hutan",
+          "verdict": "salah",
+          "reason": "KLHK tidak pernah membuat pernyataan yang membenarkan kepunahan burung cendrawasih akibat karhutla Papua.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37640-salah-klhk-mengumumkan-burung-cendrawasih-di-papua-telah-punah-total-akibat-kebakaran-hutan"
+        },
+        {
+          "claim": "Prabowo Serukan Boikot Facebook, Threads, Instagram dan Tiktok",
+          "verdict": "salah",
+          "reason": "Tidak ada pernyataan resmi dari Presiden Prabowo tentang seruan boikot media sosial.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37641-salah-prabowo-serukan-boikot-facebook-threads-instagram-dan-tiktok"
+        },
+        {
+          "claim": "Video Demo di Depan Gedung DPRD Kota Surabaya Meminta Gibran Kembali",
+          "verdict": "salah",
+          "reason": "Konten yang beredar adalah hasil rekayasa AI , dengan tingkat probabilitas mencapai 99,9%.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37642-salah-video-demo-di-depan-gedung-dprd-kota-surabaya-meminta-gibran-kembali"
+        }
+      ],
+      "pattern": "Klaim palsu dibungkus sebagai pernyataan resmi lembaga atau pejabat, sementara video rekayasa AI dipakai membuat peristiwa yang tidak terjadi tampak nyata."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_prabowo_resmikan_rs_palembang_6ebc",
+      "angle": "Dua proyek kesehatan dan energi sampah diresmikan dalam satu kunjungan kerja.",
+      "kicker": "Satu hal baik",
+      "title": "Prabowo Resmikan Pusat Kanker dan PSEL di Palembang",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo meresmikan Gedung Pusat Pelayanan Kanker RSUP Mohammad Hoesin dan pabrik PSEL di Palembang pada 7 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-08T05:46:20+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto berada di Palembang, Sumatera Selatan, pada Senin (7/12) untuk meresmikan dua fasilitas sekaligus: Gedung Pusat Pelayanan Kanker di RSUP Mohammad Hoesin dan pabrik pengolahan sampah menjadi energi listrik (PSEL). Rombongan bertolak pagi dari Pangkalan TNI AU Halim Perdanakusuma, Jakarta, menuju Bandara Sultan Mahmud Badaruddin II. Menurut rencana yang disampaikan sebelum keberangkatan, Presiden langsung menuju rumah sakit untuk meninjau fasilitas dan pelayanan kesehatan, lalu meresmikan gedung pusat kanker. Laporan sore hari menyebut peresmian itu sudah berlangsung pada siang hari, dan agenda PSEL menyusul setelahnya.",
+        "Peresmian pusat kanker ditandai pernyataan langsung Prabowo. Dengan mengucap bismillahirrahmanirrahim, ia menyatakan meresmikan Gedung Pusat Pelayanan Kanker Rumah Sakit Mohammad Hoesin di Kota Palembang, Provinsi Sumatra Selatan. Fasilitas itu digambarkan sebagai pusat layanan kanker baru untuk meningkatkan pelayanan kesehatan bagi masyarakat luas. Dilaporkan pula bahwa gedung tersebut dilengkapi ambulans udara yang unitnya diperiksa langsung oleh Presiden, dan fasilitas itu disebut membuat rumah sakit mampu melayani pasien lebih cepat. Dalam kunjungan ini Prabowo didampingi Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono, yang menurut pemberitaan juga mendampingi Presiden saat peresmian gedung baru RSJPD Harapan Kita di Jakarta pada 28 November.",
+        "Setelah pusat kanker, Presiden meresmikan pabrik PSEL. Sekretaris Kabinet Teddy Indra Wijaya mengatakan kehadiran fasilitas itu diharapkan menjadi salah satu solusi persoalan pengelolaan sampah di perkotaan. Lewat pengembangan fasilitas tersebut, pemerintah mendorong penanganan sampah yang lebih terpadu sekaligus memanfaatkan sampah sebagai sumber energi yang memberi nilai tambah bagi masyarakat dan lingkungan. Namun bahan tidak memuat kapasitas olah sampah, nilai investasi, maupun jumlah listrik yang dihasilkan, sehingga besaran dampaknya belum bisa dinilai dari informasi yang tersedia.",
+        "Ada perbedaan tanggal yang perlu dicatat. Sebelum kunjungan, Menteri Koordinator Bidang Pangan Zulkifli Hasan menyatakan proyek PSEL di Palembang sudah selesai dibangun dan melewati tahap uji coba atau commissioning, sehingga siap diresmikan kapan saja. Ia menyebut pemerintah pusat bersama pemerintah provinsi dan kota telah mengirim surat permohonan peresmian, dan berharap peresmian bisa dilakukan pada 8 Desember 2026. Sementara laporan pada 7 Desember menyebut peresmian pusat kanker berlangsung siang itu dan peresmian PSEL menyusul; tanggal pasti peresmian PSEL tidak dijelaskan ulang secara terpisah.",
+        "Selain Sugiono, Prabowo didampingi Menteri Sekretaris Negara Prasetyo Hadi dan Sekretaris Kabinet Teddy Indra Wijaya. Belum jelas dari bahan apakah PSEL sudah resmi beroperasi penuh setelah peresmian, berapa kapasitas pengolahan sampahnya, serta bagaimana skema pengelolaan dan tarif listriknya. Rincian layanan pusat kanker, seperti jumlah tempat tidur, tenaga medis, dan biaya pengobatan, juga tidak disebutkan. Langkah berikutnya yang bisa dipantau adalah keterangan resmi pemerintah atau pihak rumah sakit mengenai operasional kedua fasilitas tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang menjadi latar pemberitaan kunjungan ini?",
+          "a": "Kunjungan kerja Presiden ke Provinsi Sumatera Selatan pada Senin, 7 Desember 2026, sebagaimana diberitakan CNN Indonesia.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261207115825-20-1435816/prabowo-terbang-ke-palembang-resmikan-rumah-sakit-dan-psel"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi soal kapasitas PSEL dan layanan pusat kanker sebelum menilai dampaknya bagi warga Palembang.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261207121129-4-791644/prabowo-akan-resmikan-proyek-sampah-jadi-listrik--psel--di-palembang",
+          "published_at": "2026-12-07T12:21:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261207115825-20-1435816/prabowo-terbang-ke-palembang-resmikan-rumah-sakit-dan-psel",
+          "published_at": "2026-12-07T12:03:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-08T05:46:20+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-08",
+      "previous_edition": null,
+      "changes": []
+    }
+  ]
+}
