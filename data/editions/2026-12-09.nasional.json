@@ -1,0 +1,808 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-09",
+  "scope": "nasional",
+  "published_at": "2026-12-09T05:46:11+07:00",
+  "coverage": {
+    "from": "2026-12-08T05:46:11+07:00",
+    "to": "2026-12-09T05:46:11+07:00"
+  },
+  "generated_at": "2026-12-09T05:46:11+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 34,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 7,
+  "truncated_reason": "Hanya 7 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_pemecatan_irjen_slamet_uliandi_9653",
+      "angle": "Penyidik sebut dokumen 4 Juni 2026 memuat skema presiden mangkat dan impeachment",
+      "kicker": "Kriminal",
+      "title": "Polri Sebut Ada Dua Skenario Pergantian Presiden di Dokumen 4 Juni",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polri menyebut dokumen bertanggal 4 Juni 2026 memuat dua skenario pergantian presiden, yaitu presiden mangkat dan impeachment.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-09T05:46:11+07:00"
+      },
+      "body": [
+        "Bareskrim Polri menambahkan satu bab baru dalam perkara dugaan makar terhadap Presiden Prabowo Subianto. Kabareskrim Polri Komjen Asep Safrudin menyebut ada klaster baru: selain penyadapan ilegal dan pengintaian, sejumlah tersangka memberi tugas khusus kepada dua sosok berinisial RWA dan EP. Menurut Asep, keduanya menjalankan human intelligence, yakni mencari tahu keberadaan, kondisi, serta lingkungan di sekitar presiden. Polisi menyebut pengintaian itu menyasar presiden dan lingkar istana. Pengumuman disampaikan dalam konferensi pers pada Senin, 7 Desember. Perkara yang semula berkisar pada penyadapan kini melebar ke dugaan upaya mengawasi kepala negara secara langsung, dan itu yang membuat klaster ini berbeda dari tuduhan sebelumnya.",
+        "Dalam penjelasan sebelumnya, kasus ini lebih dikenal sebagai perkara penyadapan ilegal terhadap presiden. Penyidik kini menyebut ada pembagian peran yang lebih jauh: bukan hanya memantau lewat sistem, tetapi juga menempatkan orang untuk mengumpulkan informasi dari lapangan. Asep menyatakan kelompok itu menugaskan RWA dan EP, dengan tujuan mengetahui keberadaan dan kondisi presiden. Polisi belum menguraikan kapan penugasan berjalan, siapa yang memberi perintah langsung, dan bagaimana hasil pengintaian itu dipakai. Yang ditegaskan sementara ini, keduanya perwira aktif kepolisian dan masih diperiksa sebagai saksi.",
+        "Titik yang paling banyak dibahas adalah dokumen bertanggal 4 Juni 2026. Asep mengatakan dokumen itu ditemukan dari barang bukti digital, termasuk laptop seorang saksi yang disita penyidik. Di dalamnya tercatat dua skema pergantian presiden: skema presiden mangkat dan skema impeachment atau pemakzulan. Bahan menyebut dua peristiwa yang berbeda: rapat pada 3 Oktober 2024 dan evaluasi yang dokumennya bertanggal 4 Juni 2026. Bahan tidak memastikan apakah “rapat 4 Juni” adalah pertemuan fisik pada tanggal itu atau catatan evaluasi yang disimpan lalu ditemukan belakangan. Perbedaan ini penting agar pembaca tidak menyimpulkan lebih jauh daripada yang diumumkan polisi.",
+        "Selain dokumen 4 Juni, penyidik menyebut rapat pada 3 Oktober 2024 sebagai fakta yang ditemukan dalam penyidikan. Tanggal itu juga muncul dalam pernyataan Presiden Prabowo, yang menyinggung dugaan pertemuan melibatkan Listyo sebelum pelantikan pada 20 Oktober 2024. Polisi dan Presiden sama-sama merujuk tanggal tersebut, tetapi bahan tidak memuat daftar hadir, tempat, maupun agenda rapat. Bahan juga tidak menjelaskan apakah rapat 3 Oktober 2024 dan dokumen evaluasi 4 Juni 2026 merupakan satu rangkaian atau dua peristiwa terpisah. Detail soal siapa yang hadir dan apa perannya belum diumumkan.",
+        "Menurut penyidik, skema itu tidak berhenti di dokumen. Asep menyebut tersangka berinisial LSP meminta sebuah lembaga survei menggelar jajak pendapat pada 14–24 Juli 2026, dengan salah satu pertanyaan: “Bagaimana apabila dilakukan pemilihan presiden saat ini?” Survei berlangsung ketika pemerintahan Presiden Prabowo belum genap dua tahun. Asep menambahkan, materi pertanyaan diberikan oleh LSP. Polisi lalu membandingkannya dengan jadwal konstitusional: pergantian presiden dan wakil presiden dijadwalkan pada 2029. Dari perbandingan itu penyidik menduga ada permufakatan ekstrakonstitusional. Perlu ditegaskan, istilah itu adalah rumusan dugaan penyidik, bukan putusan pengadilan.",
+        "Siapa yang sudah berstatus tersangka? Bareskrim menyebut enam personel Polri. Empat di antaranya terkait penyadapan ilegal: eks Kapolri Jenderal Listyo Sigit Prabowo, eks Kadiv TIK Irjen Slamet Uliandi, eks Kadivkum Polri Irjen Ahrie Sonta Nasution, dan eks Direktur Tindak Pidana Narkoba Bareskrim Irjen Eko Hadi Santoso. Dua lainnya adalah eks Direktur Intelijen Densus 88 Antiteror Brigjen Tedjo Kusumo dan eks Direktur Reserse Kriminal Umum Polda Metro Jaya Kombes Iman Imanuddin. Dalam materi penyidikan, mereka muncul dengan inisial LSP, SU, ASN, EH, TK, dan II. Keenamnya telah dijatuhi sanksi pemberhentian tidak dengan hormat. Dua anggota Densus 88 lain, Kombes Chairul Anam dan AKBP Guntur Yayus Putra, juga dipecat karena membantu Tedjo mengintai pejabat negara di luar konteks terorisme.",
+        "Status RWA dan EP berbeda dari enam orang itu. Asep menyatakan keduanya masih diperiksa sebagai saksi sambil menunggu hasil laboratorium digital forensik. Ia tidak menjelaskan identitas mereka, hanya memastikan keduanya perwira aktif. Media lain memberi petunjuk terpisah: Tirto memberitakan profil Rio Wahyu Anggoro sebagai anggota Polri yang “terseret” dalam perkara ini, dan Eko Prasetyo, eks Kapolresta Bogor, yang “diduga terlibat”. Namun bahan tidak menyatakan secara eksplisit bahwa dua nama itu adalah RWA dan EP. Artinya, kaitan keduanya masih berupa kecocokan inisial yang belum dikonfirmasi, dan sebaiknya diperlakukan sebagai hal yang belum jelas.",
+        "Barang bukti yang dipamerkan dalam konferensi pers memberi gambaran luasnya perkara. Penyidik menyita 86 pucuk senjata api, 21.832 butir peluru tajam, dan 24 butir peluru karet. Dari jumlah itu, 19 pucuk tercatat berasal dari LSP. Sisanya disita dari beberapa pihak: DM 37 pucuk, MTK 16 pucuk, RWA 6 pucuk, SU 3 pucuk, EP dan OS 2 pucuk, ASN 2 pucuk, serta R 1 pucuk. Bahan tidak menjelaskan siapa DM, MTK, dan OS, juga tidak merinci jenis senjata atau status izin masing-masing. Asep hanya menyebut sebagian senjata bersurat dan sebagian tidak, dengan masa kepemilikan yang berbeda-beda.",
+        "Selain persenjataan, penyidik menyita uang tunai Rp3,2 miliar, US$156.500, Sin$221.200, dan 61.264 Baht Thailand. Turut diamankan lima unit mobil dan sembilan unit sepeda motor. Hingga pengumuman itu, penyidik telah memeriksa 114 saksi dan meminta keterangan lima ahli di bidang hukum tata negara, sosiologi, kriminologi, dan intelijen. Penggeledahan dan olah tempat kejadian perkara dilakukan di 42 lokasi, terdiri dari tujuh posko kegiatan tersangka serta 35 kediaman tersangka dan saksi. Angka-angka ini menunjukkan perkara ditangani sebagai jaringan, bukan perbuatan tunggal, meski bahan belum menguraikan peran tiap lokasi secara rinci.",
+        "Pertanyaan soal pasal yang disangkakan belum bisa dijawab dari bahan yang ada. Bahan tidak mencantumkan nomor pasal atau undang-undang tertentu. Yang diuraikan adalah unsur dugaan: melakukan tindak pidana dengan perantara alat atau menyuruh orang lain, turut serta menggerakkan orang lain, dengan maksud merampas kemerdekaan presiden atau membuat presiden tidak mampu menjalankan pemerintahan, menggulingkan pemerintah, atau melakukan permufakatan jahat dan persiapan untuk melakukan makar. Kabareskrim menegaskan penetapan tersangka berdasar alat bukti, petunjuk, dan keterangan saksi. Rincian pasal dan ancaman hukuman baru akan terbaca ketika berkas perkara dan dakwaan dibuka.",
+        "Di luar materi penyidikan, Presiden Prabowo sendiri menaikkan tingkat tuduhan. Dalam pidato di puncak HUT ke-62 Golkar pada 29 November, ia menyatakan kelompok tersangka tidak hanya ingin makar, tetapi juga ingin membunuhnya. Ia juga menyinggung dugaan pertemuan pada 3 Oktober 2024, sebelum pelantikannya pada 20 Oktober 2024, serta tuduhan soal upaya merusak ekonomi, menyogok pejabat, dan merencanakan kerusuhan. Ketika ditanya soal tuduhan pembunuhan itu, Kabareskrim tidak membantah maupun membenarkan. Ia beralasan penyidik belum bisa menyampaikan seluruh materi, dan memastikan semuanya akan dibuka di pengadilan.",
+        "Dalam pidato yang sama, Prabowo menyampaikan sejumlah tuduhan lain. Ia menuding kelompok itu ingin mengatur siapa yang menjadi kepala daerah hingga presiden, serta berupaya mempertahankan tambang ilegal, judi online, penyelundupan, dan narkoba. Ia juga menyebut mereka menyogok hakim, jenderal polisi dan TNI, serta menteri, merencanakan kerusuhan saat pelantikan di MPR, dan berencana membakar gedung DPR. Pernyataan itu disampaikan sebagai tuduhan Presiden, bukan sebagai temuan penyidik. Bahan yang ada belum memuat pembuktian atas tuduhan-tuduhan tersebut, dan polisi memilih tidak menguraikan materi penyidikan secara rinci.",
+        "Kuasa hukum LSP, Soesilo Aribowo, menyatakan pihaknya belum berencana mengajukan gugatan praperadilan untuk menguji proses penyidikan. Menurutnya, Listyo kemungkinan akan langsung menghadapi dan membantah tuduhan di persidangan pokok perkara. Bahan tidak memuat alasan di balik pilihan itu, juga tidak memuat tanggapan langsung Listyo atas tuduhan makar. Yang tercatat hanya pernyataan kuasa hukumnya bahwa pembelaan akan disampaikan di pengadilan. Sampai pengumuman polisi, belum ada bantahan resmi dari tersangka lain yang dikutip dalam bahan.",
+        "Presiden ke-7 RI Joko Widodo juga angkat bicara setelah namanya ikut terseret. Lewat unggahan video di akun Instagram pribadinya pada Jumat, 4 Desember, ia menyatakan sama sekali tidak terkait dengan tuduhan penyadapan, dugaan makar, maupun pembunuhan. Ia mengaku baru mengetahui isu itu setelah ramai di ruang publik. Menurutnya, wajar bila sejumlah orang di lingkaran terdekatnya dimintai keterangan oleh penyidik, dan ia menghormati proses penegakan hukum. Bahan yang tersedia terpotong di bagian akhir pernyataannya, sehingga isi lengkap tanggapan Jokowi belum bisa diketahui.",
+        "Sejumlah hal masih terbuka. Bahan tidak menyebut siapa saja yang hadir dalam rapat 3 Oktober 2024 maupun dalam penyusunan dokumen 4 Juni 2026; peran masing-masing peserta belum bisa diuraikan. Identitas RWA dan EP juga belum diumumkan polisi. Nomor pasal yang disangkakan belum disebut, begitu pula kaitan 86 senjata api dengan tuduhan percobaan pembunuhan, yang menurut Kabareskrim masih menjadi materi penyidikan. Yang sudah berjalan: enam orang berstatus tersangka dan telah dipecat, sementara proses hukum baru berada di tahap penyidikan. Pembaca perlu menunggu pembuktian di pengadilan sebelum menilai keseluruhan tuduhan."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut Undang-Undang Nomor 2 Tahun 2002?",
+          "a": "Polri adalah alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Sejak kapan Prabowo Subianto menjabat presiden dan apa latar belakangnya?",
+          "a": "Ia menjabat Presiden Indonesia kedelapan sejak 2024, setelah sebelumnya menjadi Menteri Pertahanan pada 2019–2024; ia presiden ketiga berlatar militer setelah Soeharto dan Susilo Bambang Yudhoyono.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa inti pengumuman yang dirangkum dalam bahan latar ini?",
+          "a": "Bareskrim Polri mengungkap klaster baru dalam kasus dugaan makar terhadap Presiden Prabowo, dengan enam anggota polisi ditetapkan sebagai tersangka.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261207214710-12-1436064/polri-ungkap-klaster-baru-kasus-makar-intip-lokasi-kondisi-prabowo"
+          }
+        }
+      ],
+      "action": "Ikuti rincian barang bukti dan status tersangka, lalu bedakan mana temuan penyidik dan mana yang masih tuduhan.",
+      "image": {
+        "url": "assets/d0fd9f3fc3.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Polri Sebut Ada Dua Skenario Pergantian Presiden di Dokumen 4 Juni"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/polri-bantah-kriminalisasi-listyo-cs-di-kasus-penyadapan-makar-ieA2",
+          "published_at": "2026-12-08T10:20:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261207214710-12-1436064/polri-ungkap-klaster-baru-kasus-makar-intip-lokasi-kondisi-prabowo",
+          "published_at": "2026-12-08T05:50:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-03",
+      "previous_edition": "2026-12-08",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Polri Bantah Kriminalisasi Listyo Cs di Kasus Penyadapan & Makar",
+          "url": "https://tirto.id/polri-bantah-kriminalisasi-listyo-cs-di-kasus-penyadapan-makar-ieA2",
+          "at": "2026-12-08T10:20:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Polri Ungkap Klaster Baru Kasus Makar: Intip Lokasi dan Kondisi Prabowo",
+          "url": "https://www.cnnindonesia.com/nasional/20261207214710-12-1436064/polri-ungkap-klaster-baru-kasus-makar-intip-lokasi-kondisi-prabowo",
+          "at": "2026-12-08T05:50:11+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_kpk_periksa_suharyanto_soal_da_7a88",
+      "angle": "Pemeriksaan kedua di Mabes TNI Cilangkap menyorot peran staf ahli dan dana darurat",
+      "kicker": "Kriminal",
+      "title": "KPK Periksa Suharyanto soal Dana Bencana, Statusnya Saksi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Suharyanto diperiksa KPK sebagai saksi di Mabes TNI Cilangkap pada 8 Desember 2026, pemeriksaan keduanya dalam perkara dana siap pakai BNPB.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 6,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-09T05:46:11+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi memeriksa Letjen TNI Suharyanto pada Selasa, 8 Desember 2026. Menurut Juru Bicara KPK Budi Prasetyo, pemeriksaan berlangsung di Mabes TNI Cilangkap, Jakarta Timur, dan merupakan yang kedua bagi Suharyanto dalam perkara dugaan korupsi dana siap pakai di Badan Nasional Penanggulangan Bencana. Pemeriksaan pertama digelar pada Kamis, 12 November, bersama seorang deputi BNPB yang juga anggota TNI aktif dan satu korspim. Lokasi pemeriksaan yang bukan di gedung KPK menjadi salah satu hal yang membedakan penanganan perkara ini dari perkara korupsi lain yang biasa ditangani lembaga antirasuah tersebut.",
+        "Dalam pemeriksaan kali ini, Suharyanto hadir dengan kapasitas sebagai saksi. Sejumlah pemberitaan menyebut status itu secara eksplisit, dan tidak ada keterangan yang menyebutnya sebagai tersangka. KPK sendiri menyatakan belum memperoleh informasi mengenai status hukum Suharyanto dalam penyidikan yang dijalankan TNI. Karena itu, menyebutnya tersangka akan melampaui apa yang disampaikan penyidik maupun juru bicara lembaga. Perkara ini sudah memiliki lima tersangka, tetapi Suharyanto tidak termasuk dalam daftar yang disebutkan kepada wartawan pada Selasa malam. Pembedaan itu penting karena menentukan hak dan kewajiban hukum orang yang diperiksa.",
+        "Fokus pemeriksaan adalah posisi jabatan dua tersangka, Bima Setiawan dan Richard Erlangga. Budi Prasetyo mengatakan penyidik mengonfirmasi dan meminta keterangan soal mengapa keduanya memiliki peran penting dalam pengadaan barang dan jasa di BNPB padahal berkapasitas sebagai staf ahli. Penyidik juga mendalami apakah jabatan kedua orang itu tercantum dalam struktur resmi BNPB. Pertanyaan itu menyentuh hal mendasar: apakah peran mereka lahir dari penugasan formal atau dari jalur lain yang tidak tercatat. Bila jabatan itu tidak ada dalam struktur resmi, penyidik perlu menjelaskan bagaimana keduanya bisa ikut menentukan pengadaan. Materi pemeriksaan lainnya belum diungkap. Budi tidak menjelaskan dokumen atau bahan apa yang dibawa penyidik ke meja pemeriksaan, sehingga dasar pertanyaan soal struktur resmi itu belum bisa diperiksa dari luar.",
+        "Menurut KPK, keterangan Suharyanto diperlukan karena ia menjabat sebagai Kepala BNPB saat proses pengadaan berlangsung. Sebagai kepala lembaga, ia dinilai mengetahui proses dan mekanisme pengadaan yang memakai dana siap pakai, termasuk bagaimana plotting dilakukan. Dari situ penyidik ingin melihat apakah ada dugaan keterlibatan dan sejauh mana peran yang bersangkutan. Perlu dicatat, bahan yang beredar tidak seragam menyebut jabatannya: ada yang menulis Kepala BNPB, ada pula yang menyebut mantan Kepala BNPB. Perbedaan itu belum dijelaskan secara resmi, sehingga posisi jabatan pada saat pengadaan berlangsung masih perlu dipastikan.",
+        "Alasan pemeriksaan digelar di Mabes TNI Cilangkap berkaitan dengan status Suharyanto sebagai perwira TNI. Budi Prasetyo menyatakan penyidik KPK berkoordinasi intens dengan Polisi Militer TNI, sehingga pemeriksaan saksi dilakukan bersama-sama. Pimpinan KPK juga telah mengirim surat resmi kepada Panglima TNI yang memaparkan konstruksi perkara secara utuh, termasuk dugaan keterlibatan anggota TNI aktif. Dalam keterangan itu, KPK menyebut belum mendapatkan informasi soal status hukum Suharyanto dalam penyidikan yang dijalankan TNI. Dengan kata lain, ada dua jalur penanganan yang berjalan beriringan, dan rincian pembagian kewenangan antara penyidik sipil dan aparat militer belum diuraikan kepada publik.",
+        "KPK telah menetapkan lima tersangka dalam perkara ini. Mereka adalah Gabriel Purwaka Sigit, pejabat pembuat komitmen sekaligus pejabat di subdirektorat pengelolaan bantuan dan kedaruratan BNPB; Bima Setiawan dan Richard Erlangga, keduanya tenaga ahli kepala BNPB; serta dua pihak swasta, Gery Prasetiawan dan Syifa Nrika. Bima adalah adik Suharyanto, dan hubungan keluarga itu muncul berulang dalam keterangan juru bicara. KPK menduga sejumlah penyedia barang dan jasa terafiliasi dengan Bima. Satu pemberitaan menyebut Bima dan Richard sebagai mantan tenaga ahli, sedangkan pemberitaan lain menyebut keduanya tenaga ahli; selisih keterangan soal status kepegawaian itu belum dijelaskan.",
+        "Angka yang paling sering dikutip adalah Rp148 miliar. Jumlah itu merupakan total pengadaan di lingkungan BNPB selama tiga tahun, 2024 sampai 2026, bukan nilai kerugian negara yang sudah ditetapkan. Pengadaan tersebut bersumber dari dana siap pakai atau dana darurat untuk sejumlah bencana besar: kebakaran hutan dan lahan di Papua serta Kalimantan, banjir di Sumatera dan Aceh pada November 2025, dan gempa di NTT. Sampai Selasa malam, belum ada rincian resmi berapa bagian dari dana itu yang diduga dikorupsi. Pembaca perlu berhati-hati karena angka total pengadaan dan angka dugaan suap kerap dicampur dalam pemberitaan. Karena dana darurat itu menyebar ke beberapa wilayah sekaligus, penelusuran kemungkinan mencakup lebih dari satu paket pekerjaan, meski rinciannya belum disampaikan.",
+        "Selain nilai pengadaan, penyidik menyebut dugaan penerimaan suap. Menurut keterangan yang dikutip media, para tersangka diduga menerima Rp4,8 miliar, emas 325 gram, serta uang dalam pecahan dolar Singapura dan Amerika Serikat. Pelaksana Tugas Direktur Penyidikan KPK Achmad Taufik Husein menyatakan lembaganya menemukan dugaan konflik kepentingan dan suap dalam penggunaan dana siap pakai. Dua angka itu, Rp148 miliar dan Rp4,8 miliar, mengukur hal yang berbeda dan tidak bisa dipertukarkan. Bahan tidak memuat angka kerugian negara yang resmi, sehingga nilai kerugian belum bisa disebutkan dengan pasti.",
+        "Pemeriksaan pertama pada 12 November memberi gambaran soal apa yang sudah didalami penyidik. Saat itu Suharyanto diperiksa bersama seorang deputi BNPB yang berstatus anggota TNI aktif dan satu korspim. Budi Prasetyo menyatakan ketiganya didalami soal proses dan mekanisme pengadaan barang dan jasa, termasuk penunjukan langsung kepada para vendor atau penyedia. Ia menyebut dugaan benturan kepentingan dalam penunjukan pelaksana proyek, dengan beragam modus kickback. Keterangan itu menunjukkan arah penyidikan tidak hanya menyasar dokumen, tetapi juga cara keputusan pengadaan diambil.",
+        "Selain Suharyanto, sejumlah pihak sudah diperiksa. Pada Selasa, 1 Desember, KPK memeriksa istri dan anak Suharyanto. Sekretaris Utama BNPB, Rustian, juga sudah menjalani pemeriksaan. Pemeriksaan keluarga itu tidak dijelaskan materinya oleh juru bicara, sehingga tidak diketahui apakah keduanya dimintai keterangan soal aliran uang, kepemilikan aset, atau hal lain. Satu kutipan dalam pemberitaan menyebut tanggal 17 November untuk keterangan yang sama dengan pemeriksaan 12 November, sehingga tanggal pastinya masih perlu dipastikan. Perbedaan tanggal kecil seperti itu layak dicatat ketika menyusun kronologi. Menurut keterangan yang beredar, Suharyanto sudah dua kali diperiksa, sedangkan istri, anak, dan Sekretaris Utama BNPB masing-masing satu kali. KPK belum merinci siapa lagi yang akan dipanggil.",
+        "Dana siap pakai dipakai untuk merespons bencana besar, dan itulah yang membuat perkara ini berbeda dari korupsi pengadaan biasa. BNPB adalah lembaga yang mengoordinasikan penanganan bencana di tingkat pusat dan menyalurkan bantuan ke daerah, sehingga aliran uangnya cepat dan tersebar. Dalam perkara ini, dugaan penyimpangan justru muncul pada titik penunjukan penyedia dan peran staf ahli. KPK menduga ada benturan kepentingan dalam penunjukan pelaksana proyek, dengan beragam modus kickback. Rincian modus tersebut belum diuraikan secara terbuka, dan besaran kerugian tiap kegiatan belum diumumkan.",
+        "Beberapa hal masih belum jelas. KPK belum mengungkap materi yang hendak didalami pada pemeriksaan Selasa, dan menyatakan biasanya hal itu disampaikan setelah pemeriksaan rampung. Status hukum Suharyanto dalam penyidikan TNI juga belum diperoleh KPK. Tidak ada keterangan resmi BNPB dalam bahan yang dihimpun, baik soal pemeriksaan maupun soal temuan penyidik. Pembaca sebaiknya membedakan antara keterangan yang sudah dikonfirmasi juru bicara dan kesimpulan yang beredar di media sosial. Hal yang juga belum tersedia adalah penjelasan soal siapa yang menandatangani kontrak dan bagaimana verifikasi internal BNPB bekerja.",
+        "Keterangan resmi KPK dalam perkara ini datang terutama dari Budi Prasetyo. Ia menjelaskan tujuan pemeriksaan, alasan keterangan Suharyanto dibutuhkan, serta koordinasi dengan pihak TNI. Ia juga menyampaikan bahwa pimpinan KPK sudah bersurat kepada Panglima TNI. Yang tidak disampaikan adalah penilaian atas keterangan yang diperoleh, dugaan peran Suharyanto, dan langkah berikutnya. Pola itu lazim dalam penyidikan: penyidik membuka tujuan pemeriksaan, tetapi menahan kesimpulan sampai berkasnya lengkap. Karena itu, pernyataan bahwa pemeriksaan ini menyasar peran staf ahli lebih tepat dibaca sebagai arah penyidikan, bukan hasil akhir.",
+        "Uraian soal jabatan dua tersangka juga menjelaskan mengapa Suharyanto diperiksa dua kali. Pada pemeriksaan pertama, penyidik menyorot proses dan mekanisme pengadaan. Pada pemeriksaan kedua, fokus bergeser ke posisi jabatan dan dasar kewenangan dua staf ahli. Dua pemeriksaan itu saling melengkapi: yang pertama memetakan alur pekerjaan, yang kedua menanyakan dasar formal orang-orang yang menjalankannya. Bila dasar formal itu tidak ditemukan, penyidik perlu menjelaskan bagaimana peran penting bisa diberikan tanpa jabatan yang tercatat. Sampai sekarang, jawaban atas pertanyaan itu belum disampaikan.",
+        "Yang bisa disimpulkan sementara, perkara ini bergerak pada dua jalur: penyidikan KPK atas lima tersangka dan pemeriksaan di lingkungan TNI terhadap anggotanya. Pemeriksaan Suharyanto menyasar pemahaman atas mekanisme pengadaan dan posisi dua staf ahli, bukan sekadar kehadirannya. Sampai ada keterangan baru, dua hal yang paling menentukan adalah hasil pemeriksaan dan sikap resmi BNPB. Tanpa keduanya, pembaca hanya punya potongan keterangan juru bicara dan sejumlah angka yang belum tentu mengukur hal yang sama. Jawaban atas pertanyaan itu, bersama sikap resmi BNPB, akan menentukan arah pemberitaan berikutnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa tugas BNPB?",
+          "a": "Badan Nasional Penanggulangan Bencana mengoordinasikan penanganan bencana di tingkat pusat dan menyalurkan bantuan ke daerah.",
+          "source": {
+            "outlet": "BNPB",
+            "url": "https://bnpb.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran KPK?",
+          "a": "Komisi Pemberantasan Korupsi adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa inti pemeriksaan di Mabes TNI Cilangkap?",
+          "a": "KPK memeriksa Letjen Suharyanto di Mabes TNI Cilangkap terkait kasus dugaan korupsi dana siap pakai BNPB.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261208140255-12-1436311/kpk-periksa-letjen-suharyanto-di-mabes-tni-cilangkap"
+          }
+        }
+      ],
+      "action": "Simak bedanya total pengadaan Rp148 miliar dan dugaan suap Rp4,8 miliar sebelum menyimpulkan nilai kerugian.",
+      "image": {
+        "url": "assets/8fa95cb389.webp",
+        "credit": "okezone.com",
+        "alt": "KPK Periksa Suharyanto soal Dana Bencana, Statusnya Saksi"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/08/337/3258733/kpk-periksa-eks-kepala-bnpb-letjen-suharyanto-di-mabes-tni-dalami-tersangka-korupsi-dana-bencana",
+          "published_at": "2026-12-08T22:01:55+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/kpk-periksa-suharyanto-konfirmasi-kenapa-adiknya-punya-peran-penting-soal-pengadaan-di-bnpb-28j6VrMETpz",
+          "published_at": "2026-12-08T22:37:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261208140255-12-1436311/kpk-periksa-letjen-suharyanto-di-mabes-tni-cilangkap",
+          "published_at": "2026-12-08T14:17:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8789235/kpk-cecar-eks-kepala-bnpb-soal-peran-adik-dalam-kasus-korupsi-dana-bencana",
+          "published_at": "2026-12-08T20:39:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1781165/13/kpk-periksa-eks-kepala-bnpb-dalami-terkait-jabatan-dua-tersangka-1796746329",
+          "published_at": "2026-12-08T23:11:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kpk-telusuri-peran-2-tersangka-di-kasus-dana-kebencanaan-bnpb-ieDi",
+          "published_at": "2026-12-08T22:46:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-09",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "KPK Periksa Eks Kepala BNPB, Dalami terkait Jabatan Dua Tersangka",
+          "url": "https://nasional.sindonews.com/read/1781165/13/kpk-periksa-eks-kepala-bnpb-dalami-terkait-jabatan-dua-tersangka-1796746329",
+          "at": "2026-12-08T23:11:14+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "KPK Telusuri Peran 2 Tersangka di Kasus Dana Kebencanaan BNPB",
+          "url": "https://tirto.id/kpk-telusuri-peran-2-tersangka-di-kasus-dana-kebencanaan-bnpb-ieDi",
+          "at": "2026-12-08T22:46:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "KPK Periksa Suharyanto, Konfirmasi Kenapa Adiknya Punya Peran Penting soal Pengadaan di BNPB",
+          "url": "https://kumparan.com/kumparannews/kpk-periksa-suharyanto-konfirmasi-kenapa-adiknya-punya-peran-penting-soal-pengadaan-di-bnpb-28j6VrMETpz",
+          "at": "2026-12-08T22:37:56+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "KPK Cecar Eks Kepala BNPB soal Peran Adik dalam Kasus Korupsi Dana Bencana",
+          "url": "https://news.detik.com/berita/d-8789235/kpk-cecar-eks-kepala-bnpb-soal-peran-adik-dalam-kasus-korupsi-dana-bencana",
+          "at": "2026-12-08T20:39:07+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_dpr_sahkan_ruu_kadin_bahas_pro_9d27",
+      "angle": "Paripurna 8 Desember: UU Kadin dan UU Statistik sah, prioritas 2027 ditetapkan",
+      "kicker": "Nasional",
+      "title": "Paripurna DPR 8 Desember Sahkan UU Kadin, Tetapkan Prioritas 2027",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dalam paripurna 8 Desember 2026, DPR mengesahkan UU Kadin dan UU Statistik serta menetapkan Prolegnas Prioritas 2027, tetapi jumlah RUU prioritas dilaporkan ber",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-09T05:46:11+07:00"
+      },
+      "body": [
+        "Rapat paripurna DPR pada Selasa, 8 Desember 2026, mengambil sejumlah keputusan dalam satu forum. Tirto.id melaporkan bahwa rapat itu mengesahkan UU Kadin dan UU Statistik, menetapkan 64 RUU dalam Prolegnas Prioritas 2027, serta membentuk Timwas Haji. Keputusan itu diambil dalam forum yang sama; publik menerima satu paket hasil paripurna, bukan hanya satu undang-undang. Namun, bahan yang tersedia tidak memuat isi lengkap UU Kadin, susunan Timwas Haji, atau daftar nama RUU prioritas. Gambaran yang bisa disusun dari bahan ini baru menyangkut keputusan pokok dan hal-hal yang secara eksplisit disebut sumber. Detail di luar itu belum bisa dipastikan.",
+        "Untuk UU Kadin, informasi yang tersedia masih sangat garis besar. Tirto.id melaporkan pernyataan Anggia bahwa undang-undang ini mengatur definisi Kadin sebagai wadah induk pelaku usaha hingga bentuk organisasinya. Bahan tidak menjelaskan pasal-pasal, kewenangan baru, persyaratan keanggotaan, atau hubungan Kadin dengan pemerintah dan pelaku usaha daerah. Nama Anggia juga disebut tanpa jabatan atau lembaga dalam kutipan yang tersedia. Penyebutannya perlu dibaca sebagai pernyataan yang dikutip dari Tirto.id, bukan sebagai atribusi resmi. Dengan batas informasi tersebut, UU Kadin dapat dipahami sebagai aturan yang mengatur definisi Kadin sebagai wadah induk pelaku usaha dan bentuk organisasinya, tetapi rincian operasionalnya belum dapat diuraikan.",
+        "UU Statistik juga disahkan dalam paripurna yang sama. CNN Indonesia memberitakan bahwa RUU Statistik menjadi undang-undang, menggantikan undang-undang lama, mengatur sistem statistik nasional, dan meningkatkan koordinasi data. Bahan tidak menyebut nomor undang-undang lama, kementerian atau lembaga yang menjadi penanggung jawab, maupun jadwal penerapan. Yang dapat dicatat adalah arah perubahannya: ada upaya memperbarui dasar hukum statistik dan memperkuat koordinasi antarlembaga. Dampak konkretnya belum bisa dinilai sebelum aturan turunan dan keputusan pelaksana tersedia. Bahan hanya menyebut tujuan umum tanpa merinci mekanisme di lapangan. Penilaian atas perubahan tata kelola data masih harus menunggu dokumen lanjutan.",
+        "Di sisi lain, DPR menyetujui perubahan keenam Prolegnas jangka menengah 2025–2029 yang kini memuat 211 RUU. Bahan lain juga menyebut DPR mengusulkan sejumlah rancangan undang-undang untuk masuk agenda legislasi 2027. Angka 211 itu berbeda jenis dengan daftar prioritas tahunan. Liputan6.com menyebut 211 RUU dalam daftar jangka menengah, sementara Tirto.id menyebut 64 RUU dalam Prolegnas Prioritas 2027 dan CNN Indonesia menyebut 62 RUU prioritas. Perbedaan 64 dan 62 tidak dijelaskan oleh bahan. Kemungkinan ada perbedaan cakupan penghitungan atau waktu pemberitaan, tetapi itu belum dipastikan. Yang bisa dibedakan, ada daftar jangka menengah yang lebih luas dan daftar prioritas tahunan yang lebih pendek.",
+        "CNN Indonesia juga melaporkan bahwa DPR menetapkan perubahan keenam Prolegnas 2027, menyetujui enam RUU baru dan empat RUU usulan pemerintah, serta mengungkap rincian lengkap 62 RUU prioritas. Penyebutan “perubahan keenam Prolegnas 2027” dan “perubahan keenam Prolegnas jangka menengah 2025–2029” muncul di bahan yang berbeda dan tidak otomatis merujuk pada dokumen yang sama. Bahan tidak memuat judul enam RUU baru itu, empat RUU usulan pemerintah, atau daftar 62/64 RUU secara utuh. Tanpa daftar tersebut, publik belum bisa mengetahui apakah UU Kadin dan UU Statistik sebelumnya masuk daftar prioritas atau dibahas melalui jalur lain. Perbedaan angka juga berarti jumlah agenda legislasi 2027 belum bisa dipastikan dari bahan yang ada.",
+        "Bahan hanya memuat angka dan label; belum ada penjelasan tentang dasar penyusunan daftar prioritas 2027. Bahan tidak menyebut apakah daftar itu berasal dari usulan pemerintah, usulan DPR, atau gabungan keduanya. Bahan juga tidak menjelaskan apakah 211 RUU jangka menengah akan dibahas seluruhnya atau hanya sebagian yang masuk prioritas tahunan. Publik belum bisa mengetahui mana RUU yang paling mungkin dibahas lebih dulu, selain yang secara eksplisit disebut dalam pemberitaan. Dengan rincian yang ada, angka 64 dan 62 lebih menjadi penanda awal daripada gambaran utuh agenda legislasi. Bahan juga tidak memuat urutan prioritas atau tenggat pembahasan masing-masing RUU. Tanpa rincian itu, pembaca hanya bisa mencatat bahwa DPR menetapkan sebuah daftar, bukan memahami isi dan dampaknya.",
+        "Paripurna itu juga membentuk Timwas Haji. Bahan hanya menyebut pembentukan tersebut tanpa menjelaskan siapa yang menjadi anggota, apa tugasnya, atau kapan tim itu bekerja. Informasi mengenai Timwas Haji masih berupa judul keputusan. Pembentukan tim pengawas dapat dibaca sebagai bagian dari fungsi pengawasan DPR, tetapi bahan tidak merinci kaitan itu untuk kasus haji. Pembaca perlu menunggu keterangan resmi atau pemberitaan lanjutan untuk mengetahui susunan dan lingkup kerja tim tersebut. Bahan juga tidak menyebut masa kerja tim tersebut, dasar hukum pembentukannya, atau pihak yang diwakili.",
+        "Langkah berikutnya yang disebut bahan adalah penundaan pembahasan. Liputan6.com memberitakan bahwa pembahasan regulasi tersebut baru dilanjutkan pada 2027 setelah masa libur Natal dan Tahun Baru. Bahan tidak menjelaskan regulasi mana yang dimaksud: apakah semua RUU prioritas, RUU tertentu, atau kelanjutan pembahasan setelah dua undang-undang disahkan. Jadwal 2027 menjadi penting bagi publik yang menunggu kepastian tentang aturan yang dibahas. Bahan tidak memberi tanggal pasti, bulan, atau nama regulasi. Pembaca belum bisa menyusun kalender legislasi yang tegas dari pemberitaan yang tersedia. Bahan juga tidak menyebut apakah jadwal itu sudah final atau masih dapat berubah.",
+        "Bagi pembaca, keputusan paripurna ini bukan akhir dari proses. Bahan latar dari DPR RI menyebut keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri, biasanya berdampak setelah aturan turunan terbit. UU Kadin dan UU Statistik dapat dibaca sebagai kerangka yang masih menunggu pengisian. Belum ada keterangan dalam bahan mengenai siapa yang akan menyusun aturan turunan, tenggatnya, atau apakah akan ada uji publik. Bahan tidak menyebut apakah aturan turunan akan disusun oleh kementerian, lembaga, atau pihak lain. Tanpa informasi itu, publik belum bisa menilai apakah perubahan akan terasa pada cara Kadin menjalankan organisasinya atau pada tata kelola data.",
+        "Bahan juga memuat pembahasan RUU Pemilu yang berlangsung di Komisi II DPR. Dalam rapat dengar pendapat umum, Mudzakkir mengusulkan agar RUU Pemilu mengatur sanksi bagi pelaku politik uang. Ia menilai UU Pemilu saat ini belum mengatur sanksi tegas, dan mengusulkan pembekuan hingga pembubaran partai sebagai sanksi. Nama Mudzakkir disebut dalam pemberitaan CNN Indonesia. Usulan ini bukan bagian dari keputusan paripurna tentang UU Kadin, tetapi menunjukkan bahwa agenda legislasi DPR masih memuat RUU lain yang dibahas melalui RDPU. Bahan tidak menyebut apakah usulan itu sudah diterima atau akan dimasukkan ke draft.",
+        "RUU Pemilu masih dibahas DPR. Bahan menyebut Komisi II mengundang pakar dan golongan untuk dimintai pendapat, serta menetapkan jadwal rapat hingga sisa masa sidang 2026 pada Desember. Ada 10 isu krusial yang akan dibahas, antara lain ambang batas parlemen, ambang batas presiden, keterwakilan perempuan, penggunaan kecerdasan artifisial, dan penyelesaian sengketa pemilu. Daftar itu menunjukkan ruang lingkup pembahasan yang lebar, tetapi belum ada keputusan yang dirinci dalam bahan. Kaitannya dengan Prolegnas Prioritas 2027 juga tidak dinyatakan secara eksplisit. Bahan hanya menyebut RUU Pemilu masih dibahas DPR.",
+        "Secara keseluruhan, paripurna 8 Desember menghasilkan dua undang-undang dan sejumlah keputusan lain. Yang paling konkret adalah pengesahan UU Kadin dan UU Statistik; yang rinciannya belum tersedia adalah daftar prioritas 2027 dan pembentukan Timwas Haji. Perbedaan angka 64 dan 62 RUU menonjol dalam pemberitaan; jumlah agenda legislasi belum seragam. Perbedaan itu tidak dengan sendirinya berarti salah satu laporan keliru; bisa saja keduanya memakai cakupan berbeda. Namun, tanpa daftar resmi yang utuh, publik sulit memverifikasi. Bahan juga tidak menjelaskan apakah 64 atau 62 adalah angka final yang disepakati dalam paripurna.",
+        "Hal yang belum jelas dan perlu ditunggu antara lain isi lengkap UU Kadin, aturan peralihan UU Statistik, daftar resmi RUU prioritas 2027, susunan Timwas Haji, dan kelanjutan pembahasan pada 2027. Bahan tidak menyebut nomor undang-undang, tanggal berlaku, atau lembaga yang bertanggung jawab menyusun aturan turunan. Bahan juga tidak memuat reaksi publik, tanggapan Kadin, atau penjelasan pemerintah. Langkah berikutnya adalah menunggu dokumen resmi dan pemberitaan lanjutan yang memuat rincian tersebut. Sampai itu tersedia, penilaian atas dampak keputusan paripurna masih terbatas pada apa yang secara eksplisit disampaikan sumber. Bahan yang ada juga tidak memuat keterangan apakah daftar prioritas dapat berubah sebelum pembahasan dimulai. Tidak ada pula penjelasan tentang tahapan yang harus dilalui sebelum sebuah RUU masuk prioritas."
+      ],
+      "explain": [
+        {
+          "q": "Apa tugas utama DPR?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Mengapa aturan turunan penting bagi dampak sebuah undang-undang?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri, biasanya berdampak setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Bagaimana DPR dan DPD berhubungan dalam sistem ketatanegaraan?",
+          "a": "Menurut Wikipedia, DPR bersama DPD membentuk Majelis Permusyawaratan Rakyat; DPR terdiri atas anggota partai politik yang dipilih setiap lima tahun.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Periksa daftar resmi RUU prioritas 2027 dan tunggu rincian aturan turunan sebelum menilai dampak UU Kadin.",
+      "image": {
+        "url": "assets/c753dd2668.webp",
+        "credit": "liputan6.com",
+        "alt": "Paripurna DPR 8 Desember Sahkan UU Kadin, Tetapkan Prioritas 2027"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/dpr-sahkan-ruu-kadin-jadi-undang-undang-dalam-rapat-paripurna-ieBg",
+          "published_at": "2026-12-08T11:45:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8350431/64-ruu-masuk-prolegnas-prioritas-2027-dari-ai-sampai-pemilu",
+          "published_at": "2026-12-08T12:28:38+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261208092818-32-1436148/guru-besar-uii-usul-ruu-pemilu-atur-pembekuan-parpol-main-politik-uang",
+          "published_at": "2026-12-08T10:13:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-09",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "64 RUU Masuk Prolegnas Prioritas 2027, dari AI sampai Pemilu",
+          "url": "https://www.liputan6.com/news/read/8350431/64-ruu-masuk-prolegnas-prioritas-2027-dari-ai-sampai-pemilu",
+          "at": "2026-12-08T12:28:38+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "DPR Sahkan RUU Kadin Jadi Undang-Undang dalam Rapat Paripurna",
+          "url": "https://tirto.id/dpr-sahkan-ruu-kadin-jadi-undang-undang-dalam-rapat-paripurna-ieBg",
+          "at": "2026-12-08T11:45:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Pakar Usul RUU Pemilu Atur Pembekuan-Pembubaran Parpol Politik Uang",
+          "url": "https://www.cnnindonesia.com/nasional/20261208092818-32-1436148/guru-besar-uii-usul-ruu-pemilu-atur-pembekuan-parpol-main-politik-uang",
+          "at": "2026-12-08T10:13:48+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_rupiah_nyaris_rp18_400_per_dol_9108",
+      "angle": "Prabowo menanyakan penyebab rupiah melemah, Gubernur BI menyebut fundamental masih aman",
+      "kicker": "Ekonomi",
+      "title": "Rupiah Menembus Rp18.400, Prabowo Tanya BI soal Penyebabnya",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Gubernur BI Destry Damayanti menyebut fundamental ekonomi Indonesia masih baik dan menilai rupiah undervalue setelah menembus Rp18.400 per dolar AS.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-09T05:46:11+07:00"
+      },
+      "body": [
+        "Rupiah menembus level Rp18.400 per dolar AS pada Selasa (8/12), dan Gubernur Bank Indonesia Destry Damayanti melaporkan perkembangan nilai tukar itu kepada Presiden Prabowo Subianto. Laporan tersebut disampaikan ketika tekanan terhadap mata uang domestik belum surut. Sindonews memberitakan pertemuan itu terjadi setelah rupiah melewati angka Rp18.400. CNN Indonesia mencatat Destry menyampaikan penjelasan soal penyebab pelemahan di kompleks Istana Kepresidenan pada hari yang sama. Dari luar, pertemuan itu tampak sebagai koordinasi biasa antara pemerintah dan bank sentral. Namun isi keterangan Destry sesudahnya menunjukkan bahwa tekanan pasar menjadi perhatian utama keduanya, terutama karena Presiden ikut menanyakan sebab pelemahan.",
+        "Dalam pertemuan tersebut, menurut Destry, Prabowo menanyakan apa yang membuat rupiah melemah. Destry mengatakan BI menjawab apa adanya dan menilai tekanan terutama berasal dari sentimen pasar, bukan dari memburuknya fundamental. Ia menyebut sentimen itu datang dari luar negeri maupun dalam negeri. Prabowo, kata Destry, meminta BI terus menjaga stabilitas nilai tukar karena meyakini fundamental ekonomi Indonesia masih cukup kuat. Yang penting dicatat, Destry menegaskan tidak ada instruksi khusus dari Presiden mengenai langkah yang harus diambil. Menurutnya, pertemuan lebih banyak berisi pembaruan perkembangan ekonomi terkini. Pernyataan itu sedikit meredakan kesan bahwa Presiden memberikan arahan teknis kepada bank sentral, meski pertanyaannya tetap menunjukkan kepedulian atas arah rupiah.",
+        "Penjelasan BI soal fundamental disampaikan Destry dengan bahasa yang cukup tegas. Ia menyebut fundamental ekonomi Indonesia masih oke dan menilai posisi rupiah sebenarnya sudah berada di bawah nilai wajarnya, atau undervalue. Dalam kutipan CNN Indonesia, Destry mengatakan BI akan menjaga rupiah dan menegaskan bahwa fundamental masih baik. Ia juga menyebut sejumlah indikator mulai menunjukkan perbaikan. Salah satunya arus dana masuk ke pasar keuangan domestik yang ia sebut mencapai US$14,13 miliar. Menurut Destry, aliran itu didukung masuknya investasi ke Surat Berharga Negara dan Sekuritas Rupiah Bank Indonesia. Ia menambahkan insentif biaya lindung nilai atau hedging cost yang diterapkan BI turut mendorong arus dana masuk. Dari keterangan itu, dapat dibaca bahwa BI ingin menegaskan pelemahan lebih berkaitan dengan persepsi pasar ketimbang kerusakan dasar ekonomi.",
+        "Langkah yang disiapkan BI, setidaknya yang terungkap dari keterangan Destry, adalah tetap berada di pasar untuk menjaga stabilitas mata uang. Ia tidak menyebut instrumen baru di luar kebijakan yang sudah berjalan. Yang disebut adalah komitmen BI berada di pasar, insentif hedging cost, serta dukungan terhadap masuknya dana ke SBN dan SRBI. Ketiga hal itu dalam keterangan Destry dikaitkan dengan perbaikan arus dana masuk. Namun bahan yang tersedia tidak memerinci besaran intervensi, jadwal operasi pasar, atau target kurs yang ingin dicapai. Dengan kata lain, arah kebijakannya jelas, tetapi rincian teknisnya belum diumumkan. Pembaca yang ingin tahu sampai berapa BI akan menahan rupiah tidak akan menemukan angka itu dalam bahan hari ini.",
+        "Destry Damayanti bukan nama baru di bank sentral. Menurut keterangan latar, ia menjabat Gubernur Bank Indonesia untuk periode 2026–2031 dan mengucapkan sumpah jabatan di hadapan Ketua Mahkamah Agung pada 2 September 2026. Sebelumnya ia menjabat Deputi Gubernur Senior Bank Indonesia periode 2019–2024. Latar sebagai ekonom, bankir, dan peneliti itu penting untuk membaca pernyataannya. Artinya, penjelasan soal fundamental dan sentimen pasar datang dari pejabat yang sudah lama menangani kebijakan moneter, bukan dari juru bicara yang hanya menyampaikan ringkasan. Namun bahan tidak memerinci rekam jejak kebijakan lain yang pernah ia ambil. Karena itu, penilaian menyeluruh atas kinerjanya dalam episode rupiah kali ini belum bisa dibuat hanya dari bahan yang ada.",
+        "Prabowo Subianto menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia adalah Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024. Keterangan latar itu menjelaskan posisinya dalam pertemuan dengan BI: ia berbicara sebagai kepala pemerintahan yang berkepentingan atas stabilitas ekonomi, bukan sebagai menteri teknis. Dalam pertemuan Selasa, ia disebut menanyakan penyebab pelemahan dan meminta BI menjaga stabilitas. Bahan tidak menyebut siapa saja yang hadir selain Destry, tidak menyebut durasi pertemuan, dan tidak menyebut apakah ada pejabat lain dari pemerintah atau bank sentral. Detail mengenai susunan peserta dan agenda resmi pertemuan itu belum tersedia. Yang tersisa hanyalah keterangan Destry kepada wartawan setelah pertemuan.",
+        "Pertanyaan pertama yang wajar muncul adalah berapa kurs penutupan hari itu. Bahan yang tersedia tidak memuat angka penutupan resmi. Yang disebut adalah level Rp18.400 per dolar AS, dan itulah angka yang muncul dalam laporan pertemuan. Sindonews menyebut rupiah menembus level tersebut, sementara CNN Indonesia menulis hal serupa dalam keterangan latar. Tidak ada keterangan apakah Rp18.400 adalah angka penutupan, angka intraday, atau level acuan yang dipakai dalam pembicaraan. Karena itu, angka penutupan resmi belum bisa dipastikan dari bahan ini. Pembaca sebaiknya tidak menyimpulkan bahwa Rp18.400 otomatis merupakan kurs tengah BI atau kurs jual bank tertentu, karena bahan tidak menjelaskannya.",
+        "Pertanyaan berikutnya, sejak kapan rupiah bertahan di atas Rp18.000 per dolar. Bahan tidak memberikan tanggal awal yang pasti. Konteks pemberitaan menyebut pelemahan berlanjut sejak akhir November, tetapi tidak ada bahan bernomor yang memerinci kapan level Rp18.000 pertama kali dilewati. Yang tercatat hanya bahwa pada Selasa (8/12) rupiah menembus Rp18.400. Artinya, kronologi lengkap pergerakan kurs dari akhir November sampai awal Desember belum tersedia dalam bahan ini. Tanpa data harian, sulit menilai apakah pelemahan terjadi bertahap atau melonjak pada hari tertentu. Ini jenis detail yang biasanya ada pada data resmi bank sentral, dan bahan hari ini tidak memuatnya.",
+        "Klaim bahwa rupiah undervalue juga perlu dibaca dengan hati-hati. Destry menyebut posisi rupiah sudah berada di bawah nilai wajarnya, tetapi bahan tidak menjelaskan metode penghitungan nilai wajar yang dipakai. Tidak ada angka kurs wajar yang disebut, tidak ada model yang dirinci, dan tidak ada penjelasan apakah penilaian itu memakai keranjang mata uang tertentu. Karena itu, pernyataan undervalue lebih tepat dipahami sebagai penilaian bank sentral, bukan angka yang bisa langsung diuji pembaca. Dalam keterangan Destry, penilaian itu dirangkai dengan keyakinan bahwa fundamental masih baik. Keduanya dapat dibaca sebagai pesan bahwa BI memandang pelemahan lebih sebagai persoalan harga pasar ketimbang fundamental, meski bahan tidak memberi batas waktu kapan koreksi akan terjadi.",
+        "Yang membuat pertemuan itu layak diperhatikan adalah nada pertanyaannya. Presiden menanyakan penyebab pelemahan, dan Gubernur BI menjawab dengan menyoroti sentimen pasar. Dalam pembacaan yang hati-hati, ini bisa dipahami sebagai pembagian tugas: pemerintah memantau dampak, bank sentral menjaga stabilitas nilai tukar. Namun perlu ditegaskan, bahan tidak memuat pernyataan Prabowo yang menuding BI sebagai penyebab. Destry justru menyebut Presiden meyakini fundamental masih kuat dan meminta BI terus menjaga. Jadi, kerangka yang menempatkan Presiden berhadapan dengan BI perlu dibaca dengan hati-hati. Yang tergambar adalah pertanyaan dan permintaan untuk menjaga, bukan konfrontasi terbuka. Perbedaan penekanan tetap ada, terutama soal siapa yang menanggung beban persepsi pasar.",
+        "Pertanyaan soal dampak bagi harga barang impor dan beban utang luar negeri belum bisa dijawab dari bahan ini. Tidak ada keterangan BI maupun pernyataan Presiden yang memerinci dampak tersebut. Bahan juga tidak memuat data inflasi, harga barang impor, atau posisi utang luar negeri. Karena itu, besaran dan mekanisme dampaknya belum bisa diuraikan. Menuliskannya sebagai akibat pasti dari peristiwa ini akan melampaui apa yang disampaikan sumber. Pembaca perlu menunggu keterangan resmi atau data berikutnya untuk angka dan rinciannya. Ketiadaan rincian itu sendiri layak dicatat: dalam pemberitaan soal kurs, dampak ke harga dan utang biasanya baru muncul setelah ada pernyataan atau data susulan, dan bahan hari ini belum sampai ke tahap itu.",
+        "Tindak lanjut pertemuan, menurut Destry, bukan berupa instruksi khusus. Ia menyebut pertemuan lebih banyak membahas pembaruan perkembangan ekonomi. Setelah itu, BI menyatakan akan terus berada di pasar dan menjaga rupiah. Tidak ada keterangan mengenai pertemuan lanjutan, rapat koordinasi berikutnya, atau langkah tambahan yang dijadwalkan. Bahan juga tidak menyebut apakah pemerintah akan mengeluarkan paket kebijakan menyusul pertemuan tersebut. Dengan demikian, tindak lanjut yang tercatat hanyalah komitmen BI untuk menjaga stabilitas dan keyakinan Presiden bahwa fundamental cukup kuat. Apakah ada langkah lain di luar itu, belum diumumkan dalam bahan yang tersedia.",
+        "Ke depan, ada beberapa hal yang layak dipantau dari keterangan Destry. Pertama, arus dana masuk yang ia sebut US$14,13 miliar dan kaitannya dengan SBN serta SRBI. Kedua, dampak insentif hedging cost terhadap minat investor. Ketiga, apakah posisi rupiah yang disebut undervalue akan terkoreksi. Namun bahan tidak memberi target waktu untuk semua itu. Ia juga tidak menyebut angka kurs yang dianggap wajar oleh BI. Tanpa angka itu, klaim undervalue sulit diuji secara mandiri. Yang bisa dipegang pembaca adalah pernyataan bahwa BI masih akan aktif di pasar dan bahwa Presiden meminta stabilitas dijaga. Sisanya, termasuk arah rupiah pekan ini, masih terbuka."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Destry Damayanti dan sejak kapan ia menjabat Gubernur BI?",
+          "a": "Ia ekonom, bankir, dan peneliti yang menjabat Gubernur Bank Indonesia periode 2026–2031 dan disumpah di hadapan Ketua Mahkamah Agung pada 2 September 2026; sebelumnya Deputi Gubernur Senior BI 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Destry_Damayanti"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat Presiden?",
+          "a": "Ia Presiden Indonesia kedelapan sejak 2024, setelah sebelumnya menjabat Menteri Pertahanan ke-26 pada 2019–2024 di bawah Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang dilaporkan CNN Indonesia soal pertanyaan Prabowo?",
+          "a": "Menurut keterangan latar itu, Destry mengungkapkan bahwa Prabowo menanyakan penyebab rupiah melemah hingga Rp18.400 per dolar AS pada Selasa (8/12).",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261208211427-78-1436523/prabowo-tanya-bi-biang-kerok-rupiah-tembus-rp18400-per-dolar-as"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi BI soal kurs penutupan dan langkah lanjutan sebelum menyimpulkan arah rupiah.",
+      "image": {
+        "url": "assets/bf6d8e8671.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Rupiah Menembus Rp18.400, Prabowo Tanya BI soal Penyebabnya"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261208211427-78-1436523/prabowo-tanya-bi-biang-kerok-rupiah-tembus-rp18400-per-dolar-as",
+          "published_at": "2026-12-08T21:19:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://ekbis.sindonews.com/read/1781133/33/bos-bi-lapor-prabowo-soal-rupiah-tembus-rp18400-fundamental-ekonomi-masih-oke-1796742742",
+          "published_at": "2026-12-08T22:23:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-02",
+      "previous_edition": "2026-12-08",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Bos BI Lapor Prabowo soal Rupiah Tembus Rp18.400: Fundamental Ekonomi Masih Oke",
+          "url": "https://ekbis.sindonews.com/read/1781133/33/bos-bi-lapor-prabowo-soal-rupiah-tembus-rp18400-fundamental-ekonomi-masih-oke-1796742742",
+          "at": "2026-12-08T22:23:26+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo Tanya BI Biang Kerok Rupiah Tembus Rp18.400 per Dolar AS",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261208211427-78-1436523/prabowo-tanya-bi-biang-kerok-rupiah-tembus-rp18400-per-dolar-as",
+          "at": "2026-12-08T21:19:46+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_prabowo_resmikan_pabrik_batera_060b",
+      "angle": "Peresmian pabrik baterai Karawang disebut Rabu, kehadiran Prabowo belum pasti",
+      "kicker": "Ekonomi",
+      "title": "Pabrik Baterai Karawang Disebut Diresmikan, Prabowo Diharap Hadir",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Artikel detik.com menyebut pabrik baterai mobil listrik di Karawang akan diresmikan \"besok\" dan Bahlil berharap Prabowo hadir.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-09T05:46:11+07:00"
+      },
+      "body": [
+        "Pabrik baterai mobil listrik di Karawang disebut akan diresmikan pada Rabu, 9 Desember 2026. Informasi itu berasal dari artikel detik.com bertanggal Selasa, 8 Desember 2026 pukul 19.42 WIB yang menyebut peresmian berlangsung \"besok\". Dalam bahan yang sama, Menteri Koordinator Bahlil Lahadalia berharap Presiden Prabowo Subianto hadir. Namun, bahan tidak memuat pernyataan resmi dari Istana atau perusahaan soal kepastian kehadiran Prabowo. Sampai saat ini, peresmian masih berupa rencana yang diberitakan, bukan kepastian yang sudah diumumkan secara resmi. Bahan juga tidak menyebut nama perusahaan, lokasi persis, kapasitas produksi, nilai investasi, atau jumlah tenaga kerja yang terlibat.",
+        "Angka dan nama yang tersedia dalam bahan sangat terbatas. Selain nama Prabowo dan Bahlil, tidak ada angka investasi, kapasitas, atau target produksi. Tanggal yang bisa dipakai adalah Selasa, 8 Desember 2026 sebagai waktu pemberitaan dan Rabu, 9 Desember 2026 sebagai hari yang disebut \"besok\". Bahan lain justru memuat tanggal 11 Desember 2026, yaitu Sidang Paripurna MPR, tetapi konteksnya adalah pencalonan wakil presiden, bukan peresmian pabrik. Dua artikel lain juga menyebut nama Sugiono dan Andi Amran Sulaiman sebagai kandidat wapres, serta Zulkifli Hasan dan Puan Maharani. Nama-nama itu tidak dijelaskan memiliki kaitan dengan acara di Karawang dan tidak bisa dipakai untuk melengkapi informasi peresmian.",
+        "Yang belum jelas adalah apakah Prabowo benar-benar hadir, siapa penyelenggara, dan apakah acara itu merupakan peresmian operasional atau seremoni. Bahan hanya menyebut harapan Bahlil, tanpa jadwal jam, lokasi spesifik, atau daftar tamu. Tidak ada keterangan apakah pabrik sudah berproduksi, apa merek baterainya, dan untuk kendaraan apa baterai itu dipakai. Langkah berikutnya adalah menunggu informasi resmi dari pemerintah atau perusahaan. Bahan lain menunjukkan Bahlil masih menunggu perkembangan komunikasi soal isu politik lain, tetapi tidak menjelaskan kapan kepastian acara Karawang akan diumumkan. Sampai ada keterangan resmi, pembaca sebaiknya memperlakukan tanggal 9 Desember sebagai jadwal yang diberitakan, bukan janji resmi.",
+        "Bahan yang tersedia juga memuat dinamika politik Golkar menjelang Sidang Paripurna MPR. Bahlil, yang dikutip dari cnnindonesia.com, mengatakan belum menentukan sikap dukungan terhadap calon wakil presiden dan akan menempuh rapat internal partai. Ia menyebut Sugiono dan Andi Amran Sulaiman sama-sama kapabel dan akan mengecek \"wangsit\". Zulkifli Hasan, dikutip dari detik.com, mengaku belum menerima undangan pertemuan dan menunggu arahan Prabowo. Puan Maharani mengatakan Megawati Soekarnoputri akan bertemu Prabowo secepatnya. Semua itu tidak menjelaskan hubungannya dengan pabrik baterai Karawang. Bahan tidak memberi kaitan sebab-akibat antara isu wapres dan acara pabrik."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Bahlil Lahadalia?",
+          "a": "Bahan latar menyebut Bahlil Lahadalia sebagai Menteri Energi dan Sumber Daya Mineral sejak 2024 dan Ketua Umum Partai Golkar; sebelumnya ia menjabat Menteri Investasi. Artikel lain menyebutnya sebagai Menko Hilirisasi dan Transisi Energi.",
+          "source": {
+            "outlet": "Kementerian ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Di mana Kabupaten Karawang berada?",
+          "a": "Kabupaten Karawang terletak di Provinsi Jawa Barat, berbatasan dengan Laut Jawa di utara, Kabupaten Bekasi di barat, Kabupaten Bogor di barat daya, Kabupaten Subang di timur, serta Kabupaten Purwakarta di tenggara dan selatan. Ibu kotanya Kecamatan Karawang Barat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kabupaten_Karawang"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Prabowo Subianto adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024 dan merupakan presiden ketiga Indonesia dengan latar belakang militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Tunggu keterangan resmi soal jadwal dan kehadiran Prabowo sebelum menyimpulkan peresmian pabrik baterai Karawang.",
+      "image": {
+        "url": "assets/9727640cd9.webp",
+        "credit": "detik.com",
+        "alt": "Pabrik Baterai Karawang Disebut Diresmikan, Prabowo Diharap Hadir"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8789170/prabowo-dijadwalkan-hadiri-peresmian-pabrik-baterai-mobil-di-karawang-besok",
+          "published_at": "2026-12-08T19:42:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261208195954-32-1436504/bahlil-akui-golkar-belum-putuskan-cawapres-nanti-kita-cek-wangsitnya",
+          "published_at": "2026-12-08T20:41:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-09",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_demo_mahasiswa_papua_di_depan_2a79",
+      "angle": "Massa bertahan sekitar 8 jam; lalu lintas Thamrin sempat padat.",
+      "kicker": "Nasional",
+      "title": "Mahasiswa Papua Bertahan di Depan PBB, Lalu Lintas Thamrin Macet",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Aksi mahasiswa Papua di depan Kantor PBB Jakarta Pusat masih berlangsung hingga pukul 20.15 WIB pada 8 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-09T05:46:11+07:00"
+      },
+      "body": [
+        "Aksi penyampaian pendapat oleh mahasiswa Papua berlangsung di depan Kantor Perserikatan Bangsa-Bangsa, Menara Thamrin, Jakarta Pusat, pada Selasa, 8 Desember 2026. Massa yang disebut tergabung dalam Ikatan Mahasiswa Papua (IMAPA) se-Jadetabek itu masih bertahan di trotoar hingga pukul 20.15 WIB. Menurut laporan Okezone, mereka telah berada di lokasi sekitar delapan jam sejak kedatangan pukul 12.00 WIB, sambil menyanyikan lagu orasi. Liputan6 menyebut aksi berlangsung hingga malam dan mendapat pengamanan ketat aparat. Belum ada keterangan resmi soal jumlah peserta selain penyebutan \"ratusan\" massa.",
+        "Dampak lalu lintasnya cukup luas. Keterangan TMC Polda Metro Jaya lewat akun X @TMCPoldaMetro menyebut kepadatan mulai terpantau sekitar pukul 14.26 WIB, saat kegiatan penyampaian pendapat berlangsung di depan kantor PBB. Pantauan detikcom pada pukul 17.51 WIB masih menunjukkan kemacetan di sekitar Bundaran Hotel Indonesia. Kepadatan terlihat di Jalan MH Thamrin arah utara atau Jalan Medan Merdeka Barat. Selepas kantor PBB, arus ke arah utara sempat lancar, tetapi kembali padat di persimpangan Jalan Kebon Sirih dan Bundaran Thamrin. Arah sebaliknya pun padat, tepatnya menjelang Bundaran HI, dan berlanjut dari Bundaran HI ke arah Grand Indonesia atau Jalan Kebon Kacang, Tanah Abang.",
+        "Aparat kepolisian bersiaga di sekitar Menara Thamrin selama aksi berlangsung. Menurut Okezone, penempatan personel itu dimaksudkan agar penyampaian pendapat di muka umum berjalan lancar dan tertib, dan hingga pukul 20.15 WIB belum ada pergerakan untuk membubarkan massa. Laporan itu mengaitkannya dengan Peraturan Kapolri Nomor 7 Tahun 2012 yang mengatur batas waktu penyampaian pendapat di muka umum, yang disebut telah terlampaui pukul 18.00 WIB. Liputan6 juga menyebut pengamanan ketat aparat. Bahan tidak memuat isi pasal aturan tersebut maupun pernyataan dari pihak kepolisian di luar keterangan TMC.",
+        "Catatan soal lalu lintas tidak sepenuhnya seragam. Okezone melaporkan arus dari Halte MH Thamrin menuju Patung Kuda terpantau ramai lancar pada pukul 20.15 WIB, sementara detikcom masih mencatat kemacetan di beberapa titik Thamrin pada pukul 17.51 WIB. Perbedaan waktu pengamatan itu membuat gambaran kondisi terbaru belum bisa dipastikan. Beberapa hal juga belum jelas: tuntutan massa, jumlah peserta secara pasti, jumlah personel yang diterjunkan, serta kapan aksi berakhir. Bahan hanya menyebut \"ratusan\" massa dan tidak memuat pernyataan dari penyelenggara. Langkah berikutnya bergantung pada apakah massa membubarkan diri sendiri atau ada kesepakatan dengan aparat; sampai laporan terakhir, tanda-tanda ke arah itu belum terlihat. Petugas sendiri mengimbau pengguna jalan mengurangi kecepatan dan mengikuti arahan di lapangan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu IMAPA se-Jadetabek?",
+          "a": "Aliansi mahasiswa Papua yang dalam pemberitaan disebut tergabung dalam Ikatan Mahasiswa Papua (IMAPA) SE-JADETABEK; bahan tidak merinci kepengurusan maupun daerah asal anggotanya.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8789009/ada-demo-di-depan-kantor-pbb-lalin-sekitar-hi-macet"
+          }
+        },
+        {
+          "q": "Apa aturan batas waktu penyampaian pendapat di muka umum?",
+          "a": "Peraturan Kapolri Nomor 7 Tahun 2012, yang dalam laporan disebut menetapkan batas waktu hingga pukul 18.00 WIB; bahan tidak mengutip isi pasalnya.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8789009/ada-demo-di-depan-kantor-pbb-lalin-sekitar-hi-macet"
+          }
+        },
+        {
+          "q": "Mengapa Jalan MH Thamrin bisa macet saat ada demonstrasi?",
+          "a": "Bahan latar menyebut lalu lintas di Jalan MH Thamrin macet pada sore hari karena ada demonstrasi; bahan tidak menjelaskan berapa lajur yang tertutup.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8789009/ada-demo-di-depan-kantor-pbb-lalin-sekitar-hi-macet"
+          }
+        }
+      ],
+      "action": "Pantau informasi lalu lintas terkini sebelum melintas di Jalan MH Thamrin sore hari.",
+      "image": {
+        "url": "assets/e0c5a2b5fc.webp",
+        "credit": "okezone.com",
+        "alt": "Mahasiswa Papua Bertahan di Depan PBB, Lalu Lintas Thamrin Macet"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/08/338/3258730/demo-mahasiswa-papua-belum-bubarkan-diri-hingga-malam-massa-bertahan-di-depan-kantor-pbb",
+          "published_at": "2026-12-08T22:00:38+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8350884/hingga-malam-di-depan-kantor-pbb-mahasiswa-papua-tuntut-hal-ini",
+          "published_at": "2026-12-08T21:38:00+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8789009/ada-demo-di-depan-kantor-pbb-lalin-sekitar-hi-macet",
+          "published_at": "2026-12-08T18:05:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-09",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Demo Mahasiswa Papua Belum Bubarkan Diri hingga Malam, Massa Bertahan di Depan Kantor PBB",
+          "url": "https://news.okezone.com/read/2026/12/08/338/3258730/demo-mahasiswa-papua-belum-bubarkan-diri-hingga-malam-massa-bertahan-di-depan-kantor-pbb",
+          "at": "2026-12-08T22:00:38+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Hingga Malam di Depan Kantor PBB, Mahasiswa Papua Tuntut Hal Ini",
+          "url": "https://www.liputan6.com/news/read/8350884/hingga-malam-di-depan-kantor-pbb-mahasiswa-papua-tuntut-hal-ini",
+          "at": "2026-12-08T21:38:00+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Ada Demo di Depan Kantor PBB, Lalin Sekitar HI Macet",
+          "url": "https://news.detik.com/berita/d-8789009/ada-demo-di-depan-kantor-pbb-lalin-sekitar-hi-macet",
+          "at": "2026-12-08T18:05:04+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_09",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Viral Hari Ini: Gibran hingga Cendrawasih",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 9 Desember 2026, tiga klaim yang beredar diperiksa dan seluruhnya berputusan salah. Klaim pertama menyebut Gibran Rakabuming Raka bakal dilantik menjadi Dewan Penasehat PBB; tidak ditemukan informasi valid yang menyebutkannya. Klaim kedua berupa foto yang disebut menampilkan pelaku bullying di Malang sedang meminta maaf. Klaim ketiga menyebut KLHK mengumumkan burung cendrawasih di Papua punah total akibat kebakaran hutan, padahal KLHK tidak pernah membuat pernyataan yang membenarkan hal itu.",
+        "Pola yang benar-benar terlihat: klaim-klaim ini bersandar pada nama besar, yakni seorang pejabat atau sebuah kementerian, dan pada foto yang beredar ulang. Pada kasus Malang, foto berlabel arsip diunggah akun Facebook “Kaisar Ari Prabu” pada Selasa (30/11/2026) disertai narasi permintaan maaf pelaku kepada korban dan keluarga. Ketiga klaim diperiksa TurnBackHoax dan dinyatakan salah.",
+        "Untuk pembaca, sebaiknya tahan diri sebelum membagikan klaim soal tokoh, lembaga, atau peristiwa besar, dan periksa dulu apakah ada pernyataan resmi yang mendasarinya. Untuk foto, perhatikan tanggal unggahan serta penanda arsip, karena gambar lama dapat muncul kembali dengan narasi baru."
+      ],
+      "action": "Periksa sumber resmi dan tanggal unggahan sebelum membagikan klaim soal tokoh, lembaga, atau foto viral.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-09T05:46:11+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-09",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Gibran Rakabuming Raka Bakal Dilantik Jadi Dewan Penasehat PBB",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid yang menyebutkan Gibran Rakabuming Raka dilantik menjadi Penasihat PBB.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37653-salah-gibran-rakabuming-raka-bakal-dilantik-jadi-dewan-penasehat-pbb"
+        },
+        {
+          "claim": "Foto Pelaku Bullying di Malang Meminta Maaf",
+          "verdict": "salah",
+          "reason": "Beredar foto [ arsip ] dari akun Facebook “Kaisar Ari Prabu ” pada Selasa (30/11/2026) dengan klaim seorang pelaku bullying di Malang meminta maaf. Unggahan disertai narasi: “Pelaku Chelsea: \"Saya Mohon Maaf latas Kesalahan Yang Saya Buat untuk Korban dan Keluarga Yang Ditinggalkan, Saat Itu Saya",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37661-salah-foto-pelaku-bullying-di-malang-meminta-maaf"
+        },
+        {
+          "claim": "KLHK Mengumumkan Burung Cendrawasih di Papua Telah Punah Total Akibat Kebakaran Hutan",
+          "verdict": "salah",
+          "reason": "KLHK tidak pernah membuat pernyataan yang membenarkan kepunahan burung cendrawasih akibat karhutla Papua.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37640-salah-klhk-mengumumkan-burung-cendrawasih-di-papua-telah-punah-total-akibat-kebakaran-hutan"
+        }
+      ],
+      "pattern": "Klaim viral hari ini menyandarkan diri pada nama pejabat atau kementerian tanpa pernyataan resmi, dan pada foto berlabel arsip yang diunggah ulang dengan narasi baru."
+    }
+  ]
+}
