@@ -1,0 +1,848 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-10",
+  "scope": "nasional",
+  "published_at": "2026-12-10T05:46:10+07:00",
+  "coverage": {
+    "from": "2026-12-09T05:46:10+07:00",
+    "to": "2026-12-10T05:46:10+07:00"
+  },
+  "generated_at": "2026-12-10T05:46:10+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 15,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_kpk_ungkap_banyak_proyek_bnpb_cfbe",
+      "angle": "Pemeriksaan saksi di Mabes TNI dan pembelaan Ketua KPK atas operasi tangkap tangan",
+      "kicker": "Kriminal",
+      "title": "KPK Periksa Suharyanto soal Dana Bencana, Statusnya Masih Berselisih",
+      "status": "sebagian",
+      "truth": {
+        "claim": "KPK memeriksa Letjen TNI Suharyanto di Mabes TNI dan menyebutnya saksi, sementara daftar tersangka yang dimuat media memuat namanya.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi memeriksa Letjen TNI Suharyanto di Markas Besar TNI. Pemeriksaan itu bagian dari penanganan dugaan korupsi penggunaan Dana Siap Pakai kebencanaan di Badan Nasional Penanggulangan Bencana. Ketua KPK Setyo Budiyanto menyampaikan hal itu pada Rabu, 9 Desember 2026, di Jakarta Utara. Menurut dia, yang bersangkutan diperiksa sebagai saksi, dan teknis pelaksanaannya merupakan hasil koordinasi dengan Pusat Polisi Militer TNI. Alasannya, agar pemeriksaan berjalan efektif dan efisien. Setyo menegaskan tidak ada maksud dan tujuan lain di balik pengaturan tersebut.",
+        "Juru Bicara KPK Budi Prasetyo sebelumnya menjelaskan apa yang digali penyidik. Menurut dia, penyidik mengonfirmasi dan meminta keterangan soal posisi jabatan dua tersangka, Bima Setiawan dan Richard Erlangga, yang disebut sebagai tenaga ahli Kepala BNPB. Pertanyaan penyidik: mengapa keduanya punya peran penting dalam proses pengadaan barang dan jasa di BNPB meski berkedudukan sebagai staf ahli. Penyidik juga mendalami apakah jabatan itu tercantum dalam struktur resmi BNPB. Keterangan itu disampaikan Budi di Gedung Merah Putih KPK pada Selasa. Dalam bahan, Bima disebut sebagai adik Suharyanto.",
+        "Di titik inilah muncul pertentangan yang belum tuntas. Setyo menyebut Suharyanto diperiksa sebagai saksi. Namun daftar tersangka yang dimuat CNN Indonesia justru mencantumkan nama \"Tenaga Ahli Kepala BNPB Letjen Suharyanto\" di antara nama-nama tersangka. KPK menyatakan sedang memproses hukum lima orang tersangka. Akan tetapi daftar yang termuat di media itu, dibaca apa adanya, berisi enam nama: Gabriel Purwaka Sigit, Suharyanto, Bima Setiawan, Richard Erlangga, Gery Prasetiawan, dan Syifa Nrika. Bahan tidak menjelaskan mengapa jumlah nama dan angka lima itu berbeda, dan tidak memuat keterangan KPK soal kemungkinan kekeliruan penulisan. Status Suharyanto karena itu belum bisa disimpulkan dari bahan ini, dan pertentangan tersebut lebih baik dibiarkan terbaca sebagai belum tuntas daripada dirapikan sendiri oleh penulis.",
+        "Lokasi pemeriksaan disebut Mabes TNI. Tanggal pastinya tidak disebut dalam bahan. Yang tercatat hanya waktu Setyo menyampaikan keterangan soal pemeriksaan itu, yakni Rabu 9 Desember 2026, bukan tanggal pemeriksaannya. Bahan juga tidak merinci bentuk koordinasi dengan Pusat Polisi Militer TNI, siapa yang mendampingi Suharyanto, atau berapa lama pemeriksaan berlangsung. Setyo hanya menyebut bahwa cara itu dipilih demi efektivitas dan efisiensi, tanpa menjelaskan apa yang menjadi kurang efektif bila pemeriksaan dilakukan di tempat lain.",
+        "Setyo juga menegaskan pemeriksaan anggota TNI aktif di markas militer bukan hal baru. Menurut dia, beberapa saksi dalam perkara sebelumnya diperiksa dengan cara serupa, dan ia menyebut kasus helikopter AW sebagai contoh. \"Bukan diskriminasi terhadap satu orang saja,\" katanya. Bahan tidak menjelaskan apa perkara helikopter AW itu, kapan berlangsung, siapa yang diperiksa, dan bagaimana hasilnya. Rincian itu tidak tersedia, sehingga pembaca belum bisa menilai sendiri seberapa mirip kedua situasi. Yang bisa dicatat, KPK menyiapkan pembanding untuk membantah anggapan adanya perlakuan khusus.",
+        "Badan Nasional Penanggulangan Bencana adalah lembaga yang mengoordinasikan penanganan bencana di tingkat pusat dan menyalurkan bantuan ke daerah. Dana Siap Pakai yang disorot dalam perkara ini berada di lingkungan lembaga tersebut. Namun bahan tidak menguraikan apa itu Dana Siap Pakai secara rinci, pos belanja mana yang diperiksa, atau bagaimana mekanisme penyalurannya. Tanpa rincian itu, pembaca belum bisa menilai apakah persoalannya ada pada tahap perencanaan, pengadaan, atau penyaluran. Yang bisa dipegang, perkara ini menyangkut pengadaan barang dan jasa di lingkungan BNPB pada rentang 2024 sampai 2026.",
+        "Skala perkara tergambar dari angka yang disebut KPK. Dalam kurun tiga tahun, 2024 sampai 2026, total pengadaan di lingkungan BNPB disebut mencapai Rp148 miliar. KPK juga menyatakan sejumlah penyedia barang dan jasa atau vendor dalam perkara ini terafiliasi dengan Bima. Satu nama yang disebut memegang posisi teknis: Gabriel Purwaka Sigit, Kasubdit Pengelolaan Bantuan dan Kedaruratan BNPB yang juga Pejabat Pembuat Komitmen. Dua nama lain berasal dari kalangan swasta, Gery Prasetiawan dan Syifa Nrika. Bahan tidak memerinci berapa bagian dari Rp148 miliar yang diduga dikorupsi, paket mana yang disorot, atau bagaimana penyidik menguraikan peran masing-masing pihak.",
+        "Beberapa hal dasar justru masih gelap. Bahan tidak menjelaskan kapan penyelidikan dimulai, apakah perkara berawal dari laporan masyarakat, pengawasan aparat pengawas internal, atau temuan lain. Bahan juga tidak menyebut apakah ada operasi tangkap tangan dalam kasus ini. Riwayat jabatan Suharyanto tidak diuraikan: bahan hanya mencatat pangkat Letjen TNI dan posisinya sebagai tenaga ahli Kepala BNPB, tanpa keterangan bahwa ia pernah menjabat Kepala BNPB. Rincian per paket pengadaan, per vendor, dan per daerah penyaluran juga tidak tersedia. Tidak ada pula pernyataan Suharyanto atau kuasa hukumnya dalam bahan yang terkumpul.",
+        "Keterangan soal pemeriksaan disampaikan dalam rangkaian Hari Antikorupsi Sedunia 2026, yang menurut bahan digelar KPK secara serentak. Pada Rabu itu berlangsung Seminar Nasional Penguatan APIP di Jakarta Utara, dan Gubernur DKI Jakarta Pramono Anung hadir. Di forum tersebut Setyo menempatkan Aparat Pengawas Intern Pemerintah sebagai garda terdepan pencegahan korupsi di daerah. Ia meminta inspektorat mengawasi proyek pemerintah daerah sejak perencanaan, bukan sekadar urusan administrasi atau audit di akhir. Ia menirukan sikap yang tidak ia inginkan: menunggu masalah terjadi, lalu tergopoh menyesali dan memperbaikinya. \"Terlambat jatuhnya,\" katanya.",
+        "Bahan juga mencatat Setyo menghadiri puncak peringatan Hakordia. Dalam satu rangkaian acara itu, ia berbicara soal pencegahan di depan aparat pengawas internal, menjawab pertanyaan soal pemeriksaan Suharyanto dari sisi teknis, dan menyenggol soal operasi tangkap tangan di panggung yang sama. Ketiga hal itu muncul berdekatan, sehingga pernyataannya dapat dibaca sebagai keterangan yang diberikan dalam konteks forum, bukan pengumuman resmi terpisah soal status hukum seseorang. Bahan tidak memuat siaran pers atau dokumen resmi KPK mengenai pemeriksaan tersebut, sehingga tidak ada rujukan tertulis yang bisa dibaca langsung oleh publik.",
+        "Di forum yang sama Setyo berbicara tentang operasi tangkap tangan. Ia mengaku sebenarnya tidak senang melakukan upaya paksa seperti operasi tangkap tangan, penyelidikan tertutup, dan penindakan lain. Namun ia menilai penindakan masih diperlukan dalam kondisi sekarang. Ia menyebut pendekatan yang ia anut agak berbeda: pencegahan yang efektif saat ini adalah penindakan, dan itu bisa berubah bila keadaan membaik. Ia juga menyinggung kemungkinan negara tetangga menertawakan Indonesia karena masih mengandalkan cara tersebut, lalu menegaskan langkah itu tetap harus diambil. \"Kalau tidak dilakukan terus mau diapakan mereka?\" katanya.",
+        "Setyo juga melontarkan candaan yang menyenggol Direktur Penyelidikan Tessa Mahardika Sugiarto. Ia memperkenalkan Tessa sebagai pihak yang mengolah laporan masyarakat dari bagian Penerimaan Layanan dan Pengaduan Masyarakat, lalu menyebut, \"Kayaknya sudah lama enggak ada OTT ini.\" Kalimat itu disampaikan di panggung seminar, bukan sebagai pernyataan resmi soal perkara tertentu. Bahan tidak menyebut kapan operasi tangkap tangan terakhir dilakukan, dan tidak menjelaskan apakah sindiran tersebut berkaitan dengan kasus BNPB. Kaitan antara candaan itu dan perkara yang sedang berjalan karena itu belum bisa dipastikan.",
+        "Pertanyaan tentang dasar KPK melakukan operasi tangkap tangan tidak terjawab tuntas oleh bahan. Yang tersedia hanya pembenaran Setyo bahwa penindakan masih diperlukan karena pencegahan dinilai belum cukup efektif. Bahan tidak memuat dasar hukum, syarat, maupun pasal yang dipakai, dan tidak memerinci kapan operasi semacam itu terjadi dalam perkara ini. Klaim bahwa suatu operasi punya dasar hukum tertentu karena itu belum bisa diperiksa dari bahan ini. Yang bisa dipegang pembaca adalah pernyataan Setyo bahwa ia memandang upaya paksa sebagai jalan yang belum tergantikan, dengan catatan hal itu bisa berubah bila pencegahan dinilai membaik.",
+        "Sejauh bahan yang terkumpul, tidak ada bantahan atau penjelasan dari Mabes TNI. Satu-satunya rujukan ke institusi militer adalah keterangan Setyo bahwa teknis pemeriksaan dikoordinasikan dengan Pusat Polisi Militer TNI. Bahan tidak memuat pernyataan Puspom TNI, Mabes TNI, maupun kuasa hukum Suharyanto. Bila sanggahan memang ada, ia belum terdokumentasi di sini. Untuk perkara yang menyentuh perwira aktif, ketiadaan suara institusi membuat peristiwa baru terbaca dari satu sisi. Pembaca sebaiknya menunggu keterangan resmi sebelum menyimpulkan, termasuk soal apakah pemeriksaan akan berlanjut ke tahap lain.",
+        "Pada hari yang sama, Setyo juga memantau pemilihan wakil presiden di MPR. Menurut KPK, proses sejauh itu berjalan tertib dan sesuai konstitusi. Agenda tersebut tidak berhubungan langsung dengan perkara BNPB, tetapi menunjukkan ke mana perhatian pimpinan lembaga itu terbagi pada Rabu itu. Bahan tidak menjelaskan apakah pemantauan termasuk fungsi pengawasan resmi atau kehadiran biasa, dan tidak menyebut siapa saja yang hadir mendampingi. Yang tercatat hanya penilaian bahwa proses pemilihan wakil presiden berjalan tertib.",
+        "Ada tiga hal yang layak dipegang pembaca. Pertama, perbedaan status hukum: saksi dipanggil untuk memberi keterangan, sementara tersangka sudah disangkakan melakukan tindak pidana. Kedua, pemeriksaan di markas militer menandai perkara ini menyentuh personel aktif TNI, dan KPK menyebut cara itu hasil koordinasi dengan polisi militer, bukan keistimewaan bagi satu orang. Ketiga, pembelaan Setyo atas operasi tangkap tangan menunjukkan lembaganya masih mengandalkan penindakan ketimbang pencegahan. Yang belum jelas: apakah Suharyanto akan diperiksa lagi, bagaimana statusnya yang kini berselisih antarbahan, rincian dana yang diduga dikorupsi, dan bagaimana tanggapan Mabes TNI."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu BNPB?",
+          "a": "Badan Nasional Penanggulangan Bencana, lembaga yang mengoordinasikan penanganan bencana di tingkat pusat dan menyalurkan bantuan ke daerah.",
+          "source": {
+            "outlet": "BNPB",
+            "url": "https://bnpb.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu KPK?",
+          "a": "Komisi Pemberantasan Korupsi, lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu Hakordia?",
+          "a": "Hari Antikorupsi Sedunia, yang pada 2026 diperingati KPK secara serentak, dan menjadi rangkaian acara tempat keterangan soal pemeriksaan disampaikan.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8351052/hakordia-2026-kpk-perkuat-gerakan-antikorupsi-di-5-provinsi"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi KPK dan Mabes TNI untuk memastikan status Suharyanto tidak berubah tanpa penjelasan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8351052/hakordia-2026-kpk-perkuat-gerakan-antikorupsi-di-5-provinsi",
+          "published_at": "2026-12-09T10:21:33+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5910883/ketua-kpk-di-hakordia-2026-singgung-sudah-lama-tidak-ott",
+          "published_at": "2026-12-09T23:21:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kpk-minta-inspektorat-awasi-proyek-pemda-sejak-perencanaan-ieEX",
+          "published_at": "2026-12-09T15:35:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261209130553-12-1436727/ketua-kpk-negara-lain-mungkin-tertawa-lihat-ott-tapi-harus-dilakukan",
+          "published_at": "2026-12-09T13:48:24+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 6,
+      "first_seen": "2026-11-13",
+      "previous_edition": "2026-12-09",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "KPK menyebut Suharyanto diperiksa sebagai saksi, tetapi daftar tersangka yang dimuat media mencantumkan namanya.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Ketua KPK di Hakordia 2026 singgung sudah lama tidak OTT",
+          "url": "https://www.antaranews.com/berita/5910883/ketua-kpk-di-hakordia-2026-singgung-sudah-lama-tidak-ott",
+          "at": "2026-12-09T23:21:33+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "KPK Minta Inspektorat Awasi Proyek Pemda Sejak Perencanaan",
+          "url": "https://tirto.id/kpk-minta-inspektorat-awasi-proyek-pemda-sejak-perencanaan-ieEX",
+          "at": "2026-12-09T15:35:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Ketua KPK: Negara Lain Mungkin Tertawa Lihat OTT, Tapi Harus Dilakukan",
+          "url": "https://www.cnnindonesia.com/nasional/20261209130553-12-1436727/ketua-kpk-negara-lain-mungkin-tertawa-lihat-ott-tapi-harus-dilakukan",
+          "at": "2026-12-09T13:48:24+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Hakordia 2026, KPK Perkuat Gerakan Antikorupsi di 5 Provinsi",
+          "url": "https://www.liputan6.com/news/read/8351052/hakordia-2026-kpk-perkuat-gerakan-antikorupsi-di-5-provinsi",
+          "at": "2026-12-09T10:21:33+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_pengamanan_tni_polri_di_papua_3a37",
+      "angle": "Apel gabungan di Jayapura, pengetatan di rumah ibadah, dan imbauan operasi tanpa korban",
+      "kicker": "Nasional",
+      "title": "TNI-Polri Perketat Pengamanan Nataru di Papua Pascakerusuhan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Gubernur Papua meminta operasi keamanan di Papua tidak memakan korban warga, sementara TNI-Polri menggelar apel gabungan di Jayapura.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Pangdam XVII/Cenderawasih Mayjen Febriel Buyung Sikumbang dan Kapolda Papua Irjen Alfred Papare memimpin Apel Gabungan Gelar Pasukan TNI-Polri di Jayapura pada Rabu, 9 Desember. Dalam arahannya, Febriel menegaskan penyampaian aspirasi di muka umum adalah bagian ruang demokrasi yang harus dihormati dan dijalankan sesuai ketentuan peraturan perundang-undangan. Ia meminta seluruh personel meningkatkan kewaspadaan terhadap kemungkinan gangguan keamanan, provokasi, dan penyebaran informasi yang tidak benar yang dapat mengganggu ketertiban umum. Menurutnya, kehadiran aparat di tengah masyarakat bukan untuk menakuti warga yang menyampaikan aspirasi, melainkan menjaga agar kegiatan berlangsung aman, tertib, dan damai.",
+        "Kerusuhan yang mendorong pengetatan ini hanya disebut secara ringkas dalam bahan. Gubernur Papua Mathius Fakhiri, dalam acara Silaturahmi Kamtibmas Menyambut Natal dan Tahun Baru di Papua, Rabu 9 Desember, mengatakan peristiwa di Kendari, Sulawesi Tenggara, berujung pada kerusuhan di wilayah Papua. Namun bahan tidak memuat rincian soal lokasi, waktu, maupun skala kerusuhan tersebut, sehingga detailnya belum jelas. Jumlah personel TNI-Polri yang dikerahkan untuk pengamanan Natal dan Tahun Baru juga belum diumumkan dalam bahan yang tersedia.",
+        "Pengetatan pengamanan diarahkan ke rumah ibadah dan pusat keramaian. Menurut pemberitaan, langkah itu untuk menjamin umat Kristiani dan seluruh warga Papua dapat beribadah dengan khusyuk. Apel gabungan di Jayapura menjadi penanda kesiapan personel, sementara Pangdam meminta kesiapan perlengkapan serta penguatan sinergi dengan Polri, pemerintah daerah, tokoh agama, tokoh adat, dan tokoh masyarakat. Bahan tidak menyebut daerah mana saja secara terperinci; selain Jayapura, wilayah lain yang diperketat belum dirinci.",
+        "Belum ada laporan korban jiwa atau kerusakan akibat kerusuhan dalam bahan yang tersedia. Yang tercatat adalah permintaan Mathius kepada Kapolri Jenderal Suyudi Ario Seto dan Panglima TNI Jenderal Agus Subiyanto agar operasi di Tanah Papua sedapat mungkin tidak memakan korban dari masyarakat atau Orang Asli Papua. Ia menilai setiap korban dari kelompok masyarakat akan memperpanjang siklus kekerasan dan berdampak pada personel TNI-Polri yang terluka bahkan meninggal. Karena itu, ia meminta penegakan hukum kasus Kendari mempertimbangkan situasi Papua dan mengedepankan penyelesaian secara restorative justice.",
+        "Menjelang Natal dan Tahun Baru, aparat meminta warga tetap tenang dan tidak mudah terpancing provokasi. Febriel menekankan seluruh prajurit harus menghormati hak asasi manusia, mengedepankan pendekatan persuasif dan dialog, serta tidak mudah terpancing hal yang merugikan. Mathius mengingatkan bahaya hoaks dan meminta generasi muda Papua menyebarkan informasi yang benar dan bertanggung jawab, dengan penanganan hukum yang adil dan profesional. Ia juga menyatakan pemerintah akan membuka ruang kolaborasi untuk memperkuat literasi digital, agar tindakan kekerasan dan penyebaran hoaks ditangani melalui proses hukum."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Polri dan apa perannya menurut undang-undang?",
+          "a": "Polri adalah kepolisian nasional dan lembaga penegak hukum. Menurut UU Nomor 2 Tahun 2002, Polri memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Siapa Mathius Fakhiri dalam bahan ini?",
+          "a": "Ia disebut sebagai Gubernur Papua yang meminta Panglima TNI dan Kapolri memastikan operasi keamanan tidak memakan korban jiwa Orang Asli Papua; bahan tidak memuat latar jabatan lain.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/gubernur-papua-minta-operasi-tni-polri-cegah-korban-jiwa-oap-ieFe"
+          }
+        }
+      ],
+      "action": "Pantau informasi resmi aparat dan pemerintah daerah soal pengamanan Nataru, dan saring kabar sebelum menyebarkannya.",
+      "image": {
+        "url": "assets/97ac0b87c1.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "TNI-Polri Perketat Pengamanan Nataru di Papua Pascakerusuhan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261209172752-20-1436871/hari-ham-besok-tni-polri-siagakan-15-ribu-personel-di-papua",
+          "published_at": "2026-12-09T17:38:47+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/gubernur-papua-minta-operasi-tni-polri-cegah-korban-jiwa-oap-ieFe",
+          "published_at": "2026-12-09T17:13:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-10",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Hari HAM Besok, TNI-Polri Siagakan 15 Ribu Personel di Papua",
+          "url": "https://www.cnnindonesia.com/nasional/20261209172752-20-1436871/hari-ham-besok-tni-polri-siagakan-15-ribu-personel-di-papua",
+          "at": "2026-12-09T17:38:47+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Gubernur Papua Minta Operasi TNI-Polri Cegah Korban Jiwa OAP",
+          "url": "https://tirto.id/gubernur-papua-minta-operasi-tni-polri-cegah-korban-jiwa-oap-ieFe",
+          "at": "2026-12-09T17:13:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_pabrik_baterai_ev_karawang_dir_e4ff",
+      "angle": "Pabrik baterai EV ketiga resmi beroperasi; nilai investasinya dilaporkan berbeda-beda.",
+      "kicker": "Ekonomi",
+      "title": "Pabrik Baterai EV Karawang Diresmikan, Angka Investasinya Beragam",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pabrik baterai EV CATIB di Karawang diresmikan Presiden Prabowo pada 9 Desember 2026 dengan kapasitas terpasang 6,9 GWh.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto meresmikan operasional pabrik baterai kendaraan listrik milik PT Contemporary Amperex Technology Indonesia Battery (CATIB) di kawasan Artha Industrial Hills, Karawang, Jawa Barat, Rabu (9/12). Menurut laporan, pabrik itu rampung sekitar satu tahun lima bulan setelah peletakan batu pertama pada Juni 2025, dan peresmiannya sekaligus menandai peluncuran produk baterai perdana dari fasilitas tersebut. Prabowo menyebut ia datang ke lokasi yang sama pada Juni 2025 dan kini menyaksikan pabrik sudah berdiri serta produknya sudah ada.",
+        "Pabrik ini dibangun lewat kerja sama konsorsium perusahaan asal China yang terdiri atas CATL, Brunp, dan Lygend dengan PT Antam melalui Indonesia Battery Corporation (IBC). Menurut Menteri Koordinator Bidang Hilirisasi dan Energi Bahlil Lahadalia, pabrik CATIB merupakan bagian dari ekosistem industri baterai terintegrasi. Untuk pertama kalinya, negara ikut memiliki dan terlibat langsung lewat saham badan usaha milik negara, yakni Antam dan PT Industri Baterai Indonesia (IBC), yang bermitra dengan CATL Group. Bahlil menyebut CATL menguasai sekitar 40 persen pasar baterai global.",
+        "Soal nilai investasi, bahan yang tersedia memuat angka yang berbeda. Satu laporan menyebut investasi pabrik sekitar Rp7 triliun, sementara laporan lain menyebut investasi awal 670 juta dolar Amerika Serikat atau Rp12,33 triliun. Bahlil dalam laporan terpisah menyebut ekosistem industri baterai secara keseluruhan bernilai 5,7 miliar dolar AS, dengan fasilitas pengolahan HPAL di Halmahera Timur senilai 2,5 miliar dolar AS. Perbedaan itu kemungkinan berasal dari cakupan yang berbeda, yakni pabrik saja atau ekosistem penuh, tetapi rincian resminya belum jelas.",
+        "Kapasitas produksi pabrik dilaporkan 6,9 gigawatt jam (GWh), sedangkan pemerintah menargetkan kapasitas dapat dikembangkan hingga 15 GWh. Dengan kapasitas itu, fasilitas diproyeksikan mampu memenuhi kebutuhan baterai sekitar 300 ribu kendaraan listrik dan berpotensi menghemat konsumsi bahan bakar minyak sekitar 300 ribu kiloliter. Produknya bukan hanya baterai mobil, tetapi juga baterai untuk panel surya, motor, kapal, serta sistem penyimpanan energi (BESS) yang akan mendukung program pembangkit listrik tenaga surya 100 gigawatt. Pasar yang dituju mencakup kebutuhan dalam negeri dan pasar global.",
+        "Dari sisi lapangan kerja, pabrik diperkirakan menyerap hingga 3.000 tenaga kerja saat mulai beroperasi. Angka itu berbeda dari proyeksi ekosistem secara keseluruhan: pemerintah memproyeksikan 35.000 lapangan kerja langsung dan tidak langsung, dengan sekitar 10.000 tenaga kerja terserap pada masa konstruksi. Pemerintah juga menyiapkan pengiriman sekitar 500 tenaga kerja Indonesia ke China untuk mempelajari teknologi baterai, dan mendorong perusahaan mitra membangun fasilitas riset dan pengembangan di Indonesia.",
+        "Pabrik Karawang disebut sebagai ekosistem baterai kendaraan listrik terintegrasi ketiga yang dimiliki Indonesia. Rangkaiannya mencakup pertambangan, pengolahan dan pemurnian mineral melalui HPAL, produksi prekursor, katoda, sel baterai, hingga daur ulang. Pada hari yang sama, Prabowo juga meletakkan batu pertama fasilitas HPAL di Halmahera Timur, Maluku Utara. Pemerintah menyebut langkah ini bagian dari hilirisasi untuk mengurangi ketergantungan pada impor energi dan memperkuat posisi Indonesia di rantai pasok baterai dunia, meski hasil akhirnya belum bisa dinilai sekarang."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019-2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa inti proyek yang diresmikan?",
+          "a": "Pabrik baterai kendaraan listrik di Karawang yang diharapkan memperkuat Indonesia dan menciptakan 3.000 lapangan kerja.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261209123912-532-1436693/prabowo-resmikan-pabrik-baterai-kendaraan-listrik-ketiga-di-karawang"
+          }
+        }
+      ],
+      "action": "Cek rincian investasi dan kapasitas pabrik di laporan resmi pemerintah sebelum menyimpulkan angka mana yang berlaku.",
+      "image": {
+        "url": "assets/b63d3dabbf.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Pabrik Baterai EV Karawang Diresmikan, Angka Investasinya Beragam"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261209123912-532-1436693/prabowo-resmikan-pabrik-baterai-kendaraan-listrik-ketiga-di-karawang",
+          "published_at": "2026-12-09T12:44:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261209164219-8-792505/video-prabowo-resmikan-pabrik-baterai-kendaraan-listrik",
+          "published_at": "2026-12-09T17:40:29+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-10",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_dpr_bahas_ruu_pidana_mati_938d",
+      "angle": "Komisi III meloloskan RUU ke paripurna; enam poin dan peran presiden jadi sorotan.",
+      "kicker": "Nasional",
+      "title": "RUU Tata Cara Pelaksanaan Pidana Mati ke Paripurna DPR",
+      "status": "sebagian",
+      "truth": {
+        "claim": "RUU Tata Cara Pelaksanaan Pidana Mati dibawa ke paripurna setelah delapan fraksi Komisi III dan pemerintah menyetujuinya dalam rapat 9 Desember.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Rapat pleno Komisi III DPR di kompleks parlemen Jakarta, Rabu (9/12), memutuskan membawa RUU Tata Cara Pelaksanaan Pidana Mati ke rapat paripurna terdekat. Keputusan itu diambil dalam rapat kerja pengambilan keputusan tingkat I. Rapat dipimpin Wakil Ketua Komisi III Ahmad Sahroni, yang meminta persetujuan anggota dan pemerintah apakah naskah RUU dapat dilanjutkan ke pembicaraan tingkat dua. Delapan fraksi bersama perwakilan pemerintah, Wakil Menteri Hukum Edward Sharief Omar Hiariej, menyetujui langkah itu. Pemberitaan menyebut persetujuan diambil secara bulat, tetapi rincian sikap masing-masing fraksi tidak diuraikan dalam bahan.",
+        "Wakil Ketua Panja Soedeson Tandra menjelaskan pembahasan berjalan sejak surat tugas pimpinan 24 November, dengan 208 daftar inventarisasi masalah: 113 DIM tetap, 63 substansi, 17 redaksional, dan 15 substansi baru. Pembahasan dipercepat lewat metode klasterisasi jenis masalah. Ada enam poin utama RUU: penegasan dasar konstitusional dan asas hak asasi manusia serta perluasan definisi dan batas waktu terpidana mati, masa percobaan, dan masa tunggu; mekanisme pembinaan serta kesempatan menyampaikan pesan terakhir; penilaian perilaku selama masa percobaan dan perubahan pidana mati menjadi penjara seumur hidup; pemeriksaan kesehatan dan kondisi yang menunda eksekusi; syarat pelaksanaan putusan, kewenangan Jaksa Agung, keberatan, pertimbangan Presiden, dan administrasi; serta persiapan, metode, pengawasan, pendanaan, dan ketentuan peralihan.",
+        "Salah satu perubahan yang diatur adalah peran Presiden. Pasal 14 RUU memberi Presiden wewenang memberi pertimbangan atas pelaksanaan pidana mati yang disampaikan Jaksa Agung. Bila Presiden menolak, pemerintah di bidang kemasyarakatan mengusulkan perubahan menjadi pidana seumur hidup. Ayat 3 mengatur, jika 90 hari sejak keputusan diterima Presiden terlewati tanpa keputusan perubahan, usulan itu dianggap dikabulkan secara hukum. Aturan serupa sudah ada di UU Nomor 1 Tahun 2023 tentang KUHP: Pasal 100 memberi masa percobaan 10 tahun, dan bila terpidana berkelakuan baik, pidana mati dapat diubah menjadi seumur hidup melalui Keputusan Presiden setelah pertimbangan Mahkamah Agung. Bedanya, RUU ini menambah jalur batas waktu 90 hari yang tidak disebut dalam kutipan KUHP tersebut.",
+        "Bahan yang tersedia belum memuat argumen pendukung maupun penolak RUU ini secara eksplisit. Yang ada hanya penjelasan Panja bahwa seluruh DIM telah diselesaikan sesuai koridor ketentuan perundang-undangan, dan bahwa RUU menegaskan dasar konstitusional serta asas penghormatan hak asasi manusia. Tidak ada keterangan fraksi yang menolak atau organisasi masyarakat sipil dalam bahan ini, sehingga alasan penolakan belum dapat dijelaskan dan detailnya belum tersedia. Soal jadwal, paripurna disebut digelar pekan depan, setelah paripurna MPR penetapan wakil presiden dan bersamaan dengan penutupan masa sidang sebelum reses. Tanggal pastinya belum diumumkan.",
+        "Jika disahkan, RUU ini menjadi undang-undang yang mengikat warga, dan dampaknya biasanya baru terasa setelah aturan turunan terbit. Karena itu, yang perlu dipantau bukan hanya hasil paripurna, tetapi juga peraturan pelaksana yang mengatur teknis eksekusi, termasuk metode lain yang disebut RUU, pengawasan, dan pendanaan. Sampai paripurna berlangsung, status RUU masih sebatas disetujui di tingkat komisi, belum menjadi keputusan akhir DPR. Perbedaan versi angka atau tanggal tidak ditemukan di bahan ini, kecuali penyebutan jadwal paripurna yang tetap tanpa tanggal pasti."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR dan apa kewenangannya?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun. Bersama DPD, DPR membentuk MPR.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Sejak kapan RUU ini dibahas?",
+          "a": "Panja membahasnya berdasarkan surat tugas pimpinan tertanggal 24 November 2026, lalu disepakati dibawa ke paripurna untuk disahkan menjadi undang-undang.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261209114642-32-1436673/ruu-pidana-mati-selangkah-lagi-jadi-uu-akan-dibawa-ke-paripurna-dpr"
+          }
+        },
+        {
+          "q": "Kapan dampak sebuah undang-undang biasanya terasa?",
+          "a": "Biasanya setelah aturan turunan terbit, karena keputusan yang mengikat warga itu dijabarkan lebih dulu dalam peraturan pelaksana.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau hasil rapat paripurna DPR dan peraturan pelaksana RUU Tata Cara Pelaksanaan Pidana Mati.",
+      "image": {
+        "url": "assets/c9862a899f.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "RUU Tata Cara Pelaksanaan Pidana Mati ke Paripurna DPR"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261209114642-32-1436673/ruu-pidana-mati-selangkah-lagi-jadi-uu-akan-dibawa-ke-paripurna-dpr",
+          "published_at": "2026-12-09T12:13:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/dpr-dan-pemerintah-sepakat-ruu-pidana-mati-dibawa-ke-paripurna-ieEk",
+          "published_at": "2026-12-09T12:30:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-11-25",
+      "previous_edition": "2026-12-09",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "DPR dan Pemerintah Sepakat RUU Pidana Mati Dibawa ke Paripurna",
+          "url": "https://tirto.id/dpr-dan-pemerintah-sepakat-ruu-pidana-mati-dibawa-ke-paripurna-ieEk",
+          "at": "2026-12-09T12:30:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "RUU Pidana Mati Selangkah Lagi Jadi UU, Akan Dibawa ke Paripurna DPR",
+          "url": "https://www.cnnindonesia.com/nasional/20261209114642-32-1436673/ruu-pidana-mati-selangkah-lagi-jadi-uu-akan-dibawa-ke-paripurna-dpr",
+          "at": "2026-12-09T12:13:50+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_ruu_perumahan_dorong_lahan_neg_4a72",
+      "angle": "Maruarar Sirait menyebut RUU perumahan membuka lahan negara untuk rumah rakyat.",
+      "kicker": "Nasional",
+      "title": "RUU Perumahan Disebut akan Buka Lahan Negara untuk Rakyat",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Menteri PKP Maruarar Sirait menyebut RUU perumahan diarahkan agar lahan negara yang banyak dikuasai pihak ketiga dapat dipakai untuk perumahan masyarakat berpen",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait menyebut rancangan undang-undang perumahan diarahkan agar lahan negara bisa dipakai untuk perumahan rakyat. Dalam keterangan resmi di Jakarta, Kamis, ia mengatakan pembahasan masih berjalan dan detailnya belum final, terutama soal lahan negara dan pembiayaan. Menurutnya, undang-undang itu nanti harus cukup kuat untuk memastikan aset negara benar-benar dipakai bagi kepentingan negara dan rakyat. Ia juga menyoroti keterbatasan lahan serta harga tanah yang tinggi di kawasan perkotaan, yang membuat pembangunan hunian secara horizontal makin sulit dilakukan. Pemerintah menilai optimalisasi tanah negara sebagai salah satu jalan memperluas penyediaan hunian layak dan terjangkau bagi masyarakat berpenghasilan rendah.",
+        "Lahan negara yang dimaksud terutama tanah strategis yang kini ditempati atau dikuasai pihak ketiga, sehingga pemanfaatannya untuk masyarakat dinilai belum optimal. Maruarar menyebut cukup banyak tanah negara strategis yang sudah berada di tangan pihak lain, dan ia bahkan meminta dukungan publik lewat doa agar undang-undang yang dihasilkan benar-benar kuat. Karena itu, ia berharap aturan baru bisa menjadi dasar agar aset tersebut dipakai untuk kepentingan publik. Yang belum jelas dari bahan yang ada adalah daftar lokasi, luas, maupun status hukum tanah yang akan dibuka. Pemerintah juga belum merinci skema mana yang lebih dulu dijalankan, apakah lewat pemerintah, badan usaha milik negara, atau pihak swasta.",
+        "Penerima manfaat yang disebut adalah masyarakat berpenghasilan rendah, khususnya di kawasan perkotaan. Pemerintah menyatakan pemanfaatan tanah negara akan dijalankan lewat berbagai skema pembangunan, baik oleh pemerintah, BUMN, maupun swasta, dengan tetap mengutamakan kepentingan masyarakat. Maruarar menegaskan penyediaan perumahan adalah ekosistem besar yang tidak bisa dikerjakan satu pihak saja, sehingga dibutuhkan kolaborasi lintas kementerian dan lembaga, sektor perbankan, lembaga keuangan, serta swasta. Namun bahan tidak memuat kriteria rinci calon penerima, misalnya batas penghasilan, cara pendataan, atau apakah rumah yang dibangun nantinya disewakan maupun dimiliki.",
+        "Soal proses legislasi, pembahasan RUU ini berlangsung bersama Badan Legislasi DPR RI dan belum tuntas. Maruarar hanya menyampaikan bahwa detail masih terus dibahas, tanpa menyebut jadwal pengesahan, tahapan berikutnya, atau nomor urut RUU dalam daftar prioritas. Bahan yang ada juga tidak memuat kritik atau kekhawatiran dari pihak di luar pemerintah, sehingga belum bisa diuraikan. Kekhawatiran yang tersurat justru datang dari menteri sendiri, yakni soal tanah negara strategis yang telah dikuasai pihak lain. Karena itu, tanggapan DPR, pengembang, maupun kelompok masyarakat terhadap rencana ini masih belum tersedia dan baru akan terlihat pada pembahasan lanjutan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Maruarar Sirait dan sejak kapan ia menjabat?",
+          "a": "Ia politikus Indonesia yang pernah menjadi anggota DPR RI dari fraksi PDI-P, lalu bergabung dengan Gerindra dan mendukung Prabowo Subianto–Gibran Rakabuming Raka pada Pilpres 2024. Ia dilantik sebagai Menteri Perumahan dan Kawasan Permukiman pada 21 Oktober 2024 dalam Kabinet Merah Putih.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Maruarar_Sirait"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud RUU perumahan dalam pemberitaan ini?",
+          "a": "Rancangan undang-undang perumahan yang menurut pemberitaan Antara diarahkan agar lahan negara dapat dimanfaatkan untuk perumahan rakyat; rincian isi pasalnya belum diumumkan.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5911011/menteri-pkp-ruu-perumahan-dorong-lahan-negara-untuk-perumahan-rakyat"
+          }
+        },
+        {
+          "q": "Apa itu Kementerian PKP?",
+          "a": "Kementerian Perumahan dan Kawasan Permukiman, kementerian yang dipimpin Maruarar Sirait sejak 21 Oktober 2024 dan menjadi pihak yang mendorong kebijakan perumahan dalam pemberitaan ini.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Maruarar_Sirait"
+          }
+        }
+      ],
+      "action": "Pantau pembahasan RUU perumahan bersama Baleg DPR dan cek apakah rincian lahan serta penerima manfaat akhirnya dipublikasikan.",
+      "image": {
+        "url": "assets/73ee8fb859.webp",
+        "credit": "republika.co.id",
+        "alt": "RUU Perumahan Disebut akan Buka Lahan Negara untuk Rakyat"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpssfe3030000/menteri-pkp-ruu-perumahan-dorong-pemanfaatan-lahan-negara-untuk-rakyat",
+          "published_at": "2026-12-10T04:45:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5911011/menteri-pkp-ruu-perumahan-dorong-lahan-negara-untuk-perumahan-rakyat",
+          "published_at": "2026-12-10T04:32:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-10",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Menteri PKP: RUU Perumahan Dorong Pemanfaatan Lahan Negara untuk Rakyat",
+          "url": "https://news.republika.co.id/berita/tpssfe3030000/menteri-pkp-ruu-perumahan-dorong-pemanfaatan-lahan-negara-untuk-rakyat",
+          "at": "2026-12-10T04:45:14+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Menteri PKP: RUU perumahan dorong lahan negara untuk perumahan rakyat",
+          "url": "https://www.antaranews.com/berita/5911011/menteri-pkp-ruu-perumahan-dorong-lahan-negara-untuk-perumahan-rakyat",
+          "at": "2026-12-10T04:32:27+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_konser_bts_dan_target_rp900_mi_8ebb",
+      "angle": "Gubernur DKI memperkirakan Rp900 miliar berputar dari tiga hari konser BTS di GBK.",
+      "kicker": "Budaya",
+      "title": "Pramono Sebut Konser BTS Tiga Hari Bisa Putar Rp900 Miliar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pramono Anung memperkirakan konser BTS selama tiga hari di Jakarta menghasilkan perputaran ekonomi hingga Rp900 miliar.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Gubernur DKI Jakarta Pramono Anung memperkirakan konser BTS selama tiga hari di Jakarta dapat menghasilkan perputaran ekonomi hingga Rp900 miliar. Angka itu ia sampaikan di Jakarta Utara, Rabu (9/12), dengan hitungan lebih dari Rp300 miliar per hari. \"Setiap hari dampak ekonominya itu lebih dari Rp300 miliar. Sehingga kalau tiga hari, kurang lebih Rp900 miliar,\" ujar Pramono, dikutip CNN Indonesia. Proyeksi yang sama dilaporkan Liputan6. Angka itu disebut sebagai perkiraan dampak ekonomi, bukan hasil hitungan resmi yang sudah diterbitkan; dasar penghitungannya tidak dijelaskan dalam bahan yang tersedia.",
+        "Konser dijadwalkan berlangsung pada 26, 27, dan 29 Desember mendatang di Stadion Utama Gelora Bung Karno, Jakarta Pusat. Karena tanggalnya melompati 28 Desember, tiga hari konser itu tidak berurutan, dan bahan tidak menjelaskan alasan jeda tersebut. Yang disebut justru soal tiket: penjualan habis dalam waktu kurang dari satu jam. \"Dalam waktu satu jam sold out semua tiket, satu jam, bahkan kurang,\" kata Pramono. Harga tiket, kapasitas total stadion, dan jumlah tiket yang dijual tiap hari tidak disebutkan dalam bahan.",
+        "Menurut Pramono, sekitar 15 ribu penonton setiap hari adalah penonton asing. Pembeli tiket disebut tidak hanya berasal dari Indonesia, melainkan juga dari mancanegara. Ia membandingkannya dengan pengalaman lama, ketika penggemar di Jakarta harus terbang ke Singapura untuk menonton BTS. Pramono mengaku delapan tahun lalu ikut ke Singapura menemani anaknya. \"Dulu Singapura itu merasa jagoan bahwa BTS hanya bisa main di Singapura,\" ujarnya. Kini, kata dia, konser itu bisa digelar di Jakarta selama tiga hari.",
+        "Pemprov DKI menyatakan mendukung penyelenggaraan konser, antara lain dengan memperpanjang waktu operasional transportasi umum. \"Kita atur sampai dengan konser selesai,\" tutur Pramono, agar penonton mudah naik transportasi publik. Ia juga menyebut konser lain di Jakarta, seperti Kanye West atau Ye pada Oktober lalu, Guns N' Roses, dan My Chemical Romance, sebagai contoh Jakarta yang terbuka. Secara terpisah, Tirto memberitakan Pramono memastikan Car Free Day tetap digelar saat konser BTS dan memilih warna ungu untuk ornamen penyambutan, tanpa merinci lokasi pemasangannya.",
+        "Yang belum jelas: dasar penghitungan Rp900 miliar, harga tiket, kapasitas penonton, serta jumlah tiket per hari. Bahan juga tidak menyebut apakah angka itu hasil kajian resmi Pemprov atau perkiraan lisan gubernur. Soal penonton asing, tidak ada rincian negara asal maupun metode penghitungan 15 ribu orang per hari. Langkah berikutnya, bahan hanya menyebut dukungan perpanjangan jam transportasi publik dan ornamen penyambutan; belum ada keterangan tertulis soal rekayasa lalu lintas di sekitar GBK. Angka dan tanggal di atas berasal dari keterangan Pramono yang dilaporkan media pada 9 Desember."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Pramono Anung dalam pemberitaan ini?",
+          "a": "Gubernur DKI Jakarta yang menyampaikan perkiraan dampak ekonomi konser BTS; semua bahan menyebut jabatan tersebut.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261209114614-92-1436672/pramono-ramal-dampak-konser-bts-di-jakarta-tembus-rp900-m-dalam-3-hari"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dampak atau perputaran ekonomi?",
+          "a": "Istilah yang dipakai bahan untuk nilai kegiatan ekonomi di sekitar konser; bahan tidak merinci komponen belanja yang dihitung.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261209114614-92-1436672/pramono-ramal-dampak-konser-bts-di-jakarta-tembus-rp900-m-dalam-3-hari"
+          }
+        },
+        {
+          "q": "Di mana konser BTS digelar?",
+          "a": "Stadion Utama Gelora Bung Karno, Jakarta Pusat, menurut keterangan gubernur yang dilaporkan media.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261209114614-92-1436672/pramono-ramal-dampak-konser-bts-di-jakarta-tembus-rp900-m-dalam-3-hari"
+          }
+        }
+      ],
+      "action": "Cek jadwal transportasi umum sebelum berangkat ke area GBK pada 26, 27, atau 29 Desember.",
+      "image": {
+        "url": "assets/7b21ec2664.webp",
+        "credit": "liputan6.com",
+        "alt": "Pramono Sebut Konser BTS Tiga Hari Bisa Putar Rp900 Miliar"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8351163/pramono-targetkan-rp-900-m-dari-konser-bts",
+          "published_at": "2026-12-09T12:40:23+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261209114614-92-1436672/pramono-ramal-dampak-konser-bts-di-jakarta-tembus-rp900-m-dalam-3-hari",
+          "published_at": "2026-12-09T12:15:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/pramono-pastikan-cfd-tetap-digelar-saat-bts-tampil-di-jakarta-ieFK",
+          "published_at": "2026-12-09T19:55:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-10",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Pramono Pastikan CFD Tetap Digelar saat BTS Tampil di Jakarta",
+          "url": "https://tirto.id/pramono-pastikan-cfd-tetap-digelar-saat-bts-tampil-di-jakarta-ieFK",
+          "at": "2026-12-09T19:55:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Pramono Targetkan Rp 900 M dari Konser BTS",
+          "url": "https://www.liputan6.com/news/read/8351163/pramono-targetkan-rp-900-m-dari-konser-bts",
+          "at": "2026-12-09T12:40:23+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Pramono Ramal Dampak Konser BTS di Jakarta Tembus Rp900 M dalam 3 Hari",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261209114614-92-1436672/pramono-ramal-dampak-konser-bts-di-jakarta-tembus-rp900-m-dalam-3-hari",
+          "at": "2026-12-09T12:15:07+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_10",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah Hari Ini: Anggaran IKN hingga Gibran di PBB",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada edisi 10 Desember 2026, tiga klaim yang beredar diperiksa dan seluruhnya dinyatakan salah oleh TurnBackHoax. Klaim pertama menyebut Prabowo memangkas anggaran IKN karena tidak berminat memindahkan ibu kota. Klaim kedua berupa video berjudul \"Ribuan pendatang di tanah papua pulang kampung\". Klaim ketiga menyebut Gibran Rakabuming Raka bakal dilantik jadi Dewan Penasehat PBB.",
+        "Pola yang terlihat bukan satu jenis kekeliruan. Pada klaim anggaran IKN, pemangkasan anggaran Otorita IKN pada 2025 memang ada, tetapi kebijakan itu bagian dari efisiensi belanja negara, bukan soal minat memindahkan ibu kota. Pada video Papua, materi yang disebarkan sudah beredar sebelumnya pada 2025, sehingga tidak berkaitan dengan kerusuhan yang oleh artikel digambarkan situasinya sudah kondusif. Pada klaim Gibran, tidak ditemukan informasi valid yang menyebut pelantikan itu.",
+        "Sebaiknya periksa tanggal dan sumber asli sebelum meneruskan pesan, terutama untuk video lama yang diberi konteks baru. Untuk klaim jabatan atau kebijakan, cari keterangan resmi; ketiadaan informasi valid sudah cukup menjadi alasan menahan penyebaran."
+      ],
+      "action": "Periksa tanggal dan sumber asli sebelum meneruskan klaim, video, atau kabar jabatan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-10",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Prabowo Pangkas Anggaran IKN karena Tak Minat Pindahkan Ibu Kota",
+          "verdict": "salah",
+          "reason": "Memang ada kebijakan pengurangan atau pemangkasan anggaran untuk Otorita Ibu Kota Nusantara (IKN) pada 2025, namun kebijakan itu merupakan bagian dari kebijakan efisiensi belanja negara.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37670-salah-prabowo-pangkas-anggaran-ikn-karena-tak-minat-pindahkan-ibu-kota"
+        },
+        {
+          "claim": "Video \"Ribuan pendatang di tanah papua pulang kampung\"",
+          "verdict": "salah",
+          "reason": "Video yang disebarkan sudah beredar sebelumnya pada tahun 2025 lalu, sehingga tidak berkaitan dengan kerusuhan di Papua yang per artikel disusun situasinya sudah kondusif.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37671-salah-video-ribuan-pendatang-di-tanah-papua-pulang-kampung"
+        },
+        {
+          "claim": "Gibran Rakabuming Raka Bakal Dilantik Jadi Dewan Penasehat PBB",
+          "verdict": "salah",
+          "reason": "Tidak ditemukan informasi valid yang menyebutkan Gibran Rakabuming Raka dilantik menjadi Penasihat PBB.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37653-salah-gibran-rakabuming-raka-bakal-dilantik-jadi-dewan-penasehat-pbb"
+        }
+      ],
+      "pattern": "Rekaman lama diberi konteks baru, sementara klaim lain menempelkan alasan yang salah pada kebijakan yang benar-benar ada."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_anggaran_kebudayaan_dari_dak_2441",
+      "angle": "Fadli Zon minta daerah tak pangkas anggaran kebudayaan usai terima DAK pusat.",
+      "kicker": "Satu hal baik",
+      "title": "Menbud Fadli Zon Minta Daerah Tak Pangkas Anggaran Kebudayaan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Fadli Zon meminta pemerintah daerah tidak mengurangi anggaran kebudayaan setelah menerima DAK dari Kementerian Kebudayaan.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-10T05:46:10+07:00"
+      },
+      "body": [
+        "Menteri Kebudayaan Fadli Zon meminta pemerintah daerah tidak memangkas anggaran kebudayaan saat menerima Dana Alokasi Khusus (DAK) dari Kementerian Kebudayaan. Permintaan itu disampaikan dalam kegiatan Apresiasi Warisan Budaya Indonesia 2026 di Jakarta pada Rabu malam, 9 Desember, seperti diberitakan Antara dan Republika. Fadli menjabat Menteri Kebudayaan sejak 21 Oktober 2024. Dalam kesempatan itu ia menyapa langsung Gubernur, Wakil Gubernur, Sekretaris Daerah, hingga Kepala Dinas yang hadir. Menurut pemberitaan kedua media, ia menegaskan dana yang semestinya dialokasikan untuk taman budaya atau museum provinsi tidak boleh dikurangi lalu dialihkan ke keperluan lain setelah DAK masuk. Ia justru mendorong anggaran kebudayaan ditambah, bukan sekadar dipertahankan.",
+        "Fadli menyampaikan permintaan itu sebagai ajakan, bukan aturan tertulis. \"Kita berharap Pak Gubernur, Wakil Gubernur, Pak Sekda, Kepala Dinas, tolonglah juga anggaran kebudayaan kita ini jangan dikurangi ketika datang DAK dari Kementerian Kebudayaan,\" katanya seperti dikutip Antara dan Republika. Ia menjelaskan tim penilai DAK ikut mencatat komitmen daerah tersebut. Catatan itu, menurut Fadli, akan menentukan besaran dana yang diberikan dan apakah dana itu layak disalurkan. Karena itu ia menyebut komitmen bersama antara pusat dan daerah sebagai syarat pemajuan kebudayaan. Belum ada penjelasan rinci soal bagaimana penilaian itu dilakukan atau apakah ada konsekuensi bagi daerah yang tetap memangkas anggarannya.",
+        "Pemerintah pusat, kata Fadli, telah menyalurkan stimulus nonfisik berupa kegiatan kepada pemerintah provinsi serta kabupaten dan kota untuk taman budaya dan museum. Secara fisik, tahun ini berjalan revitalisasi atas direktif Presiden Prabowo Subianto terhadap lebih dari 240 penerima. Penerimanya meliputi situs cagar budaya, taman budaya, museum provinsi, istana, keraton, serta sanggar dan komunitas, antara lain Istana Maimun, Keraton Surakarta, masjid, gereja, candi, dan wihara yang telah menjadi cagar budaya. Fadli juga mendorong museum daerah menjadikan Museum Nasional sebagai tolok ukur dan bertransformasi menjadi Badan Layanan Umum Daerah, sumber Penerimaan Negara Bukan Pajak, atau sumber pendapatan daerah. Dasar kolaborasinya, menurutnya, adalah Undang-Undang Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan.",
+        "Yang belum jelas dari pemberitaan ini adalah angka. Tidak disebut berapa nilai DAK yang dialokasikan, daerah mana saja yang dinilai, maupun besaran anggaran kebudayaan yang dipangkas. Kedua media juga tidak memuat tanggapan pemerintah daerah atas permintaan tersebut, sehingga belum diketahui apakah ada daerah yang menolak atau justru menambah anggarannya. Antara dan Republika sama-sama menyebut lebih dari 240 penerima revitalisasi tanpa merinci sebarannya, dan tidak ada selisih angka atau tanggal yang mencolok di antara keduanya. Langkah berikutnya bergantung pada hasil penilaian tim DAK; sampai itu diumumkan, permintaan Fadli masih berupa imbauan, bukan keputusan yang mengikat."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Fadli Zon?",
+          "a": "Politikus dan sejarawan yang menjabat Menteri Kebudayaan sejak 21 Oktober 2024; sebelumnya Wakil Ketua DPR periode 2014–2019.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Fadli_Zon"
+          }
+        },
+        {
+          "q": "Apa itu Kabinet Merah Putih?",
+          "a": "Kabinet pemerintahan Presiden Prabowo Subianto, tempat Fadli Zon menjabat Menteri Kebudayaan sejak 21 Oktober 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Fadli_Zon"
+          }
+        },
+        {
+          "q": "Apa inti laporan soal permintaan ini?",
+          "a": "Laporan Antara yang dikutip Republika menyebut Fadli Zon meminta pemerintah daerah tidak mengurangi anggaran kebudayaan saat menerima DAK.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5910995/menbud-ingatkan-pemda-tidak-kurangi-anggaran-kebudayaan-dari-dak"
+          }
+        }
+      ],
+      "action": "Cek alokasi DAK kebudayaan di daerahmu dan tanyakan ke DPRD apakah anggaran taman budaya atau museum dipangkas.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpsksg7930000/menbud-fadli-zon-minta-pemda-tak-kurangi-anggaran-kebudayaan-saat-terima-dak",
+          "published_at": "2026-12-10T02:00:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5910995/menbud-ingatkan-pemda-tidak-kurangi-anggaran-kebudayaan-dari-dak",
+          "published_at": "2026-12-10T01:46:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-10T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-10",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Menbud Fadli Zon Minta Pemda Tak Kurangi Anggaran Kebudayaan Saat Terima DAK",
+          "url": "https://news.republika.co.id/berita/tpsksg7930000/menbud-fadli-zon-minta-pemda-tak-kurangi-anggaran-kebudayaan-saat-terima-dak",
+          "at": "2026-12-10T02:00:16+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Menbud ingatkan pemda tidak kurangi anggaran kebudayaan dari DAK",
+          "url": "https://www.antaranews.com/berita/5910995/menbud-ingatkan-pemda-tidak-kurangi-anggaran-kebudayaan-dari-dak",
+          "at": "2026-12-10T01:46:32+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
