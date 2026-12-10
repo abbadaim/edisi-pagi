@@ -1,0 +1,930 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-11",
+  "scope": "nasional",
+  "published_at": "2026-12-11T00:06:47+07:00",
+  "coverage": {
+    "from": "2026-12-10T00:06:47+07:00",
+    "to": "2026-12-11T00:06:47+07:00"
+  },
+  "generated_at": "2026-12-11T00:06:47+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 20,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_sidang_paripurna_pemilihan_wap_cc05",
+      "angle": "Paripurna MPR 11 Desember: pemilihan sampai pelantikan wapres, hasil belum ada.",
+      "kicker": "Nasional",
+      "title": "MPR Dijadwalkan Gelar Paripurna Pemilihan dan Pelantikan Wapres",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Paripurna MPR dijadwalkan pada Jumat, 11 Desember, dengan agenda pemilihan, penetapan, dan pelantikan wakil presiden.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "MPR dijadwalkan menggelar sidang paripurna pada Jumat, 11 Desember, dengan agenda pemilihan, penetapan, dan pelantikan wakil presiden. Jadwal itu muncul dalam laporan CNN Indonesia yang dipublikasikan Kamis sore, 10 Desember, atau sehari sebelum acara berlangsung. Sampai bahan ini disusun, belum ada satu pun laporan yang menyebut siapa yang akan atau telah terpilih. Artinya, yang bisa dipastikan baru soal jadwal dan bentuk acaranya, bukan hasilnya. Pembaca yang mencari nama pejabat nomor dua pada hari ini belum akan menemukannya di bahan yang tersedia.",
+        "Laporan yang sama menyebut paripurna memuat tiga tahap yang disebut berlangsung berurutan: pemilihan, penetapan, lalu pelantikan. Ketiganya dirangkum dalam satu keterangan, tanpa penjelasan teknis mengenai bagaimana pemilihan dijalankan. Tidak ada keterangan apakah pemilihan dilakukan lewat pemungutan suara, musyawarah, atau mekanisme lain; juga tidak disebut berapa anggota yang hadir dan bagaimana kuorumnya. Karena itu, gambaran mengenai jalannya paripurna masih sangat garis besar. Yang dapat dikatakan, acara itu dirancang sebagai satu rangkaian, bukan tiga forum terpisah pada hari berbeda.",
+        "Bahan juga tidak menjelaskan mengapa pemilihan wakil presiden digelar sekarang. Latar yang tersedia hanya menyebut bahwa jabatan wakil presiden RI telah diisi sejak 2024 oleh seorang mantan wali kota Surakarta yang juga pengusaha dan putra Presiden Joko Widodo. Latar itu tidak menyebut nama dan tidak mengaitkannya dengan paripurna 11 Desember. Tanpa penjelasan resmi, hubungan antara jabatan yang sedang diisi dan pemilihan baru ini belum bisa disimpulkan. Sebaiknya pembaca tidak mengisi kekosongan itu dengan dugaan, karena alasan pemilihan belum diumumkan dalam bahan.",
+        "Pertanyaan pertama soal siapa yang terpilih belum bisa dijawab. Tidak ada nama calon, tidak ada keterangan tentang pencalonan, dan tidak ada pengumuman hasil. Sejumlah laporan hari itu justru membahas hal lain, seperti peluncuran program perlindungan sosial digital di Kementerian Sosial. Ketiadaan nama itu bukan berarti tidak ada calon, melainkan bahwa bahan yang tersedia memang disusun sebelum paripurna digelar. Pembaca perlu menunggu pengumuman resmi atau laporan seusai sidang untuk mengetahui nama wakil presiden yang ditetapkan.",
+        "Begitu pula soal perolehan suara. Bahan tidak memuat angka apa pun, baik jumlah suara tiap calon, jumlah anggota yang memilih, maupun selisih hasil. Tidak ada pula keterangan apakah pemilihan akan dilakukan secara terbuka atau tertutup. Karena angka-angka itu belum ada, artikel ini tidak bisa membandingkan kekuatan politik masing-masing pihak. Jika nanti hasilnya diumumkan, angka perolehan suara akan menjadi rujukan utama untuk menilai seberapa kuat dukungan terhadap wakil presiden terpilih. Untuk sekarang, bagian itu masih kosong dan belum diumumkan.",
+        "Kemunculan kata penetapan di samping pemilihan perlu dibaca hati-hati. Kata itu dapat dibaca sebagai penanda bahwa hasil pemungutan suara akan disahkan dalam forum yang sama, meski bahan tidak menjelaskan apakah ada lebih dari satu calon. Bisa juga kata itu hanya menggambarkan tahap administratif setelah pemilihan selesai. Tanpa tata tertib atau keterangan resmi, dua kemungkinan itu belum bisa dibedakan. Yang jelas, laporan menyebut ketiga tahap itu sebagai satu paket acara, bukan proses terpisah yang berlangsung berminggu-minggu.",
+        "Satu-satunya suara jelang acara datang dari tirto.id. Dalam kutipan itu, Amran mengaku tegang dan menyamakan perasaannya dengan Presiden Prabowo Subianto yang disebut menunggu pemilihan wakil presiden oleh MPR. Bahan tidak menyebut jabatan atau lembaga Amran, sehingga namanya hanya bisa dikaitkan dengan media yang mengutipnya. Kalimat itu juga tidak menjelaskan posisinya dalam paripurna. Karena itu, kutipan tersebut lebih tepat dibaca sebagai suasana menjelang acara, bukan sebagai petunjuk hasil atau dukungan politik.",
+        "Presiden Prabowo Subianto dijadwalkan menghadiri pelantikan wakil presiden baru di MPR sebelum bertolak ke Miami, Amerika Serikat, untuk menghadiri KTT . Urutan itu disebut dalam laporan Liputan6. Bahan tidak menyebut jam keberangkatan maupun jam acara di MPR, jadi tidak bisa dihitung berapa jeda antara keduanya. Yang jelas, dua agenda itu disebut berurutan pada hari yang sama. Pembaca perlu berhati-hati membaca urutan ini sebagai kepastian waktu, karena rincian jam dan lokasi belum diumumkan.",
+        "Di sisi lain, Menko PMK Sugiono disebut tetap menjalankan tugasnya menjelang paripurna. Menurut laporan CNN Indonesia, ia tiba sekitar pukul 14.45 WIB, mengenakan kemeja putih lengan panjang dan songkok hitam, lalu disambut Menteri Sosial Saifullah Yusuf atau Gus Ipul. Dalam laporan yang sama, ia disebut menyalami Menko PMK Muhaimin Iskandar, sementara laporan lain menyebut Sugiono sendiri sebagai Menko PMK. Perbedaan penyebutan jabatan itu belum dijelaskan. Kehadirannya menunjukkan agenda pemerintahan lain tetap berjalan menjelang paripurna.",
+        "Hari itu memang padat. Presiden Prabowo tiba di Gedung Aneka Bhakti Kementerian Sosial, Jakarta Pusat, sekitar pukul 15.45 WIB, disambut Menteri Sosial Saifullah Yusuf dan sejumlah menteri lain. Ia lalu meresmikan Perlindungan Sosial Digital, sistem yang disebut mempercepat pengajuan dan pencairan bantuan sosial. Program itu digambarkan sebagai layanan terintegrasi berbasis infrastruktur publik digital yang menghubungkan data lintas instansi. Rangkaian ini penting sebagai konteks: paripurna bukan satu-satunya agenda negara pada 10–11 Desember, dan perhatian pemerintah hari itu juga tercurah ke agenda lain.",
+        "Pola pemberitaan 10 Desember memperlihatkan ketimpangan. Dari delapan artikel berita yang tersedia, hanya tiga yang menyebut paripurna; sisanya membahas peluncuran program perlindungan sosial. Presiden memang memberikan apresiasi kepada Kementerian Sosial dalam acara itu, dan kehadirannya disorot beberapa media. Akibatnya, informasi soal paripurna tersebar di celah-celah laporan acara lain. Pembaca yang hanya membaca satu artikel berisiko melewatkan jadwal penting ini, atau sebaliknya, mengira paripurna sudah selesai karena judulnya menyebut pemilihan.",
+        "Untuk memahami arti paripurna, latar yang tersedia menjelaskan bahwa MPR adalah lembaga negara yang terdiri dari anggota DPR dan DPD, yang dipilih melalui pemilihan umum. Catatan itu menyebut MPR berperan sebagai pemegang kekuasaan tertinggi dalam sistem ketatanegaraan, terutama pada era sebelum amandemen UUD 1945. Namun catatan tersebut tidak menguraikan wewenang MPR setelah amandemen, dan tidak menjelaskan dasar pemilihan wakil presiden pada 2026. Karena itu, penjelasan mengenai dasar konstitusional acara ini masih perlu dilengkapi dari sumber resmi.",
+        "Sejumlah pertanyaan prosedural masih terbuka. Bahan tidak menyebut berapa anggota MPR yang berhak hadir, apakah sidang terbuka untuk pers, dan bagaimana suara dihitung. Tidak ada keterangan pula soal siapa yang memimpin sidang atau bagaimana pencalonan diajukan. Laporan hanya menyebut tiga kata kunci: pemilihan, penetapan, pelantikan. Rincian teknis seperti itu biasanya diatur dalam tata tertib yang tidak disertakan dalam bahan. Pembaca yang ingin mengikuti jalannya acara sebaiknya mencari dokumen tata tertib atau siaran resmi MPR, bukan bersandar pada laporan singkat.",
+        "Soal tugas yang menanti wakil presiden terpilih, bahan tidak memuat uraian apa pun. Tidak ada daftar kewenangan, tidak ada program prioritas, dan tidak ada pernyataan calon mengenai rencananya. Latar yang tersedia hanya menjelaskan sifat keputusan pemerintah atau DPR yang mengikat warga, mulai dari undang-undang sampai peraturan menteri, dan dampaknya biasanya terasa setelah aturan turunan terbit. Penjelasan itu tidak secara khusus membahas tugas wakil presiden. Karena itu, bagian ini harus dinyatakan belum tersedia, bukan diisi dengan dugaan mengenai pembagian kerja.",
+        "Pelantikan dijadwalkan pada Jumat, 11 Desember. Itu keterangan yang paling konsisten di bahan: satu laporan menyebut paripurna digelar Jumat 11 Desember besok, dan laporan lain menyebut Presiden menghadiri pelantikan sebelum ke Miami. Bahan tidak menyebut jam pasti maupun lokasi rinci selain bahwa acara berlangsung di MPR. Satu perbedaan perlu dicatat: satu laporan menyebut tiga agenda sekaligus, sementara laporan lain hanya menyebut pelantikan, sehingga urutan acara belum sepenuhnya jelas. Perbedaan itu belum dijelaskan oleh sumber mana pun.",
+        "Setelah paripurna, ada beberapa hal yang layak dipantau. Pertama, nama wakil presiden yang ditetapkan dan bagaimana ia diperkenalkan. Kedua, angka perolehan suara jika pemilihan dilakukan lewat pemungutan suara. Ketiga, apakah Presiden Prabowo benar-benar hadir seperti yang dijadwalkan, mengingat ia disebut langsung bertolak ke Miami. Keempat, penjelasan resmi mengenai alasan pemilihan ini digelar. Tanpa keempat hal itu, laporan tentang paripurna hanya akan berhenti pada jadwal, bukan pada maknanya bagi pembaca.",
+        "Yang juga belum jelas adalah apakah paripurna disiarkan langsung dan apakah hasilnya bisa diketahui pada hari yang sama. Bahan tidak menyebut durasi acara, jumlah tamu, atau ada tidaknya konferensi pers sesudahnya. Untuk acara sebesar ini, keterangan seperti itu biasanya menyusul, tetapi belum tersedia saat artikel disusun. Pembaca sebaiknya memeriksa kanal resmi MPR dan laporan wartawan di lokasi, karena bahan hari ini hanya memuat persiapan.",
+        "Semua laporan berita yang menjadi bahan artikel ini bertanggal 10 Desember, sehari sebelum acara. Isinya karena itu adalah persiapan, bukan hasil. Pola pemberitaan seperti ini rawan dibaca keliru: judul yang menyebut pemilihan wakil presiden bisa disangka sudah selesai, padahal baru dijadwalkan. Penting membedakan antara akan digelar, sedang berlangsung, dan telah ditetapkan, karena ketiganya punya konsekuensi berbeda. Artikel ini berhenti pada tahap pertama dan akan berubah ketika hasil resmi diumumkan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu MPR?",
+          "a": "Lembaga negara yang terdiri dari anggota DPR dan DPD; latar bahan menyebutnya pemegang kekuasaan tertinggi dalam sistem ketatanegaraan, terutama pada era sebelum amandemen UUD 1945.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Majelis_Permusyawaratan_Rakyat_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Siapa wakil presiden yang menjabat sejak 2024?",
+          "a": "Latar bahan menyebut seorang mantan wali kota Surakarta dan pengusaha, putra Presiden Joko Widodo; namanya tidak dicantumkan dalam bahan.",
+          "source": {
+            "outlet": "Wapres RI",
+            "url": "https://www.wapresri.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud keputusan pemerintah atau DPR yang mengikat warga?",
+          "a": "Latar bahan menjelaskan keputusan itu mencakup undang-undang sampai peraturan menteri, dan dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi MPR soal nama dan perolehan suara wapres terpilih sebelum menyimpulkan hasilnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8351834/prabowo-ke-miami-usai-pemilihan-wapres",
+          "published_at": "2026-12-10T12:16:50+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/amran-sulaiman-akui-deg-degan-jelang-pemilihan-wapres-ieGN",
+          "published_at": "2026-12-10T11:37:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261210154603-32-1437264/jelang-pemilihan-wapres-sugiono-dampingi-prabowo-ke-acara-perlinsos",
+          "published_at": "2026-12-10T15:56:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8792099/momen-prabowo-disambut-lagu-kerja-cepat-pasal-34-di-kemensos",
+          "published_at": "2026-12-10T16:12:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/10/337/3259138/prabowo-luncurkan-perlindungan-sosial-digital-di-kemensos",
+          "published_at": "2026-12-10T17:44:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Paripurna MPR 11 Desember disebut menjadwalkan pemilihan sampai pelantikan wapres, namun hasil dan perolehan suaranya belum ada dalam bahan.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Prabowo Luncurkan Perlindungan Sosial Digital di Kemensos",
+          "url": "https://news.okezone.com/read/2026/12/10/337/3259138/prabowo-luncurkan-perlindungan-sosial-digital-di-kemensos",
+          "at": "2026-12-10T17:44:34+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Momen Prabowo Disambut Lagu 'Kerja Cepat Pasal 34' di Kemensos",
+          "url": "https://news.detik.com/berita/d-8792099/momen-prabowo-disambut-lagu-kerja-cepat-pasal-34-di-kemensos",
+          "at": "2026-12-10T16:12:01+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo ke Miami Usai Pemilihan Wapres",
+          "url": "https://www.liputan6.com/news/read/8351834/prabowo-ke-miami-usai-pemilihan-wapres",
+          "at": "2026-12-10T12:16:50+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Amran Sulaiman Akui Deg-degan Jelang Pemilihan Wapres",
+          "url": "https://tirto.id/amran-sulaiman-akui-deg-degan-jelang-pemilihan-wapres-ieGN",
+          "at": "2026-12-10T11:37:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_revisi_uu_ham_masuk_surpres_7f20",
+      "angle": "Prabowo disebut meneken surpres revisi UU HAM; Pigai janjikan penguatan Komnas HAM.",
+      "kicker": "Nasional",
+      "title": "Revisi UU HAM Disebut Masuk Surpres, Kini Menunggu DPR",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pigai mengatakan Presiden Prabowo sudah menandatangani surat presiden revisi UU HAM dan mengirimkannya kepada DPR.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "Menteri Hak Asasi Manusia Natalius Pigai mengatakan Presiden Prabowo Subianto sudah menandatangani surat presiden tentang revisi Undang-Undang Hak Asasi Manusia. Menurut Pigai, surat itu langsung dikirim kepada Ketua DPR agar revisi yang disebutnya mandek 27 tahun bisa dibahas dalam tempo sesingkat-singkatnya. Pernyataan itu disampaikan pada Puncak Peringatan Hari HAM Sedunia ke-78 tahun 2026 di Balai Kartini, Jakarta, Kamis (10/12). Sampai berita ini disusun, belum ada keterangan resmi dari DPR maupun Istana mengenai isi surat tersebut; status pembahasannya di parlemen belum jelas.",
+        "Menurut Pigai, revisi tidak hanya mengatur hak asasi manusia semata. Undang-undang itu juga akan mengaitkan HAM dengan bidang korupsi, lingkungan, pembangunan, dan teknologi informasi. Ia menyebut akan ditegakkan konsep business and human rights protection, dengan sertifikasi HAM bagi perusahaan hingga manajer agar mencegah pelanggaran. Pigai beralasan perusahaan dan industri termasuk pihak yang paling banyak dilaporkan ke Kementerian HAM dan Komnas HAM, dan ia ingin perlindungan hukum bagi para pelapor dari kalangan buruh diperkuat. Rincian pasal dan rumusan norma dalam draf revisi belum dijelaskan.",
+        "Soal kewenangan lembaga HAM, pemberitaan menyebut revisi akan memperkuat wewenang Komnas HAM. Menurut Pigai, Komnas HAM akan memperoleh sejumlah kewenangan tambahan, mulai dari pemanggilan paksa dan seterusnya. Namun kutipan berita yang tersedia terputus pada kata itu, sehingga daftar lengkap kewenangan baru tersebut belum dapat dipastikan. Bahan juga tidak menyebut penguatan kewenangan bagi lembaga bernama Dewan HAM di dalam negeri. Yang disebut Pigai adalah upayanya mendorong Indonesia menjadi Presiden Dewan HAM PBB; ia mengaku meminta izin Menteri Luar Negeri, lalu mengklaim menang voting 37 suara berbanding tujuh.",
+        "Tidak ada penjelasan eksplisit mengapa surpres itu baru terbit sekarang. Pigai hanya menyebut revisi dilakukan setelah undang-undang berlaku 27 tahun dan selama itu pembahasannya mandek. Momentumnya bertepatan dengan peringatan Hari HAM Sedunia, tempat pengumuman itu disampaikan. Pigai berharap banyak pihak ikut memberi masukan penyusunan, dan menyebut Komnas HAM, Komnas Perempuan, aktivis, serta civil society akan dilibatkan. Ia juga menyebut sejumlah nama yang diajak menyusun, seperti Haris Azhar, Rocky Gerung, Makarim Wibisono, dan Jimly Asshiddiqie; jabatan masing-masing tidak dijelaskan dalam bahan.",
+        "Kritik dari pegiat HAM terhadap revisi ini belum ditemukan dalam bahan yang tersedia, sehingga isi keberatan mereka belum dapat dilaporkan. Dalam peringatan yang sama, Pigai juga menyinggung situasi di Papua dan Kendari. Ia menyebut kementerian yang menangani bidang politik dan keamanan perlu memberi perhatian karena ada dugaan unsur politik di kedua wilayah, dan mempertanyakan pihak yang menyebarkan informasi soal 18 nama serta foto jenazah. Kementerian HAM, katanya, akan memfasilitasi rekonsiliasi di Kendari pekan depan dengan membawa sekitar 50 tokoh Papua, sementara ia menyebut lebih dari 11 ribu orang mengungsi akibat peristiwa terbaru dan total pengungsi di Papua sekitar 125.000 orang."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Natalius Pigai?",
+          "a": "Menteri Hak Asasi Manusia Indonesia untuk periode 2024–2029, menurut bahan latar.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Natalius_Pigai"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud Dewan HAM PBB dalam bahan ini?",
+          "a": "Lembaga PBB yang dipimpin seorang presiden; Pigai menceritakan upayanya mendorong Indonesia menempati posisi itu, dan ia mengklaim menang voting 37 berbanding tujuh suara.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/10/337/3259131/cerita-pigai-minta-izin-ke-sugiono-saya-mau-rebut-presiden-dewan-ham-pbb"
+          }
+        },
+        {
+          "q": "Mengapa Pigai menyebut izin Menteri Luar Negeri?",
+          "a": "Bahan latar menyebut Pigai mengaku lebih dulu meminta izin kepada Menteri Luar Negeri sebelum memperjuangkan posisi tersebut.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/10/337/3259131/cerita-pigai-minta-izin-ke-sugiono-saya-mau-rebut-presiden-dewan-ham-pbb"
+          }
+        }
+      ],
+      "action": "Pantau pembahasan revisi UU HAM di DPR dan cermati apakah kewenangan baru Komnas HAM benar masuk dalam draf.",
+      "image": {
+        "url": "assets/d7a197ef31.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Revisi UU HAM Disebut Masuk Surpres, Kini Menunggu DPR"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261210194426-32-1437384/prabowo-teken-surpres-revisi-uu-ham",
+          "published_at": "2026-12-10T20:07:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/10/337/3259131/cerita-pigai-minta-izin-ke-sugiono-saya-mau-rebut-presiden-dewan-ham-pbb",
+          "published_at": "2026-12-10T18:30:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5913511/pigai-harap-kementerian-polkam-beri-perhatian-situasi-papua-kendari",
+          "published_at": "2026-12-10T22:11:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Pigai harap kementerian polkam beri perhatian situasi Papua-Kendari",
+          "url": "https://www.antaranews.com/berita/5913511/pigai-harap-kementerian-polkam-beri-perhatian-situasi-papua-kendari",
+          "at": "2026-12-10T22:11:33+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo Teken Surpres Revisi UU HAM",
+          "url": "https://www.cnnindonesia.com/nasional/20261210194426-32-1437384/prabowo-teken-surpres-revisi-uu-ham",
+          "at": "2026-12-10T20:07:18+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "Cerita Pigai Minta Izin ke Sugiono: Saya Mau Rebut Presiden Dewan HAM PBB",
+          "url": "https://news.okezone.com/read/2026/12/10/337/3259131/cerita-pigai-minta-izin-ke-sugiono-saya-mau-rebut-presiden-dewan-ham-pbb",
+          "at": "2026-12-10T18:30:16+07:00",
+          "owner": "MNC",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_kepala_bakom_peringatkan_korup_a23a",
+      "angle": "Peringatan Hari Antikorupsi 2026 dari Kepala Bakom: klaim capaian dan yang belum jelas.",
+      "kicker": "Kriminal",
+      "title": "Kepala Bakom Sebut Korupsi sebagai Pengkhianatan Hak Rakyat",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kepala Bakom RI Syahganda Nainggolan menyebut korupsi sebagai pengkhianatan terhadap hak rakyat pada peringatan Hari Antikorupsi Sedunia 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "JAKARTA — Kepala Badan Komunikasi Pemerintah (Bakom) RI Syahganda Nainggolan menyebut korupsi sebagai pengkhianatan terhadap hak rakyat dan masa depan bangsa. Pernyataan itu ia sampaikan dalam keterangan untuk menanggapi peringatan Hari Antikorupsi Sedunia 2026 yang mengusung tema nasional \"Berantas Korupsi untuk Negeri\". Menurut laporan CNBC Indonesia, ia menilai korupsi bukan hanya merugikan keuangan negara, tetapi juga merampas hak masyarakat untuk memperoleh kesejahteraan dan pelayanan publik yang layak. Dengan rumusan itu, ia menempatkan korupsi sebagai persoalan hak, bukan sekadar persoalan uang. Dampaknya, menurut dia, dirasakan warga yang paling membutuhkan layanan negara. Kalimat pembuka itu menjadi tesis utama keterangan pemerintah pada momen antikorupsi tahun ini.",
+        "Dalam keterangan yang sama, Syahganda menegaskan bahwa pemberantasan korupsi harus menjadi komitmen bersama agar kekayaan negara benar-benar digunakan sebesar-besarnya bagi kesejahteraan rakyat. Ia juga menyampaikan bahwa Presiden Prabowo Subianto telah menegaskan tidak boleh ada toleransi terhadap praktik korupsi. Kalimat yang kemudian dikutip ulang sejumlah media adalah bahwa negara tidak boleh kalah oleh korupsi, siapa pun pelakunya dan apa pun jabatannya. Dua hal itu diletakkan berdampingan: komitmen kolektif di satu sisi, dan penegasan bahwa tidak ada pihak yang kebal hukum di sisi lain. Kalimat pendek itu juga muncul sebagai kutipan terpisah di pemberitaan lain pada hari yang sama, tanpa konteks tambahan. Karena bentuknya ringkas, kalimat tersebut mudah dikutip, tetapi juga mudah kehilangan penjelasan soal siapa yang dimaksud dan kasus apa yang dirujuk.",
+        "Ada detail waktu yang perlu dicatat. CNBC Indonesia menulis keterangan itu dikutip Rabu (9/12), sementara artikelnya bertanggal 10 Desember 2026 pukul 14.16 WIB. Pada Kamis (10/12), Syahganda juga menerima wartawan di Kantor Bakom RI, Jakarta Pusat, menurut pemberitaan CNN Indonesia dan detik.com. Bahan yang tersedia tidak menjelaskan apakah pernyataan antikorupsi itu disampaikan pada Rabu, Kamis, atau lebih dulu sebagai keterangan tertulis. Perbedaan itu tidak mengubah isi pesan, tetapi penting bagi pembaca yang ingin melacak kronologi. Tanpa penjelasan resmi, kutipan yang beredar di beberapa media sebaiknya diperlakukan sebagai pernyataan pejabat yang belum dipastikan waktu dan tempatnya.",
+        "Menurut Syahganda, komitmen pemerintah tecermin dari penegakan hukum yang berjalan tanpa pandang bulu. Ia merujuk pada pengungkapan kasus korupsi program Makan Bergizi Gratis (MBG) yang menetapkan tersangka orang terdekat Presiden kala itu. Ia memakai contoh itu untuk menunjukkan bahwa penindakan tidak memilih siapa pun yang dekat dengan kekuasaan. Namun, bahan tidak menyebutkan siapa orang terdekat yang dimaksud, kapan penetapan tersangka dilakukan, pasal yang dipakai, maupun status hukumnya sekarang. Bahan juga tidak memuat tanggapan dari pihak yang disebut atau dari KPK. Karena itu, contoh MBG baru berfungsi sebagai klaim pemerintah tentang ketegasan penegakan hukum, belum sebagai gambaran lengkap satu perkara.",
+        "Untuk konteks, Prabowo Subianto Djojohadikusumo menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjadi Menteri Pertahanan ke-26 pada 2019 hingga 2024, dan tercatat sebagai presiden ketiga Indonesia yang berlatar belakang militer. Latar itu relevan karena pernyataan Kepala Bakom menyebut dua tahun pemerintahan Presiden Prabowo sebagai rentang waktu capaian yang diklaim. Bahan tidak menjelaskan bagaimana hitungan dua tahun itu disusun atau tanggal mulai yang dipakai. Konteks ini membantu pembaca menempatkan klaim 36 operasi tangkap tangan dalam periode yang dimaksud, tanpa menilai kebenarannya lebih dulu.",
+        "Angka spesifik yang disebut adalah 36 operasi tangkap tangan (OTT) oleh Komisi Pemberantasan Korupsi selama dua tahun pemerintahan Presiden Prabowo, termasuk yang menyasar pejabat negara dan kepala daerah. Angka itu disebut Syahganda sebagai bukti bahwa penindakan berjalan dan tidak ada lagi pihak yang merasa kebal hukum. Bahan tidak memuat rincian kasus per kasus, jumlah tersangka, nilai kerugian negara, atau pernyataan resmi KPK yang mengonfirmasi hitungan tersebut. Bahan juga tidak menyebut apakah seluruh OTT berujung pada penetapan tersangka atau ada yang berhenti di tahap penyelidikan. Karena itu, angka 36 sebaiknya dibaca sebagai klaim pemerintah yang dikutip media, bukan data yang sudah diverifikasi secara independen dalam bahan ini.",
+        "Selain penindakan, ia menyoroti penguatan instrumen hukum agar aset hasil kejahatan dapat dikembalikan kepada negara. Ia menyebut pengesahan Undang-Undang Perampasan Aset oleh DPR pada 19 November lalu sebagai salah satu instrumen untuk memaksimalkan pengembalian aset hasil korupsi melalui putusan pengadilan, tanpa harus menunggu vonis pidana terhadap pelakunya. Menurutnya, mekanisme itu memperluas cara negara mengambil kembali kekayaan yang hilang. Bahan tidak menyebut tahun pengesahan secara eksplisit, tidak memuat nomor undang-undang, isi pasal, lembaga pelaksana, atau jadwal penerapannya. Dengan kata lain, yang tersedia baru klaim manfaat, belum penjelasan teknis tentang cara kerja aturan itu di lapangan.",
+        "Menurut Syahganda, pemberantasan korupsi tidak cukup hanya mengandalkan penindakan hukum. Pembenahan tata kelola pemerintahan dan pelayanan publik harus terus dilakukan untuk menutup celah terjadinya praktik korupsi. Ia tidak merinci sektor, institusi, atau jenis layanan mana yang menjadi prioritas pembenahan. Kalimat itu penting karena menggeser fokus dari sekadar menghukum pelaku ke upaya mencegah korupsi terjadi sejak awal. Namun, tanpa rincian program dan ukuran keberhasilan, pernyataan ini masih berupa arah kebijakan, bukan rencana kerja yang bisa dinilai publik dalam jangka pendek. Bahan juga tidak menyebut siapa yang akan mengawal pembenahan tersebut.",
+        "Ia juga menekankan bahwa pemberantasan korupsi menjadi tanggung jawab seluruh elemen bangsa, bukan hanya KPK dan aparat penegak hukum. Partisipasi masyarakat melalui pengawasan dan keberanian melaporkan dugaan korupsi disebut sebagai bagian penting dalam menjaga keuangan negara. Menurutnya, banyak kasus korupsi terungkap berkat keberanian warga untuk melapor. Ia lalu mengajak masyarakat ikut mengawasi dan berani melapor, dengan alasan setiap rupiah yang diselamatkan dari korupsi adalah hak rakyat yang kembali ke negeri. Bahan tidak menyebutkan kanal pelaporan resmi, syarat laporan, atau bentuk perlindungan bagi pelapor. Karena itu, ajakan itu belum disertai panduan teknis yang bisa langsung diikuti warga.",
+        "Pernyataan itu datang dari pejabat yang memimpin badan komunikasi pemerintah. Dalam keterangan foto CNBC Indonesia, Syahganda tercatat melakukan kunjungan media ke Gedung Transmedia, Jakarta, pada Kamis (15/10/2026). Saat itu Badan Komunikasi Pemerintah (Bakom) RI menggandeng Transmedia untuk memperkuat transparansi kebijakan publik, termasuk membuka ruang penyerapan aspirasi masyarakat melalui media massa. Konteks ini membantu membaca pernyataannya: ia berbicara sebagai pejabat yang tugasnya mengomunikasikan kebijakan dan capaian pemerintah, bukan sebagai penyidik, penuntut, atau hakim yang memutus perkara. Bahan tidak menjelaskan apakah kerja sama itu masih berjalan.",
+        "Pada hari yang sama, Syahganda juga membahas isu lain di Kantor Bakom RI. Menurut detik.com, ia menanggapi pertanyaan soal indikasi keterkaitan Listyo Sigit dan pihak lain dengan bos tambang Arif Kurniawan, dan menyatakan dirinya mengetahui konstruksi besar kasus tersebut. Ia menilai keterlibatan pihak yang membiayai kegiatan itu bisa menjadi salah satu fokus investigasi Polri, karena pengadaan senjata, peluru, hingga pengorganisasian kelompok tidak mungkin dilakukan tanpa sumber pendanaan. CNN Indonesia menulis dugaan makar itu akan diusut dengan melibatkan aliran dana dan kelompok besar. Syahganda meminta publik menunggu perkembangan penyelidikan dan menilai progres kepolisian berjalan baik. Bahan tidak memuat nama tersangka atau keterangan resmi Polri.",
+        "Di kesempatan yang sama, ia juga menyinggung proses pemilihan wakil presiden. Menurut CNN Indonesia, ia menyebut Presiden Prabowo menyerahkan sepenuhnya kepada MPR ihwal penentuan wapres baru dan menilai presiden netral terhadap kedua kandidat. Dua nama yang diajukan pada 23 November adalah Sugiono, Menko PMK sekaligus Sekretaris Jenderal Partai Gerindra, dan Menteri Pertanian Andi Amran Sulaiman. Pemilihan digelar setelah Gibran Rakabuming Raka berhenti dari jabatannya. Menurut bahan, proses itu mengedepankan musyawarah, dengan opsi voting yang melibatkan 732 anggota MPR bila musyawarah tidak berhasil melahirkan keputusan. Prabowo juga disebut mewanti-wanti agar keduanya tidak bermain politik uang dalam proses tersebut.",
+        "Yang belum jelas cukup banyak. Bahan tidak menyebut identitas orang terdekat yang menjadi tersangka kasus MBG, tidak merinci 36 OTT, dan tidak memuat tanggapan KPK maupun DPR atas pernyataan Kepala Bakom. Bahan juga tidak menjelaskan bagaimana UU Perampasan Aset akan diterapkan, lembaga mana yang menjalankannya, atau tenggat pelaksanaannya. Tidak ada pula penjelasan apakah pernyataan ini bagian dari kampanye komunikasi pemerintah atau respons atas tekanan publik soal kasus korupsi. Untuk kasus yang dibahas terpisah, bahan tidak memuat status penyelidikan, nama tersangka, atau keterangan resmi Polri. Pembaca perlu menunggu keterangan resmi berikutnya sebelum menyimpulkan.",
+        "Langkah berikutnya yang bisa dipantau adalah penerapan UU Perampasan Aset dan kelanjutan penanganan kasus MBG. Bahan hanya menyebut bahwa pemerintah akan memperkuat instrumen hukum dan membenahi tata kelola, tanpa menyebut tenggat, target, atau lembaga penanggung jawab. Syahganda juga meminta masyarakat menunggu perkembangan penyelidikan Polri untuk kasus yang ia bahas pada kesempatan terpisah. Sampai keterangan resmi berikutnya terbit, pernyataan pada Hari Antikorupsi Sedunia ini masih berfungsi sebagai deklarasi sikap, belum sebagai janji program yang bisa diukur. Pembaca dapat membandingkan janji itu dengan dokumen resmi yang terbit kemudian.",
+        "Bagi pembaca yang jarang mengikuti media sosial, inti pesannya sederhana: pejabat pemerintah memakai momen Hari Antikorupsi Sedunia untuk menegaskan bahwa korupsi merugikan hak warga, bukan hanya uang negara. Kalimat bahwa negara tidak boleh kalah oleh korupsi dikutip ulang beberapa media sebagai rangkuman sikap itu. Yang perlu dijaga adalah jarak antara pernyataan dan bukti: angka, kasus, dan janji lembaga baru bisa dinilai setelah ada dokumen resmi, putusan pengadilan, atau laporan kinerja. Sampai itu tersedia, sikap kritis tetap diperlukan, termasuk menanyakan rincian yang belum diumumkan dan memeriksa apakah klaim capaian punya dasar yang bisa dilacak."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat presiden?",
+          "a": "Prabowo Subianto Djojohadikusumo adalah Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024 dan tercatat sebagai presiden ketiga yang berlatar belakang militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Dari mana kalimat 'negara tidak boleh kalah oleh korupsi' dalam pemberitaan ini?",
+          "a": "Kalimat itu dikutip ulang sejumlah media sebagai rangkuman sikap pemerintah bahwa tidak ada toleransi terhadap korupsi, siapa pun pelakunya. Bahan tidak menjelaskan kapan dan di forum apa kalimat itu pertama disampaikan.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8351804/hari-antikorupsi-sedunia-kepala-bakom-korupsi-adalah-pengkhianatan-terhadap-hak-rakyat"
+          }
+        }
+      ],
+      "action": "Pantau penerapan UU Perampasan Aset dan minta rincian resmi soal 36 OTT serta status kasus MBG.",
+      "image": {
+        "url": "assets/50466d2a5c.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Kepala Bakom Sebut Korupsi sebagai Pengkhianatan Hak Rakyat"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261210141327-4-792924/kepala-bakom-korupsi-adalah-pengkhianatan-terhadap-hak-rakyat",
+          "published_at": "2026-12-10T14:16:24+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8351804/hari-antikorupsi-sedunia-kepala-bakom-korupsi-adalah-pengkhianatan-terhadap-hak-rakyat",
+          "published_at": "2026-12-10T11:42:07+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261210122525-32-1437160/kepala-bakom-setahu-saya-prabowo-netral-di-pemilihan-wapres-baru",
+          "published_at": "2026-12-10T12:46:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8792020/kabakom-yakin-aliran-uang-bakal-bongkar-otak-kasus-makar-listyo-dkk",
+          "published_at": "2026-12-10T15:36:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Kabakom Yakin Aliran Uang Bakal Bongkar Otak Kasus Makar Listyo dkk",
+          "url": "https://news.detik.com/berita/d-8792020/kabakom-yakin-aliran-uang-bakal-bongkar-otak-kasus-makar-listyo-dkk",
+          "at": "2026-12-10T15:36:00+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Hari Antikorupsi Sedunia, Kepala Bakom: Korupsi Adalah Pengkhianatan Terhadap Hak Rakyat",
+          "url": "https://www.liputan6.com/news/read/8351804/hari-antikorupsi-sedunia-kepala-bakom-korupsi-adalah-pengkhianatan-terhadap-hak-rakyat",
+          "at": "2026-12-10T11:42:07+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_pengamanan_tni_polri_di_papua_3a37",
+      "angle": "Operasi TNI-Polri diminta tak memakan korban warga saat Nataru.",
+      "kicker": "Nasional",
+      "title": "Menjelang Nataru, TNI-Polri Diminta Utamakan Keselamatan Warga",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Gubernur Papua Mathius D Fakhiri meminta TNI-Polri menghindari korban dari masyarakat dalam operasi di Tanah Papua.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "Menjelang libur Natal dan Tahun Baru, TNI-Polri mendapat permintaan langsung dari Gubernur Papua Mathius D Fakhiri agar operasi di Tanah Papua sebisa mungkin tidak menimbulkan korban dari masyarakat atau orang asli Papua. Permintaan itu disampaikan dalam acara 'Silaturahmi Kamtibmas Menyambut Natal dan Tahun Baru' di Papua, Rabu (9/12), kepada Kapolri Jenderal Suyudi Ario Seto dan Panglima TNI Jenderal Agus Subiyanto. Mathius menegaskan, setiap korban jiwa dari kelompok masyarakat hanya akan memperpanjang siklus kekerasan di Tanah Papua.",
+        "Berapa personel yang dikerahkan untuk pengamanan Nataru belum disebut secara rinci dalam bahan yang tersedia, sehingga besaran kekuatan tidak bisa dipastikan dari pemberitaan ini. Yang tergambar adalah arah penekanannya: Mathius meminta agar operasi di Papua tidak memakan korban warga, karena menurutnya hal itu berdampak pada jumlah anggota TNI-Polri yang terluka bahkan meninggal saat bertugas. Ia menilai penegakan hukum dan pendekatan keamanan harus berjalan bersama pendekatan kemanusiaan dan komunikasi dari hati ke hati.",
+        "Untuk titik prioritas, bahan menyebut beberapa wilayah dengan penekanan yang berbeda. Di Papua, perhatian utama adalah agar operasi keamanan tidak menimbulkan korban warga. Di Pekanbaru, Wali Kota Agung Nugroho menyatakan pihaknya sedang mengetatkan koordinasi dengan TNI-Polri untuk menekan angka tindak kriminalitas yang meresahkan warga, dan menyebut kondisi kota kini relatif kondusif. Di Jakarta, Polda Metro Jaya mewajibkan personelnya tiba di tempat kejadian perkara maksimal 10 menit setelah warga menelepon nomor 110. Sementara di Magelang, Bupati Grengseng Pamuji menekankan hubungan harmonis TNI, pemerintah daerah, Polri, dan masyarakat harus terus diperkuat.",
+        "Kapan operasi pengamanan dimulai dan berakhir belum diumumkan dalam bahan yang tersedia. Yang tercatat hanyalah acara silaturahmi pada Rabu (9/12) sebagai rangkaian menyambut Natal dan Tahun Baru, tanpa menyebut tanggal mulai maupun tanggal berakhirnya operasi. Rincian lain seperti jumlah pos pengamanan dan pembagian tugas antarsatuan juga tidak dijelaskan. Dengan begitu, rentang waktu penugasan personel di lapangan belum bisa dipastikan dari pemberitaan ini, dan pembaca perlu menunggu pengumuman resmi berikutnya.",
+        "Mathius juga mengingatkan bahaya berita bohong yang menurutnya ikut memperkeruh situasi, dan meminta generasi muda di Papua menjadi penyebar informasi yang benar. Ia menyampaikan hal itu setelah peristiwa di Kendari, Sulawesi Tenggara, yang menurutnya berujung pada kerusuhan di wilayah Papua dan menjadi pelajaran mahal tentang bahaya hoaks. Ia berharap penanganan tindak kekerasan dan penyebaran hoaks dilakukan melalui proses hukum yang adil dan profesional, serta penyelesaian kasus Kendari mengedepankan keadilan restoratif. Bagi pembaca, imbauan ini dapat dibaca sebagai pengingat bahwa keamanan selama Nataru tidak hanya soal jumlah personel, tetapi juga soal informasi yang beredar di tengah masyarakat."
+      ],
+      "explain": [
+        {
+          "q": "Apa tugas utama Polri menurut undang-undang?",
+          "a": "Menurut UU Nomor 2 Tahun 2002, Polri memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Siapa Mathius D Fakhiri dalam pemberitaan ini?",
+          "a": "Ia adalah Gubernur Papua yang meminta TNI-Polri menghindari korban sipil dalam operasi.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261209214800-20-1436977/gubernur-papua-minta-operasi-tni-polri-tak-timbulkan-korban-jiwa"
+          }
+        }
+      ],
+      "action": "Simpan nomor 110 dan catat pos keamanan terdekat sebelum bepergian selama libur Natal dan Tahun Baru.",
+      "image": {
+        "url": "assets/3401058edb.webp",
+        "credit": "detik.com",
+        "alt": "Menjelang Nataru, TNI-Polri Diminta Utamakan Keselamatan Warga"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/tni-polri-siaga-24-jam-amankan-libur-nataru-di-jakarta-ieJw",
+          "published_at": "2026-12-10T20:35:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8791871/pemkot-pekanbaru-perkuat-kolaborasi-dengan-tni-polri-tekan-tindak-kriminalitas",
+          "published_at": "2026-12-10T14:44:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261209214800-20-1436977/gubernur-papua-minta-operasi-tni-polri-tak-timbulkan-korban-jiwa",
+          "published_at": "2026-12-10T03:00:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "tribunnews.com",
+          "url": "https://jogja.tribunnews.com/tribun-kedu/1230323/bupati-magelang-gandeng-tni-kawal-pembangunan-daerah-stabilitas-keamanan-jadi-kunci",
+          "published_at": "2026-12-10T22:30:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-10",
+      "previous_edition": "2026-12-10",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tribunnews.com",
+          "title": "Bupati Magelang Gandeng TNI Kawal Pembangunan Daerah, Stabilitas Keamanan Jadi Kunci",
+          "url": "https://jogja.tribunnews.com/tribun-kedu/1230323/bupati-magelang-gandeng-tni-kawal-pembangunan-daerah-stabilitas-keamanan-jadi-kunci",
+          "at": "2026-12-10T22:30:19+07:00",
+          "owner": "Kompas Gramedia",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "TNI-Polri Siaga 24 Jam Amankan Libur Nataru di Jakarta",
+          "url": "https://tirto.id/tni-polri-siaga-24-jam-amankan-libur-nataru-di-jakarta-ieJw",
+          "at": "2026-12-10T20:35:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Pemkot Pekanbaru Perkuat Kolaborasi dengan TNI-Polri Tekan Tindak Kriminalitas",
+          "url": "https://news.detik.com/berita/d-8791871/pemkot-pekanbaru-perkuat-kolaborasi-dengan-tni-polri-tekan-tindak-kriminalitas",
+          "at": "2026-12-10T14:44:26+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_the_fed_naikkan_suku_bunga_3038",
+      "angle": "The Fed menaikkan suku bunga acuan dengan suara bulat dan mengabaikan tuntutan Trump.",
+      "kicker": "Ekonomi",
+      "title": "The Fed Naikkan Bunga Acuan, Trump Sebut Ingin Bunuh Ekonomi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "The Fed menaikkan suku bunga acuan secara bulat, dan Trump mengkritik keputusan itu lewat Truth Social.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "Bank Sentral Amerika Serikat, The Fed, menaikkan suku bunga acuan pada Kamis (10/12), dan keputusan itu diambil secara bulat oleh para pembuat kebijakan. Langkah tersebut sekaligus mengabaikan desakan Presiden AS Donald Trump yang sebelumnya menuntut pemangkasan suku bunga secara besar-besaran. Besaran kenaikan dalam basis poin tidak disebutkan dalam bahan yang tersedia. Satu bahan latar menyebut suku bunga kini berada di rentang 4 persen hingga 4,25 persen, sedangkan ringkasan topik menyebut angka 4,25 persen. Perbedaan penyebutan level itu belum dijelaskan, sehingga sebaiknya diperlakukan sebagai hal yang masih perlu dipastikan.",
+        "Alasannya, menurut Ketua The Fed Kevin Warsh, inflasi masih terlalu tinggi. \"Inflasi masih terlalu tinggi, dan tugas kami adalah menurunkannya,\" ujar Warsh dalam konferensi pers usai rapat. Ia menyebut kendali inflasi sebagai mandat utama bank sentral yang tidak bisa ditawar, dan menilai tren menjelang pertemuan menunjukkan perlunya tindakan lebih lanjut. Warsh memaparkan bahwa sekitar 52 persen komponen Indeks Harga Pengeluaran Konsumsi Pribadi (PCE), indikator inflasi utama yang diacu The Fed, masih mencatat kenaikan tahunan di atas 3 persen. Angka itu jauh melampaui target jangka panjang bank sentral sebesar 2 persen. Proyeksi terbaru pejabat The Fed juga mengisyaratkan pengetatan lanjutan: mayoritas memperkirakan setidaknya 50 basis poin lagi pada 2027, dan 8 dari 18 pejabat membuka kemungkinan kenaikan ketiga sebesar 25 basis poin sepanjang tahun itu.",
+        "Harapan di balik kebijakan ini disampaikan para pejabat The Fed, yang menyatakan kebijakan tersebut diharapkan mempercepat penurunan inflasi menuju sasaran 2 persen. Namun Kepala Global Strategist di Principal Asset Management, Seema Shah, menilai pasar maupun The Fed sendiri berpotensi masih meremehkan siklus kenaikan ini. \"Inflasi telah berada di atas target selama hampir enam tahun, dan faktor-faktor yang diharapkan dapat menekannya kian tidak pasti dari hari ke hari,\" kata Shah, seraya menambahkan bahwa peningkatan prakiraan pertumbuhan ekonomi memberi ruang bagi The Fed untuk terus melakukan pengetatan.",
+        "Keputusan itu langsung menuai kritik tajam dari Trump. Melalui unggahan di platform Truth Social miliknya, ia mengecam kenaikan suku bunga tersebut. \"Federal Reserve melakukan segala cara untuk membunuh potensi ekonomi terbesar dalam sejarah Amerika,\" tulis Trump. Ia berpendapat The Fed seharusnya memotong suku bunga untuk menurunkan biaya bunga utang negara dan mendorong akselerasi ekonomi. Trump juga yang menunjuk Warsh sebagai Ketua The Fed awal tahun ini, dan sebelumnya berharap bank sentral melonggarkan kebijakan moneter. Laporan media menyebutkan seorang pembantu Trump sempat mengirimkan surel desakan kepada anggota Dewan Gubernur The Fed akhir pekan lalu. Warsh menyatakan dirinya tidak menerima surel tersebut dan menegaskan para anggota dewan tidak menganggapnya sebagai berita yang berdampak pada keputusan independen mereka.",
+        "Soal dampak terhadap rupiah dan pasar Indonesia, bahan yang tersedia belum memuat data nilai tukar, reaksi pasar, maupun perkiraan dampak bagi ekonomi Indonesia. Konteks pemberitaan hanya menyebut bahwa keputusan bank sentral AS berdampak pada nilai tukar dan biaya pinjaman, tanpa rincian angka atau penilaian dari ekonom Indonesia. Dengan begitu, seberapa besar efeknya terhadap rupiah belum bisa dijelaskan dari bahan ini dan masih perlu dipastikan lewat pemberitaan berikutnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu The Fed?",
+          "a": "Bank Sentral Amerika Serikat; dalam bahan latar disebut menaikkan suku bunga untuk menekan inflasi.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump"
+          }
+        },
+        {
+          "q": "Berapa level suku bunga setelah kenaikan menurut bahan latar?",
+          "a": "Bahan latar menyebut 4 persen hingga 4,25 persen, sementara ringkasan topik menyebut 4,25 persen; perbedaan itu belum dijelaskan.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump"
+          }
+        },
+        {
+          "q": "Mengapa The Fed menaikkan bunga menurut bahan latar?",
+          "a": "Untuk menekan inflasi, sekaligus mengabaikan tekanan dari Trump.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump"
+          }
+        }
+      ],
+      "action": "Periksa kembali level suku bunga acuan The Fed di sumber resmi sebelum menyimpulkan dampaknya bagi rupiah.",
+      "image": {
+        "url": "assets/29fc9db5ee.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "The Fed Naikkan Bunga Acuan, Trump Sebut Ingin Bunuh Ekonomi"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/the-fed-naikkan-suku-bunga-acuan-jadi-425-persen-ieGo",
+          "published_at": "2026-12-10T09:11:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump",
+          "published_at": "2026-12-10T07:17:42+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "The Fed Naikkan Suku Bunga Acuan Jadi 4,25 Persen",
+          "url": "https://tirto.id/the-fed-naikkan-suku-bunga-acuan-jadi-425-persen-ieGo",
+          "at": "2026-12-10T09:11:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "The Fed Naikkan Suku Bunga ke 4,25% dan Abaikan Kritik Keras Trump",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261210065635-78-1437010/the-fed-naikkan-suku-bunga-ke-425-dan-abaikan-kritik-keras-trump",
+          "at": "2026-12-10T07:17:42+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_korupsi_hgb_di_bpn_f0a7",
+      "angle": "Penyitaan 16 hektare di Tamalate, tersangka dan nilai kerugian belum diumumkan.",
+      "kicker": "Kriminal",
+      "title": "Jaksa Sulsel Sita 16 Hektare Lahan Kasus HGB Makassar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Penyidik Kejati Sulsel menyita 16 hektare lahan di Tamalate, Makassar, dalam kasus dugaan korupsi penerbitan SHGB, tetapi nama tersangka dan nilai kerugian nega",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "Penyidik Kejaksaan Tinggi Sulawesi Selatan menyita lahan seluas 16 hektare di kawasan pesisir Kecamatan Tamalate, Kota Makassar. Penyitaan itu berkaitan dengan penyidikan dugaan korupsi penerbitan Sertifikat Hak Guna Bangunan dalam proyek penimbunan laut atau pagar laut. Asisten Tindak Pidana Khusus Kejati Sulsel, Douglas Pamino Nainggolan, menyebut langkah ini sebagai upaya mengamankan aset sekaligus memaksimalkan pemulihan kerugian keuangan negara. Perkara yang didalami adalah dugaan penyimpangan penerbitan HGB di Kantor Badan Pertanahan Nasional Kota Makassar pada 2024.",
+        "Penyitaan dan pemasangan plang mengacu pada surat perintah penyitaan Kepala Kejati Sulsel tertanggal 10 November 2026 dan penetapan Ketua Pengadilan Negeri Makassar pada 12 November 2026. Prosesnya dikawal personel TNI dan Bidang Intelijen Kejati Sulsel. Penentuan titik lahan dibantu pihak BPN Kota Makassar dan disaksikan unsur pemerintah Kecamatan Tamalate. Menurut keterangan Kejati, penyitaan ini merupakan langkah strategis untuk mengamankan aset sebagai barang bukti dalam perkara yang sedang berjalan.",
+        "Modus yang didalami berawal dari permohonan izin lokasi oleh PT MIM untuk pembangunan apartemen, hotel, dan pusat bisnis di Kelurahan Maccini Sombala, Kecamatan Tamalate. Menurut Douglas, setelah mengantongi izin lokasi dan izin reklamasi, perusahaan itu diduga justru menawarkan kavling lahan kepada sejumlah pihak. Perusahaan tersebut juga diduga mengurus penerbitan SHGB langsung atas nama para pembeli. Dugaan itulah yang kini ditelusuri penyidik sebagai inti penyimpangan penerbitan hak atas tanah di kawasan tersebut.",
+        "Sejauh ini penyidik telah menerbitkan empat surat perintah penyidikan dan memeriksa puluhan saksi. Dua ahli juga dimintai keterangan, masing-masing ahli keuangan negara dan ahli pertanahan. Penyidik melakukan interpretasi data tutupan lahan dari Badan Informasi Geospasial serta berkoordinasi dengan BPKP Perwakilan Sulawesi Selatan untuk menghitung dugaan kerugian keuangan negara. Meski begitu, nama tersangka belum diumumkan dalam bahan yang tersedia, dan nilai kerugian negara yang diduga timbul juga belum disampaikan karena penghitungan masih berlangsung.",
+        "Terpisah dari perkara Makassar itu, KPK memeriksa dua direktur Kementerian ATR/BPN dalam perkara suap HGB Summarecon. Perkara tersebut turut menjerat Fahd El Fouz hingga mantan Bupati Kebumen. Bahan yang tersedia tidak menyebut keterkaitan langsung antara pemeriksaan itu dan penyitaan lahan di Tamalate, sehingga keduanya perlu dibaca sebagai dua penanganan yang berbeda. Kejati Sulsel menegaskan komitmen menuntaskan perkaranya hingga tahap penuntutan di persidangan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Sertifikat Hak Guna Bangunan yang jadi pokok perkara?",
+          "a": "Hak Guna Bangunan adalah hak atas tanah untuk mendirikan bangunan di atas tanah yang bukan milik pemegangnya. Dalam perkara ini, penerbitan SHGB di kawasan pesisir diduga menyimpang dari prosedur.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261210084919-12-1437048/korupsi-hgb-di-bpn-jaksa-sita-16-ha-lahan-kasus-pagar-laut-makassar"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud pagar laut atau reklamasi dalam perkara ini?",
+          "a": "Reklamasi adalah penimbunan laut untuk membentuk daratan. Menurut Kejati, perusahaan pemohon mengantongi izin lokasi dan izin reklamasi, lalu diduga menawarkan kavling kepada pihak lain.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261210084919-12-1437048/korupsi-hgb-di-bpn-jaksa-sita-16-ha-lahan-kasus-pagar-laut-makassar"
+          }
+        },
+        {
+          "q": "Apa peran BPKP dalam penyidikan ini?",
+          "a": "BPKP Perwakilan Sulawesi Selatan dilibatkan penyidik untuk menghitung dugaan kerugian keuangan negara. Hasil penghitungan itu belum diumumkan dalam bahan yang tersedia.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261210084919-12-1437048/korupsi-hgb-di-bpn-jaksa-sita-16-ha-lahan-kasus-pagar-laut-makassar"
+          }
+        }
+      ],
+      "action": "Pantau penetapan tersangka dan hasil hitung kerugian negara yang diumumkan Kejati Sulsel.",
+      "image": {
+        "url": "assets/8d040c3ddb.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Jaksa Sulsel Sita 16 Hektare Lahan Kasus HGB Makassar"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261210084919-12-1437048/korupsi-hgb-di-bpn-jaksa-sita-16-ha-lahan-kasus-pagar-laut-makassar",
+          "published_at": "2026-12-10T09:31:53+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kpk-periksa-2-direktur-atrbpn-soal-suap-hgb-summarecon-ieJg",
+          "published_at": "2026-12-10T18:59:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "KPK Periksa 2 Direktur ATR/BPN soal Suap HGB Summarecon",
+          "url": "https://tirto.id/kpk-periksa-2-direktur-atrbpn-soal-suap-hgb-summarecon-ieJg",
+          "at": "2026-12-10T18:59:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Korupsi HGB di BPN, Jaksa Sita 16 Ha Lahan Kasus Pagar Laut Makassar",
+          "url": "https://www.cnnindonesia.com/nasional/20261210084919-12-1437048/korupsi-hgb-di-bpn-jaksa-sita-16-ha-lahan-kasus-pagar-laut-makassar",
+          "at": "2026-12-10T09:31:53+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_11",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Kabar Salah yang Diperiksa: Video AI hingga Klaim soal MBG",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini, tiga kabar yang beredar diperiksa dan dinyatakan salah oleh TurnBackHoax. Ketiganya menyangkut hal berbeda: video kebakaran di Kota Jayapura, pernyataan Prabowo soal penutupan warung kelontong di desa, serta ancaman penjara terhadap siswa SMA yang mengkritik menu MBG. Semua putusan dalam data ini adalah salah, dan alasan yang tercatat menjadi dasar ringkasan ini.",
+        "Kabar pertama adalah video kebakaran di Kota Jayapura yang merupakan hasil rekayasa AI dengan tingkat probabilitas mencapai 95,3%. Kabar kedua menyebut Prabowo mewacanakan penutupan warung kelontong di desa; data menyatakan Prabowo tidak pernah mewacanakan hal itu dan konten tersebut tergolong menyesatkan. Kabar ketiga menyebut siswa SMA diancam penjara karena mengkritik menu MBG; BGN menyatakan tidak melarang maupun mempidanakan masyarakat yang mengunggah kritik terhadap menu tersebut.",
+        "Ketiga kasus tidak menunjukkan satu pola tunggal yang dapat disimpulkan dari data: ada konten hasil rekayasa AI, konten menyesatkan, dan klaim yang dibantah lembaga. Karena itu, pembaca sebaiknya memeriksa sumber dan konteks sebelum meneruskan kabar semacam ini."
+      ],
+      "action": "Periksa sumber dan konteks sebelum meneruskan kabar yang belum terverifikasi.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video Kebakaran di Kota Jayapura",
+          "verdict": "salah",
+          "reason": "Konten yang beredar adalah hasil rekayasa AI dengan tingkat probabilitas mencapai 95,3%.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37678-salah-video-kebakaran-di-kota-jayapura"
+        },
+        {
+          "claim": "Prabowo Wacanakan Penutupan Warung Kelontong di Desa",
+          "verdict": "salah",
+          "reason": "Prabowo tidak pernah mewacanakan semua warung di desa ditutup agar masyarakat belanja ke Kopdes Merah Putih “Prabowo Wacanakan Penutupan Warung Kelontong di Desa” merupakan konten yang menyesatkan (misleading content).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37680-salah-prabowo-wacanakan-penutupan-warung-kelontong-di-desa"
+        },
+        {
+          "claim": "Siswa SMA Diancam Penjara karena Mengkritik Menu MBG",
+          "verdict": "salah",
+          "reason": "BGN menyatakan tidak melarang maupun mempidanakan masyarakat yang mengunggah kritik terhadap menu MBG.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37681-salah-siswa-sma-diancam-penjara-karena-mengkritik-menu-mbg"
+        }
+      ],
+      "pattern": null
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_wamendagri_tinjau_rsud_sentani_bc35",
+      "angle": "Ribka meninjau RSUD Yowari dan Pasar Baru Sentani untuk memastikan layanan serta keamanan.",
+      "kicker": "Satu hal baik",
+      "title": "Wamendagri Ribka Tinjau RSUD Yowari, Minta Tata Kelola Dibenahi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Wamendagri Ribka Haluk meninjau RSUD Yowari Sentani dan Pasar Baru Sentani pada 10 Desember 2026 untuk memastikan layanan kesehatan dan keamanan.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-11T00:06:47+07:00"
+      },
+      "body": [
+        "Wakil Menteri Dalam Negeri Ribka Haluk meninjau Rumah Sakit Umum Daerah (RSUD) Yowari Sentani di Kabupaten Jayapura pada Kamis, 10 Desember 2026. Usai meninjau rumah sakit, ia bersama rombongan melanjutkan kunjungan ke Pasar Baru Sentani. Menurut keterangannya, kunjungan ini merupakan tindak lanjut arahan Menteri Dalam Negeri Muhammad Tito Karnavian, yang menugaskannya memastikan kondisi keamanan tetap berjalan baik, termasuk pada aspek kesehatan dan peningkatan sumber daya manusia. Ribka menyebut kunjungannya dilakukan untuk memastikan seluruh pelayanan rumah sakit berjalan baik dan situasi keamanan di Kabupaten Jayapura sudah stabil.",
+        "Di RSUD Yowari, Ribka menyampaikan bahwa layanan poli dan unit gawat darurat sudah dibuka, sementara dokter dan tenaga medis sudah masuk. Ia mengingatkan agar pihak rumah sakit tetap melakukan perbaikan serta rehabilitasi tata kelola, dan meminta pembenahan di berbagai aspek dimaksimalkan untuk meningkatkan kualitas pelayanan kesehatan. Ia juga memohon dukungan Bupati Jayapura dan Gubernur Papua untuk mendorong perbaikan itu. Menurut bahan, RSUD Yowari merupakan salah satu fasilitas kesehatan rujukan bagi masyarakat dari beberapa kabupaten di Tanah Papua, sehingga optimalisasi pelayanannya dinilai turut berkontribusi pada peningkatan kualitas kesehatan masyarakat Papua.",
+        "Dalam kunjungan itu, Ribka menyerahkan bantuan untuk menunjang peningkatan fasilitas kesehatan di RSUD Yowari. Penyebutan jenis bantuannya berbeda antar bahan: satu menyebut brankas, bahan lain menyebut brankar. Perbedaan itu belum bisa diselesaikan dari bahan yang tersedia. Ribka juga menyampaikan terima kasih dan apresiasi kepada direktur rumah sakit yang, menurutnya, tetap menjalankan pelayanan meski menghadapi kekurangan dan keterbatasan. Ia berharap dedikasi tenaga kesehatan dan medis membuat pelayanan bagi masyarakat Papua terus berjalan dengan baik.",
+        "Setelah RSUD Yowari, Ribka dan rombongan meninjau Pasar Baru Sentani. Menurut salah satu bahan, ia banyak berbincang dengan masyarakat setempat dalam suasana hangat, dan dari respons yang diterima ia memastikan situasi keamanan di kawasan itu telah terkendali serta berjalan baik. Bahan tidak merinci berapa lama peninjauan berlangsung, siapa saja yang ikut dalam rombongan, atau pasar mana lagi yang dikunjungi.",
+        "Beberapa hal masih belum jelas. Bahan tidak menyebut jumlah pengungsi di Jayapura, kapasitas layanan RSUD Yowari, rincian bantuan yang diserahkan, maupun jadwal kunjungan lanjutan. Tidak ada pula keterangan resmi mengenai hasil penilaian keamanan selain pernyataan bahwa situasi terkendali. Langkah berikutnya yang tergambar dari bahan adalah perbaikan tata kelola RSUD Yowari dengan dukungan pemerintah kabupaten dan provinsi; bentuk konkret dan tenggatnya belum diumumkan."
+      ],
+      "explain": [
+        {
+          "q": "Apa beda Wamendagri dan Mendagri?",
+          "a": "Wamendagri adalah wakil menteri; dalam bahan, Ribka bertindak atas arahan Mendagri Muhammad Tito Karnavian.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/pastikan-situasi-aman-wamendagri-ribka-tinjau-rsud-di-sentani-ieH5"
+          }
+        },
+        {
+          "q": "Apa itu RSUD Yowari?",
+          "a": "Rumah sakit daerah di Sentani, Kabupaten Jayapura, yang menurut bahan menjadi fasilitas rujukan bagi masyarakat beberapa kabupaten di Tanah Papua.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/pastikan-situasi-aman-wamendagri-ribka-tinjau-rsud-di-sentani-ieH5"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud rehabilitasi tata kelola rumah sakit?",
+          "a": "Perbaikan cara pengelolaan rumah sakit; bahan tidak merinci bentuk perbaikannya.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/pastikan-situasi-aman-wamendagri-ribka-tinjau-rsud-di-sentani-ieH5"
+          }
+        }
+      ],
+      "action": "Pantau perkembangan perbaikan tata kelola RSUD Yowari dan pastikan layanan rujukan di Papua tetap berjalan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261210191317-4-793070/wamendagri-ribka-tinjau-rsud-yowari-dan-pasar-baru-sentani",
+          "published_at": "2026-12-10T19:23:09+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/pastikan-situasi-aman-wamendagri-ribka-tinjau-rsud-di-sentani-ieH5",
+          "published_at": "2026-12-10T18:15:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8792506/wamendagri-tinjau-rsud-yowari-pasar-baru-sentani-pastikan-situasi-aman",
+          "published_at": "2026-12-10T19:35:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-11T00:06:47+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-11",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Wamendagri Tinjau RSUD Yowari-Pasar Baru Sentani, Pastikan Situasi Aman",
+          "url": "https://news.detik.com/berita/d-8792506/wamendagri-tinjau-rsud-yowari-pasar-baru-sentani-pastikan-situasi-aman",
+          "at": "2026-12-10T19:35:16+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Pastikan Situasi Aman, Wamendagri Ribka Tinjau RSUD di Sentani",
+          "url": "https://tirto.id/pastikan-situasi-aman-wamendagri-ribka-tinjau-rsud-di-sentani-ieH5",
+          "at": "2026-12-10T18:15:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
