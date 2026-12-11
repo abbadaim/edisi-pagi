@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-12",
+  "scope": "nasional",
+  "published_at": "2026-12-12T01:07:35+07:00",
+  "coverage": {
+    "from": "2026-12-11T01:07:35+07:00",
+    "to": "2026-12-12T01:07:35+07:00"
+  },
+  "generated_at": "2026-12-12T01:07:35+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 22,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_pemilihan_dan_pelantikan_wapre_ee43",
+      "angle": "Amran dilantik MPR usai Sugiono mempersilakan ia menduduki kursi RI2",
+      "kicker": "Nasional",
+      "title": "MPR Melantik Amran sebagai Wapres setelah Sugiono Mempersilakan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "MPR melantik Andi Amran Sulaiman sebagai wakil presiden pada 11 Desember 2026 setelah Gibran mundur, tetapi jumlah perolehan suaranya tidak disebut dalam bahan.",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Majelis Permusyawaratan Rakyat melantik Andi Amran Sulaiman sebagai Wakil Presiden Republik Indonesia pada Jumat, 11 Desember 2026, di Kompleks Parlemen, Senayan, Jakarta. Ia mengisi kursi wakil presiden yang ditinggalkan Gibran Rakabuming Raka, yang menyatakan mundur pada 12 November 2026. Pelantikan itu menjadi penutup rangkaian acara di MPR pada hari yang sama, mulai dari penyampaian visi dan misi para calon hingga penetapan serta pelantikan. Bagi pembaca yang jarang mengikuti berita politik, peristiwa ini menentukan siapa yang akan mendampingi Presiden Prabowo Subianto menjalankan pemerintahan pada sisa masa jabatannya. Amran bukan nama baru di kabinet, tetapi posisinya kini berbeda: dari pembantu presiden di bidang pertanian menjadi pejabat nomor dua di negara ini.",
+        "Sidang berlangsung sejak pagi. Dua nama muncul sebagai calon wakil presiden, yaitu Andi Amran Sulaiman dan Sugiono, yang dalam pemberitaan disebut sebagai calon nomor urut 2. Keduanya diberi kesempatan menyampaikan visi dan misi dari podium MPR. Sugiono membuka pidatonya dengan menyatakan bahwa berdiri di hadapan para anggota majelis adalah hal yang tidak pernah terbayangkan dalam hidupnya, dan menyebut kesempatan itu sebagai kehormatan besar yang diberikan Presiden Prabowo Subianto. Ia juga menyampaikan terima kasih kepada pimpinan dan anggota MPR, termasuk tim verifikasi dan tim ad hoc yang menurutnya melewati hari-hari panjang selama proses pemilihan. Laporan lain menyebut kedua calon sempat saling sapa sebagai tetangga saat naik ke podium.",
+        "Hasil akhirnya, Amran yang menempati kursi RI2. Menurut laporan CNN Indonesia, Amran terpilih setelah Sugiono mempersilakan Amran menduduki kursi tersebut. Kalimat itu dapat dibaca sebagai tanda bahwa kontestasi tidak berlanjut menjadi persaingan suara terbuka, meskipun bahan tidak memuat pernyataan langsung Sugiono tentang alasannya. Setelah itu, sidang paripurna MPR menetapkan Amran sebagai wakil presiden terpilih melalui keputusan, dan pelantikan digelar pada hari yang sama. Dengan urutan seperti itu, penetapan dan pelantikan terjadi dalam satu rangkaian acara, bukan dua peristiwa yang berjarak hari.",
+        "Yang belum jelas justru bagian paling teknis: angka perolehan suara. Tidak ada satu pun bahan yang menyebut jumlah suara yang diraih Amran, jumlah suara Sugiono, jumlah anggota yang hadir, atau apakah pemilihan dilakukan lewat pemungutan suara maupun musyawarah mufakat. Bahan hanya menyebut adanya tim verifikasi dan tim ad hoc MPR yang bekerja sebelum sidang, serta keputusan sidang paripurna yang menetapkan Amran sebagai wakil presiden terpilih. Karena itu, pertanyaan berapa suara pemenang dan bagaimana mekanismenya belum bisa dijawab dengan angka. Pembaca sebaiknya menunggu dokumen keputusan MPR atau keterangan resmi majelis sebelum menyimpulkan bahwa pemilihan berlangsung secara aklamasi atau melalui voting.",
+        "Alasan mempercepat skors pelantikan juga tidak ditemukan dalam bahan. Tidak ada laporan yang menyebut adanya permintaan percepatan skors, siapa yang mengajukan, atau apa pertimbangannya. Yang tercatat hanya bahwa pemilihan dan pelantikan berlangsung pada hari yang sama, Jumat, 11 Desember 2026, dan bahwa Amran menggantikan Gibran yang mundur sejak 12 November 2026. Jarak sekitar satu bulan antara pengunduran diri dan pelantikan pengganti memang terlihat di bahan, tetapi sebab-sebabnya tidak diuraikan. Tanpa keterangan resmi, hubungan antara kekosongan jabatan dan percepatan jadwal hanya bisa diduga, bukan disimpulkan.",
+        "Andi Amran Sulaiman lahir di Bone, Sulawesi Selatan, pada 27 April 1968. Ia disebut sebagai keturunan La Pawawoi Arung Sumaling dan anak keempat dari La Tenri Tappu, Raja Bone ke-23, serta adik dari Gubernur Sulawesi Selatan periode 2022-2023, Andi Sudirman Sulaiman. Pendidikannya ditempuh di Universitas Hasanuddin: sarjana pertanian, lalu pascasarjana pada 2002-2003 dan doktor ilmu pertanian pada 2008-2012. Ia juga tercatat pernah mengajar sebagai dosen di kampus yang sama. Semasa kuliah ia meneliti racun pembasmi hama tikus yang kemudian menjadi produk bernama Tiran 58PS, singkatan dari \"Tikus Diracun Amran\". Dikenal pula kisah bahwa demi mendaftarkan paten, ia disebut sampai mengarungi laut ke Jakarta dan menginap beberapa malam di Masjid Istiqlal karena tidak punya cukup uang untuk hotel. Kini ia tercatat memegang lima hak paten, sebagian besar di bidang pengendalian hama dan peningkatan produktivitas pertanian.",
+        "Karier Amran berpindah dari riset ke bisnis dan kemudian ke pemerintahan. Setelah lulus, ia bergabung dengan PT Perkebunan Nusantara XIV sebagai Kepala Bagian Logistik pada 1997, lalu mendirikan Tiran Group pada 1998. Grup itu menaungi beberapa unit usaha, antara lain PT Tiran Indonesia di tambang emas, PT Tiran Sulawesi di perkebunan tebu dan sawit, PT Tiran Makassar sebagai distributor Unilever, PT Tiran Bombana di emas dan timah hitam, serta PT Tiran Mineral di tambang nikel. Atas temuan dan penghargaannya, ia kemudian diangkat menjadi Menteri Pertanian pada 2014-2019 di era Presiden Joko Widodo. Jokowi melantiknya kembali pada 2023 setelah Syahrul Yasin Limpo menjadi tersangka di KPK, dan Prabowo melantiknya lagi sebagai menteri pertanian pada 20 Oktober 2024. Jabatan itu diembannya sampai ia diusulkan menjadi calon wakil presiden pada 23 November 2026.",
+        "Dalam pidatonya, Sugiono menyatakan siap membantu Presiden Prabowo sebagai wakil presiden jika diberi kehormatan dan amanah oleh anggota MPR. Ia menyebut tugas itu sebagai tanggung jawab dan amanah yang harus ditunaikan, bukan hadiah untuk dinikmati, sebuah kalimat yang ia kaitkan dengan pesan Presiden Prabowo. Ia juga menyinggung agenda transformasi bangsa yang dicanangkan pada pelantikan 20 Oktober 2024 dan merujuk amanat Pembukaan UUD 1945, termasuk kewajiban mengelola kekayaan alam untuk sebesar-besarnya kemakmuran rakyat. Menariknya, ia beberapa kali menyebut \"Pak Amran\" dalam pidatonya, termasuk saat membahas sekolah rakyat dan kesempatan pendidikan bagi anak dari keluarga kurang mampu. Sapaan itu dapat dibaca sebagai tanda keduanya berada di panggung yang sama sebagai sesama calon, bukan sebagai lawan yang saling menyerang.",
+        "Sebagian besar pidato Sugiono berisi klaim capaian pemerintahan selama dua tahun terakhir. Ia menyebut lebih dari 71 ribu sekolah dan madrasah telah direvitalisasi dari total sekitar 300 ribu, 265 sekolah rakyat dibangun, serta 4 Sekolah Unggul Garuda baru, 47 Sekolah Garuda Transformasi, dan 37 sekolah nasional terintegrasi. Ia juga menyebut lebih dari 700 ribu panel interaktif digital didistribusikan dan bantuan perlengkapan diberikan kepada lebih dari 8 juta siswa. Di bidang kesehatan, ia menyatakan Program Makan Bergizi Gratis menjangkau lebih dari 58,6 juta penerima manfaat, termasuk 10 juta ibu hamil, ibu menyusui, dan balita; lebih dari 127 juta orang mendapat cek kesehatan gratis; 22 rumah sakit telah dibangun dan 18 lainnya masih dalam proses. Angka-angka itu perlu dibaca sebagai klaim dalam pidato politik, bukan hasil audit independen, karena bahan tidak memuat sumber datanya.",
+        "Tugas pertama wapres baru tidak dirinci dalam bahan. Tidak ada daftar prioritas seratus hari, penugasan presiden, atau pengumuman resmi mengenai program yang akan langsung dijalankan Amran setelah dilantik. Yang tersedia hanyalah pernyataan kesiapan: membantu presiden melanjutkan agenda transformasi bangsa, menyelesaikan program yang masih berjalan, serta menyerap dan melayani aspirasi masyarakat. Pernyataan itu disampaikan Sugiono saat masih menjadi calon, sehingga belum tentu menggambarkan rencana Amran. Untuk sementara, jawaban paling jujur adalah bahwa detail tugas pertama belum diumumkan, dan pembaca perlu menunggu keterangan dari Istana atau dari Amran sendiri.",
+        "Reaksi fraksi atau partai lain juga tidak tergambar lengkap. Bahan hanya mencatat bahwa Sugiono, sebagai calon pesaing, mempersilakan Amran menduduki kursi RI2, dan bahwa keduanya saling sapa sebagai tetangga di podium. Tidak ada pernyataan fraksi MPR, ketua partai, atau kelompok pendukung yang dikutip dalam laporan-laporan ini, baik yang mendukung maupun yang menolak. Ketiadaan itu bisa berarti proses berjalan tanpa penolakan berarti, tetapi bisa juga semata karena laporan yang tersedia singkat. Tanpa kutipan langsung dari fraksi lain, pembaca sebaiknya tidak menyimpulkan bahwa seluruh partai menyetujui hasil pemilihan.",
+        "Untuk memahami posisinya, perlu diingat siapa yang akan didampingi Amran. Prabowo Subianto adalah presiden kedelapan Indonesia yang menjabat sejak 2024; sebelumnya ia menjabat Menteri Pertahanan pada 2019-2024. Bahan latar menyebut ia presiden ketiga dengan latar belakang militer setelah Soeharto dan Susilo Bambang Yudhoyono. Bahan tidak menguraikan dasar konstitusional pengisian jabatan wakil presiden di tengah masa jabatan; yang tercatat hanya bahwa MPR memilih, menetapkan, lalu melantik. Karena itu, perdebatan soal dasar hukum atau tafsir pasal tidak bisa disusun dari laporan-laporan ini dan memerlukan rujukan lain.",
+        "Apa yang bisa disimpulkan hari ini cukup terbatas tetapi penting. Pertama, kursi wakil presiden tidak lagi kosong: Amran dilantik pada 11 Desember 2026 setelah Gibran mundur pada 12 November 2026. Kedua, prosesnya berlangsung cepat dan terpusat di MPR, dengan dua calon yang tampil di podium dan satu di antaranya mempersilakan yang lain. Ketiga, sejumlah rincian kunci masih gelap: perolehan suara, alasan percepatan jadwal, sikap fraksi lain, dan agenda awal wapres baru. Rincian itu bukan hal sepele, karena dari situlah publik bisa menilai apakah pengisian jabatan berjalan sesuai aturan. Sampai keterangan resmi muncul, yang tersedia hanyalah rangkaian peristiwa dan pernyataan di podium."
+      ],
+      "explain": [
+        {
+          "q": "Siapa presiden yang akan didampingi Amran?",
+          "a": "Prabowo Subianto, presiden kedelapan Indonesia yang menjabat sejak 2024 dan sebelumnya Menteri Pertahanan pada 2019-2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang disampaikan Sugiono soal kesiapannya menjadi wapres?",
+          "a": "Ia menyatakan siap membantu Presiden Prabowo jika MPR mempercayakan jabatan wakil presiden kepadanya.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261211102228-32-1437553/sugiono-saya-siap-membantu-presiden-untuk-capai-transformasi-bangsa"
+          }
+        },
+        {
+          "q": "Apakah Sugiono dalam berita ini sama dengan Raden Sugiyono Mangunwiyoto?",
+          "a": "Berbeda. Bahan latar menyebut Raden Sugiyono Mangunwiyoto sebagai pahlawan revolusi yang menjadi korban peristiwa 1965, sedangkan Sugiono di berita ini adalah calon wakil presiden nomor urut 2.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sugiyono_Mangunwiyoto"
+          }
+        }
+      ],
+      "action": "Telusuri dokumen keputusan MPR dan keterangan resmi soal perolehan suara sebelum menilai hasil pemilihan wapres.",
+      "image": {
+        "url": "assets/d29f3a3c54.webp",
+        "credit": "liputan6.com",
+        "alt": "MPR Melantik Amran sebagai Wapres setelah Sugiono Mempersilakan"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/photo/read/8352735/prabowo-berfoto-bersama-wapres-terpilih-andi-amran-sulaiman",
+          "published_at": "2026-12-11T16:36:31+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261211102228-32-1437553/sugiono-saya-siap-membantu-presiden-untuk-capai-transformasi-bangsa",
+          "published_at": "2026-12-11T10:39:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Berfoto Bersama Wapres Terpilih Andi Amran Sulaiman",
+          "url": "https://www.liputan6.com/photo/read/8352735/prabowo-berfoto-bersama-wapres-terpilih-andi-amran-sulaiman",
+          "at": "2026-12-11T16:36:31+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Sugiono: Saya Siap Membantu Presiden untuk Capai Transformasi Bangsa",
+          "url": "https://www.cnnindonesia.com/nasional/20261211102228-32-1437553/sugiono-saya-siap-membantu-presiden-untuk-capai-transformasi-bangsa",
+          "at": "2026-12-11T10:39:40+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_keracunan_mbg_dan_sorotan_ke_l_77c1",
+      "angle": "Klaim penurunan keracunan MBG usai Listyo Sigit ditangkap, polisi diminta menelusuri.",
+      "kicker": "Kesehatan",
+      "title": "Prabowo Minta Polisi Telusuri Kaitan Listyo Sigit dan Kasus MBG",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut angka keracunan MBG turun drastis setelah Listyo Sigit ditangkap dan meminta polisi mendalami kemungkinan kaitannya.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyinggung kasus Listyo Sigit Prabowo dalam sidang kabinet paripurna di Istana Negara, Jakarta, Jumat (11/12/2026). Di forum yang sama ia menyampaikan bahwa angka keracunan program Makan Bergizi Gratis (MBG) menurun drastis, lalu mengaitkannya dengan penangkapan Listyo. \"Insiden angka kasus keracunan makan juga cukup drastis menurunnya, apalagi setelah saudara LSP ditangkap,\" kata Prabowo, seperti dikutip CNBC Indonesia dan CNN Indonesia. Ia kemudian meminta kepolisian mendalami apakah ada hubungan langsung atau korelasi antara Listyo dan tingkat keracunan itu.",
+        "Pernyataan itu tetap berupa dugaan, bukan kesimpulan. Prabowo sendiri mengaku belum tahu apakah ada kaitan langsung. \"Saya tidak tahu, mungkin nanti kepolisian yang akan mendalami apakah ada hubungan langsung atau tidak,\" ujarnya, dikutip Detik.com. Ia menambahkan, bila kaitan itu benar ada, keadaannya sangat memprihatinkan. Perlu dicatat, tidak satu pun laporan menyebut angka pasti penurunan keracunan, jumlah korban, atau data pembanding sebelum dan sesudah penangkapan, sehingga besaran penurunan itu belum bisa diperiksa. Sebagian kutipan juga menulis inisial \"LPS\", sementara sumber lain memakai \"LSP\"; keduanya merujuk pada orang yang sama.",
+        "Listyo ditangkap dalam perkara lain, bukan kasus keracunan MBG. Menurut CNN Indonesia, Bareskrim Polri menetapkan enam anggota polisi sebagai tersangka dugaan tindak pidana makar, pengembangan dari kasus penyadapan ilegal terhadap presiden. Keenamnya ialah Listyo, eks Kadiv TIK Irjen Slamet Uliandi, eks Kadivkum Polri Irjen Ahrie Sonta Nasution, eks Direktur Tindak Pidana Narkoba Bareskrim Irjen Eko Hadi Santoso, eks Direktur Intelijen Densus 88 Brigjen Tedjo Kusumo, dan eks Direktur Kriminal Umum Polda Metro Jaya Kombes Iman Imanuddin. Polri menjatuhkan Pemberhentian Tidak Dengan Hormat kepada keenamnya, juga kepada Kombes Chairul Anam dan AKBP Guntur Yayus Putra dari Densus 88. Bareskrim menyebut aksi itu direncanakan sejak Prabowo belum dilantik, untuk mempertahankan jabatan Kapolri.",
+        "Sejumlah pertanyaan kunci belum terjawab oleh laporan yang ada. Jumlah korban keracunan dan wilayah kejadiannya tidak disebutkan sama sekali dalam pemberitaan ini, begitu pula apakah ada tersangka khusus untuk kasus keracunan MBG; daftar tersangka yang beredar hanya terkait perkara makar dan penyadapan. Bantahan atau tanggapan dari Listyo Sigit maupun perwakilannya juga belum tersedia. Dengan begitu, klaim penurunan angka keracunan masih berdiri sebagai pernyataan presiden di forum kabinet, tanpa angka pembanding yang bisa ditelusuri pembaca.",
+        "Soal pengawasan, Prabowo menjanjikan penertiban berlanjut. \"Program MBG terus ditertibkan, terus dikendalikan dengan ketat. Yang melanggar segera diproses, yang tidak efisien ditutup,\" katanya. Ia menyebut pihak yang melanggar aturan akan segera diproses dan dapur MBG yang tidak efisien ditutup, tanpa merinci mekanisme, jumlah dapur yang sudah ditutup, atau lembaga mana yang mengawasi. Pernyataan itu muncul di tengah sorotan atas mutu menu MBG. Pembaca yang menunggu kejelasan soal kaitan Listyo dan keracunan MBG masih harus menunggu hasil pendalaman kepolisian, yang belum dijadwalkan dalam laporan-laporan ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo dan kapan ia menjabat Kapolri?",
+          "a": "Mantan perwira tinggi Polri yang menjabat Kapolri sejak 27 Januari 2021 hingga 1 Oktober 2026, menggantikan Jenderal Idham Azis.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Listyo_Sigit_Prabowo"
+          }
+        },
+        {
+          "q": "Apa status hukum Listyo Sigit dan latar kariernya?",
+          "a": "Jenderal polisi yang pernah memimpin Bareskrim dan menjadi ajudan Presiden Joko Widodo; pada November 2026 ia ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto dalam konteks pemerintahan saat ini?",
+          "a": "Politikus dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024, setelah sebelumnya menjadi Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Tunggu hasil pendalaman polisi soal kaitan penangkapan Listyo Sigit dengan penurunan keracunan MBG sebelum menyimpulkan.",
+      "image": {
+        "url": "assets/40ceb99ad7.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Minta Polisi Telusuri Kaitan Listyo Sigit dan Kasus MBG"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261211192920-12-1437862/prabowo-sorot-keracunan-mbg-dan-listyo-mungkin-polisi-akan-dalami",
+          "published_at": "2026-12-11T19:50:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261211190908-4-793470/prabowo-sebut-setelah-lsp-ditangkap-kasus-keracunan-mbg-turun",
+          "published_at": "2026-12-11T19:10:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8794283/prabowo-sebut-angka-keracunan-mbg-turun-drastis-usai-listyo-ditangkap",
+          "published_at": "2026-12-11T19:58:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_prabowo_peringatkan_kepala_des_4fa3",
+      "angle": "Prabowo bantah anggaran desa dipotong dan minta kepala desa berbenah",
+      "kicker": "Nasional",
+      "title": "Prabowo Minta Kepala Desa Koreksi Diri soal Anggaran Desa",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyampaikan peringatan kepada kepala desa dalam Sidang Kabinet Merah Putih di Istana Merdeka pada 11 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memperingatkan para kepala desa agar mengelola anggaran yang dikucurkan pemerintah secara bertanggung jawab dan benar-benar mengutamakan kepentingan rakyat. Peringatan itu disampaikan saat ia memimpin Sidang Kabinet Merah Putih di Istana Merdeka, Jakarta, Jumat (11/12), seperti diberitakan Okezone dan ANTARA. Prabowo mengaku kecewa karena masih ada masyarakat di perdesaan yang mengeluhkan minimnya infrastruktur dasar, padahal pemerintah telah bertahun-tahun menyalurkan anggaran ke desa. Ia menegaskan pemerintah bekerja untuk rakyat dan akan memperbaiki kekurangan yang ada.",
+        "Dalam pidatonya, Prabowo membantah anggapan sejumlah elite di daerah maupun desa yang menyebut pemerintah memangkas anggaran. Menurutnya, pemerintah justru meningkatkan dukungan anggaran untuk pembangunan dan kesejahteraan masyarakat desa. Ia menyebut anggaran yang dikirim ke desa kini jauh lebih besar: dari biasanya sekitar Rp 1 miliar per tahun untuk satu desa menjadi mungkin Rp 4 miliar hingga Rp 5 miliar per tahun. \"Gak ada dipotong-potong,\" tegasnya. Angka yang sama muncul di pemberitaan Okezone dan ANTARA, sehingga tidak ada versi angka yang berbeda di antara kedua laporan tersebut.",
+        "Meski begitu, Prabowo menyayangkan masih ada warga desa yang kesulitan mendapat akses infrastruktur, termasuk jembatan yang dibutuhkan untuk mobilitas warga dan anak sekolah. \"Sudah 10 tahun kita kirim. Nyatanya rakyat di desa masih teriak gak ada jembatan,\" ujarnya. Ia menilai pembangunan jembatan gantung seharusnya bisa dilakukan dengan anggaran yang tersedia bila dikelola baik dan tepat sasaran, dan menyebut satu jembatan gantung mungkin bernilai Rp 400 juta. Karena itu ia meminta para pemimpin desa melakukan introspeksi dan mengevaluasi pengelolaan anggaran. \"Jangan munafik. Jangan menipu rakyatmu di desa,\" kata Prabowo, seraya menyoroti anak-anak desa yang setiap hari berangkat sekolah dalam kondisi basah.",
+        "Namun, bahan yang tersedia belum memuat pernyataan lengkap Prabowo tentang demonstrasi penolakan efisiensi, termasuk soal klaim bahwa demo itu bukan suara rakyat seperti disebut dalam sudut pemberitaan. Konteks kebijakan efisiensi yang memicu demonstrasi juga belum dijelaskan dalam bahan-bahan ini, begitu pula tanggapan penyelenggara demo maupun asosiasi kepala desa. Karena itu, detail mengenai siapa yang berdemonstrasi, apa tuntutan mereka, dan bagaimana jawaban pemerintah atas aksi tersebut belum dapat dipastikan dari pemberitaan yang ada. Yang tercatat hanya peringatan soal pengelolaan anggaran desa.",
+        "Prabowo menegaskan pemerintah akan terus merespons persoalan masyarakat melalui langkah nyata. Ia menyebut perhatian pemerintah menjangkau rakyat dari Aceh sampai Papua dan menyinggung penanganan bencana di sejumlah daerah. \"Tidak benar bahwa kita tidak memperhatikan. Kita memperhatikan dan kita buktikan terus apa yang kita lakukan,\" katanya. Pernyataan itu menutup pidatonya di sidang kabinet, dan belum ada keterangan resmi lain mengenai tindak lanjut peringatan kepada para kepala desa."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa tugas kepala desa dan berapa masa jabatannya?",
+          "a": "Menjalankan pemerintahan desa, pembangunan, pemberdayaan masyarakat, dan tugas dari pemerintah; masa jabatan 6 tahun dan dapat diperpanjang tiga kali.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepala_desa"
+          }
+        },
+        {
+          "q": "Apa inti peringatan Prabowo kepada kepala desa?",
+          "a": "Agar anggaran yang dikucurkan pemerintah dikelola bertanggung jawab dan benar-benar mengutamakan kepentingan rakyat.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/11/337/3259449/presiden-prabowo-sentil-kepala-desa-jangan-munafik-jangan-tipu-rakyatmu"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Istana soal tindak lanjut peringatan ini dan cek apakah ada tanggapan asosiasi kepala desa.",
+      "image": {
+        "url": "assets/6930bbd0e4.webp",
+        "credit": "okezone.com",
+        "alt": "Prabowo Minta Kepala Desa Koreksi Diri soal Anggaran Desa"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/11/337/3259449/presiden-prabowo-sentil-kepala-desa-jangan-munafik-jangan-tipu-rakyatmu",
+          "published_at": "2026-12-11T22:58:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1782433/12/presiden-prabowo-beri-peringatan-kepala-desa-jangan-kau-tipu-rakyatmu-1797005533",
+          "published_at": "2026-12-11T23:13:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5916379/presiden-prabowo-beri-peringatan-kepala-desa-jangan-kau-tipu-rakyatmu",
+          "published_at": "2026-12-11T23:28:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Presiden Prabowo Beri Peringatan Kepala Desa: Jangan Kau Tipu Rakyatmu",
+          "url": "https://www.antaranews.com/berita/5916379/presiden-prabowo-beri-peringatan-kepala-desa-jangan-kau-tipu-rakyatmu",
+          "at": "2026-12-11T23:28:01+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Presiden Prabowo Beri Peringatan Kepala Desa: Jangan Kau Tipu Rakyatmu",
+          "url": "https://nasional.sindonews.com/read/1782433/12/presiden-prabowo-beri-peringatan-kepala-desa-jangan-kau-tipu-rakyatmu-1797005533",
+          "at": "2026-12-11T23:13:16+07:00",
+          "owner": "MNC",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_pengamanan_tni_polri_di_papua_3a37",
+      "angle": "Wamena berangsur pulih, tetapi penyebab kerusuhan belum jelas.",
+      "kicker": "Nasional",
+      "title": "TNI-Polri Siagakan 2.000 Personel di Wamena Pascakerusuhan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Sekitar 2.000 personel gabungan TNI-Polri masih disiagakan di Wamena pada 11 Desember 2026 menyusul kerusuhan 2 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Sekitar 2.000 personel gabungan TNI dan Polri masih disiagakan di sejumlah titik di Kota Wamena, Kabupaten Jayawijaya, Papua Pegunungan, pada Jumat, 11 Desember 2026. Penjagaan dilakukan menyusul kerusuhan pada 2 Desember 2026. Menurut pemberitaan Republika dan CNN Indonesia, penguatan pengamanan dimaksudkan untuk mengantisipasi gangguan keamanan sekaligus memberikan rasa aman kepada masyarakat. Aparat disebut masih berjaga meski situasi berangsur kondusif dan aktivitas ekonomi mulai kembali berjalan. Bahan yang tersedia tidak menyebutkan siapa komandan lapangan atau bagaimana personel tersebar di tiap titik.",
+        "Pascakerusuhan, aktivitas masyarakat di sejumlah kawasan Wamena berangsur normal. Pertokoan, warung, SPBU, dan perbankan kembali beroperasi setelah sebelumnya sempat terganggu akibat situasi keamanan. Pemerintah bersama aparat keamanan juga menangani warga terdampak, termasuk memfasilitasi pemulangan pengungsi secara bertahap. Meski begitu, bahan yang tersedia tidak merinci berapa jumlah pengungsi, berapa yang sudah dipulangkan, atau di mana saja titik penjagaan didirikan. Jumlah korban dan kerugian material juga belum disebutkan; gambaran dampak kerusuhan masih terbatas.",
+        "Kerusuhan 2 Desember 2026 menjadi latar penjagaan ini, tetapi penyebabnya belum dijelaskan dalam bahan. Tidak ada keterangan tentang pemicu, kronologi, maupun pihak yang terlibat selain aparat keamanan yang berjaga. Wamena adalah ibu kota Kabupaten Jayawijaya, Papua Pegunungan, dan pusat kota di Lembah Baliem dengan penduduk dari sejumlah kelompok etnis, terutama Dani, Lani, dan Yali. Sementara itu, Polri menurut Undang-Undang Nomor 2 Tahun 2002 berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan dan pelayanan. Konteks itu membantu memahami tugas aparat, tetapi tidak bisa dipakai untuk menyimpulkan penyebab peristiwa.",
+        "Langkah berikutnya yang disebut dalam bahan adalah melanjutkan pemulihan keamanan dan memfasilitasi pemulangan pengungsi secara bertahap. Pemerintah bersama TNI-Polri juga disebut terus menangani warga terdampak. Namun, belum ada keterangan resmi soal berapa lama personel akan disiagakan, apakah jumlahnya akan ditambah atau dikurangi, dan bagaimana mekanisme bantuan bagi warga. Bahan juga tidak menjelaskan apakah kerusuhan berdampak pada fasilitas publik selain aktivitas ekonomi yang sempat terganggu. Karena itu, pembaca perlu menunggu keterangan lanjutan untuk memastikan apakah situasi sudah sepenuhnya pulih atau masih ada risiko gangguan."
+      ],
+      "explain": [
+        {
+          "q": "Apa posisi Wamena dalam wilayah Papua Pegunungan?",
+          "a": "Wamena adalah ibu kota Kabupaten Jayawijaya, Papua Pegunungan, dan menjadi pusat kota di Lembah Baliem. Penduduknya terdiri atas sejumlah kelompok etnis, terutama Dani, Lani, dan Yali.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Wamena%2C_Jayawijaya"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut hukum?",
+          "a": "Menurut Undang-Undang Nomor 2 Tahun 2002, Polri berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud personel gabungan TNI-Polri?",
+          "a": "Bahan menyebut sekitar 2.000 personel gabungan TNI dan Polri, tetapi tidak merinci komposisi atau jumlah dari masing-masing institusi. Rincian itu belum tersedia.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://visual.republika.co.id/berita/tpvx0z375/2000-personel-tnipolri-masih-disiagakan-pascakerusuhan-di-wamena"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi soal penyebab kerusuhan dan jumlah warga terdampak sebelum menyimpulkan situasi Wamena sudah pulih.",
+      "image": {
+        "url": "assets/b8b52de3af.webp",
+        "credit": "republika.co.id",
+        "alt": "TNI-Polri Siagakan 2.000 Personel di Wamena Pascakerusuhan"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://visual.republika.co.id/berita/tpvx0z375/2000-personel-tnipolri-masih-disiagakan-pascakerusuhan-di-wamena",
+          "published_at": "2026-12-11T23:15:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261211200052-22-1437886/foto-2000-personel-tni-polri-siaga-amankan-wamena",
+          "published_at": "2026-12-11T23:45:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-10",
+      "previous_edition": "2026-12-11",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "title": "TNI-Polri Siaga Amankan Nataru"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "TNI-Polri Siaga di Wamena"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "2.000 Personel TNI-Polri Siaga Amankan Wamena",
+          "url": "https://www.cnnindonesia.com/nasional/20261211200052-22-1437886/foto-2000-personel-tni-polri-siaga-amankan-wamena",
+          "at": "2026-12-11T23:45:07+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "2.000 Personel TNI-Polri Masih Disiagakan Pascakerusuhan di Wamena",
+          "url": "https://visual.republika.co.id/berita/tpvx0z375/2000-personel-tnipolri-masih-disiagakan-pascakerusuhan-di-wamena",
+          "at": "2026-12-11T23:15:00+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_perlinsos_digital_perluas_akse_0e94",
+      "angle": "Penerima bansos baru didaftarkan lewat pemadanan data Perlinsos Digital",
+      "kicker": "Ekonomi",
+      "title": "Perlinsos Digital Buka Pendaftaran Bansos, Jumlah Penerima Belum Jelas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Perlinsos Digital memakai NIK dan verifikasi wajah yang dicocokkan dengan delapan basis data administratif pemerintah untuk menetapkan penerima bansos.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Selama bertahun-tahun, Arida Noordiana harus berjuang memenuhi kebutuhan keluarganya di tengah keterbatasan ekonomi. Ibu rumah tangga yang tinggal di Cakung, Jakarta Timur, itu menghidupi keluarganya secara mandiri tanpa pernah menerima bantuan pemerintah. Padahal, menurut pemberitaan, ia sebenarnya termasuk warga yang memenuhi kriteria sebagai penerima bantuan sosial. Namanya hanya tidak pernah tercatat dalam data penerima, sehingga berbagai program bantuan tidak pernah sampai kepadanya. Kondisi itu berubah setelah ia mendaftarkan diri melalui program Perlindungan Sosial Digital, yang biasa disingkat Perlinsos Digital.",
+        "Lewat jalur itu, Arida kini terdaftar sebagai penerima bansos dan menerima dua jenis bantuan. Yang pertama Bantuan Pangan Non Tunai sebesar Rp600 ribu. Yang kedua Program Keluarga Harapan untuk kedua anaknya, masing-masing Rp225 ribu bagi anak yang duduk di sekolah dasar dan Rp375 ribu bagi yang di sekolah menengah pertama. Dengan begitu, total bantuan yang diterimanya mencapai Rp1,2 juta. Bagi keluarganya, angka itu bukan sekadar nominal, melainkan dukungan untuk kebutuhan sehari-hari dan agar kedua anak tetap bisa bersekolah. Arida menyebut bantuan tersebut sangat membantu dan berharap programnya terus berlanjut.",
+        "Perlinsos Digital digambarkan sebagai layanan pendaftaran sekaligus penetapan penerima bantuan sosial yang berbasis infrastruktur publik digital. Warga cukup mendaftar memakai Nomor Induk Kependudukan lalu menjalani verifikasi wajah. Data itu kemudian dicocokkan dengan delapan basis data administratif pemerintah. Hasil verifikasinya, menurut bahan, bisa diperoleh dalam hitungan menit. Warga yang dinilai berpotensi memenuhi syarat dapat mengajukan rekening agar bantuan dikirim langsung tanpa perantara. Dengan cara ini, masyarakat tidak perlu lagi menyiapkan banyak dokumen untuk mengajukan diri sebagai penerima. Program ini diperkenalkan dalam peluncuran di Kementerian Sosial, Jakarta, Kamis (10/12).",
+        "Meski mekanismenya mulai dijelaskan, sejumlah hal belum tersedia dalam bahan. Jumlah penerima bansos yang sudah masuk ke data Perlinsos Digital belum disebutkan sama sekali, begitu pula rincian kedelapan basis data administratif yang dipakai untuk mencocokkan data warga. Cara warga mengecek status penerimaannya juga belum dijelaskan; bahan hanya menyebut hasil verifikasi keluar dalam hitungan menit setelah pendaftaran. Siapa yang berwenang memperbaiki data bila ada sanggahan warga pun belum diumumkan. Untuk sementara, informasi soal angka penerima dan prosedur sanggahan itu masih menunggu penjelasan resmi.",
+        "Menteri Sosial Saifullah Yusuf menyebut salah satu tujuan Perlinsos Digital adalah memastikan warga yang selama ini berhak menerima bantuan tetapi belum terdata dapat memperoleh manfaat program pemerintah. Menurutnya, langkah itu mencerminkan komitmen memperluas keadilan sosial. \"Bertahun-tahun tidak pernah tercatat sebagai penerima bantuan bukan karena mereka tidak membutuhkan, tetapi karena selama ini tidak terlihat oleh sistem,\" ujarnya seperti dikutip Antara. Penerima lain, Kusno, buruh lepas yang juga mendapat PKH, menilai program ini mempercepat penyaluran sehingga kebutuhan keluarganya bisa segera terpenuhi. Ia menyampaikan terima kasih kepada Presiden Prabowo Subianto. Sementara Arida berharap bantuan yang kini diterimanya tidak berhenti di tengah jalan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Perlinsos Digital?",
+          "a": "Layanan pendaftaran dan penetapan penerima bantuan sosial berbasis infrastruktur publik digital, tempat warga mendaftar dengan NIK dan menjalani verifikasi wajah.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/11/337/3259450/tak-pernah-tersentuh-bansos-kini-arida-terima-bantuan-rp1-2-juta-berkat-perlinsos-digital"
+          }
+        },
+        {
+          "q": "Siapa Arida Noordiana?",
+          "a": "Ibu rumah tangga di Cakung, Jakarta Timur, yang bertahun-tahun tidak tercatat sebagai penerima bansos meski memenuhi kriteria, lalu terdaftar lewat Perlinsos Digital.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/11/337/3259450/tak-pernah-tersentuh-bansos-kini-arida-terima-bantuan-rp1-2-juta-berkat-perlinsos-digital"
+          }
+        },
+        {
+          "q": "Apa beda BPNT dan PKH?",
+          "a": "BPNT adalah bantuan pangan non tunai Rp600 ribu yang diterima Arida, sedangkan PKH adalah bantuan untuk anak sekolah, Rp225 ribu tingkat SD dan Rp375 ribu tingkat SMP.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/11/337/3259450/tak-pernah-tersentuh-bansos-kini-arida-terima-bantuan-rp1-2-juta-berkat-perlinsos-digital"
+          }
+        }
+      ],
+      "action": "Simpan penjelasan resmi soal Perlinsos Digital dan pantau pengumuman Kementerian Sosial tentang jumlah penerima serta prosedur sanggah.",
+      "image": {
+        "url": "assets/5767a6a0a1.webp",
+        "credit": "sindonews.com",
+        "alt": "Perlinsos Digital Buka Pendaftaran Bansos, Jumlah Penerima Belum Jelas"
+      },
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1782435/15/penerima-bansos-rasakan-manfaat-perlinsos-digital-akses-bantuan-semakin-luas-penyaluran-lebih-cepat-1797005551",
+          "published_at": "2026-12-11T23:26:15+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5916383/penerima-bansos-rasakan-manfaat-perlinsos-digital-akses-bantuan-semakin-luas-penyaluran-lebih-cepat",
+          "published_at": "2026-12-11T23:29:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/11/337/3259450/tak-pernah-tersentuh-bansos-kini-arida-terima-bantuan-rp1-2-juta-berkat-perlinsos-digital",
+          "published_at": "2026-12-11T23:09:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Penerima Bansos Rasakan Manfaat Perlinsos Digital: Akses Bantuan Semakin Luas, Penyaluran Lebih Cepat",
+          "url": "https://www.antaranews.com/berita/5916383/penerima-bansos-rasakan-manfaat-perlinsos-digital-akses-bantuan-semakin-luas-penyaluran-lebih-cepat",
+          "at": "2026-12-11T23:29:03+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Penerima Bansos Rasakan Manfaat Perlinsos Digital: Akses Bantuan Semakin Luas, Penyaluran Lebih Cepat",
+          "url": "https://nasional.sindonews.com/read/1782435/15/penerima-bansos-rasakan-manfaat-perlinsos-digital-akses-bantuan-semakin-luas-penyaluran-lebih-cepat-1797005551",
+          "at": "2026-12-11T23:26:15+07:00",
+          "owner": "MNC",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_krisis_bek_kiri_persija_0d72",
+      "angle": "Krisis bek kiri Persija makin rumit; Shin mengaku dua pekan lebih tak bertemu Pattynama",
+      "kicker": "Olahraga",
+      "title": "Shin Tae-yong Sebut Dua Pekan Tak Bertemu Shayne Pattynama",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Shin Tae-yong menyebut dirinya sudah lebih dari dua pekan tidak bertemu Shayne Pattynama, yang menurut surat keterangan dokter perlu beristirahat.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Pelatih Persija Jakarta Shin Tae-yong mengatakan sudah lebih dari dua pekan tidak bertemu Shayne Pattynama, dalam konferensi pers di Jakarta International Stadium, Jumat (11/12). Menurut Shin, terakhir kali ia melihat pemain itu pada 25 Oktober, saat Pattynama datang mengeluhkan sakit kepala. Shin menyarankannya ke rumah sakit, dan berdasarkan hasil pemeriksaan serta surat keterangan dokter, Pattynama harus beristirahat. Kondisi itu menambah beban Persija yang sedang krisis bek kiri: setidaknya empat pemain absen. Dony Tri Pamungkas cedera saat menghadapi Isenmulang Kalteng FC pada Selasa (8/12), Kyohei Yoshino dan Kerim Memija juga belum bisa dimainkan karena cedera, sedangkan Pratama Arhan masih menjalani sanksi kartu merah langsung pada menit ke-86 laga imbang 0-0 melawan Bhayangkara Lampung FC, Jumat (4/12). Persija dijadwalkan menjamu Bali United pada pekan ke-14 BRI Super League 2026/2027 di JIS, Sabtu (12/12) pukul 19.00 WIB.",
+        "Shin mengaku tidak dapat menjelaskan secara terperinci kondisi Pattynama dan hanya menyebut pemain itu menjalani masa istirahat sesuai rekomendasi dokter. Ia juga prihatin karena Pattynama belum sekali pun tampil untuk Persija musim ini; dari 15 pertandingan di Super League dan I.League Cup, ia hanya sekali masuk daftar susunan pemain, yakni saat menghadapi PSMS Medan, tanpa kesempatan bermain. Menurut Shin, ini pertama kalinya ia berbicara mengenai kondisi tersebut. Pemain mana yang akan mengisi pos bek kiri melawan Bali United belum jelas dari keterangan itu, begitu pula perkiraan kapan Pattynama kembali tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Persija Jakarta?",
+          "a": "Klub sepak bola profesional yang berbasis di Jakarta dan kini bermain di Liga Super; didirikan 28 November 1928 dengan nama Voetbalbond Boemipoetera (VBB).",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Persija_Jakarta"
+          }
+        },
+        {
+          "q": "Siapa Shin Tae-yong dalam bahan ini?",
+          "a": "Dikutip dari Antara, Shin Tae-yong adalah pelatih Persija Jakarta yang menyampaikan keterangan dalam konferensi pers jelang laga melawan Bali United.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5916419/krisis-bek-kiri-persija-shin-sudah-dua-pekan-lebih-tak-bertemu-shayne"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Persija soal kondisi Pattynama dan susunan pemain menjelang laga melawan Bali United.",
+      "image": {
+        "url": "assets/a67cb5f8dd.webp",
+        "credit": "republika.co.id",
+        "alt": "Shin Tae-yong Sebut Dua Pekan Tak Bertemu Shayne Pattynama"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpw7da5830000/shin-taeyong-ungkap-belum-bertemu-shayne-pattynama-dua-pekan-di-tengah-krisis-bek-kiri-persija",
+          "published_at": "2026-12-12T01:00:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5916419/krisis-bek-kiri-persija-shin-sudah-dua-pekan-lebih-tak-bertemu-shayne",
+          "published_at": "2026-12-12T00:15:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Shin Tae-yong Ungkap Belum Bertemu Shayne Pattynama Dua Pekan di Tengah Krisis Bek Kiri Persija",
+          "url": "https://news.republika.co.id/berita/tpw7da5830000/shin-taeyong-ungkap-belum-bertemu-shayne-pattynama-dua-pekan-di-tengah-krisis-bek-kiri-persija",
+          "at": "2026-12-12T01:00:46+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Krisis bek kiri Persija, Shin sudah dua pekan lebih tak bertemu Shayne",
+          "url": "https://www.antaranews.com/berita/5916419/krisis-bek-kiri-persija-shin-sudah-dua-pekan-lebih-tak-bertemu-shayne",
+          "at": "2026-12-12T00:15:51+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_12",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah: Felix Siauw, Tambang Ujung Kulon, Video Papua",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pemeriksaan hari ini mencakup tiga klaim yang beredar di media sosial, dan ketiganya dinyatakan salah oleh TurnBackHoax. Klaim pertama menyebut Felix Siauw bergabung dengan Partai Solidaritas Indonesia (PSI); faktanya ia tidak bergabung dengan partai tersebut. Klaim kedua menyebut Menteri ESDM meresmikan Taman Nasional Ujung Kulon sebagai wilayah tambang; faktanya pemerintah tidak menerbitkan satu pun izin usaha tambang (IUP) di kawasan itu. Klaim ketiga berbunyi \"orang Papua membakar semua toko orang pendatang\"; video yang dipakai ternyata merekam kebakaran di Pasar Sentral Luwuk, Kabupaten Banggai, Sulawesi Tengah, bukan di Papua.",
+        "Dari ketiganya, dua klaim menyangkut tokoh dan lembaga yang disebut melakukan sesuatu, sementara satu klaim memakai rekaman peristiwa nyata lalu diberi lokasi yang berbeda. Pola yang terlihat: nama tokoh atau institusi ditempelkan pada tindakan yang tidak pernah terjadi, dan peristiwa di satu daerah dipindahkan ke daerah lain. Tidak ada bukti dalam data bahwa ketiganya saling terkait atau berasal dari sumber yang sama.",
+        "Sebaiknya pembaca memeriksa sumber asli sebelum meneruskan: buka tautan pemeriksaan fakta, cocokkan lokasi dan waktu pada video, dan pastikan nama tokoh atau lembaga benar-benar disebut dalam keterangan resmi. Untuk klaim yang menyebut izin atau kebijakan pemerintah, rujuk pengumuman resmi instansi terkait. Menahan diri dari menyebarkan ulang klaim yang belum terverifikasi membantu memutus penyebarannya."
+      ],
+      "action": "Periksa tautan pemeriksaan fakta dan sumber asli sebelum meneruskan klaim apa pun.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Felix Siauw Bergabung dengan PSI",
+          "verdict": "salah",
+          "reason": "Felix Siauw tidak bergabung dengan Partai Solidaritas Indonesia (PSI).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37690-salah-felix-siauw-bergabung-dengan-psi"
+        },
+        {
+          "claim": "Menteri ESDM Resmikan Taman Nasional Ujung Kulon Sebagai Wilayah Tambang",
+          "verdict": "salah",
+          "reason": "Pemerintah tidak menerbitkan satu pun izin usaha tambang (IUP) di wilayah kawasan Taman Nasional Ujung Kulon.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37691-salah-menteri-esdm-resmikan-taman-nasional-ujung-kulon-sebagai-wilayah-tambang"
+        },
+        {
+          "claim": "\"Orang Papua Membakar Semua Toko Orang Pendatang\"",
+          "verdict": "salah",
+          "reason": "Video tersebut merupakan video kebakaran di Pasar Sentral Luwuk, Kabupaten Banggai, Sulawesi Tengah, bukan di Papua.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37696-salah-orang-papua-membakar-semua-toko-orang-pendatang"
+        }
+      ],
+      "pattern": "Dua klaim mencatatkan tokoh dan lembaga sebagai pelaku, satu klaim memakai video kejadian nyata di Luwuk yang diberi lokasi berbeda."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_siswa_sekolah_rakyat_menyanyi_8ccc",
+      "angle": "Siswi Sekolah Rakyat menyanyikan lagu Presidenku Tetaplah Kuat di hadapan Prabowo",
+      "kicker": "Satu hal baik",
+      "title": "Siswi Sekolah Rakyat Disebut Menyanyi di Depan Prabowo",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Nesya Aulia Putri disebut menyanyikan lagu \"Presidenku Tetaplah Kuat\" di hadapan Prabowo pada 10 Desember 2026 saat peluncuran Perlinsos Digital.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-12T01:07:35+07:00"
+      },
+      "body": [
+        "Nesya Aulia Putri, siswi Sekolah Rakyat, disebut menyanyikan lagu berjudul \"Presidenku Tetaplah Kuat\" di hadapan Presiden Prabowo. Momen itu terjadi saat peluncuran program Perlinsos Digital secara nasional pada Kamis (10/12), dan baru diberitakan sejumlah media pada Jumat (11/12/2026). Dua pemberitaan, dari detik.com dan tirto.id, menyebut lagu yang sama, sementara satu bahan latar mengulang informasi itu tanpa menambah perincian. Yang belum jelas justru bagian paling dasar: apakah Nesya tampil sendiri atau bersama paduan suara, berapa siswa yang terlibat, dan siapa yang memilih lagu tersebut. Tidak ada keterangan resmi dari Istana maupun pengelola Sekolah Rakyat soal itu dalam bahan yang tersedia.",
+        "Dalam keterangan tertulis yang dikutip detik.com, Nesya mengaku sempat gugup saat mulai bernyanyi. Dari atas panggung, ia melihat Prabowo duduk tepat di hadapannya. \"Waktu di atas panggung saya melihat langsung Bapak Presiden dan saya bangga sama diri saya sendiri,\" tuturnya. Ia menyebut pengalaman itu berharga dan berharap anak-anak Sekolah Rakyat lain mendapat kesempatan serupa untuk belajar serta mengembangkan bakat. Ia juga menyampaikan terima kasih kepada Prabowo atas kesempatan dan perhatian yang ia rasakan, khususnya bagi anak-anak Sekolah Rakyat.",
+        "Menurut pemberitaan yang sama, Nesya adalah remaja asal Kecamatan Jebres, Solo, Jawa Tengah, dan bernyanyi merupakan hobinya. Ia mengaku tak pernah menyangka bisa memamerkan suaranya di hadapan para petinggi negara. Sekolah Rakyat sendiri digambarkan sebagai program pendidikan yang diinisiasi pemerintah untuk memberi akses pendidikan gratis bagi anak-anak dari keluarga miskin dan miskin ekstrem, antara lain untuk menekan angka putus sekolah. Keterangan itu membantu menjelaskan konteks penampilan Nesya, tetapi tidak menerangkan bagaimana ia terpilih atau apakah penampilannya bagian dari susunan acara resmi.",
+        "Urutan acara versi detik.com sedikit berbeda dalam perincian. Sebelum meluncurkan program secara resmi, Prabowo meninjau perkembangan program dan menyaksikan simulasi Perlinsos Digital. Ia masuk bersama Menteri Sosial Saifullah Yusuf, atau Gus Ipul, dan disambut paduan suara siswa dengan lagu \"Maju Tak Gentar\". Acara berlanjut dengan \"Indonesia Raya\" bersama hadirin, lalu siswa membawakan \"Kerja Cepat Pasal 34\", drama, dan pembacaan puisi sebelum Gus Ipul menyampaikan laporan soal kemiskinan dan perlunya data akurat. Laporan itu tidak menyebut lagu \"Presidenku Tetaplah Kuat\" di daftar penampilan.",
+        "Sejumlah pejabat turut mendampingi Prabowo: Gus Ipul, Ketua Komite Percepatan Transformasi Digital Pemerintah Luhut Binsar Pandjaitan, Menko Bidang Pembangunan Manusia dan Kebudayaan Sugiono, Menko Bidang Pemberdayaan Masyarakat Muhaimin Iskandar, dan Prof M. Nuh. Namun bahan yang ada tidak menjelaskan apa itu Perlinsos Digital, berapa anggaran Sekolah Rakyat, atau apakah penampilan Nesya akan berlanjut di acara lain. Jumlah siswa yang hadir pun tidak disebutkan. Karena itu, langkah berikutnya yang masuk akal adalah menunggu keterangan resmi pemerintah atau sekolah, bukan menyimpulkan dari satu momen panggung."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat presiden?",
+          "a": "Prabowo Subianto Djojohadikusumo adalah politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya ia Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa itu Sekolah Rakyat?",
+          "a": "Program pendidikan yang diinisiasi pemerintah untuk memberi akses pendidikan gratis bagi anak dari keluarga miskin dan miskin ekstrem, antara lain untuk menekan angka putus sekolah.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sekolah_Rakyat"
+          }
+        },
+        {
+          "q": "Siapa Nesya Aulia Putri?",
+          "a": "Siswi Sekolah Rakyat yang disebut menyanyikan \"Presidenku Tetaplah Kuat\" di hadapan Prabowo saat peluncuran Perlinsos Digital; menurut detik.com ia berasal dari Kecamatan Jebres, Solo.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8794292/rasa-bangga-siswi-sekolah-rakyat-bernyanyi-di-hadapan-presiden-prabowo"
+          }
+        }
+      ],
+      "action": "Cek keterangan resmi Istana atau Sekolah Rakyat sebelum menyimpulkan detail penampilan Nesya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8794292/rasa-bangga-siswi-sekolah-rakyat-bernyanyi-di-hadapan-presiden-prabowo",
+          "published_at": "2026-12-11T20:14:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/murid-sr-nyanyikan-lagu-presidenku-tetaplah-kuat-di-depan-prabowo-ieL6",
+          "published_at": "2026-12-11T20:20:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-12T01:07:35+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-12",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Murid SR Nyanyi Lagu \"Presidenku Tetaplah Kuat\" di Depan Prabowo",
+          "url": "https://tirto.id/murid-sr-nyanyikan-lagu-presidenku-tetaplah-kuat-di-depan-prabowo-ieL6",
+          "at": "2026-12-11T20:20:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Rasa Bangga Siswi Sekolah Rakyat Bernyanyi di Hadapan Presiden Prabowo",
+          "url": "https://news.detik.com/berita/d-8794292/rasa-bangga-siswi-sekolah-rakyat-bernyanyi-di-hadapan-presiden-prabowo",
+          "at": "2026-12-11T20:14:28+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
