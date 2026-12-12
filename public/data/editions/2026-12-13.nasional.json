@@ -1,0 +1,910 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-13",
+  "scope": "nasional",
+  "published_at": "2026-12-13T00:09:29+07:00",
+  "coverage": {
+    "from": "2026-12-12T00:09:29+07:00",
+    "to": "2026-12-13T00:09:29+07:00"
+  },
+  "generated_at": "2026-12-13T00:09:29+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 22,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_amran_sulaiman_resmi_jadi_wapr_7cd5",
+      "angle": "Gibran hadir saat Amran dilantik; pengusaha berharap, agenda pertama belum jelas",
+      "kicker": "Nasional",
+      "title": "Amran Sulaiman Dilantik Ketua MPR Jadi Wapres, Gibran Hadir",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Andi Amran Sulaiman ditetapkan MPR dan dilantik Ketua MPR Ahmad Muzani sebagai wapres untuk sisa masa jabatan 2024–2029 pada 11 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T00:09:29+07:00"
+      },
+      "body": [
+        "Andi Amran Sulaiman resmi mengisi kursi Wakil Presiden RI untuk sisa masa jabatan 2024–2029. MPR menetapkannya melalui musyawarah mufakat dalam sidang paripurna pada Jumat, 11 Desember 2026. Ia menggantikan Gibran Rakabuming Raka, yang berhenti dari jabatan itu pada November lalu. Pelantikan berlangsung di kompleks parlemen, Senayan, Jakarta, dan dilakukan oleh Ketua MPR Ahmad Muzani. Sejumlah laporan menyebut peristiwa itu sebagai penetapan, sebagian menyebut pelantikan; keduanya merujuk pada hari dan proses yang sama. Kursi itu kosong sejak Gibran berhenti pada November, dan dunia usaha langsung memberi tanggapan.",
+        "Pertanyaan pertama yang wajar muncul: siapa yang melantik Amran? Laporan detik.com menyebut Ketua MPR Ahmad Muzani yang melantiknya. CNN Indonesia menyebut MPR secara kelembagaan yang melantik. Dalam sidang paripurna, Muzani menekankan pentingnya menjalankan amanat UUD 1945 dan Pancasila. Pelantikan berlangsung di gedung parlemen, bukan di Istana. Pantauan detik.com mencatat Gibran tiba di ruang sidang sekitar pukul 15.55 WIB, sehingga upacara berlangsung setelah waktu itu. Bahan yang dihimpun tidak mencantumkan jam pasti pelantikan, hanya urutan kejadiannya. Jawaban paling tepat adalah Ketua MPR, dengan MPR sebagai lembaga yang menetapkan.",
+        "Tentang tempat, seluruh bahan yang ada menunjuk kompleks parlemen Senayan, Jakarta. Keterangan foto yang menyertai laporan CNBC Indonesia menyebut \"upacara pelantikannya di gedung parlemen di Jakarta\" pada 11 Desember 2026. Tidak ada bahan yang menyebut Istana sebagai lokasi. Soal tanggal, semua bahan sepakat: Jumat, 11 Desember 2026. Perbedaan kecil hanya pada istilah: CNBC menulis \"memilih dan menetapkan\", CNN menulis \"menetapkan\", detik dan CNN lain menulis \"melantik\". Perbedaan ini tampak redaksional, bukan pertentangan fakta. Pembaca sebaiknya tidak menyimpulkan lokasi lain tanpa keterangan resmi.",
+        "Frasa \"sisa masa jabatan 2024–2029\" penting dipahami. Amran tidak memulai periode baru; ia mengisi bagian yang tersisa dari periode yang sudah berjalan. Karena itu, masa kerjanya bergantung pada berakhirnya periode tersebut, bukan pada hitungan lima tahun sejak pelantikan. Bahan tidak menjelaskan mekanisme pengisian bila terjadi kekosongan lagi di kemudian hari. Bahan juga tidak memuat sumpah atau janji yang diucapkan Amran secara rinci, hanya penekanan Muzani soal amanat konstitusi. Detail soal administrasi dan dokumen pelantikan belum tersedia.",
+        "Yang hadir antara lain Presiden Prabowo Subianto, para anggota MPR, dan tamu undangan. Gibran masuk ke ruang sidang paripurna dan mendapat tepuk tangan dari anggota MPR. Ia duduk di sebelah Jusuf Kalla, wakil presiden ke-10 dan ke-12 RI, dan tampak melempar senyum. Setelah pelantikan, Prabowo menyalami anggota MPR hingga tamu undangan, termasuk Gibran. Detik.com mencatat Prabowo sempat menepuk-nepuk bahu Gibran sambil menyampaikan sesuatu. Bahan tidak merinci daftar lengkap tamu, pejabat, atau perwakilan negara sahabat yang hadir. Kehadiran Gibran menjadi bagian dari sorotan laporan hari itu.",
+        "Jalannya pergantian ini cukup singkat. Gibran berhenti dari jabatan wakil presiden pada November lalu. Setelah itu, Prabowo mengajukan dua nama calon wapres, yakni Amran dan Sugiono. MPR kemudian memilih Amran melalui musyawarah mufakat dalam sidang paripurna. Bahan tidak menjelaskan mengapa Sugiono tidak dipilih, juga tidak memuat perdebatan atau pemungutan suara. Laporan menyebut keputusan diambil secara aklamasi setelah musyawarah. Tidak ada keterangan soal syarat pencalonan atau proses uji kelayakan di parlemen; bagian itu tidak termuat dalam bahan yang dihimpun.",
+        "Siapa Amran? Ia lahir di Bone, Sulawesi Selatan, 27 April 1968. Ia menempuh pendidikan pertanian di Universitas Hasanuddin, meraih gelar pascasarjana pada 2003, dan gelar doktoral ilmu pertanian dari kampus yang sama. Ia sempat bekerja sebagai dosen di sana. Saat masih mahasiswa, ia meneliti racun pembasmi hama tikus yang kemudian menjadi produk bernama Tiran 58PS, singkatan dari \"Tikus Diracun Amran\". Setelah lulus sarjana, ia bergabung dengan pabrik gula PT Perkebunan Nusantara XIV sebagai Kepala Bagian Logistik pada 1997. Rektor Unhas, Prof Jamaluddin, menyatakan bangga atas terpilihnya alumni kampus itu sebagai wapres.",
+        "Setahun kemudian, pada 1998, ia mendirikan usaha sendiri bernama Tiran Group. Grup ini memiliki beberapa unit bisnis: PT Tiran Indonesia di tambang emas, PT Tiran Sulawesi di perkebunan tebu dan sawit, PT Tiran Makassar sebagai distributor Unilever, PT Tiran Bombana di emas dan timah hitam, serta PT Tiran Mineral di tambang nikel. Latar belakang ini menjadi salah satu alasan dunia usaha menaruh harapan besar, karena pemahaman Amran soal sektor ekonomi disebut sebagai modal kuat. Namun, bahan tidak memuat keterangan soal bagaimana aset atau kepemilikan perusahaan itu dikelola selama Amran menjabat wapres, termasuk soal potensi benturan kepentingan. Hal itu belum dijelaskan.",
+        "Dari sisi kekerabatan, Amran adalah keturunan La Pawawoi Arung Sumaling dan anak keempat dari La Tenri Tappu, Raja Bone ke-23. Kakaknya, Andi Sudirman Sulaiman, menjabat Gubernur Sulawesi Selatan periode 2022–2023. Dengan pelantikan ini, Amran tercatat sebagai wapres ketiga yang berasal dari Sulawesi Selatan. Sebelumnya ada Bacharuddin Jusuf Habibie dan Muhammad Jusuf Kalla. Bahan tidak mengaitkan latar kedaerahan itu dengan pertimbangan politik tertentu; laporan hanya menyajikannya sebagai catatan biografis.",
+        "Dunia usaha menyambut cepat. Ketua Umum Asosiasi Pengusaha Indonesia (Apindo) Shinta W. Kamdani menyebut terisinya kursi wapres sebagai momentum memperkuat stabilitas politik, efektivitas pemerintahan, dan kepercayaan investor. Menurutnya, latar belakang dan pemahaman Amran di sektor ekonomi serta pembangunan menjadi modal kuat untuk menopang kerja kepala negara. Ia berharap Amran menjadi \"mitra tepercaya\" Presiden. Apindo merangkum ekspektasi sektor swasta dalam tiga pilar: koordinasi, konsistensi, dan komunikasi.",
+        "Penjelasan Apindo berlanjut ke hal teknis. Wapres diharapkan membantu presiden menyelaraskan gerak kementerian dan lembaga, termasuk menjembatani sinkronisasi kebijakan pusat dan daerah. Shinta menegaskan persoalan investasi dan daya saing industri tidak bisa diselesaikan secara sektoral karena kebijakan fiskal, perdagangan, industri, energi, ketenagakerjaan, dan investasi saling berkaitan. Dunia usaha menuntut arah kebijakan yang terukur, dapat diprediksi, dan konsisten sampai level teknis. Mereka juga mendorong dialog berkelanjutan antara pemerintah, pelaku usaha, dan pemangku kepentingan, serta berharap Amran mempercepat pemangkasan hambatan berusaha agar investasi dan kesempatan kerja formal tumbuh.",
+        "Reaksi politikus tidak sedetail reaksi pengusaha dalam bahan yang dihimpun. Yang tercatat adalah pernyataan Ketua MPR Ahmad Muzani saat melantik, yang menekankan pentingnya menjalankan amanat UUD 1945 dan Pancasila, serta kehadiran Gibran yang mendapat tepuk tangan anggota MPR. Bahan tidak memuat pernyataan partai politik, fraksi, atau tokoh lain mengenai pilihan atas Amran. Karena itu, selain dua hal tersebut, sikap politik para aktor belum dapat digambarkan secara utuh. Detail soal respons partai dan kemungkinan dinamika koalisi belum tersedia dalam laporan yang ada.",
+        "Agenda pertama Amran sebagai wapres belum diumumkan dalam bahan-bahan ini. Tidak ada keterangan soal kunjungan, penugasan khusus dari presiden, atau program seratus hari. Yang muncul justru konsekuensi lain: laporan Tirto.id menyebut kursi Menteri Pertanian dan Kepala Badan Pangan Nasional (Bapanas) kosong setelah Amran menjadi wapres. Ekonom dalam laporan itu membahas kriteria pengganti ideal dan ujian sektor pangan. Bahan tidak menyebut siapa yang akan mengisi kedua kursi tersebut, kapan pengumumannya, atau apakah Amran tetap menangani urusan pangan dari kursi wapres.",
+        "Untuk memahami arti jabatan ini, perlu konteks. Wakil presiden adalah jabatan pemerintahan satu tingkat di bawah presiden. Dalam urutan suksesi, wakil presiden mengambil alih jabatan presiden bila presiden berhalangan sementara atau tetap. Prabowo Subianto menjabat presiden kedelapan sejak 2024; sebelumnya ia Menteri Pertahanan pada 2019–2024 dan berlatar militer. Adapun Gibran, yang kini digantikan Amran, adalah wapres sejak 2024, sebelumnya Wali Kota Surakarta dan pengusaha, serta putra Presiden Joko Widodo. Konteks ini membantu membaca mengapa kursi wapres dinilai penting bagi pasar.",
+        "Secara politik, penetapan ini menutup kekosongan kursi wapres. Bagi pasar, sinyal yang ditunggu adalah kepastian arah kebijakan, bukan sekadar nama. Harapan Apindo soal koordinasi dan konsistensi dapat dibaca sebagai ukuran yang akan dipakai dunia usaha menilai kinerja Amran. Namun, tanpa agenda resmi dan tanpa pernyataan politik yang lebih luas, masih terlalu dini menyimpulkan arah pemerintahan ke depan. Bahan juga tidak memuat penilaian parlemen terhadap program yang akan dijalankan. Yang perlu dipantau: pengumuman penugasan Amran dan pengisian kursi Mentan serta Bapanas, karena di situlah dampak kebijakan biasanya mulai terasa."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Gibran Rakabuming Raka?",
+          "a": "Wakil Presiden RI sejak 2024; sebelumnya Wali Kota Surakarta dan pengusaha, serta putra Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wapres RI",
+            "url": "https://www.wapresri.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti jabatan wakil presiden dalam urutan pemerintahan?",
+          "a": "Jabatan satu tingkat di bawah presiden; dalam urutan suksesi ia mengambil alih jabatan presiden bila presiden berhalangan sementara atau tetap.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Wakil_presiden"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan 2019–2024 dan pensiunan perwira militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud keputusan pemerintah atau DPR?",
+          "a": "Keputusan yang mengikat warga, dari undang-undang sampai peraturan menteri; dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman agenda pertama Amran dan pengisian kursi Menteri Pertanian serta Kepala Bapanas yang kosong.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8794568/hal-hal-yang-terjadi-saat-gibran-hadiri-pelantikan-wapres-amran-sulaiman",
+          "published_at": "2026-12-12T07:00:10+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261211181759-32-1437844/andi-amran-sulaiman-wapres-ketiga-ri-dari-sulawesi-selatan",
+          "published_at": "2026-12-12T06:50:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261211225441-4-793534/reaksi-pengusaha-usai-amran-resmi-jadi-wapres-ri-gantikan-gibran",
+          "published_at": "2026-12-12T06:20:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kursi-mentan-kosong-usai-amran-jadi-wapres-siapa-layak-mengisi-ieMc",
+          "published_at": "2026-12-12T09:00:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Amran Sulaiman dilantik sebagai wapres di kompleks parlemen, disaksikan Gibran, sementara dunia usaha menanti arah kerja dan agenda pertamanya.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "3",
+          "label": "halaman"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Kursi Mentan Kosong Usai Amran Jadi Wapres, Siapa Layak Mengisi?",
+          "url": "https://tirto.id/kursi-mentan-kosong-usai-amran-jadi-wapres-siapa-layak-mengisi-ieMc",
+          "at": "2026-12-12T09:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Hal-hal yang Terjadi Saat Gibran Hadiri Pelantikan Wapres Amran Sulaiman",
+          "url": "https://news.detik.com/berita/d-8794568/hal-hal-yang-terjadi-saat-gibran-hadiri-pelantikan-wapres-amran-sulaiman",
+          "at": "2026-12-12T07:00:10+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_alwi_farhan_ke_final_world_tou_1fef",
+      "angle": "Kalahkan Chou Tien Chen lewat rubber game, Alwi Farhan rebut tiket final WTF 2026",
+      "kicker": "Olahraga",
+      "title": "Alwi Farhan ke Final World Tour Finals Usai Tekuk Chou Tien Chen",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Alwi Farhan mengalahkan Chou Tien Chen 17-21, 21-12, 21-15 pada semifinal World Tour Finals 2026 di Hangzhou.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T00:09:29+07:00"
+      },
+      "body": [
+        "Tunggal putra Indonesia Alwi Farhan memastikan tempat di partai final BWF World Tour Finals 2026. Kepastian itu datang setelah ia mengalahkan wakil Taiwan, Chou Tien Chen, pada babak semifinal di Hangzhou, China, Sabtu (12/12/2026). Laporan Antara menyebut Alwi menang lewat rubber game dengan skor 17-21, 21-12, 21-15 dalam laga yang berlangsung 82 menit. Sindonews juga melaporkan bahwa Alwi melaju ke final setelah menekuk Chou, meski laporan itu tidak memuat skor. Dengan hasil ini, Alwi tinggal satu pertandingan lagi dari gelar juara World Tour Finals 2026, dan lawannya baru akan ditentukan oleh semifinal lain yang belum tuntas saat laporan itu ditulis.",
+        "Perjalanan Alwi ke semifinal juga tidak mulus. Di fase Grup A, ia menundukkan juara bertahan asal Prancis, Christo Popov, dalam pertarungan tiga gim. Laporan Kumparan yang mengutip Djarum Badminton menyebut skor akhir 21-13, 17-21, dan 21-17. Duel itu digelar di Olympic Sports Centre Gymnasium dan berlangsung 89 menit. Alwi disebut langsung mengambil inisiatif serangan sejak awal dan mengontrol ritme permainan hingga mengamankan gim pertama dengan meyakinkan. Namun, Popov bangkit dan mencuri keunggulan pada gim kedua, sehingga laga harus diselesaikan lewat gim penentuan. Pada gim ketiga, Alwi disebut menjaga fokus mental dan keluar dari tekanan reli panjang lawannya.",
+        "Pada gim pertama semifinal melawan Chou, Alwi sempat mengimbangi permainan agresif lawan hingga kedudukan 6-6. Menurut laporan Antara, ia kemudian kewalahan dan tertinggal 7-11 pada masa interval. Selepas interval, Alwi mencoba mengembangkan permainan, tetapi usahanya kerap dipatahkan Chou. Wakil Taiwan itu akhirnya menutup gim pertama dengan kemenangan 21-17. Skor tersebut menunjukkan Alwi harus mengejar dari belakang pada dua gim berikutnya. Laporan Antara tidak menyebut apakah Alwi sempat melakukan perubahan taktik khusus di akhir gim pertama, dan juga tidak merinci berapa lama gim pertama berlangsung.",
+        "Gim kedua menjadi titik balik. Alwi bermain jauh lebih cerdik dan mampu unggul cepat 5-3. Ia memanfaatkan sejumlah kesalahan Chou untuk memimpin 11-9 pada interval. Momentum itu terus dijaga, sementara Chou kerap kesulitan melakukan pengembalian bola. Alwi pun menutup gim kedua dengan skor 21-12 dan memaksa pertandingan berlanjut ke gim penentuan. Laporan yang sama menyebut momentum keunggulan itu dapat dimanfaatkan Alwi dengan baik, tetapi tidak menjelaskan secara rinci jenis kesalahan yang dilakukan Chou atau pukulan apa yang paling sering menyulitkannya.",
+        "Di gim pamungkas, Alwi berusaha menguasai permainan sejak awal dengan menjaga tempo. Ia unggul 11-5 pada masa interval. Keunggulan enam poin membuatnya bermain lebih tenang dan menguasai permainan. Chou sempat mencoba tampil lebih agresif, tetapi usahanya tidak membuahkan hasil. Alwi akhirnya menutup gim dengan 21-15 dan mengakhiri drama semifinal yang berlangsung 82 menit. Kemenangan itu membuat laga tidak perlu dilanjutkan ke gim keempat, karena format pertandingan bulu tangkis menentukan pemenang lewat dua gim lebih dulu. Bahan tidak menyebut berapa lama jeda antar-gim dalam pertandingan tersebut.",
+        "Melalui keterangan pers Humas dan Media PP PBSI, Alwi mengungkapkan rasa syukur dan kebanggaannya terhadap tim pelatih. \"Alhamdulillah semua berkat Allah yang maha besar, Allah yang maha kuasa. Pasti hari ini berkat latihan-latihan yang sudah dijalankan dengan semua tim. Saya bangga dengan tim saya,\" ujar Alwi. Ia menambahkan bahwa dirinya sudah melatih situasi krusial jauh-jauh hari sehingga tidak panik saat momentum pertandingan tiba. \"Saya bisa membuktikan kepada diri saya sendiri bahwa saya mampu berada di deretan top elite,\" tuturnya. Kutipan itu menunjukkan bahwa persiapan menghadapi tekanan menjadi bagian dari penjelasan Alwi atas hasil laga.",
+        "Durasi dua laga Alwi yang tercatat dalam bahan cukup panjang. Laga melawan Popov berlangsung 89 menit, sedangkan semifinal melawan Chou 82 menit. Bahan tidak menyebut berapa total waktu Alwi berada di lapangan sepanjang turnamen, tetapi kedua angka itu menunjukkan bahwa ia melewati dua pertandingan tiga gim yang menguras fisik. Laporan Kumparan menyebut daya tahan Alwi menjadi kunci pada laga melawan Popov, sementara laporan Antara menyoroti kemampuannya menjaga tempo pada gim penentuan melawan Chou. Tidak ada keterangan rinci soal kondisi fisik Alwi setelah kedua laga tersebut.",
+        "Laporan Kumparan yang terbit sebelum semifinal menyebut rekor pertemuan Alwi dan Chou berimbang. Keduanya masing-masing mengoleksi tiga kemenangan dari enam pertandingan sebelumnya. Alwi juga disebut memiliki modal kepercayaan diri setelah sempat mengalahkan Chou pada babak penyisihan grup beberapa hari sebelumnya. Namun, laporan itu belum memuat skor pertemuan di grup, sehingga besaran kemenangan Alwi atas Chou di fase tersebut tidak dapat dipastikan dari bahan yang ada. Detail skor baru muncul pada laporan Antara setelah semifinal, yang menyebut Alwi menang 17-21, 21-12, 21-15.",
+        "Perbedaan penekanan muncul di antara bahan yang tersedia. Kumparan, dalam laporan pukul 20.01 WIB, masih menulis bahwa semifinal melawan Chou \"dijadwalkan berlangsung pada Sabtu\". Sementara itu, Sindonews dan Antara, yang terbit lebih malam, sudah menyatakan Alwi melaju ke final. Antara bahkan merinci jalannya pertandingan per gim, lengkap dengan skor dan durasi 82 menit. Perbedaan ini lebih tampak sebagai perbedaan waktu penerbitan daripada pertentangan fakta, karena keduanya sama-sama menyebut Chou sebagai lawan di semifinal. Pembaca perlu memperhatikan jam terbit laporan agar tidak menyimpulkan bahwa hasil laga berubah-ubah.",
+        "Lawan Alwi di final belum pasti. Antara menyebut ia akan bersua pemenang antara tunggal India Lakhsya Sen dan tunggal Denmark Andres Antonsen. Bahan yang tersedia tidak memuat jadwal pasti partai final, termasuk hari dan jam pertandingan. Bahan juga tidak menyebut hasil pertemuan Alwi dengan salah satu dari kedua pemain itu. Karena itu, siapa yang akan berdiri di seberang Alwi pada laga puncak masih menunggu hasil semifinal lainnya. Selain itu, belum ada keterangan apakah partai final akan digelar pada hari yang sama atau sehari setelah semifinal.",
+        "Alwi Farhan adalah tunggal putra Indonesia yang lahir di Surakarta. Laporan Antara menyebutnya sebagai jawara Australia Open 2026. Dalam keterangan pers PBSI yang dikutip Kumparan, ia menyebut kemenangan atas Chou sebagai pembuktian bahwa ia mampu berada di deretan pemain elite. Bahan tidak merinci peringkat dunianya saat ini, jumlah gelar sepanjang karier, atau catatan turnamen lain di luar Australia Open 2026. Bahan juga tidak menyebut usia Alwi, tanggal lahirnya, maupun pelatih yang mendampinginya secara khusus, selain penyebutan tim pelatih dalam kutipan keterangan pers.",
+        "Kemenangan atas Christo Popov memberi bobot tersendiri pada perjalanan Alwi. Kumparan menyebut Popov sebagai juara bertahan, dan laporan itu menempatkan Alwi sebagai pemain yang menumbangkan sang juara bertahan. Namun, bahan tidak menjelaskan apakah Popov tersingkir setelah laga itu atau masih memiliki kesempatan lain di fase grup. Bahan juga tidak merinci siapa saja penghuni Grup A selain Alwi dan Popov, sehingga peta persaingan grup tidak bisa digambarkan utuh. Yang tercatat hanya bahwa laga itu berlangsung tiga gim dan menjadi salah satu pertandingan panjang dalam perjalanan Alwi.",
+        "Bahan hanya menyebut kewarganegaraan kedua calon lawan Alwi, yakni India untuk Lakhsya Sen dan Denmark untuk Andres Antonsen. Tidak ada keterangan tentang peringkat, gaya bermain, atau catatan turnamen mereka di bahan yang tersedia. Karena itu, penilaian soal siapa yang lebih berbahaya bagi Alwi tidak bisa disusun dari bahan ini. Yang bisa dipastikan, laga final akan mempertemukan Alwi dengan salah satu dari mereka, dan hasil semifinal lainnya akan menentukan siapa yang maju. Bahan juga tidak memuat pernyataan Alwi tentang kedua calon lawan tersebut.",
+        "Sebagian laporan yang tersedia masih terpotong. Republika, melalui kutipan Skor.id, hanya menulis bahwa Alwi \"selangkah lagi merebut gelar\" dan berhasil \"menjejak ke...\" tanpa melanjutkan kalimatnya. Karena itu, bahan ini tidak bisa dipakai untuk memastikan detail baru di luar yang sudah dilaporkan Antara dan Sindonews. Pembaca sebaiknya bersandar pada laporan yang memuat skor dan kronologi lengkap. Bahan yang terpotong tetap bisa memberi petunjuk arah berita, tetapi tidak cukup untuk memastikan angka, lawan, atau jadwal.",
+        "Dengan demikian, gambaran yang bisa dipegang adalah Alwi menang atas Chou di semifinal dengan skor 17-21, 21-12, 21-15 dalam 82 menit, lalu melaju ke final. Sebelumnya ia melewati Christo Popov lewat tiga gim di fase grup. Yang belum jelas adalah lawan di final dan jadwalnya. Langkah berikutnya adalah menunggu hasil laga antara Lakhsya Sen dan Andres Antonsen, lalu mengikuti laga puncak Alwi. Bahan yang ada belum menyebut apakah Alwi akan menghadapi salah satu dari mereka untuk pertama kali atau pernah bertemu sebelumnya."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Christo Popov dan mengapa namanya muncul dalam perjalanan Alwi?",
+          "a": "Ia adalah pemain Prancis yang disebut sebagai juara bertahan; Alwi mengalahkannya dalam duel tiga gim di Hangzhou sebelum melaju ke semifinal.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparansport/alwi-farhan-lolos-ke-semifinal-bwf-world-tour-finals-2026-28ke9VDBgZy"
+          }
+        },
+        {
+          "q": "Di kota mana rangkaian laga Alwi berlangsung?",
+          "a": "Hangzhou; bahan latar menyebut Alwi melangkah ke semifinal usai menaklukkan Popov di kota itu.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparansport/alwi-farhan-lolos-ke-semifinal-bwf-world-tour-finals-2026-28ke9VDBgZy"
+          }
+        },
+        {
+          "q": "Berapa gim yang dibutuhkan Alwi untuk melewati Popov?",
+          "a": "Tiga gim; bahan latar menyebut duel itu sebagai pertarungan sengit tiga gim.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparansport/alwi-farhan-lolos-ke-semifinal-bwf-world-tour-finals-2026-28ke9VDBgZy"
+          }
+        }
+      ],
+      "action": "Pantau laga final Alwi Farhan dan cek siapa yang lolos antara Lakhsya Sen dan Andres Antonsen.",
+      "image": {
+        "url": "assets/9a0a531039.webp",
+        "credit": "sindonews.com",
+        "alt": "Alwi Farhan ke Final World Tour Finals Usai Tekuk Chou Tien Chen"
+      },
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://sports.sindonews.com/read/1782703/51/alwi-farhan-kalahkan-chou-tien-chen-melaju-ke-final-bwf-world-tour-finals-2026-1797081129",
+          "published_at": "2026-12-12T20:13:24+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5917599/alwi-farhan-segel-tiket-final-world-tour-finals-2026",
+          "published_at": "2026-12-12T22:23:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparansport/alwi-farhan-lolos-ke-semifinal-bwf-world-tour-finals-2026-28ke9VDBgZy",
+          "published_at": "2026-12-12T20:01:13+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://skor.id/posts/797487/sang-debutan-langsung-tembus-final-alwi-farhan-selangkah-lagi-juara-bwf-world-tour-finals-2026",
+          "published_at": "2026-12-12T23:35:01+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Sang Debutan Langsung Tembus Final, Alwi Farhan Selangkah Lagi Juara BWF World Tour Finals 2026",
+          "url": "https://skor.id/posts/797487/sang-debutan-langsung-tembus-final-alwi-farhan-selangkah-lagi-juara-bwf-world-tour-finals-2026",
+          "at": "2026-12-12T23:35:01+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Alwi Farhan segel tiket final World Tour Finals 2026",
+          "url": "https://www.antaranews.com/berita/5917599/alwi-farhan-segel-tiket-final-world-tour-finals-2026",
+          "at": "2026-12-12T22:23:11+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Alwi Farhan Kalahkan Chou Tien-chen, Melaju ke Final BWF World Tour Finals 2026",
+          "url": "https://sports.sindonews.com/read/1782703/51/alwi-farhan-kalahkan-chou-tien-chen-melaju-ke-final-bwf-world-tour-finals-2026-1797081129",
+          "at": "2026-12-12T20:13:24+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Alwi Farhan Lolos ke Semifinal BWF World Tour Finals 2026",
+          "url": "https://kumparan.com/kumparansport/alwi-farhan-lolos-ke-semifinal-bwf-world-tour-finals-2026-28ke9VDBgZy",
+          "at": "2026-12-12T20:01:13+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_dirut_pertamina_hulu_energi_di_78e1",
+      "angle": "Penahanan Dirut PHE ditangguhkan; polisi sebut atas permintaan Komisaris Utama",
+      "kicker": "Kriminal",
+      "title": "Penahanan Dirut PHE Ditangguhkan atas Permintaan Komisaris Utama",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Penahanan Dirut PHE Sunaryanto ditangguhkan Polda Metro Jaya atas permintaan Komisaris Utama.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T00:09:29+07:00"
+      },
+      "body": [
+        "Polda Metro Jaya menyatakan penahanan terhadap Direktur Utama PT Pertamina Hulu Energi (PHE) Sunaryanto ditangguhkan. Keterangan itu disampaikan kepada wartawan pada Sabtu, 12 Desember 2026, dan dikutip sejumlah media pada hari yang sama. Menurut pemberitaan detik.com dan Okezone, penangguhan dilakukan atas permintaan Komisaris Utama. “Sudah ditangguhkan,” kata Kombes Fian Yunus, yang dikutip Okezone sebagai Dirresiber Polda Metro Jaya. Pernyataan singkat itu menjawab pertanyaan tentang kelanjutan penahanan yang sebelumnya diumumkan pada awal Desember. Namun, sampai keterangan tersebut diberikan, belum ada penjelasan rinci mengenai dasar hukum maupun syarat penangguhan. Bahan yang tersedia juga tidak memuat dokumen atau kutipan resmi dari pihak perusahaan.",
+        "Untuk memahami kasus ini, perlu diketahui lebih dulu siapa yang ditahan. Sunaryanto menjabat Direktur Utama PT Pertamina Hulu Energi, sebagaimana disebut detik.com, Okezone, dan Liputan6. Bahan latar yang disertakan hanya menjelaskan Pertamina secara umum: badan usaha milik negara di sektor energi yang mengelola kilang, distribusi bahan bakar minyak, dan jaringan stasiun pengisian bahan bakar umum. Bahan itu juga mencatat bahwa harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan. Bahan tidak merinci kegiatan usaha PHE, hubungannya dengan Pertamina, maupun struktur kepemilikan perusahaan tersebut. Karena itu, gambaran tentang PHE sebagai bagian dari grup Pertamina tidak bisa dipastikan hanya dari bahan ini. Pembaca sebaiknya membedakan keterangan tentang Pertamina sebagai induk usaha dari keterangan tentang PHE sebagai perusahaan tempat Sunaryanto bekerja.",
+        "Sunaryanto ditangkap oleh tim Direktorat Reserse Siber Polda Metro Jaya di Bandara Internasional Soekarno-Hatta, Tangerang, Banten. Lokasi penangkapan itu disebut Okezone dalam pemberitaan 12 Desember 2026. Bahan tidak menyebut kapan penangkapan berlangsung, siapa saja petugas yang terlibat, atau apakah ada barang bukti yang disita saat itu. Bahan juga tidak menjelaskan mengapa penangkapan dilakukan di bandara. Yang tercatat hanya bahwa penangkapan dilakukan sebelum penyidik menetapkan penahanan. Setelah ditangkap, Sunaryanto menjalani pemeriksaan. Rangkaian itu menjadi latar dari penahanan yang kemudian ditangguhkan, dan bahan tidak memuat bantahan atau versi lain dari pihak Sunaryanto.",
+        "Penahanan dilakukan setelah pemeriksaan. Kepala Bidang Humas Polda Metro Jaya Kombes Budi Hermanto menyatakan, “Setelah dilakukan pemeriksaan, pada Kamis, 3 Desember 2026, penyidik melakukan penahanan terhadap yang bersangkutan di Rumah Tahanan Polda Metro Jaya.” Keterangan itu disampaikan pada Sabtu, 5 Desember 2026, dan dikutip Okezone. Dari urutan itu, penahanan berlangsung pada 3 Desember, sementara pengumumannya baru dua hari kemudian. Bahan tidak menjelaskan berapa lama pemeriksaan berlangsung, di mana pemeriksaan dilakukan, atau apakah Sunaryanto didampingi penasihat hukum. Bahan juga tidak menyebut pasal yang disangkakan secara rinci, hanya menyebut dugaan pelanggaran tindak pidana informasi dan transaksi elektronik.",
+        "Dugaan yang menjerat Sunaryanto adalah pelanggaran Undang-Undang Informasi dan Transaksi Elektronik. Okezone menambahkan bahwa kasus ini terkait dugaan manipulasi rekaman. Namun, bahan tidak merinci rekaman apa yang dimaksud, siapa yang merekam, atau bagaimana manipulasi itu diduga dilakukan. Bahan juga tidak menyebut apakah rekaman tersebut berkaitan dengan kegiatan perusahaan atau urusan lain. Karena rincian itu tidak ada, pembaca sebaiknya tidak menyimpulkan sendiri bentuk manipulasi yang dimaksud. Yang bisa dipegang dari bahan adalah dua penanda: dugaan pelanggaran ITE dan dugaan manipulasi rekaman. Keduanya disebut tanpa penjelasan teknis lebih jauh, termasuk soal alat bukti yang sudah dikantongi penyidik.",
+        "Penangguhan penahanan diumumkan lewat keterangan singkat kepada wartawan. Fian Yunus menyebut penangguhan dilakukan atas permintaan komisaris utama. “Ada pengajuan dari Komisaris Utama,” ujarnya, seperti dikutip Okezone. Detik.com dan Liputan6 menyampaikan hal serupa, meski Liputan6 menyebut nama Sunaryanto dengan inisial S. Bahan tidak menyebut siapa komisaris utama yang mengajukan permintaan itu, kapan pengajuan dibuat, atau apakah permintaan disampaikan secara tertulis. Bahan juga tidak menjelaskan apakah penyidik punya pertimbangan lain di luar permintaan tersebut. Dengan kata lain, alasan yang tersedia baru satu: pengajuan dari Komisaris Utama. Tidak ada penjelasan tambahan dari kepolisian soal isi pengajuan itu.",
+        "Permintaan Komisaris Utama adalah satu-satunya alasan yang disebut dalam bahan. Tidak ada penjelasan tentang alasan kesehatan, alasan keluarga, jaminan uang, atau jaminan orang yang biasa menyertai penangguhan penahanan. Bahan juga tidak memuat salinan surat pengajuan, nomor surat, atau tanggal pengajuan. Karena itu, tidak bisa dipastikan apakah penangguhan bersifat sementara sampai syarat tertentu dipenuhi atau berlaku tanpa syarat tambahan. Pertanyaan tentang alasan penangguhan karena itu hanya bisa dijawab sejauh yang diucapkan polisi: ada pengajuan dari Komisaris Utama. Selebihnya belum diumumkan, termasuk apakah penyidik menerbitkan surat penangguhan atau hanya menyampaikannya secara lisan kepada wartawan.",
+        "Yang memutuskan penangguhan adalah penyidik Polda Metro Jaya. Keterangan resmi disampaikan oleh Kombes Fian Yunus, yang dikutip Okezone sebagai Dirresiber Polda Metro Jaya. Bahan tidak menyebut nama pejabat yang menandatangani surat penangguhan, tingkat kepangkatan yang berwenang, atau mekanisme internal yang dilalui. Bahan juga tidak menyebut syarat apa pun yang melekat pada penangguhan, misalnya kewajiban lapor, larangan bepergian, atau penyerahan jaminan. Pertanyaan soal siapa yang memutuskan bisa dijawab pada tingkat institusi: penyidik Polda Metro Jaya. Pertanyaan soal syarat belum bisa dijawab karena tidak ada rinciannya dalam bahan. Bahan hanya menyebut bahwa penangguhan “sudah” dilakukan, tanpa menjelaskan sejak kapan status itu berlaku.",
+        "Penangguhan penahanan tidak sama dengan penghentian kasus. Bahan hanya menyebut penahanan yang ditangguhkan; tidak ada keterangan bahwa penyidikan dihentikan atau bahwa status tersangka dicabut. Bahan latar dari Polri menjelaskan bahwa status tersangka ditetapkan penyidik berdasarkan minimal dua alat bukti, dan status itu belum berarti bersalah. Putusan akhir tetap berada di pengadilan. Karena itu, membaca penangguhan sebagai tanda kasus selesai akan melampaui apa yang dinyatakan bahan. Yang berubah menurut keterangan polisi adalah penahanannya; status hukum lain, termasuk kemungkinan lanjutan penyidikan, tidak dijelaskan. Pembaca perlu membedakan antara tidak ditahan dan tidak lagi berstatus tersangka.",
+        "Ada beberapa perbedaan penekanan antar bahan yang perlu dicatat. Detik.com dan Liputan6 sama-sama menyebut penangguhan atas permintaan Komisaris Utama, tetapi tidak memuat kronologi penahanan. Okezone memuat kronologi itu: penangkapan di Bandara Soekarno-Hatta, penahanan 3 Desember 2026, pengumuman 5 Desember, lalu penangguhan yang dikonfirmasi 12 Desember. Liputan6 menulis nama dengan inisial S, sedangkan detik.com dan Okezone menulis Sunaryanto. Perbedaan ini tidak saling bertentangan, tetapi menunjukkan tingkat kelengkapan yang berbeda. Bahan tidak memuat versi dari pihak Pertamina, PHE, atau Komisaris Utama. Tidak ada juga keterangan tentang siapa kuasa hukum Sunaryanto atau apakah ada permohonan penangguhan dari pihaknya.",
+        "Tanggalnya juga perlu disusun agar tidak keliru. Penahanan terjadi Kamis, 3 Desember 2026. Pengumuman penahanan disampaikan Sabtu, 5 Desember 2026. Penangguhan dikonfirmasi kepada wartawan Sabtu, 12 Desember 2026. Bahan tidak menyebut tanggal pasti keputusan penangguhan, hanya tanggal keterangan polisi. Artinya, rentang antara penahanan dan penangguhan tidak bisa dihitung dengan pasti dari bahan ini. Pembaca yang menemukan angka berbeda di media lain sebaiknya memeriksa apakah angka itu merujuk pada tanggal penahanan, pengumuman, atau penangguhan, karena ketiganya peristiwa yang berbeda. Bahan juga tidak menyebut apakah penangguhan berlaku sejak keputusan diambil atau sejak keterangan diberikan.",
+        "Bahan juga tidak memuat tanggapan dari perusahaan. Tidak ada pernyataan Pertamina atau PHE mengenai penangguhan, tidak ada keterangan apakah Sunaryanto tetap menjalankan tugasnya, dan tidak ada penjelasan soal kemungkinan perubahan jabatan. Bahan latar hanya memberi konteks umum tentang Pertamina sebagai badan usaha milik negara di sektor energi. Karena itu, pertanyaan tentang dampak penangguhan terhadap operasional perusahaan belum bisa dijawab. Hal yang sama berlaku untuk keterangan dari Komisaris Utama: namanya tidak disebut, dan isi pengajuannya tidak dijelaskan. Pembaca perlu menunggu keterangan resmi berikutnya untuk bagian ini. Sampai saat bahan disusun, belum ada informasi tentang jadwal pemeriksaan lanjutan atau agenda penyidikan berikutnya.",
+        "Ringkasnya, empat pertanyaan pokok bisa dijawab sejauh bahan yang ada. Alasan penangguhan: pengajuan dari Komisaris Utama, tanpa rincian syarat. Waktu dan dugaan: ditahan 3 Desember 2026 terkait dugaan pelanggaran ITE dan dugaan manipulasi rekaman. Status hukum: penahanan ditangguhkan, sementara status tersangka dan kelanjutan penyidikan tidak dijelaskan. Yang memutuskan: penyidik Polda Metro Jaya, dengan syarat yang belum diumumkan. Selebihnya, termasuk isi pengajuan komisaris dan tanggapan perusahaan, masih kosong. Itulah batas informasi yang bisa dipertanggungjawabkan dari bahan hari ini, dan menambahkan detail di luar itu berarti berspekulasi."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Pertamina dan bagaimana kaitannya dengan harga BBM?",
+          "a": "Bahan latar menyebut Pertamina sebagai badan usaha milik negara di sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU. Harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan. Bahan tidak merinci hubungan PHE dengan Pertamina.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap berada di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau keterangan berikutnya soal syarat penangguhan dan apakah status tersangka Sunaryanto berubah.",
+      "image": {
+        "url": "assets/03eec9d216.webp",
+        "credit": "okezone.com",
+        "alt": "Penahanan Dirut PHE Ditangguhkan atas Permintaan Komisaris Utama"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8794628/polda-metro-tangguhkan-penahanan-dirut-pertamina-hulu-energi",
+          "published_at": "2026-12-12T08:37:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/12/337/3259474/polda-metro-tangguhkan-penahanan-dirut-pertamina-hulu-energi-sunaryanto",
+          "published_at": "2026-12-12T09:31:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8353026/dirut-pertamina-hulu-energi-ditangguhkan-ini-alasannya",
+          "published_at": "2026-12-12T10:10:24+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-06",
+      "previous_edition": "2026-12-12",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "title": "Dirut Pertamina Hulu Energi Ditangkap Polda"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Penahanan Dirut Pertamina Hulu Energi ditangguhkan"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Dirut Pertamina Hulu Energi Ditangguhkan, Ini Alasannya",
+          "url": "https://www.liputan6.com/news/read/8353026/dirut-pertamina-hulu-energi-ditangguhkan-ini-alasannya",
+          "at": "2026-12-12T10:10:24+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "Polda Metro Tangguhkan Penahanan Dirut Pertamina Hulu Energi Sunaryanto",
+          "url": "https://news.okezone.com/read/2026/12/12/337/3259474/polda-metro-tangguhkan-penahanan-dirut-pertamina-hulu-energi-sunaryanto",
+          "at": "2026-12-12T09:31:26+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Polda Metro Tangguhkan Penahanan Dirut Pertamina Hulu Energi",
+          "url": "https://news.detik.com/berita/d-8794628/polda-metro-tangguhkan-penahanan-dirut-pertamina-hulu-energi",
+          "at": "2026-12-12T08:37:52+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_kunjungan_kerja_pertama_wapres_054f",
+      "angle": "Tiga tujuan disebut dalam sehari, tetapi urutan dan rincian agendanya belum dijelaskan.",
+      "kicker": "Nasional",
+      "title": "Wapres Amran ke Kementan, Makassar, dan Wamena: Apa yang Diketahui",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Wapres Andi Amran Sulaiman mengunjungi Kementan pada 12 Desember 2026 sebelum terbang ke Makassar, sementara laporan lain menyebut Wamena sebagai tujuan kunjung",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T00:09:29+07:00"
+      },
+      "body": [
+        "Wakil Presiden Andi Amran Sulaiman mengawali Sabtu, 12 Desember 2026, dengan mengunjungi Kementerian Pertanian sebelum terbang ke Makassar. Laporan pagi dari detik.com menyebut agenda di Kementan belum dijelaskan, tetapi Amran memastikan ada acara di sana. Amran bukan nama baru di kementerian itu: latar bahan menyebut ia menjabat Menteri Pertanian sejak 25 Oktober 2023. Catatan latar tersebut tampaknya belum diperbarui, karena laporan Desember 2026 menyebut Amran sebagai Wakil Presiden. Bahan tidak menjelaskan apakah kunjungan pagi itu seremonial, koordinasi program, atau pertemuan tertutup, dan tidak menyebut pejabat yang mendampinginya. Informasi yang tersedia baru menegaskan dua hal: adanya acara di Kementan dan rencana penerbangan ke Makassar pada hari yang sama. Rincian acara, peserta, serta hasil pertemuan belum diumumkan.",
+        "Laporan lain pada malam harinya menyebut arah yang berbeda: Wakil Presiden Andi Amran Sulaiman berencana menjadikan Papua sebagai tujuan kunjungan kerja pertamanya dengan menyambangi Wamena, Papua Pegunungan. Menurut laporan Antara yang mengutip keterangan Setwapres, kunjungan itu dimaksudkan untuk melihat langsung kondisi masyarakat sekaligus memetakan kebutuhan penanganan dan peningkatan kesejahteraan. Ada catatan yang perlu dipegang pembaca: laporan pagi menempatkan Kementan dan Makassar lebih dulu, sedangkan laporan malam menyebut Papua sebagai kunjungan kerja pertama. Bahan tidak menjelaskan mana urutan yang final, apakah Makassar bagian dari rangkaian yang sama, atau apakah agenda Wamena sudah bertanggal. Wamena berada di Papua Pegunungan, sedangkan Provinsi Papua beribu kota di Jayapura, sehingga keduanya merujuk wilayah yang berbeda.",
+        "Dari Jakarta, anggota Komisi VII DPR RI Hendry Munief menyampaikan harapan agar Amran memperkuat ekonomi kerakyatan. Ia menilai pengalaman Amran di sektor pertanian dan dunia usaha menjadi modal untuk mendorong pertumbuhan industri, memperluas lapangan kerja, dan meningkatkan kesejahteraan. Hendry mendorong pembangunan terintegrasi dari hulu ke hilir: produksi pertanian diikuti industri pengolahan, penguatan industri kecil dan menengah, serta perluasan akses pasar bagi UMKM. Ia juga menyoroti program peningkatan produksi pangan saat Amran memimpin Kementerian Pertanian, mulai dari optimalisasi lahan, perluasan areal tanam, penguatan irigasi, penyediaan pupuk, hingga mekanisasi pertanian. Menurutnya, latar belakang Amran dari keluarga sederhana di Kabupaten Bone, Sulawesi Selatan, diharapkan memperkuat keberpihakan kepada petani, nelayan, pelaku UMKM, dan pekerja. Pernyataan itu adalah harapan politik, bukan keputusan atau program resmi yang sudah berjalan.",
+        "Yang belum jelas justru bagian yang paling ditanyakan pembaca: apa isi acara di Kementan, siapa yang hadir, dan apa hasilnya. Bahan hanya menyebut Amran memastikan ada acara tanpa merinci bentuknya. Untuk Wamena, belum ada tanggal, durasi, atau daftar agenda yang diumumkan; laporan hanya menyebut tujuan memetakan kebutuhan dan meningkatkan kesejahteraan. Perbedaan penekanan antara laporan pagi dan malam juga belum dijelaskan sumber resmi, sehingga urutan kunjungan sebaiknya dibaca sebagai informasi yang masih berkembang. Langkah berikutnya adalah menunggu keterangan resmi Setwapres atau Kementan, yang diharapkan memuat jadwal, lokasi, dan hasil pertemuan. Sampai itu ada, pembaca sebaiknya tidak menyimpulkan bahwa seluruh rangkaian kunjungan sudah final."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Kementerian Pertanian dan siapa yang menjabat menteri menurut latar bahan?",
+          "a": "Kementerian Pertanian adalah kementerian negara yang membidangi urusan pertanian dan dipimpin seorang menteri. Latar bahan menyebut Andi Amran Sulaiman menjabat Menteri Pertanian sejak 25 Oktober 2023, catatan yang tampaknya belum diperbarui setelah ia menjadi Wakil Presiden.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kementerian_Pertanian_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Di mana Wamena dibanding Provinsi Papua?",
+          "a": "Provinsi Papua beribu kota di Jayapura dan terletak di pesisir utara Pulau Papua. Wamena disebut berada di Papua Pegunungan, sehingga berbeda dari Provinsi Papua yang dibahas latar bahan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Papua"
+          }
+        },
+        {
+          "q": "Bagaimana laporan pagi menggambarkan kunjungan ke Kementan?",
+          "a": "Laporan pagi menyebut Amran mengunjungi Kementan sebelum terbang ke Makassar dan memastikan ada acara, tanpa merinci agenda maupun peserta acaranya.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8794612/sabtu-pagi-wapres-amran-ke-kementan-lalu-terbang-ke-makassar-wamena"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Setwapres atau Kementan soal jadwal dan urutan kunjungan sebelum menyimpulkan agenda sudah final.",
+      "image": {
+        "url": "assets/e10d896f4e.webp",
+        "credit": "antaranews.com",
+        "alt": "Wapres Amran ke Kementan, Makassar, dan Wamena: Apa yang Diketahui"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8794612/sabtu-pagi-wapres-amran-ke-kementan-lalu-terbang-ke-makassar-wamena",
+          "published_at": "2026-12-12T08:27:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5917499/hendry-munief-harap-wapres-amran-perkuat-ekonomi-kerakyatan",
+          "published_at": "2026-12-12T20:26:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Hendry Munief harap Wapres Amran perkuat ekonomi kerakyatan",
+          "url": "https://www.antaranews.com/berita/5917499/hendry-munief-harap-wapres-amran-perkuat-ekonomi-kerakyatan",
+          "at": "2026-12-12T20:26:04+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Sabtu Pagi, Wapres Amran ke Kementan Lalu Terbang ke Makassar-Wamena",
+          "url": "https://news.detik.com/berita/d-8794612/sabtu-pagi-wapres-amran-ke-kementan-lalu-terbang-ke-makassar-wamena",
+          "at": "2026-12-12T08:27:27+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_janji_prabowo_soal_klinik_gigi_0424",
+      "angle": "Janji layanan gigi untuk desa: 3.000 kendaraan pada akhir 2027, tanpa rincian anggaran",
+      "kicker": "Kesehatan",
+      "title": "Prabowo Targetkan 3.000 Klinik Gigi Keliling Akhir 2027",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menargetkan sedikitnya 3.000 klinik gigi keliling melayani desa pada akhir 2027, dengan sebagian kendaraan disebut sudah dipesan.",
+        "status": "sebagian",
+        "confidence": 0.62,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T00:09:29+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menargetkan sedikitnya 3.000 klinik gigi keliling beroperasi di desa-desa pada akhir 2027. Klinik berbasis kendaraan itu dimaksudkan mendekatkan layanan kesehatan gigi kepada warga, sehingga mereka tidak perlu menempuh perjalanan jauh ke kota untuk berobat. Menurut pemberitaan Republika, target itu disampaikan Prabowo dalam rapat kabinet di Jakarta pada Jumat, dan ia menyebut bahwa beberapa kendaraan sudah dipesan. Sampai saat ini belum ada rincian berapa unit yang benar-benar sudah tiba, desa mana yang dilayani lebih dulu, atau berapa biaya pengadaannya.",
+        "Skema layanannya bukan klinik tetap, melainkan kendaraan yang berputar antardesa. Menurut penjelasan Prabowo, dokter dan dokter gigi akan memakai kendaraan tersebut untuk melayani beberapa desa dengan jadwal bergilir; satu dokter gigi disebut mungkin harus menangani lima sampai sepuluh desa selama dua minggu. Inisiatif ini disebut sebagai tindak lanjut program skrining kesehatan gratis nasional, yang hasilnya menempatkan masalah gigi sebagai salah satu isu kesehatan paling umum di masyarakat. Indonesia juga masih kekurangan dokter gigi, dan pemerintah berencana memperluas pendidikan kedokteran gigi lewat pembukaan fakultas baru serta penambahan kuota penerimaan di institusi yang sudah ada.",
+        "Soal pembiayaan, belum ada keterangan resmi yang menyebut pos anggaran mana yang menanggung pengadaan ribuan kendaraan itu. Dalam forum yang sama, Prabowo hanya menyebut pemerintah telah menyalurkan anggaran pembangunan “ratusan triliun” rupiah dan menegaskan dana desa naik, dari sekitar Rp1 miliar menjadi Rp4–5 miliar per desa per tahun. Ia pun memperingatkan kepala desa agar mengelola anggaran secara bertanggung jawab dan mengutamakan kebutuhan warga. Dua pemberitaan Republika menyebut forum itu dengan nama berbeda, yakni sidang kabinet paripurna di Istana Negara dan rapat pleno kabinet; rincian acaranya tidak dijelaskan lebih jauh.",
+        "Janji lain yang disampaikan menyangkut pangan. Menurut pemberitaan Liputan6, Prabowo mendorong penyederhanaan distribusi pangan melalui koperasi desa dan digitalisasi, dengan tujuan memperkuat posisi tawar petani. Namun bahan yang tersedia hanya memuat satu kalimat soal ini: belum ada keterangan tentang bentuk koperasi yang dimaksud, cara kerja digitalisasinya, wilayah percontohan, maupun anggarannya. Dengan bahan sesingkat itu, dampak kebijakan terhadap harga jual dan pendapatan petani belum bisa dinilai, sehingga pembaca perlu menunggu penjelasan resmi berikutnya.",
+        "Target klinik gigi berdiri di antara janji fasilitas kesehatan lain. Prabowo menyebut 22 dari 66 rumah sakit baru yang direncanakan untuk 2026 sudah selesai dibangun, dan ia menginstruksikan Menteri Kesehatan merenovasi 10.000 puskesmas yang sebagian besar belum pernah direnovasi sejak era Orde Baru. Pemerintah juga menargetkan setiap kabupaten memiliki rumah sakit modern dengan peralatan memadai. Yang masih terbuka adalah kapan 3.000 klinik gigi keliling mulai beroperasi, siapa yang menjalankannya sehari-hari di lapangan, dan dari mana anggarannya diambil; dokumen anggaran serta pengadaan menjadi kunci untuk menguji janji ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud petani dalam soal posisi tawar?",
+          "a": "Orang yang mengelola tanah untuk menumbuhkan dan memelihara tanaman, dengan harapan memperoleh hasil untuk dipakai sendiri atau dijual kepada orang lain.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Petani"
+          }
+        },
+        {
+          "q": "Apa konteks klaim “ratusan triliun” yang dipakai pemerintah?",
+          "a": "Klaim itu merujuk penyaluran anggaran pembangunan dan pemenuhan kebutuhan masyarakat dari Aceh hingga Papua, tanpa rincian pos per program dalam bahan.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://news.republika.co.id/berita/tpw5am5130000/prabowo-tegaskan-pemerintah-perhatikan-rakyat-dari-aceh-hingga-papua"
+          }
+        }
+      ],
+      "action": "Minta kejelasan pos anggaran dan jadwal pengadaan 3.000 klinik gigi keliling sebelum target akhir 2027 diuji.",
+      "image": {
+        "url": "assets/2d0d004155.webp",
+        "credit": "republika.co.id",
+        "alt": "Prabowo Targetkan 3.000 Klinik Gigi Keliling Akhir 2027"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpw5am5130000/prabowo-tegaskan-pemerintah-perhatikan-rakyat-dari-aceh-hingga-papua",
+          "published_at": "2026-12-12T00:15:58+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8340518/presiden-prabowo-pangkas-rantai-perdagangan-pangan-perkuat-posisi-tawar-petani",
+          "published_at": "2026-12-12T11:34:03+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Presiden Prabowo Pangkas Rantai Perdagangan Pangan, Perkuat Posisi Tawar Petani",
+          "url": "https://www.liputan6.com/news/read/8340518/presiden-prabowo-pangkas-rantai-perdagangan-pangan-perkuat-posisi-tawar-petani",
+          "at": "2026-12-12T11:34:03+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "Prabowo Tegaskan Pemerintah Perhatikan Rakyat dari Aceh Hingga Papua",
+          "url": "https://news.republika.co.id/berita/tpw5am5130000/prabowo-tegaskan-pemerintah-perhatikan-rakyat-dari-aceh-hingga-papua",
+          "at": "2026-12-12T00:15:58+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_bandar_narkoba_bad_boy_ditangk_abf8",
+      "angle": "Terduga bandar Kaltim ditangkap di Jakarta; jaringan disebut pakai anak muda jadi sniper",
+      "kicker": "Kriminal",
+      "title": "Terduga Bandar Narkoba Bad Boy Ditangkap di Jakarta",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bareskrim Polri menangkap Muhammad Faturahman alias Bad Boy di Jakarta dan menyebutnya sebagai bandar narkoba jaringan Kalimantan Timur.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T00:09:29+07:00"
+      },
+      "body": [
+        "Direktorat Tindak Pidana Narkoba Bareskrim Polri menangkap Muhammad Faturahman, yang juga dikenal sebagai Fatur, Boy Mayer Edward, dan Bad Boy. Menurut Direktur Tindak Pidana Narkoba Bareskrim Polri Brigjen Kristian Siagian, pria itu diduga berperan sebagai bandar sekaligus pengendali peredaran narkoba di Kalimantan Timur. Dalam jumpa pers di Bandara Soekarno-Hatta, Tangerang, Sabtu (12/12/2026), Kristian menyebut Faturahman sebagai bandar besar yang memiliki perangkat untuk menjalankan bisnis haramnya. Ringkasan latar tentang kasus ini juga menyebut Fatur alias Bad Boy sebagai bandar besar jaringan narkoba Kalimantan Timur. Menurut keterangan polisi, ia sempat masuk daftar pencarian orang sebelum akhirnya ditangkap.",
+        "Penangkapan berlangsung di Jakarta, tetapi bahan tidak menyebutkan tanggal pasti penangkapan itu sendiri; yang tercatat adalah pengumumannya pada Sabtu, 12 Desember 2026. Setelah ditangkap, Faturahman dibawa ke Samarinda untuk pengembangan, dengan alasan agar penyidik bisa membuktikan peran masing-masing anggota jaringannya. Operasi yang menghasilkan penangkapan ini disebut berjalan lebih dari satu bulan. Jaringan yang dibidik mencakup Samarinda dan Balikpapan, dengan pemasok dari Malaysia. Kristian menyebut bandar ini mampu bertahan sekitar lima tahun karena memakai banyak kaki tangan. Samarinda sendiri adalah ibu kota Provinsi Kalimantan Timur.",
+        "Menurut keterangan polisi, jaringan itu punya pembagian tugas yang terstruktur: ada bandar besar, pihak yang mengelola keuangan, mastermind atau pengatur strategi, dan kaki tangan yang mendistribusikan narkoba. Jaringan disebut beroperasi sejak 2019, lalu kepemimpinannya beralih pada 2022 dari kakak Faturahman kepada Faturahman. Selain Faturahman, polisi menangkap sejumlah orang yang diduga terlibat. Di sini ada perbedaan angka antar laporan: satu menyebut 22 orang yang terdiri dari 12 tersangka dan 10 narapidana, laporan lain menyebut 21 orang lainnya. Keduanya menyebut David alias Udin, yang ditangkap di Kalimantan Utara setelah disebut masuk lewat jalur tikus dan menjadi buronan otoritas Malaysia.",
+        "Sorotan lain adalah pemanfaatan anak muda. Kristian menyebut ada adik-adik yang masih muda yang dimanfaatkan menjadi sniper, istilah yang mereka pakai untuk orang yang memantau petugas. Tugas mereka, menurut keterangan itu, adalah mengawasi petugas agar penangkapan dan pengungkapan di kawasan Lambung Mangkurat, Samarinda, bisa digagalkan. Namun bagaimana persisnya perekrutan itu dilakukan, misalnya siapa yang mengajak, dengan iming-iming apa, atau berapa banyak anak muda yang terlibat, tidak dijelaskan dalam bahan. Detail soal mekanisme perekrutan itu belum tersedia.",
+        "Sampai pengumuman ini, bahan juga belum memuat daftar barang bukti yang disita dari penangkapan tersebut. Jenis dan jumlah narkotika, uang, atau aset lain yang diamankan tidak disebutkan. Hal serupa berlaku untuk pasal yang menjerat Faturahman: belum ada keterangan resmi soal pasal atau ancaman hukuman yang dipakai penyidik. Karena itu, dua hal yang biasa muncul dalam kasus narkotika, yakni barang bukti dan pasal, masih menunggu keterangan lanjutan dari kepolisian."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Kalimantan Timur dan mengapa Samarinda disebut dalam kasus ini?",
+          "a": "Kalimantan Timur adalah provinsi di pulau Kalimantan dengan ibu kota Samarinda; jaringan yang dibongkar disebut berpusat di Samarinda dan Balikpapan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kalimantan_Timur"
+          }
+        },
+        {
+          "q": "Siapa Fatur alias Bad Boy menurut ringkasan latar?",
+          "a": "Fatur alias Bad Boy digambarkan sebagai bandar besar jaringan narkoba Kalimantan Timur.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/12/340/3259520/ditangkap-di-jakarta-bandar-narkoba-bad-boy-sempat-dibawa-ke-samarinda"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi berikutnya soal barang bukti dan pasal yang dijeratkan.",
+      "image": {
+        "url": "assets/2b82c1e177.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Terduga Bandar Narkoba Bad Boy Ditangkap di Jakarta"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261212185950-12-1438138/bareskrim-tangkap-bad-boy-bandar-narkoba-kaltim",
+          "published_at": "2026-12-12T19:50:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/12/340/3259520/ditangkap-di-jakarta-bandar-narkoba-bad-boy-sempat-dibawa-ke-samarinda",
+          "published_at": "2026-12-12T14:58:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Bareskrim Tangkap 'Bad Boy' Bandar Narkoba Kaltim",
+          "url": "https://www.cnnindonesia.com/nasional/20261212185950-12-1438138/bareskrim-tangkap-bad-boy-bandar-narkoba-kaltim",
+          "at": "2026-12-12T19:50:30+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "okezone.com",
+          "title": "Ditangkap di Jakarta, Bandar Narkoba amp;quot;Bad Boyamp;quot; Sempat Dibawa ke Samarinda",
+          "url": "https://news.okezone.com/read/2026/12/12/340/3259520/ditangkap-di-jakarta-bandar-narkoba-bad-boy-sempat-dibawa-ke-samarinda",
+          "at": "2026-12-12T14:58:46+07:00",
+          "owner": "MNC",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_janji_prabowo_soal_klinik_gigi_0424",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Janji Prabowo soal klinik gigi desa",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 150 komentar di reddit untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Salah satu politisi paling berbahaya dan haus kekuasaan dipilih jadi presiden dengan parta” “I'll take the bait and play along for this straw man argument. Poinnya bukan itu, tapi leb” “![gif](giphy|cEC8Yk946EcyiUlReU)”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpw5am5130000/prabowo-tegaskan-pemerintah-perhatikan-rakyat-dari-aceh-hingga-papua",
+          "published_at": "2026-12-12T00:15:58+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpw5yf4230000/prabowo-targetkan-3000-klinik-gigi-keliling-beroperasi-di-desa-pada-akhir-2027",
+          "published_at": "2026-12-12T00:30:15+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1yj5a14/membaca_sinyal_pidato_terkeras_presiden_prabowo/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1yiw7g2/prabowo_duga_karhutla_dibuat_makin_parah_oleh/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "reddit",
+        "count": 150
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "cipher_ix",
+          "platform": "reddit",
+          "text": "Salah satu politisi paling berbahaya dan haus kekuasaan dipilih jadi presiden dengan partainya yang openly berideologi otoriter. Emang bangsa yang tolol dan pantas mendapatkannya.",
+          "score": 22
+        },
+        {
+          "author": "Patient-Youth4873",
+          "platform": "reddit",
+          "text": "I'll take the bait and play along for this straw man argument. Poinnya bukan itu, tapi lebih ke bagaimana orang no.1 secara keras dan publik bahwa semua sekarang di bawah kekuasaan",
+          "score": 5
+        },
+        {
+          "author": "Careless_Bag_3452",
+          "platform": "reddit",
+          "text": "![gif](giphy|cEC8Yk946EcyiUlReU)",
+          "score": 5
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di reddit (150); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Prabowo Targetkan 3.000 Klinik Gigi Keliling Beroperasi di Desa pada Akhir 2027",
+          "url": "https://news.republika.co.id/berita/tpw5yf4230000/prabowo-targetkan-3000-klinik-gigi-keliling-beroperasi-di-desa-pada-akhir-2027",
+          "at": "2026-12-12T00:30:15+07:00",
+          "owner": "Mahaka",
+          "media": 2
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1yj5a14/membaca_sinyal_pidato_terkeras_presiden_prabowo/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_13",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah Diperiksa: Cloud Seeding hingga Ujung Kulon",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 13 Desember 2026, ada tiga klaim yang diperiksa dan semuanya dinyatakan salah. Klaim pertama, “Cloud Seeding Menghasilkan Hujan Asam Berbahaya”, dinilai salah oleh TurnBackHoax. Dua klaim lainnya juga salah: “Felix Siauw Bergabung dengan PSI” dan “Menteri ESDM Resmikan Taman Nasional Ujung Kulon Sebagai Wilayah Tambang”. Ketiganya diperiksa oleh TurnBackHoax.",
+        "Pola yang benar-benar terlihat adalah kembalinya satu klaim lama. Alasan untuk klaim cloud seeding menyebutkan bahwa klaim tersebut merupakan klaim lama yang kembali beredar dan informasi yang salah. Untuk dua klaim lain, bantahan bersifat langsung: Felix Siauw tidak bergabung dengan PSI, dan pemerintah tidak menerbitkan satu pun izin usaha tambang (IUP) di kawasan Taman Nasional Ujung Kulon. Data yang ada tidak menunjukkan keterkaitan antara ketiga klaim.",
+        "Pembaca sebaiknya membuka tautan fact-check TurnBackHoax untuk melihat rincian sebelum membagikan klaim-klaim tersebut. Periksa juga tanggal, sumber, dan isi lengkap setiap klaim, bukan hanya judul atau potongan pesan yang diteruskan."
+      ],
+      "action": "Jangan meneruskan klaim cloud seeding, Felix Siauw, atau Ujung Kulon sebelum membaca tautan fact-check.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-13T00:09:29+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
+          "verdict": "salah",
+          "reason": "Klaim Cloud Seeding menghasilkan hujan asam berbahaya merupakan klaim lama yang kembali beredar dan merupakan informasi yang salah.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya"
+        },
+        {
+          "claim": "Felix Siauw Bergabung dengan PSI",
+          "verdict": "salah",
+          "reason": "Felix Siauw tidak bergabung dengan Partai Solidaritas Indonesia (PSI).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37690-salah-felix-siauw-bergabung-dengan-psi"
+        },
+        {
+          "claim": "Menteri ESDM Resmikan Taman Nasional Ujung Kulon Sebagai Wilayah Tambang",
+          "verdict": "salah",
+          "reason": "Pemerintah tidak menerbitkan satu pun izin usaha tambang (IUP) di wilayah kawasan Taman Nasional Ujung Kulon.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37691-salah-menteri-esdm-resmikan-taman-nasional-ujung-kulon-sebagai-wilayah-tambang"
+        }
+      ],
+      "pattern": "Satu klaim lama kembali beredar, sementara dua klaim lain dibantah langsung oleh fact-check."
+    }
+  ]
+}
