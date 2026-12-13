@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-13",
+  "scope": "mingguan",
+  "published_at": "2026-12-13T05:00:00+07:00",
+  "coverage": {
+    "from": "2026-12-06T05:00:00+07:00",
+    "to": "2026-12-13T05:00:00+07:00"
+  },
+  "generated_at": "2026-12-13T05:00:00+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 30,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "opencode+legacy",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "rules",
+      "model": "evidence-class"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 5,
+  "truncated_reason": "Korpus terbatas: 5 thread dengan >=2 media",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_prabowo_temui_presiden_sierra_d3da",
+      "angle": "Rekap 5 hari",
+      "kicker": "Rekap pekan",
+      "title": "Klaim Prabowo soal Prestasi Dua Tahun dan Target Hemat Rp400 Triliun",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo mengklaim pemerintahannya menciptakan lebih dari lima juta lapangan kerja dalam dua tahun, sementara potensi penghematan pengadaan baru ditaksir Rp95 tr",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T05:00:00+07:00"
+      },
+      "body": [
+        "Pada Minggu, 6 Desember 2026, di Sidang Senat Terbuka Universitas Kebangsaan Republik Indonesia di Bandung, Presiden Prabowo Subianto memakai momen wisuda untuk menakar pemerintahannya sendiri. Di hadapan para lulusan, ia menyebut baru memimpin negara ini “dua tahun kurang dua bulan”, lalu menegaskan bahwa prestasi pemerintahannya bukan prestasi main-main dan bukan abal-abal. Menurutnya, capaian itu bisa diukur, bisa dilihat, dan bisa dipegang secara fisik. Kalimat itu bukan sekadar pujian pada diri sendiri; ia dibingkai sebagai jawaban atas keraguan yang ia rasakan mengiringi pemerintahannya, dengan pengakuan bahwa ia jarang memberi konferensi pers, jarang diwawancarai, dan menyatakan tidak mengenal libur maupun hari Minggu.",
+        "Dari pidato yang sama, kantor berita Antara mencatat klaim yang jauh lebih konkret. Prabowo menyatakan ketahanan ekonomi Indonesia tetap tangguh di tengah gejolak global, dan menempatkan penciptaan lebih dari lima juta lapangan kerja dalam dua tahun terakhir sebagai salah satu buktinya. Ia juga menyoroti sisi lain pasar kerja: kebutuhan dan penyerapan tenaga kerja di tingkat desa meningkat, tercermin dari sulitnya mencari tenaga kerja muda berusia 18 sampai 32 tahun di desa-desa. Laporan TNI yang disebut kesulitan merekrut prajurit Tamtama dari desa ia pakai sebagai petunjuk tambahan bahwa tenaga kerja muda kini lebih terserap di tempat lain.",
+        "Di sisi energi, Prabowo memaparkan jalur yang menurutnya sedang ditempuh. Biodiesel B50 disebut membuat Indonesia tidak lagi mengimpor solar, lalu ada rencana bahan bakar campuran etanol secara bertahap menuju E20 pada tahun depan dan E50 dalam empat tahun mendatang. Ia menyebut impor bahan bakar minyak saat ini mendekati 30 miliar dolar AS per tahun, atau sekitar Rp550 triliun, dan memperkirakan penghematan ratusan triliun rupiah bila B50 dan E50 benar-benar berjalan. Target empat tahun itu ia sampaikan dengan harapan bisa tercapai lebih cepat, tanpa menjelaskan hitungan teknis maupun jadwal pengujian di baliknya.",
+        "Bagian lain pidato itu memperlihatkan cara Prabowo membingkai kerja pemerintahannya. Ia meminta maaf kepada para menteri dan timnya karena semangat kerja yang ia tuntut ikut membebani mereka, dan menegaskan bahwa pemerintah harus terus bekerja keras karena masih banyak rakyat yang hidup dalam kemiskinan. Ia juga berbicara soal kebijakan lama yang perlu diperbaiki: keputusan yang dianggap bagus tiga puluh, sepuluh, atau lima tahun lalu bisa jadi tidak lagi masuk akal hari ini. Pengakuan itu penting dicatat karena menjadi sisi lain dari klaim prestasi, yakni bahwa persoalan struktural belum selesai.",
+        "Klaim penghematan tidak berhenti pada bahan bakar. Masih menurut pemberitaan CNBC Indonesia atas pidato yang sama, Prabowo mengungkap laporan adanya potensi kebocoran anggaran pengadaan barang dan jasa hingga 28 miliar dolar AS, atau sekitar Rp400 triliun setiap tahun. Temuan itu disebut sebagai salah satu alasan utama pemerintah menggagas Badan Pengadaan Belanja Negara, sebuah lembaga yang akan memusatkan pembelian barang dan jasa pemerintah. Dengan skema terpusat, pemerintah berharap bisa mengoptimalkan penghematan anggaran negara, meski bentuk, kewenangan, dan dasar hukum badan tersebut belum diuraikan dalam bahan yang tersedia.",
+        "Rincian awal justru datang dari Menteri Keuangan Suahasil Nazara. Dikutip dari Kompleks Istana Kepresidenan pada Selasa, 8 Desember 2026, ia menyebut badan baru itu sebagai hasil transformasi dari Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah. Namun angka yang ia pasang jauh lebih kecil daripada target presiden: pengadaan yang dapat dikontrol secara terpusat ditaksir baru mencapai Rp95 triliun sampai Rp100 triliun. Contoh barangnya pun sederhana, yakni kendaraan dinas, laptop, komputer, dan perlengkapan penunjang birokrasi. Ketika ditanya apakah skema ini langsung menyentuh angka Rp400 triliun, Suahasil menjawab bahwa pemerintah masih harus melihat angka APBN dan APBD lebih dulu.",
+        "Jarak antara Rp400 triliun dan Rp95 triliun sampai Rp100 triliun itu penting, bukan sekadar selisih aritmetika. Ada tiga hal berbeda yang mudah tercampur dalam percakapan publik: potensi kebocoran yang dilaporkan, nilai pengadaan yang benar-benar bisa dipusatkan, dan penghematan yang akhirnya masuk kas negara. Ketiganya tidak otomatis sama besar. Suahasil sendiri menyatakan keseluruhan potensi pengadaan dari APBN maupun APBD masih harus dihitung, sehingga besaran akhir belum ada. Dengan kata lain, arah kebijakannya sudah jelas, tetapi hasil yang bisa diperiksa belum tersedia.",
+        "Hal serupa berlaku pada angka lima juta lapangan kerja. Angka itu muncul dari pernyataan presiden di satu forum, dan bahan yang tersedia tidak memuat metode penghitungan, sektor penyumbang, wilayah sebaran, atau rincian apakah yang dihitung adalah pekerjaan formal, informal, atau campuran keduanya. Pembaca juga tidak diberi data pembanding dari periode sebelumnya, sehingga tidak bisa menilai apakah lima juta itu besar, kecil, atau sekadar wajar bagi negara sebesar Indonesia. Karena itu, angka tersebut lebih tepat dibaca sebagai klaim pemerintah yang menunggu pengujian dengan statistik ketenagakerjaan resmi, bukan sebagai kesimpulan yang sudah selesai.",
+        "Pertanyaan berikutnya adalah mengapa rangkaian klaim ini penting. Jawabannya terletak pada ukuran yang dipakai presiden sendiri. Bila prestasi dinyatakan bisa diukur dan dipegang secara fisik, maka publik berhak meminta angka, sumber, dan tanggal. Sebaliknya, klaim yang tidak disertai rincian berisiko menjadi slogan, terutama karena pidato itu sekaligus mengumumkan perombakan besar dalam belanja pemerintah. Perombakan pengadaan menyentuh cara kementerian dan pemerintah daerah membelanjakan uang, sehingga dampaknya tidak berhenti pada pidato, tetapi pada barang dan jasa yang dibeli negara sehari-hari.",
+        "Di luar ekonomi, pekan itu juga memuat babak politik yang belum tuntas. Tirto.id memberitakan bahwa Amran mengaku tegang, sebagaimana disampaikan Presiden Prabowo yang menunggu pemilihan wakil presiden oleh MPR RI. Pada 11 Desember, calon wakil presiden Sugiono menyatakan siap membantu Prabowo bila MPR memberinya kepercayaan. Bahan tidak menjelaskan mengapa pemilihan itu berlangsung sekarang, apa yang menyebabkan posisi wakil presiden perlu diisi, atau kapan pemungutan suara dilakukan. Semua itu belum tersedia, dan menebaknya hanya akan menambah kebisingan di tengah rangkaian klaim ekonomi yang sudah sulit diverifikasi.",
+        "Sugiono sendiri bukan nama baru di lingkaran kekuasaan. Ia disebut sebagai Menteri Koordinator bidang Pembangunan Manusia dan Kebudayaan sekaligus calon wakil presiden nomor urut 2, dan mengatakan bahwa ia diajarkan Prabowo satu hal: setiap penugasan bukanlah hadiah. Sementara itu, dikutip dari Liputan6.com, Dasco menyinggung kemungkinan pertemuan Presiden dengan para ketua umum partai koalisi pemerintah. Dua keterangan itu menunjukkan bahwa urusan wakil presiden berjalan bersamaan dengan pembicaraan di lingkaran koalisi, bukan sebagai peristiwa yang berdiri sendiri di luar agenda pemerintahan.",
+        "Sepanjang pekan itu pula muncul rencana yang belum banyak dirinci. Tirto.id melaporkan bahwa sebuah satuan tugas yang dibentuk atas arahan Presiden direncanakan diterjunkan ke 7.285 kecamatan di seluruh Indonesia mulai Januari 2027. Bahan tidak menyebut nama satgas, tugas yang akan dijalankan, kementerian atau lembaga yang menaunginya, maupun anggaran yang disiapkan. Yang bisa dicatat hanya dua hal: cakupannya sangat luas karena menyentuh hampir seluruh kecamatan di tanah air, dan sejak diberitakan pada 7 Desember 2026, tenggat peluncurannya tinggal beberapa pekan saja.",
+        "Yang paling langsung terdampak oleh rangkaian janji ini adalah kelompok yang disebut dalam pidato. Lulusan perguruan tinggi yang akan masuk dunia kerja adalah pendengar utama pidato wisuda itu, dan mereka diberi janji bahwa prospek kerja terbuka luas. Pencari kerja muda di desa juga tersentuh, karena presiden memakai sulitnya mencari tenaga kerja sebagai tanda kesempatan yang membaik. Di sisi anggaran, dampaknya menyentuh birokrasi pengadaan di kementerian dan pemerintah daerah, sebab Suahasil menyebut APBN dan APBD akan ikut dihitung. Bagi desa-desa di 7.285 kecamatan, dampaknya masih berupa rencana tanpa rincian.",
+        "Ada satu perbedaan kecil yang sebaiknya tidak dilewati. Antara dan CNBC Indonesia menyebut pidato itu berlangsung Minggu, 6 Desember 2026, sedangkan satu bahan latar menulis Minggu, 6 November. Bahan tidak memberi penjelasan atas selisih itu, dan tidak ada keterangan resmi yang dikutip untuk meluruskannya. Pembaca sebaiknya berpegang pada dua pemberitaan utama yang menyebut Desember, sambil mencatat bahwa ketelitian tanggal dalam kutipan yang diulang dari satu media ke media lain memang kerap longgar. Perbedaan seperti ini kecil, tetapi menjadi pengingat bahwa bahan berita pun perlu diperiksa silang.",
+        "Yang belum jelas dari pekan ini setidaknya lima hal. Pertama, dasar penghitungan lima juta lapangan kerja. Kedua, apakah target penghematan Rp400 triliun akan dihitung dari pengadaan terpusat atau dari pos anggaran lain. Ketiga, bentuk akhir badan pengadaan, kewenangannya, dan kapan ia mulai bekerja. Keempat, tugas satgas di 7.285 kecamatan serta siapa yang mengawasinya. Kelima, jadwal pemilihan wakil presiden oleh MPR. Tidak satu pun dari lima hal itu dijawab tuntas oleh bahan yang tersedia, sehingga menuliskan bahwa semuanya sudah berjalan akan melampaui apa yang benar-benar diberitakan.",
+        "Langkah berikutnya yang layak dipantau cukup spesifik. Pertama, pembentukan Badan Pengadaan Belanja Negara dan angka resmi pengadaan yang bisa dipusatkan dari APBN serta APBD, karena di situlah selisih Rp400 triliun dan Rp95 triliun sampai Rp100 triliun akan diuji. Kedua, realisasi janji E20 pada tahun depan beserta hitungan penghematan impor bahan bakar. Ketiga, peluncuran satgas kecamatan pada Januari 2027. Keempat, hasil pemilihan wakil presiden oleh MPR dan susunan koalisi sesudahnya, yang bisa memengaruhi kelancaran program pemerintahan.",
+        "Pidato dua tahun memang wajar berisi pencapaian, dan tidak ada yang salah dengan itu. Namun standar yang dipasang Prabowo sendiri, yakni prestasi yang bisa diukur, dilihat, dan dipegang secara fisik, membuat klaimnya bisa diuji, bukan hanya didengar. Sampai bahan ini disusun, yang bisa dipegang baru arah kebijakan: efisiensi pengadaan, kemandirian energi, dan penciptaan kerja. Angka akhirnya belum tersedia untuk diperiksa. Menunggu rincian bukan sikap sinis terhadap pemerintah; itu justru cara paling adil membaca janji yang mengaku terukur."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat presiden?",
+          "a": "Ia politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024, dan presiden ketiga berlatar militer setelah Soeharto dan Susilo Bambang Yudhoyono.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Di forum apa klaim prestasi dua tahun itu disampaikan, dan kapan?",
+          "a": "Dalam pidato di Sidang Senat Terbuka UKRI; dua pemberitaan utama menyebut Minggu, 6 Desember, sedangkan satu bahan latar menulis Minggu, 6 November.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261206123714-20-1435531/prabowo-sebut-baru-2-tahun-pimpin-ri-prestasi-bukan-abal-abal"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261206123714-20-1435531/prabowo-sebut-baru-2-tahun-pimpin-ri-prestasi-bukan-abal-abal",
+          "published_at": "2026-12-06T12:45:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5902727/presiden-prabowo-bicara-ketahanan-ekonomi-ri-5-juta-lapangan-kerja-tercipta-hingga-tak-impor-solar-lagi",
+          "published_at": "2026-12-06T21:33:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/prabowo-bentuk-satgas-tim-penatar-pemerintah-lawan-disinformasi-ieyH",
+          "published_at": "2026-12-07T13:35:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261208192128-4-792191/prabowo-incar-efisiensi-rp400-t-belanja-pemerintah-bakal-dirombak",
+          "published_at": "2026-12-08T19:23:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8351367/arah-dukungan-koalisi-prabowo-jelang-pemilihan-wapres",
+          "published_at": "2026-12-09T16:34:12+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Dalam sepekan, Prabowo mengklaim prestasi dua tahun pemerintahannya terukur, sementara rincian penghematan Rp400 triliun masih dihitung.",
+      "optional": true,
+      "read_min": 8,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "5 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "deep_dive",
+      "topic_id": "t_dpr_bahas_ruu_anak_dan_siber_7832",
+      "angle": "Rekap 5 hari",
+      "kicker": "Rekap pekan",
+      "title": "RUU Perlindungan Anak Masuk Prolegnas 2027, AI Ikut Diatur",
+      "status": "sebagian",
+      "truth": {
+        "claim": "DPR menetapkan 64 RUU dalam Prolegnas Prioritas 2027 dan menargetkan RUU Perlindungan Anak disahkan awal 2027.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 5,
+          "independent_owners": 5,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T05:00:00+07:00"
+      },
+      "body": [
+        "Pada 7 Desember 2026, Badan Legislasi DPR memasukkan pengaturan eksploitasi anak dan kejahatan digital ke dalam RUU Perlindungan Anak. Cakupannya bukan hanya kekerasan lama, tetapi ancaman yang tumbuh dari teknologi: penyalahgunaan kecerdasan buatan hingga child grooming. Posisi Baleg jelas, RUU ini dipresentasikan sebagai respons terhadap ancaman baru bagi anak, bukan sekadar pembaruan pasal.",
+        "Sehari kemudian, 8 Desember, Rapat Paripurna DPR mengesahkan UU Kadin dan UU Statistik, membentuk Timwas Haji, serta menetapkan 64 RUU dalam Prolegnas Prioritas 2027. Di titik inilah arah lima hari itu terlihat: perlindungan anak bukan lagi wacana sektoral, melainkan masuk daftar kerja legislasi tahun berikutnya. RUU Statistik sendiri menggantikan UU lama, mengatur sistem statistik nasional, dan memperkuat koordinasi data.",
+        "Ketua DPR Puan Maharani menyatakan RUU Perlindungan Anak dan RUU Sistem Peradilan Anak ditargetkan disahkan awal 2027, menunggu mekanisme sidang berikutnya. Pasangan dua RUU itu penting: satu mengatur materi perlindungan, satu mengatur jalur peradilannya. Tanpa keduanya berjalan bersama, aturan soal AI dan child grooming berisiko berhenti sebagai norma tanpa penegakan.",
+        "Pada 12 Desember, Baleg menyetujui harmonisasi RUU Sistem Perbukuan untuk dibawa ke paripurna sebagai usul inisiatif DPR, dengan tujuan memperkuat akses literasi dan ilmu pengetahuan. Polanya konsisten: Baleg menjadi pintu masuk, paripurna menetapkan, pengesahan menunggu kalender sidang. Yang berubah dalam lima hari ini adalah cakupannya — DPR bergerak dari ancaman digital anak sampai literasi dalam satu paket kerja yang sama."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR?",
+          "a": "Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang perlu diketahui tentang DPR RI?",
+          "a": "DPR RI adalah salah satu lembaga tinggi negara berupa lembaga perwakilan rakyat, terdiri atas anggota partai politik yang dipilih lewat pemilu setiap lima tahun; bersama DPD, keduanya membentuk MPR.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa konteks artikelnya?",
+          "a": "Baleg DPR RI memasukkan pengaturan eksploitasi anak dan kejahatan digital dalam RUU Perlindungan Anak sebagai respons terhadap ancaman baru bagi anak.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming",
+          "published_at": "2026-12-07T15:10:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/07/337/3258474/antisipasi-ancaman-siber-dpr-kebut-pembahasan-ruu-keamanan-dan-ketahanan-siber",
+          "published_at": "2026-12-07T17:30:05+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/ruu-perlindungan-anak-atur-pidana-eksploitasi-ai-child-grooming-ieAq",
+          "published_at": "2026-12-07T21:10:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/komisi-x-dpr-pemerintah-sepakati-ruu-statistik-dibawa-ke-paripurna-28ikmussqej",
+          "published_at": "2026-12-08T02:00:02+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8350431/64-ruu-masuk-prolegnas-prioritas-2027-dari-ai-sampai-pemilu",
+          "published_at": "2026-12-08T12:28:38+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-07",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Perlindungan anak bergeser dari isu sektoral menjadi agenda legislasi 2027, dengan AI dan child grooming masuk ke dalam RUU.",
+      "optional": true,
+      "read_min": 4,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "7",
+          "label": "media"
+        },
+        {
+          "value": "5 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_pengamanan_tni_polri_di_papua_3a37",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "Razia Gabungan di Lapas Cibinong Temukan 8 Ponsel dan 3 Senjata Tajam",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Razia gabungan di Lapas Kelas IIA Cibinong yang dilaporkan 6 Desember 2026 menemukan delapan handphone dan tiga senjata tajam.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T05:00:00+07:00"
+      },
+      "body": [
+        "Pengawasan keamanan di Lembaga Pemasyarakatan Kelas IIA Cibinong diperketat melalui razia gabungan yang melibatkan aparat TNI, Polri, dan Badan Narkotika Nasional Kabupaten Bogor. Laporan Sindonews pada 6 Desember 2026 menyebut petugas memeriksa sejumlah kamar hunian dan menemukan delapan handphone serta tiga senjata tajam. Dua jenis temuan itulah yang menjadi inti keterangan yang tersedia bagi publik. Laporan tersebut tidak memerinci siapa yang memimpin razia, berapa personel yang dikerahkan, berapa kamar yang diperiksa, berapa lama kegiatan berlangsung, dan apakah razia dilakukan atas dasar informasi awal tertentu. Yang tersisa hanyalah gambaran singkat: ada pemeriksaan, ada temuan, dan ada tiga institusi yang terlibat. Bagi pembaca yang ingin memahami persoalannya, keterangan setipis itu menyisakan banyak ruang kosong yang tidak bisa diisi dengan dugaan.",
+        "Pertanyaan pertama untuk rekap sepekan ini adalah apa yang sebenarnya berubah. Dari keterangan yang ada, perubahan itu berupa penguatan pengawasan lewat razia gabungan, dengan hasil delapan handphone dan tiga senjata tajam. Di luar itu, tidak ada keterangan lanjutan yang tersedia sampai brief ini disusun. Tidak ada pernyataan tentang penindakan terhadap penghuni, tidak ada daftar tersangka, tidak ada penjelasan apakah barang bukti disita atau dimusnahkan, dan tidak ada kabar apakah razia serupa akan diulang. Pembaca yang ingin tahu perkembangan setelah 6 Desember tidak akan menemukannya dalam laporan yang beredar. Ketiadaan kabar itu sendiri layak dicatat: dalam pemberitaan hukum, diam setelah temuan bisa berarti proses berjalan tanpa publikasi, tetapi bisa juga berarti persoalan berpindah dari perhatian. Bahan yang ada tidak cukup untuk memilih salah satu kemungkinan itu.",
+        "Mengapa temuan ini penting? Yang ditemukan adalah handphone dan senjata tajam, dua jenis barang yang justru menjadi sasaran pemeriksaan. Keberadaan barang seperti itu di dalam kamar hunian dapat dibaca sebagai tanda bahwa pengawasan terhadap barang yang masuk dan beredar punya celah. Namun arah sebabnya tidak dijelaskan. Laporan tidak menyebut apakah barang diselundupkan lewat kunjungan, dilempar dari luar tembok, dibawa oleh pihak internal, atau sudah lama tersimpan. Tanpa penjelasan itu, temuan tetap penting sebagai peringatan, tetapi belum bisa dipakai menilai siapa yang lalai atau seberapa luas kebocorannya. Perbedaan antara satu kamar dan banyak kamar juga tidak diketahui, padahal jumlah itu menentukan apakah persoalannya sporadis atau sistemik. Pembaca hanya tahu ada delapan handphone dan tiga senjata tajam, bukan di mana dan pada siapa barang itu ditemukan.",
+        "Razia itu melibatkan tiga institusi: TNI, Polri, dan Badan Narkotika Nasional Kabupaten Bogor. Pelibatan BNNK, badan narkotika tingkat kabupaten, mengarahkan perhatian pada kemungkinan adanya persoalan narkotika di dalam lapas. Tetapi laporan yang ada tidak menyebut penemuan narkotika sama sekali; yang tercatat hanya handphone dan senjata tajam. Dengan begitu, alasan pasti pelibatan BNNK belum jelas. Lembaga itu bisa diikutkan sebagai bagian dari penguatan pengawasan, bisa juga karena ada informasi awal yang tidak dipublikasikan. Keduanya belum bisa dipastikan dari keterangan yang ada. Hal serupa berlaku untuk TNI: laporan tidak menjelaskan peran teknisnya, apakah membantu pengamanan di luar, mendampingi pemeriksaan kamar, atau bertugas pada bagian lain. Pembagian kerja antarlembaga yang tidak dirinci membuat razia sulit dinilai: apakah ini operasi bersama yang terencana atau penguatan sesaat setelah ada persoalan.",
+        "Kata \"diperketat\" dalam laporan itu juga menyisakan pertanyaan. Apakah penguatan pengawasan berlaku sebagai kebijakan tetap di Lapas Cibinong, atau hanya pada hari razia? Laporan tidak menyebut dasar keputusan, tidak menyebut instruksi dari instansi mana, dan tidak menyebut jangka waktu. Bila sifatnya sementara, efeknya pada jangka panjang kemungkinan kecil. Bila menjadi kebijakan, publik berhak tahu apakah ada evaluasi berkala. Perbedaan itu penting bagi penghuni dan petugas, yang sama-sama menjalani rutinitas harian di dalam lapas. Sayangnya, keterangan yang ada hanya menyebut pengawasan diperketat melalui razia gabungan, tanpa menjelaskan apakah ada perubahan prosedur sesudahnya, misalnya pemeriksaan barang bawaan atau pengaturan kunjungan.",
+        "Pelibatan Polri dalam razia ini sejalan dengan peran yang dilekatkan undang-undang pada kepolisian. Menurut Undang-Undang Nomor 2 Tahun 2002 yang dikutip bahan latar, Polri adalah alat negara yang berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat. Dalam kerangka itu, razia di lapas dapat dilihat sebagai bagian dari fungsi menjaga ketertiban, bukan semata urusan internal lembaga pemasyarakatan. Namun bahan tidak menjelaskan pembagian peran antara petugas lapas, TNI, Polri, dan BNNK. Siapa yang berwenang memeriksa kamar, siapa yang menyita barang, dan siapa yang menindak penghuni tidak diuraikan. Ketidakjelasan ini penting karena tanggung jawab hukum mengikuti kewenangan: tanpa pembagian yang jelas, sulit menilai langkah mana yang prosedural dan mana yang tidak.",
+        "Siapa yang paling terdampak? Yang paling langsung adalah penghuni kamar yang diperiksa, karena hunian merekalah yang dibuka dan barang-barangnya dilihat. Namun laporan tidak menyebut berapa penghuni yang terkena pemeriksaan, apakah ada yang dipindahkan ke sel lain, atau apakah ada sanksi internal. Petugas lapas juga terdampak secara tidak langsung: pengawasan yang diperketat kemungkinan menambah beban kerja harian, meski hal itu tidak dinyatakan dalam laporan. Keluarga pengunjung mungkin ikut merasakan bila prosedur kunjungan ikut diperketat, tetapi detail itu juga belum tersedia. Di luar mereka, publik luas punya kepentingan: lapas yang pengawasannya longgar berarti barang terlarang bisa beredar, dan itu bukan hanya soal ketertiban di dalam tembok, tetapi juga soal keamanan setelah penghuni keluar. Namun perlu ditegaskan, bahan tidak memuat pernyataan siapa pun yang merasa dirugikan atau diuntungkan oleh razia ini.",
+        "Satu hal yang mudah terlewat: laporan bertanggal 6 Desember 2026, tetapi tanggal razia itu sendiri tidak disebut. Bisa jadi razia berlangsung pada hari yang sama, bisa juga beberapa hari sebelumnya. Perbedaan ini bukan soal kecil: jarak antara pelaksanaan dan pemberitaan menentukan apakah temuan langsung ditindaklanjuti atau baru diketahui belakangan. Tanpa tanggal pelaksanaan, sulit menilai kecepatan respons instansi terhadap temuan. Ketidakjelasan serupa muncul soal status barang bukti. Tidak ada keterangan apakah delapan handphone dan tiga senjata tajam disita, didata, disimpan, atau dimusnahkan. Tidak ada pula penjelasan apakah penghuni yang kamarnya diperiksa dimintai keterangan. Dalam pemberitaan seperti ini, detail semacam itu biasanya muncul di laporan lanjutan; karena laporan lanjutan tidak ada, pembaca hanya bisa mencatat pertanyaannya.",
+        "Dalam pekan yang sama, arus pemberitaan keamanan di luar Jawa justru dipenuhi peristiwa di Wamena, Jayawijaya. Lembaga Masyarakat Adat Papua Pegunungan menyatakan situasi keamanan telah kondusif dan mengajak warga menjaga kedamaian menjelang Natal 2026. Pemerintah daerah, TNI, dan Polri disebut bersepakat mempercepat rekonsiliasi, sementara Gubernur Papua Pegunungan John Tabo mengimbau warga di Jayawijaya, Pegunungan Bintang, Nduga, dan Yahukimo menahan diri. Polda Papua mencatat 21 orang diamankan dan dua ditetapkan sebagai tersangka dari rangkaian kerusuhan awal Desember, dengan 17 laporan polisi. Gubernur Papua Mathius Fakhiri meminta Panglima TNI dan Kapolri memastikan operasi keamanan tidak memakan korban jiwa Orang Asli Papua, dan sekitar 15.000 personel disiagakan menjelang peringatan hari HAM. Tidak ada satu pun keterangan yang menghubungkan rangkaian itu dengan razia di Cibinong; keduanya berdiri sebagai dua peristiwa berbeda dalam rekap sepekan.",
+        "Langkah berikutnya yang perlu dipantau adalah keterangan resmi dari pihak Lapas Cibinong dan instansi di atasnya. Yang layak ditunggu: penjelasan tentang asal barang, jumlah penghuni yang diperiksa, dan tindakan terhadap temuan. Pernyataan dari BNNK Bogor juga akan menjawab mengapa lembaga itu dilibatkan, sementara keterangan dari Polri dan TNI bisa menjelaskan pembagian peran dalam razia. Bila razia serupa digelar di lapas lain, pola yang sama bisa dibandingkan: apakah temuan handphone dan senjata tajam berulang, dan apakah ada tindak lanjut hukum. Tanpa keterangan itu, publik hanya punya satu laporan awal yang tidak berkembang, sementara persoalan pengawasan di dalam lapas tetap terbuka. Yang bisa dilakukan pembaca: mengikuti pengumuman resmi, bukan menebak dari potongan berita.",
+        "Bagi pembaca yang jarang mengikuti berita hukum, inti persoalan ini sederhana: lapas seharusnya menjadi tempat yang terkendali, dan temuan handphone serta senjata tajam menunjukkan bahwa kendali itu tidak sempurna. Namun kehati-hatian tetap perlu. Satu laporan razia tidak cukup untuk menyimpulkan betapa luas kebocoran barang di lapas, apalagi menunjuk pihak yang bertanggung jawab. Bahan juga tidak memuat perbandingan dengan lapas lain, jadi tidak ada dasar untuk menyebut kasus Cibinong istimewa atau biasa. Yang bisa dikatakan dengan aman: pengawasan diperketat, temuan tercatat, dan penjelasan lanjutan belum ada. Selebihnya masih berupa pertanyaan yang menunggu jawaban resmi, dan itulah keadaan yang jujur untuk disampaikan kepada pembaca."
+      ],
+      "explain": [
+        {
+          "q": "Apa dasar hukum peran Polri dalam menjaga keamanan dan menegakkan hukum?",
+          "a": "Undang-Undang Nomor 2 Tahun 2002, sebagaimana dikutip bahan latar, menyebut Polri sebagai alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa itu BNNK Bogor yang ikut dalam razia Lapas Cibinong?",
+          "a": "BNNK adalah singkatan dari Badan Narkotika Nasional Kabupaten; bahan latar menyebut BNNK Bogor sebagai salah satu lembaga yang terlibat dalam razia gabungan di Lapas Kelas IIA Cibinong.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://daerah.sindonews.com/read/1780111/6/pengawasan-lapas-cibinong-diperketat-libatkan-tni-dan-polri-saat-razia-1796515964"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1780111/6/pengawasan-lapas-cibinong-diperketat-libatkan-tni-dan-polri-saat-razia-1796515964",
+          "published_at": "2026-12-06T07:03:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://daerah.republika.co.id/berita/tpn4ab830000/lma-papua-pegunungan-situasi-wamena-kondusif-warga-diminta-jaga-kedamaian",
+          "published_at": "2026-12-07T03:15:47+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261207112805-12-1435805/polda-papua-tetapkan-dua-orang-tersangka-kerusuhan-wamena",
+          "published_at": "2026-12-07T11:39:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/gubernur-papua-minta-operasi-tni-polri-cegah-korban-jiwa-oap-ieFe",
+          "published_at": "2026-12-09T17:13:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Razia gabungan di Lapas Cibinong menemukan ponsel dan senjata tajam, tetapi tak ada keterangan resmi soal proses dan tindak lanjutnya.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "16",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "deep_dive",
+      "topic_id": "t_pertamina_eco_runfest_2026_usu_ecf4",
+      "angle": "Rekap 2 hari",
+      "kicker": "Rekap pekan",
+      "title": "Jersey Daur Ulang Eco RunFest 2026 dan Klaim 2,5 Ton Sampah",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pertamina menyebut eco jersey Eco RunFest 2026 diproyeksikan menyerap hingga 210 ribu botol plastik atau setara 2,5 ton.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T05:00:00+07:00"
+      },
+      "body": [
+        "Pertamina Eco RunFest 2026 digelar pada 6 Desember 2026 di Plaza Parkir Timur dan Istora, Senayan, Jakarta. Sebanyak 14 ribu pelari terlibat, ditambah 10 ribu pengunjung Energizing Music Festival. Di tengah skala itu, penyelenggara mengangkat satu benda sederhana sebagai simbol: jersey yang bahan bakunya berasal dari limbah botol plastik. Menurut Vice President Corporate Communication PT Pertamina (Persero) Muhammad Baron, eco jersey itu menjadi salah satu bentuk nyata prinsip keberlanjutan dalam rangkaian acara. Ia menyebut Pertamina berkomitmen agar seluruh aspek pelaksanaan memperhatikan lingkungan, termasuk pengelolaan sampah yang optimal. \"Dari sebuah jersey, kita dapat melihat bagaimana material yang sebelumnya menjadi limbah dapat memiliki kehidupan baru,\" kata Baron kepada wartawan, dikutip Minggu (6/12).",
+        "Perubahan yang paling terukur dalam sepekan terakhir adalah angka yang dilekatkan pada jersey tersebut. Pembuatan eco jersey diproyeksikan menyerap hingga 210 ribu sampah botol plastik, atau setara 2,5 ton sampah botol plastik. Kata \"diproyeksikan\" penting: angka itu adalah perkiraan yang dinyatakan sebelum acara, bukan hasil hitung ulang setelah seluruh peserta pulang. Materialnya dikembangkan bersama Manta Liberta. Menurut Co-Founder Manta Liberta Aldy Nur Prastya, pihaknya bersama Pertamina melakukan riset dan pengembangan material jersey yang didedikasikan khusus untuk acara ini, dan material itu disebut telah bersertifikat global recycle standard. Aldy menyebut kolaborasi itu sebagai kesempatan menunjukkan bahwa material yang sebelumnya dianggap limbah masih punya potensi diolah menjadi produk bernilai guna.",
+        "Eco jersey bukan inisiatif tunggal. Pertamina menyebut ada tujuh inisiatif keberlanjutan dalam Eco RunFest 2026: eco jersey, eco innovation, eco mission, eco talent, eco production, eco waste management, dan eco education. Cakupannya disebut mulai dari mendorong inovasi pengelolaan sampah di sekolah, penerapan prinsip sirkular dalam produksi acara, pengelolaan sampah dari hulu hingga hilir, sampai edukasi mengenai jejak lingkungan. Namun rincian tiap program tidak dijelaskan dalam bahan yang tersedia: tidak ada angka target per inisiatif, tidak ada daftar sekolah yang terlibat, dan tidak ada penjelasan metode pengelolaan sampah yang dipakai. Dari bahan yang ada, sejauh mana ketujuh inisiatif itu berjalan sebagai program konkret dan bukan sekadar label belum bisa dinilai.",
+        "Siapa yang paling terdampak? Paling langsung adalah 14 ribu pelari dan 10 ribu pengunjung Energizing Music Festival yang memakai fasilitas acara, termasuk jersey tersebut. Angka peserta itu muncul berulang di beberapa pemberitaan: 14.000 pelari disebut mengikuti acara di Jakarta, dan lokasinya disebut berada di kawasan Gelora Bung Karno. Bagi peserta, dampak yang paling terasa bukan pada kebijakan energi, melainkan pada pengalaman berlari: jalur yang steril, ketersediaan water station, dan materi acara yang diklaim lebih ramah lingkungan. Dampak yang lebih luas, misalnya seberapa besar pengurangan sampah yang benar-benar terjadi, bergantung pada bagaimana material dikumpulkan dan diolah setelah acara, dan bagian itu tidak dijelaskan dalam bahan.",
+        "Sejumlah pelari nasional memberi apresiasi yang menjadi bagian dari sorotan pekan ini. Dua atlet lari nasional, Ina Lydia Utari Damanik (26) dan Rikki Marthin (31), akan berlaga pada kategori Half Marathon 21 kilometer. Keduanya ditemui seusai mengikuti technical meeting di Istora Senayan, Jakarta, Sabtu (5/12). Menurut mereka, penyelenggaraan kompetisi olahraga juga perlu memperhatikan dampak terhadap lingkungan. Bagi Ina, konsep ramah lingkungan yang diusung acara ini menjadi nilai tambah sekaligus pembeda dari penyelenggaraan lomba lari lainnya. Ia menilai kegiatan olahraga yang membawa pesan keberlanjutan memberi pengalaman berbeda karena mengajak peserta tidak hanya menjaga kesehatan, tetapi juga meningkatkan kepedulian terhadap lingkungan.",
+        "Rikki Marthin, atlet asal Bandung, menyorot hal yang lebih teknis. Tahun ini menjadi keikutsertaannya yang ketiga dalam ajang lari tahunan tersebut. Ia menilai kualitas penyelenggaraan patut diapresiasi, terutama dari sisi kenyamanan dan keamanan lintasan. Kesiapan fasilitas pendukung, seperti jalur lomba yang steril dan ketersediaan water station, disebut membantunya menjaga performa selama perlombaan. \"EcoRun ini luar biasa. Rutenya steril dan water station-nya. Ini benar-benar bisa menjadi contoh untuk penyelenggaraan ajang lari lainnya,\" ujar Rikki. Meski sudah beberapa kali ikut, ia tetap memasang target kompetitif: menyelesaikan perlombaan dengan performa maksimal sekaligus berusaha meraih posisi terbaik.",
+        "Ina Lydia Utari Damanik baru pertama kali mengikuti ajang ini. Perempuan asal Aceh itu mengaku antusias menjadi bagian dari acara yang telah menyandang label elite World Athletics, terlebih dengan kehadiran pelari internasional. Menurutnya, kehadiran atlet elite dunia menjadi nilai tambah bagi kompetisi: selain memberi kesempatan bagi pelari nasional mengukur kemampuan, keikutsertaan mereka dapat menjadi motivasi untuk meningkatkan prestasi lari di Indonesia. \"Target saya jelas, finish strong, happy, dan memperoleh catatan waktu terbaik,\" tutur Ina. Bagi kedua atlet, acara ini menawarkan pengalaman yang lebih luas daripada sekadar persaingan mencapai garis finis.",
+        "Mengapa perubahan itu penting? Karena skala acaranya besar, pesan lingkungan yang dibawa lewat jersey berpotensi menjangkau puluhan ribu orang dalam satu hari. Baron menyebut jumlah peserta yang besar itu sebagai ruang luas untuk mengajak masyarakat bergerak bersama menjaga lingkungan, sejalan dengan pesan utama acara: tidak hanya berlari, tetapi juga bergerak bersama menjaga bumi melalui kebiasaan dan aksi nyata. Ia juga berharap kehadiran pelari nasional menjadi contoh bagi generasi muda dalam berprestasi dan peduli lingkungan. \"Pelari-pelari nasional ini mudah-mudahan akan menjadi contoh nyata perilaku kerja keras, displin dalam Latihan dan yang terpenting juga peduli pada lingkungan,\" kata Baron.",
+        "Ada satu janji lain yang disebut dalam pemberitaan pekan ini. PT Pertamina (Persero) disebut bakal menyumbangkan seluruh keuntungan yang didapat dari penyelenggaraan Pertamina Eco RunFest 2026 untuk lingkungan. Baron juga menyebut acara ini sebagai ajang olahraga sekaligus bentuk komitmen Pertamina kepada publik dan lingkungan. Namun bahan yang tersedia tidak menyebut berapa besar keuntungan yang dimaksud, apakah angka itu sudah dihitung, dan apakah \"seluruh keuntungan\" berarti laba bersih acara atau sisa anggaran setelah biaya penyelenggaraan. Penerima dana dan bentuk penyalurannya juga tidak dirinci.",
+        "Di sinilah bagian yang belum jelas atau belum terjawab. Pertama, angka 210 ribu botol atau 2,5 ton masih berupa proyeksi; belum ada laporan berapa sampah yang benar-benar terserap dan berapa jersey yang diproduksi. Kedua, tidak dijelaskan bagaimana jersey dikumpulkan kembali setelah acara, apakah didaur ulang lagi, dibagikan, atau disimpan peserta. Ketiga, sertifikat global recycle standard disebut tanpa menyebut lembaga penerbit dan nomor sertifikat. Keempat, mekanisme penyaluran keuntungan untuk lingkungan belum diumumkan. Kelima, rincian tujuh inisiatif keberlanjutan belum tersedia, sehingga belum bisa diperiksa mana yang sudah berjalan dan mana yang masih rencana.",
+        "Perlu dicatat satu perbedaan penyebutan lokasi. Deskripsi dalam pemberitaan menyebut acara digelar di Plaza Parkir Timur dan Istora, Senayan, Jakarta. Sebagian pemberitaan lain menyebut lokasinya di GBK atau kawasan Gelora Bung Karno. Dua penyebutan itu merujuk kawasan yang berdekatan, tetapi bukan nama tempat yang identik; pembaca sebaiknya tidak menganggapnya sebagai dua lokasi berbeda. Yang konsisten adalah angka peserta: 14.000 pelari. Adapun angka 10.000 pengunjung Energizing Music Festival hanya muncul dalam satu pemberitaan dan tidak disebut ulang di bahan lain, jadi angka itu belum bisa dipastikan sebagai rekap resmi kehadiran.",
+        "Konteks perusahaannya membantu membaca klaim ini. Pertamina adalah badan usaha milik negara di sektor energi yang mengelola kilang, distribusi bahan bakar minyak, dan jaringan stasiun pengisian bahan bakar. Karena itu, kegiatan seperti Eco RunFest berfungsi ganda: ajang olahraga, sekaligus panggung komunikasi perusahaan mengenai keberlanjutan. Bagi pembaca yang jarang membuka media sosial, nilai beritanya bukan pada kemeriahan panggung, melainkan pada dua hal yang bisa diperiksa kemudian: apakah material daur ulang benar-benar terserap dalam jumlah yang diklaim, dan apakah janji penyaluran keuntungan benar-benar terwujud dalam bentuk yang bisa dilacak.",
+        "Apa langkah berikutnya yang perlu dipantau? Yang paling mudah diperiksa adalah laporan pasca-acara: jumlah jersey yang diproduksi, berat sampah plastik yang benar-benar diolah, dan nama lembaga yang menerbitkan sertifikasi material. Setelah itu, perhatikan pengumuman resmi soal keuntungan acara dan penerima dananya, termasuk apakah ada laporan terbuka mengenai penggunaan uang tersebut. Untuk tujuh inisiatif lainnya, pantau apakah ada rincian program dan mitra pelaksana, bukan hanya daftar nama. Tanpa laporan seperti itu, klaim 2,5 ton sampah dan sumbangan keuntungan tetap berstatus janji yang belum terbukti."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Pertamina?",
+          "a": "Badan usaha milik negara di sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU. Harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Siapa pemegang saham mayoritas Pertamina?",
+          "a": "Pemerintah Indonesia memegang mayoritas saham perusahaan ini melalui Danantara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pertamina"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud jersey ramah lingkungan dalam acara ini?",
+          "a": "Jersey yang bahan bakunya berasal dari limbah sampah plastik dan tekstil.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261206071602-92-1435453/pertamina-eco-runfest-2026-usung-inisiatif-jersey-ramah-lingkungan"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261206071602-92-1435453/pertamina-eco-runfest-2026-usung-inisiatif-jersey-ramah-lingkungan",
+          "published_at": "2026-12-06T07:30:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261206085813-4-791431/bukan-sekadar-podium-pelari-apresiasi-konsep-pertamina-eco-runfest",
+          "published_at": "2026-12-06T09:04:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/pelari-dukung-konsep-ramah-lingkungan-pertamina-eco-runfest-2026-iexw",
+          "published_at": "2026-12-06T10:43:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Eco RunFest 2026 menjadikan jersey daur ulang sebagai bukti komitmen lingkungan, tetapi besaran dampak dan penyaluran dananya belum terperinci.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "18",
+          "label": "artikel"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        },
+        {
+          "value": "2 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "deep_dive",
+      "topic_id": "t_alwi_farhan_ke_final_world_tou_1fef",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "Alwi Farhan ke Semifinal World Tour Finals Usai Tekuk Unggulan Pertama",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Alwi Farhan kalah dari Victor Lai pada laga pembuka Grup A, lalu mengalahkan unggulan pertama Christo Popov dalam tiga gim untuk lolos ke semifinal.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-13T05:00:00+07:00"
+      },
+      "body": [
+        "Pekan ini bukan pekan biasa bagi Alwi Farhan. Pebulu tangkis tunggal putra Indonesia itu menjadi satu-satunya wakil Merah Putih di sektor tunggal putra pada BWF World Tour Finals 2026 di Hangzhou, China, turnamen penutup musim yang hanya mempertemukan delapan pemain terbaik sepanjang tahun. Ia datang sebagai peringkat ke-10 dunia dan juara Australian Open 2026, lalu pulang dari fase grup dengan tiket semifinal. Jalannya tidak lurus: kalah di laga pertama, menang di laga kedua, lalu menumbangkan unggulan pertama pada laga ketiga yang menentukan.",
+        "Bekal menuju Hangzhou disiapkan dengan cara yang tidak biasa. Alwi memutuskan mundur dari Kumamoto Masters Japan 2026 karena menilai jadwalnya terlalu padat sejak Asian Games dan waktu untuk beristirahat tidak banyak. Keputusan itu memberinya ruang pemulihan, lalu masa persiapan intensif selama tiga pekan penuh untuk mematangkan detail-detail kecil, baik teknis maupun fisik. Ia menyebut persiapannya berjalan baik dan menegaskan bahwa setiap hari di turnamen ini tetap merupakan tantangan yang harus dihadapi satu per satu, bukan sesuatu yang bisa dilewati dengan mengandalkan nama besar.",
+        "Undian menempatkan Alwi di Grup A bersama juara bertahan Christo Popov, Victor Lai, dan pemain kawakan Chou Tien Chen. Daftar peserta turnamen ini sendiri sudah menunjukkan betapa sempit ruangnya: selain mereka, ada Anders Antonsen, Kunlavut Vitidsarn, Lakshya Sen, dan Alex Lanier. Karena itu Alwi menolak memilih grup yang lebih ringan. Menurutnya tidak ada grup yang mudah, sebab semua yang lolos ke Hangzhou sudah merupakan yang terbaik dari yang terbaik. Ia memilih memusatkan perhatian pada kesiapan taktik dan mental diri sendiri, bukan pada reputasi lawan.",
+        "Laga pembuka pada 9 Desember berjalan pahit. Alwi kalah dari Victor Lai, salah satu penghuni Grup A. Kekalahan itu langsung menempatkannya di tepi jurang: dengan format grup yang hanya meloloskan dua pemain teratas ke semifinal, satu kekalahan membuat sisa pertandingan nyaris tidak menyisakan ruang kesalahan. Bahan yang tersedia tidak memuat rincian skor maupun jalannya pertandingan tersebut, sehingga detail teknis kekalahan itu belum bisa dijelaskan di sini. Yang tercatat hanya hasilnya, dan hasil itu cukup untuk mengubah tekanan yang ia bawa ke laga berikutnya. Pada hari yang sama, laporan lain mencatat An Se-young menang mudah atas Intanon, sebuah pengingat bahwa di turnamen ini selisih kelas bisa terlihat sangat lebar dalam satu sore.",
+        "Sehari kemudian, keadaan berbalik. Alwi menang pada laga kedua dan kembali membuka peluang lolos ke semifinal. Sayangnya, bahan yang tersedia hanya menyebut kemenangan itu tanpa menyebutkan nama lawan maupun skornya, sehingga tidak bisa dipastikan siapa yang ia kalahkan pada 10 Desember. Yang bisa dipastikan, hasil tersebut menjaga harapannya tetap hidup sampai laga terakhir Grup A, ketika nasib tiket semifinal ditentukan oleh pertemuan dengan unggulan pertama. Dua hasil berbeda dalam dua hari itu menunjukkan betapa tipis batas antara tersingkir dan melaju di turnamen delapan peserta.",
+        "Pada 11 Desember, Alwi memainkan laga penentuan dan mengalahkan Christo Popov, unggulan pertama yang juga juara bertahan, dalam tiga gim. Kemenangan itu memastikan langkahnya ke semifinal. Dua laporan menyoroti sisi berbeda dari hasil yang sama: satu menekankan kelolosan Alwi sekaligus tumbangnya wakil Indonesia lain, satu lagi menekankan status Popov sebagai unggulan pertama. Skor per gim tidak disebutkan dalam bahan, jadi seberapa ketat pertarungan tiga gim itu belum bisa digambarkan secara rinci. Yang jelas, ia menang atas pemain yang paling dijagokan di grupnya.",
+        "Makna kelolosan ini lebih besar dari sekadar satu tiket. Ini debut Alwi di turnamen penutup musim. Pada tahun sebelumnya ia gagal mengunci tempat, dan ia mengakui ritme perjuangannya baru terbentuk di pertengahan tahun karena tidak menyangka bisa bersaing sejauh itu. Kesadaran akan kemampuannya sendiri membuatnya menetapkan target lolos sejak turnamen awal tahun bergulir. Kerja keras yang konsisten sepanjang musim kemudian berbuah tempat di Hangzhou, sesuatu yang ia sendiri sebut sebagai kesempatan yang diberikan Tuhan dan ingin ia maksimalkan. Bagi pembaca yang hanya melihat hasil akhir, perbedaan antara gagal setahun lalu dan lolos tahun ini terletak pada satu keputusan sederhana: ia menetapkan target lebih awal, bukan menunggu sampai pertengahan musim.",
+        "Taruhannya juga terukur. Turnamen yang bergulir 9 sampai 13 Desember ini memperebutkan hadiah total 3,5 juta dolar Amerika Serikat, dan pemenang di setiap sektor membawa tambahan 14.000 poin peringkat dunia. Bagi Alwi, tambahan poin itu penting untuk mendongkrak posisinya di tangga peringkat internasional. Kemenangan atas unggulan pertama karena itu bukan hanya soal gengsi sesaat, tetapi juga soal posisi jangka panjang yang menentukan seberapa sering ia akan dipertemukan dengan pemain-pemain papan atas pada musim berikutnya. Hadiah uang dan poin juga menjelaskan mengapa turnamen ini disebut penutup musim: di sinilah hasil kerja setahun dihitung ulang dalam bentuk peringkat.",
+        "Yang paling terdampak jelas Alwi sendiri, tetapi bukan hanya dia. Indonesia mengirim lebih dari satu wakil ke Hangzhou, dan hasilnya bercampur. Ganda putra Fajar Alfian/Muhammad Shohibul Fikri sempat menjaga peluang setelah menang dua gim langsung atas Liang Wei Keng dan Wang Chang, namun kemudian tersingkir di fase grup. Ganda putri Amallia Cahaya Pratiwi/Siti Fadia Silva Ramadhanti mengawali Grup A dengan kekalahan dua gim dari pasangan Jepang Rin Iwanaga/Kie Nakanishi, dan bahan yang ada belum memuat hasil dua laga grup mereka berikutnya.",
+        "Satu laporan juga mencatat An Se-young tersingkir di fase grup, berdampingan dengan Fajar/Fikri. Bagi pembaca yang jarang mengikuti bulu tangkis, ini konteks yang penting: turnamen penutup musim tidak memberi keringanan kepada nama besar. Pemain yang datang dengan reputasi tetap harus melewati fase grup yang hanya menyisakan dua orang per grup. Karena itu kelolosan Alwi bukan kejadian biasa, melainkan hasil dari tiga laga yang harus dijalani dengan margin kesalahan sangat kecil, terutama setelah ia kalah di pertemuan pertama.",
+        "Ada beberapa hal yang belum jelas. Bahan tidak memuat hasil semifinal Alwi maupun nama lawannya di babak itu. Jadwal yang disebut satu laporan menempatkan semifinal pada Sabtu, 12 Desember, dan final pada Minggu, 13 Desember, sehingga hasil akhir perjalanan Alwi pada turnamen ini belum bisa disimpulkan dari bahan yang ada. Rincian skor di setiap laga grup juga tidak lengkap, begitu pula kondisi fisiknya setelah menempuh tiga gim melawan Popov. Pembaca sebaiknya memperlakukan klaim tentang juara sebagai hal yang belum terjawab, bukan sebagai kesimpulan.",
+        "Cara Alwi membingkai tekanan juga layak dicatat. Sejak awal ia menegaskan tidak ingin menanggung beban berlebihan dan memilih fokus hari demi hari. Menjelang laga perdana ia menyatakan ingin tampil maksimal dan habis-habisan di lapangan, sampai tidak menyisakan tenaga. Setelah undian, ia menambahkan tidak ingin terlalu memusatkan perhatian pada lawan, melainkan pada apa yang ingin ia terapkan sendiri di lapangan. Pernyataan-pernyataan itu konsisten dari sebelum turnamen sampai laga penentuan, bukan retorika yang muncul setelah hasilnya diketahui.",
+        "Adaptasi arena menjadi bagian kecil yang sering luput. Alwi menjalani latihan di Olympic Sports Centre Gymnasium selama dua hari terakhir sebelum bertanding dan menyebut arenanya terang dengan warna merah di hampir seluruh sudut. Ia mengaku suasananya berbeda, tetapi menikmati atmosfer turnamen. Dalam kompetisi dengan delapan peserta dan selisih kualitas yang tipis, kenyamanan terhadap lapangan dan pencahayaan kemungkinan ikut menentukan, meski bahan tidak mengukur seberapa besar pengaruhnya terhadap hasil pertandingan.",
+        "Ada pula cerita ringan di balik kelolosan itu. Alwi menyebut pelatih kepala tunggal putra Indra Wijaya menjanjikan satu ekor kambing bila ia lolos, dan janji itu menurutnya sudah tercapai. Ia menyampaikannya dengan nada bercanda, lalu menambahkan bahwa urusan itu akan dilihat lagi nanti. Detail seperti ini tidak mengubah hasil pertandingan, tetapi menunjukkan bahwa persiapan menuju Hangzhou tidak hanya berisi beban target, melainkan juga hubungan kerja yang akrab antara pemain dan pelatih di tengah tekanan turnamen penutup musim. Bagi pembaca yang jarang mengikuti bulu tangkis, bagian ini menjelaskan satu hal: di balik angka dan peringkat, ada orang-orang yang mengatur ritme latihan dan memberi pemain ruang untuk bernapas.",
+        "Langkah berikutnya yang perlu dipantau adalah hasil semifinal dan, bila lolos, final pada 13 Desember. Selain itu ada dua hal lain: bagaimana tambahan 14.000 poin memengaruhi peringkat Alwi bila ia melaju jauh, dan bagaimana ia mempertahankan ritme setelah menjalani kalender pertandingan yang padat sepanjang tahun. Bahan yang tersedia belum menjawab keduanya. Untuk sementara, yang bisa dicatat dengan pasti adalah bahwa pekan ini mengubah posisinya dari peserta debutan yang kalah di laga pertama menjadi semifinalis turnamen penutup musim. Perubahan itu terjadi dalam tiga hari, dan justru karena singkat itulah ia layak diperhatikan: satu hasil buruk tidak lagi menentukan seluruh perjalanan, tetapi satu hasil baik pun belum menutup pertanyaan tentang siapa yang akhirnya menjadi juara."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu BWF World Tour Finals dan siapa saja yang boleh tampil?",
+          "a": "Turnamen penutup musim yang mempertemukan delapan pebulu tangkis terbaik sepanjang tahun di setiap sektor, salah satunya Alwi Farhan pada tunggal putra.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparansport/alwi-farhan-siap-hadapi-persaingan-ketat-bwf-world-tour-finals-2026-28iP7xKS71h"
+          }
+        },
+        {
+          "q": "Siapa Alwi Farhan dalam konteks persiapan menuju Hangzhou?",
+          "a": "Pebulu tangkis tunggal putra Indonesia yang disebut optimistis menatap persaingan setelah mematangkan persiapan tiga pekan dan siap tampil tanpa beban.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparansport/alwi-farhan-siap-hadapi-persaingan-ketat-bwf-world-tour-finals-2026-28iP7xKS71h"
+          }
+        },
+        {
+          "q": "Mengapa persiapan tiga pekan itu disebut penting bagi pemain debutan?",
+          "a": "Karena ia disebut siap tampil tanpa beban setelah mematangkan persiapan, hal yang menentukan pada turnamen yang mempertemukan pemain-pemain terbaik.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparansport/alwi-farhan-siap-hadapi-persaingan-ketat-bwf-world-tour-finals-2026-28iP7xKS71h"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparansport/alwi-farhan-siap-hadapi-persaingan-ketat-bwf-world-tour-finals-2026-28iP7xKS71h",
+          "published_at": "2026-12-07T04:01:21+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/hasil-bwf-world-tour-final-2026-hari-ini-alwi-farhan-klasemen-ieEa",
+          "published_at": "2026-12-09T11:23:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://sport.harianjogja.com/r-1281981/tiwi-fadia-kalah-di-laga-perdana-bwf-world-tour-finals-2026",
+          "published_at": "2026-12-09T22:17:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-13T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Alwi Farhan kalah di laga pembuka, lalu menumbangkan unggulan pertama Christo Popov untuk merebut tiket semifinal.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "12",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    }
+  ]
+}
