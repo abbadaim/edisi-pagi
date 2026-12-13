@@ -1,0 +1,922 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-14",
+  "scope": "nasional",
+  "published_at": "2026-12-14T05:45:50+07:00",
+  "coverage": {
+    "from": "2026-12-13T05:45:50+07:00",
+    "to": "2026-12-14T05:45:50+07:00"
+  },
+  "generated_at": "2026-12-14T05:45:50+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 19,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_helikopter_tni_ad_jatuh_di_ciw_5836",
+      "angle": "Bell-412EP Penerbad jatuh di Rancabali saat latihan; dua tewas, penyebab belum jelas",
+      "kicker": "Bencana",
+      "title": "Helikopter TNI AD Jatuh di Ciwidey, Dua Personel Meninggal",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Helikopter Bell-412EP Penerbad TNI AD jatuh di Rancabali, Ciwidey, pada 13 Desember 2026 dan dua personel dinyatakan meninggal dunia.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Helikopter milik TNI Angkatan Darat jatuh di kawasan Rancabali, Ciwidey, Kabupaten Bandung, Jawa Barat, pada Minggu, 13 Desember 2026, sekitar pukul 13.00 WIB. Kepala Dinas Penerangan TNI AD Brigjen TNI Donny Pramono membenarkan kejadian itu dan menyebut helikopter tersebut sedang melaksanakan penerbangan untuk mendukung kegiatan latihan di wilayah Ciwidey. Dari data sementara, tiga personel menjadi korban: dua dinyatakan meninggal dunia dan satu masih dievakuasi ke rumah sakit terdekat. Kepala Kepolisian Resor Bandung Kombes Pol Tri Suhartanto juga membenarkan laporan warga tentang helikopter yang jatuh di daerah Rancabali, Patenggang, Ciwidey. Hingga berita ini disusun, penyebab kecelakaan belum dipastikan.",
+        "Jumlah korban yang dilaporkan sejauh Minggu sore adalah dua orang meninggal dunia. Kepala Kepolisian Sektor Ciwidey AKP Joko Prihatin mengatakan tiga orang telah ditemukan, dengan dua di antaranya meninggal dan satu lainnya mengalami luka-luka. Korban yang selamat dibawa ke Rumah Sakit Otista di Soreang, Kabupaten Bandung. Keterangan TNI AD senada: dua personel dinyatakan meninggal dunia, sementara satu personel lainnya masih dalam proses evakuasi ke rumah sakit terdekat untuk mendapatkan penanganan medis. TNI AD menyampaikan dukacita yang mendalam kepada keluarga korban dan berharap personel yang masih dievakuasi segera memperoleh penanganan terbaik.",
+        "Helikopter yang jatuh adalah Bell-412EP milik Penerbangan Angkatan Darat (Penerbad). Pada keterangan awal ada perbedaan nomor registrasi yang perlu dicatat. Pemberitaan yang mengutip Kadispenad Brigjen TNI Donny Pramono menyebut nomor HA-5176, sedangkan pemberitaan lain menulis HA-1576. Dua versi itu belum bisa dipertemukan karena belum ada keterangan resmi yang menjelaskan perbedaan penulisannya. Jenis helikopter sendiri disebut sama oleh kedua pemberitaan, yaitu Bell-412EP. Pembaca sebaiknya menunggu keterangan resmi TNI AD sebelum memakai nomor registrasi sebagai pegangan.",
+        "Sejumlah keterangan menyebut helikopter itu terbang dalam rangka latihan. Kadispenad TNI AD mengatakan helikopter tersebut sedang melaksanakan penerbangan untuk mendukung kegiatan latihan di wilayah Ciwidey. Kapolsek Ciwidey AKP Joko Prihatin menyebut singkat, \"Ini lagi latihan TNI.\" Sementara itu, Kepala Penerangan Kodam III/Siliwangi Kolonel Inf Augustiar mengaku belum bisa memastikan untuk kegiatan apa helikopter itu terbang. \"Terkait jatuhnya setelah proses evakuasi selesai, kemudian nanti ada tim yang khusus mengecek, penyebab jatuhnya bagaimana,\" ujarnya. Jadi, meski beberapa pihak menyebut latihan, rincian misi dan jenis latihan yang dimaksud belum diumumkan.",
+        "Lokasi jatuhnya helikopter dilaporkan berada di Kampung Patengan Baru, RT 001/RW 013, Desa Patengan, Kecamatan Rancabali, Kabupaten Bandung. Penulisan nama desa muncul dalam dua bentuk, yaitu \"Desa Patengan\" dan \"Desa Patenggang\". Perbedaan ejaan ini kemungkinan hanya soal cara penulisan, tetapi belum ada keterangan resmi yang menegaskannya. Pemberitaan menyebut Rancabali sebagai kawasan wisata di Kabupaten Bandung. Kapolresta Bandung menyebut lokasi kejadian sebagai \"daerah Rancabali Patenggang, Ciwidey\" berdasarkan informasi yang diterima dari warga.",
+        "Waktu kejadian juga dilaporkan sedikit berbeda. Augustiar mengatakan laporan jatuhnya helikopter diterima pukul 13.05 WIB. Kadispenad TNI AD menyebut kejadian berlangsung sekitar pukul 13.05 WIB. Namun Kapolsek Ciwidey mengatakan peristiwa terjadi sekitar pukul 13.00 WIB, dan pemberitaan lain juga menulis sekitar pukul 13.00 WIB. Selisih lima menit ini tidak besar, tetapi menunjukkan bahwa angka yang beredar masih bersifat perkiraan awal. Yang sama di semua laporan: kejadian berlangsung pada Minggu siang, 13 Desember 2026, di Kabupaten Bandung.",
+        "Prioritas di lapangan sejak awal adalah evakuasi. Augustiar mengatakan personel Kodim Kabupaten Bandung fokus mengevakuasi personel dan material helikopter. Tim gabungan juga mengamankan area di sekitar lokasi jatuhnya helikopter. \"Sedang proses fokus proses evakuasi personel, kemudian proses evakuasi materielnya juga, kemudian mengamankan juga daerah di sana,\" kata dia. Polisi menyatakan hal serupa: konsentrasi mereka tertuju pada keselamatan korban dan proses evakuasi. Polisi juga melakukan pengamanan selama proses evakuasi yang dilakukan oleh TNI.",
+        "Penyebab jatuhnya helikopter belum diketahui. Augustiar menyatakan penyebab baru akan diperiksa oleh tim khusus setelah evakuasi selesai. \"Nah, itu nanti akan ada rilisnya, mungkin nanti akan disampaikan,\" ujarnya. TNI AD melalui Kadispenad juga menyatakan akan menginvestigasi penyebab jatuhnya helikopter Bell-412EP tersebut. Belum ada keterangan soal siapa anggota tim investigasi, kapan tim mulai bekerja, atau berapa lama prosesnya berlangsung. Sejumlah pemberitaan menyebut investigasi sedang dilakukan, tetapi rincian langkahnya belum diumumkan.",
+        "Siapa saja yang berada di dalam helikopter masih menjadi bagian yang belum lengkap. Kapolsek Ciwidey menyebut helikopter tersebut membawa tujuh orang. Kadispenad TNI AD menyebut tiga personel menjadi korban dalam kejadian ini. Belum ada keterangan resmi yang menyebut nama, pangkat, atau satuan para korban. Belum jelas pula apakah tujuh orang yang disebut polisi seluruhnya personel TNI atau ada penumpang lain. Karena itu, identitas korban sebaiknya tidak disusun dari potongan pemberitaan. TNI AD menyampaikan dukacita kepada keluarga korban yang meninggal dunia.",
+        "Ada satu laporan yang menyebut angka berbeda soal penumpang. Salah satu pemberitaan menulis dua penumpang meninggal dan empat masih dalam pencarian, sementara pemberitaan lain menyebut tujuh orang berada di dalam helikopter. Bila jumlah penumpang tujuh orang dan tiga sudah ditemukan dalam kondisi dua meninggal dan satu luka, maka empat orang lainnya belum diketahui kondisinya menurut laporan tersebut. Namun hingga Minggu sore belum ada keterangan resmi yang memperjelas apakah seluruh tujuh orang sudah ditemukan atau sebagian masih dicari. Perbedaan angka seperti ini lazim terjadi pada jam-jam awal setelah kejadian.",
+        "Beberapa pejabat memberi keterangan pada hari kejadian. Kolonel Inf Augustiar disebut sebagai Kepala Penerangan Kodam III/Siliwangi. Ia menyatakan helikopter itu memang dari TNI AD berdasarkan pakaian yang dikenakan. Brigjen TNI Donny Pramono menjabat Kepala Dinas Penerangan TNI AD. Kombes Pol Tri Suhartanto menjabat Kepala Kepolisian Resor Bandung, sedangkan AKP Joko Prihatin adalah Kepala Kepolisian Sektor Ciwidey. Keterangan mereka menjadi rujukan awal karena rilis resmi yang lengkap belum tersedia. Nama dan jabatan itu dikutip sesuai yang tercantum dalam pemberitaan.",
+        "Kawasan Ciwidey pernah menjadi lokasi kecelakaan helikopter TNI AD. Pada Minggu, 28 Mei 2023, helikopter Bell 412 EP milik TNI AD jatuh di kebun teh Ciwidey sekitar pukul 13.30 WIB dan terbakar. Lima kru helikopter terluka. Kepala Dinas Penerangan TNI AD saat itu, Brigjen TNI Hamim Tohari, menyebut kabut dan hujan rintik-rintik sebagai penyebab utama kecelakaan tersebut. Peristiwa 2023 itu berbeda dari kejadian 2026 ini. Belum ada keterangan yang menghubungkan keduanya, dan penyebab kejadian tahun ini masih diperiksa.",
+        "Insiden lain terjadi pada bulan sebelumnya. Helikopter MI-17V5 yang dipakai untuk water bombing jatuh ketika mengambil air saat memadamkan kebakaran hutan dan lahan di Kalimantan. Dari delapan personel di dalamnya, tiga orang gugur dan lima lainnya selamat. Pemberitaan menyebut kejadian itu setelah membahas insiden di Ciwidey. Keduanya tidak berhubungan langsung, dan jenis helikopter serta medannya berbeda, sehingga tidak bisa dipakai untuk menyimpulkan penyebab kecelakaan di Rancabali.",
+        "Kabupaten Bandung beribu kota di Kecamatan Soreang, tempat Rumah Sakit Otista berada. Menurut data pertengahan tahun 2025, penduduk kabupaten ini berjumlah 3.873.653 jiwa. Rancabali berada di wilayah kabupaten tersebut dan disebut sebagai kawasan wisata. Hingga Minggu sore, beberapa hal masih belum jelas: penyebab kecelakaan, jumlah pasti orang di dalam helikopter, identitas korban, dan jadwal kerja tim investigasi. Semua pihak menekankan evakuasi lebih dulu dan meminta doa untuk para korban. Pembaruan resmi dari TNI AD masih ditunggu."
+      ],
+      "explain": [
+        {
+          "q": "Di mana lokasi kejadian berada secara administratif?",
+          "a": "Kecamatan Rancabali berada di Kabupaten Bandung, Jawa Barat, yang beribu kota di Kecamatan Soreang.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kabupaten_Bandung"
+          }
+        },
+        {
+          "q": "Mengapa penyebab kecelakaan belum bisa dipastikan?",
+          "a": "Laporan awal hanya menyebut bahwa penyebab kecelakaan belum diketahui karena evakuasi kru dan material masih berlangsung.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/helikopter-diduga-milik-tni-ad-jatuh-di-ciwidey-kabupaten-bandung-28kxoJZZ6Aw"
+          }
+        },
+        {
+          "q": "Siapa yang menangani evakuasi menurut laporan awal?",
+          "a": "Personel Kodim setempat disebut melakukan evakuasi kru dan material helikopter di lokasi kejadian.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/helikopter-diduga-milik-tni-ad-jatuh-di-ciwidey-kabupaten-bandung-28kxoJZZ6Aw"
+          }
+        }
+      ],
+      "action": "Ikuti pembaruan resmi TNI AD soal evakuasi dan hasil investigasi sebelum menyimpulkan penyebab kecelakaan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/helikopter-diduga-milik-tni-ad-jatuh-di-ciwidey-kabupaten-bandung-28kxoJZZ6Aw",
+          "published_at": "2026-12-13T15:26:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261213153703-20-1438318/helikopter-jatuh-di-rancabali-ciwidey-angkut-anggota-tni",
+          "published_at": "2026-12-13T15:50:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://rejabar.republika.co.id/berita/tpz76y348/helikopter-latih-tni-berisi-7-penumpang-jatuh-di-rancabali-bandung-dua-orang-dilaporkan-meninggal",
+          "published_at": "2026-12-13T15:49:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8796280/heli-tni-ad-jatuh-di-bandung-2-prajurit-gugur",
+          "published_at": "2026-12-13T16:07:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/13/337/3259668/tni-ad-investigasi-penyebab-jatuhnya-helikopter-bell-412-di-ciwidey",
+          "published_at": "2026-12-13T16:32:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Helikopter Bell-412EP Penerbad TNI AD jatuh di Rancabali, Ciwidey, saat mendukung latihan; dua personel meninggal, penyebab belum dipastikan.",
+      "optional": true,
+      "read_min": 6,
+      "stats": [
+        {
+          "value": "4",
+          "label": "halaman"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "TNI AD Investigasi Penyebab Jatuhnya Helikopter Bell-412 di Ciwidey",
+          "url": "https://news.okezone.com/read/2026/12/13/337/3259668/tni-ad-investigasi-penyebab-jatuhnya-helikopter-bell-412-di-ciwidey",
+          "at": "2026-12-13T16:32:40+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Heli TNI AD Jatuh di Bandung, 2 Prajurit Gugur",
+          "url": "https://news.detik.com/berita/d-8796280/heli-tni-ad-jatuh-di-bandung-2-prajurit-gugur",
+          "at": "2026-12-13T16:07:18+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "Helikopter Latih TNI Berisi 7 Penumpang Jatuh di Rancabali Bandung, Dua Orang Dilaporkan Meninggal",
+          "url": "https://rejabar.republika.co.id/berita/tpz76y348/helikopter-latih-tni-berisi-7-penumpang-jatuh-di-rancabali-bandung-dua-orang-dilaporkan-meninggal",
+          "at": "2026-12-13T15:49:46+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Helikopter Diduga Milik TNI AD Jatuh di Ciwidey, Kabupaten Bandung",
+          "url": "https://kumparan.com/kumparannews/helikopter-diduga-milik-tni-ad-jatuh-di-ciwidey-kabupaten-bandung-28kxoJZZ6Aw",
+          "at": "2026-12-13T15:26:36+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_prabowo_ke_miami_untuk_g20_ced3",
+      "angle": "Prabowo tiba di Miami untuk KTT G20; Indonesia bidik investasi dan akses pasar",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Tiba di Miami, Bawa Agenda Investasi dan Akses Pasar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo tiba di Miami pada Sabtu 12 Desember 2026 waktu setempat untuk menghadiri KTT G20 14–15 Desember 2026, didampingi Menko Perekonomian Airlangga Hartarto.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto tiba di Miami International Airport, Florida, Amerika Serikat, pada Sabtu (12/12/2026) waktu setempat, menurut keterangan Biro Pers, Media, dan Informasi Setpres. Kedatangannya disambut Dubes RI untuk Amerika Serikat Dwisuryo Indroyono Soesilo dan Atase Pertahanan RI di Washington, DC, Marsma TNI Yose Ridha. Setelah bersalaman dengan pejabat penyambut, Prabowo berjalan menyusuri karpet merah menuju kendaraan resmi kepresidenan, diiringi jajar kehormatan yang membawa bendera Indonesia dan Amerika Serikat. Ia bertolak dari Bandara Halim, Jakarta Timur, Jumat (11/12) malam, dilepas Wapres Andi Amran Sulaiman bersama Menko Bidang Hilirisasi dan Energi Bahlil Lahadalia, Menteri Sekretaris Negara Prasetyo Hadi, Panglima TNI Jenderal Agus Subianto, dan Kapolri Jenderal Suyudi Ario Seto. Selama di Miami, Prabowo disebut didampingi Menteri Koordinator Bidang Perekonomian Airlangga Hartarto.",
+        "KTT dijadwalkan berlangsung 14–15 Desember 2026 di Trump National Doral, Miami. Prabowo akan mengikuti tiga agenda utama yang sejalan dengan prioritas Presidensi Amerika Serikat: Growth and Deregulation, Energy Abundance, dan Innovation. Presidensi AS tahun ini memakai pendekatan back-to-basics yang berorientasi hasil, dengan mengembalikan fokus forum pada pertumbuhan ekonomi dan stabilitas keuangan. Prabowo juga dijadwalkan menghadiri Leaders' Dinner yang digelar Presiden AS Donald Trump di Mar-a-Lago, Palm Beach, serta sejumlah pertemuan bilateral di sela-sela KTT. Nama mitra dalam pertemuan bilateral itu belum dirinci bahan. Di sisi substansi, Indonesia menyuarakan agenda pertumbuhan dan deregulasi serta ketahanan energi, mencakup percepatan investasi, penciptaan lapangan kerja, hilirisasi industri, dan pengembangan mineral kritis.",
+        "Untuk akses pasar, pemerintah mendorong perluasan akses pasar, penguatan rantai pasok, investasi bernilai tambah, serta tindak lanjut kerja sama perdagangan Indonesia–Amerika Serikat. Sejumlah kegiatan bisnis disiapkan menjelang KTT, antara lain Global Business Leaders Summit dan CEO Reception, yang mempertemukan pimpinan perusahaan besar dari negara-negara , pejabat senior, serta pemangku kepentingan internasional. Delegasi Indonesia juga menyiapkan forum bisnis Indonesia-US CEO Forum dan penjajakan penandatanganan sejumlah kesepakatan bisnis. Pada isu perdagangan, negara anggota membahas kerja paksa (forced labor), kelebihan kapasitas (excess capacity), hingga prinsip Most-Favoured Nation (MFN). Akses pasar yang diminta bagi produk Indonesia belum dirinci per sektor.",
+        "Nilai investasi atau kerja sama yang dibidik tidak disebutkan angkanya dalam bahan yang tersedia; besaran targetnya belum dapat dipastikan. Hasil konkret juga belum ada: rancangan Doral Leaders' Declaration baru akan diadopsi dalam KTT, sedangkan kesepakatan bisnis masih dalam tahap penjajakan penandatanganan. Rangkaian presidensi AS baru memasuki tahap akhir lewat Pertemuan Sherpa ke-4 di Miami pada 10–12 Desember 2026, yang membahas rancangan deklarasi tersebut. Sebagai pengampu Sherpa Track, Kementerian Koordinator Bidang Perekonomian memastikan kepentingan strategis Indonesia masuk sejak tingkat sherpa hingga agenda para pemimpin negara.",
+        "Airlangga menyatakan partisipasi Indonesia dalam forum itu harus memperkuat kepentingan nasional sekaligus memberi kontribusi nyata bagi stabilitas dan pertumbuhan ekonomi global. Menurutnya, Indonesia akan mendorong kerja sama yang pragmatis, menjaga ruang kebijakan bagi negara berkembang, dan memastikan agenda membuka peluang investasi, lapangan kerja, ketahanan energi, serta peningkatan daya saing. Keterlibatan pelaku usaha diharapkan memperkuat posisi Indonesia sebagai tujuan investasi yang kompetitif dan membuka peluang ekspansi bagi dunia usaha nasional. Penilaian atas hasil kunjungan baru bisa dilakukan setelah rangkaian KTT selesai dan keterangan resmi keluar."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan ke-26 pada 2019–2024 di bawah Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Seperti apa Amerika Serikat, tuan rumah KTT kali ini?",
+          "a": "Republik konstitusional federal berisi lima puluh negara bagian dan satu distrik federal, Washington, D.C., terletak di Amerika Utara dan diapit Samudra Pasifik serta Atlantik.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Apa yang ingin dicapai pemerintah lewat KTT G20 2026?",
+          "a": "Memanfaatkan forum itu untuk memperkuat diplomasi ekonomi, mendorong investasi, dan memperluas akses pasar perdagangan.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261213054952-4-793649/prabowo-ke-ktt-g20-as-indonesia-bidik-investasi-akses-pasar"
+          }
+        }
+      ],
+      "action": "Ikuti keterangan resmi Setpres dan Menko Perekonomian soal hasil pertemuan Prabowo di Miami.",
+      "image": {
+        "url": "assets/cfd0501220.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Tiba di Miami, Bawa Agenda Investasi dan Akses Pasar"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261213054952-4-793649/prabowo-ke-ktt-g20-as-indonesia-bidik-investasi-akses-pasar",
+          "published_at": "2026-12-13T06:20:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5918043/prabowo-tiba-di-miami-untuk-suarakan-kepentingan-indonesia-di-ktt-g20",
+          "published_at": "2026-12-13T12:36:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/13/337/3259622/prabowo-tiba-di-miami-siap-suarakan-kepentingan-ri-di-ktt-g20",
+          "published_at": "2026-12-13T12:49:17+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1782847/12/prabowo-tiba-di-miami-suarakan-kepentingan-indonesia-di-forum-g20-1797142366",
+          "published_at": "2026-12-13T13:20:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8795990/tiba-di-miami-prabowo-siap-suarakan-ketahanan-energi-hingga-inovasi-di-g20",
+          "published_at": "2026-12-13T12:34:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-12",
+      "previous_edition": "2026-12-13",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Prabowo Tiba di Miami, Suarakan Kepentingan Indonesia di Forum G20",
+          "url": "https://nasional.sindonews.com/read/1782847/12/prabowo-tiba-di-miami-suarakan-kepentingan-indonesia-di-forum-g20-1797142366",
+          "at": "2026-12-13T13:20:51+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Prabowo tiba di Miami untuk suarakan kepentingan Indonesia di KTT G20",
+          "url": "https://www.antaranews.com/berita/5918043/prabowo-tiba-di-miami-untuk-suarakan-kepentingan-indonesia-di-ktt-g20",
+          "at": "2026-12-13T12:36:35+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Tiba di Miami, Prabowo Siap Suarakan Ketahanan Energi hingga Inovasi di G20",
+          "url": "https://news.detik.com/berita/d-8795990/tiba-di-miami-prabowo-siap-suarakan-ketahanan-energi-hingga-inovasi-di-g20",
+          "at": "2026-12-13T12:34:40+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_netanyahu_lawan_pemerintahan_b_ce34",
+      "angle": "Netanyahu menggerakkan pendukung sayap kanan menolak kabinet Gadi Eisenkot.",
+      "kicker": "Nasional",
+      "title": "Netanyahu Serukan Demo Tolak PM Baru Gadi Eisenkot",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Ribuan pendukung Netanyahu berdemonstrasi di Tel Aviv pada 12 Desember 2026 untuk menolak pemerintahan Gadi Eisenkot.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Mantan Perdana Menteri Israel Benjamin Netanyahu menyerukan warga turun ke jalan menentang pemerintahan baru pimpinan Gadi Eisenkot. Seruan itu disampaikan pada Sabtu, 12 Desember 2026, ketika ribuan pendukung sayap kanannya memadati pusat Kota Tel Aviv. Dalam pernyataan video, Netanyahu mengatakan ia akan terus berdiri dan memimpin pendukungnya, lalu meminta warga Israel bangkit dan menyuarakan pendapat mereka. Menurut laporan, ia menyebut malam itu membuktikan bahwa pemerintah baru tidak akan dibiarkan bekerja tanpa perlawanan. Seruan ini muncul hanya beberapa jam setelah ia meninggalkan jabatan perdana menteri dan beralih menjadi pemimpin oposisi.",
+        "Pergantian kekuasaan terjadi setelah parlemen atau Knesset menyetujui pemerintahan Eisenkot pada Kamis melalui pemungutan suara 58 suara mendukung dan 50 menolak. Eisenkot, 66 tahun, adalah mantan kepala militer yang memimpin koalisi luas dari kelompok kiri hingga kanan. Ia menjadi perdana menteri ke-15 Israel dan orang pertama dari kelompok non-Ashkenazi yang menduduki jabatan itu; ayahnya seorang imigran Maroko yang bekerja sebagai penambang batu bara. Ia mulai bertugas pada Jumat, 11 Desember, dengan janji meredakan perpecahan dalam negeri dan memperbaiki citra Israel yang merosot akibat perang Gaza serta serangan pemukim di Tepi Barat.",
+        "Demonstrasi berlangsung ricuh. Massa memblokir Jalan Tol Ayalon, salah satu jalur utama Tel Aviv, dan sebagian terlibat bentrokan dengan polisi. Aparat mengerahkan meriam air serta unit polisi berkuda untuk membubarkan kerumunan. Jumlah penangkapan dilaporkan berbeda antar media: satu laporan menyebut 16 demonstran ditangkap, sementara laporan lain menyebut 30 orang ditahan dan lima petugas terluka. Perbedaan angka ini belum dijelaskan secara resmi, sehingga jumlah pasti peserta dan korban belum dapat dipastikan.",
+        "Penolakan itu berakar pada komposisi kabinet. Pemerintahan Eisenkot bergantung pada dukungan partai-partai yang dipimpin warga Arab di parlemen, dan sebagian demonstran mempersoalkan kabinet yang tidak memiliki mayoritas Yahudi. Dalam rekaman yang diputar di tengah aksi, Netanyahu menuding Eisenkot dan sekutunya mengkhianati janji kampanye untuk tidak bekerja sama dengan partai Arab. Demonstran membakar poster bergambar pemimpin partai Ra'am Mansour Abbas dan Ahmad Tibi. Sejumlah pengkritik, termasuk pemimpin partai Arab, menilai retorika Netanyahu tidak berdasar dan sengaja memicu sentimen rasisme; Netanyahu berdalih keberatannya semata-mata soal perbedaan ideologi.",
+        "Yang belum jelas adalah langkah berikutnya. Belum ada keterangan resmi apakah gelombang protes akan berlanjut atau bagaimana pemerintah Eisenkot akan menanggapinya. Netanyahu juga membandingkan koalisi baru dengan pemerintahan Naftali Bennett yang runtuh setelah sekitar satu tahun, dan memperkirakan kabinet ini mengalami nasib serupa. Ia meninggalkan sidang parlemen tanpa jabat tangan seremonial dengan penggantinya, meski media Israel melaporkan keduanya dijadwalkan bertemu tertutup untuk serah terima resmi. Sejauh mana pemerintahan baru bertahan masih menjadi pertanyaan terbuka."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Benjamin Netanyahu dan mengapa ia disebut perdana menteri terlama Israel?",
+          "a": "Ia politikus dan diplomat Israel yang menjabat perdana menteri pada 1996–1999, 2009–2021, dan 2022–2026, sehingga menjadi yang paling lama menjabat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Benjamin_Netanyahu"
+          }
+        },
+        {
+          "q": "Apa itu Tel Aviv, kota tempat demonstrasi berlangsung?",
+          "a": "Tel Aviv-Yafo adalah kota pesisir dan kawasan metropolitan; namanya dalam bahasa Ibrani berarti bukit semi.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Tel_Aviv"
+          }
+        },
+        {
+          "q": "Apa inti seruan Netanyahu dalam aksi ini?",
+          "a": "Ia menyerukan demonstrasi menentang pemerintahan baru Gadi Eisenkot dan mengajak warga menyuarakan pendapat serta aspirasi mereka.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261213062949-4-793653/netanyahu-melawan-serukan-demo-besar-besaran-gulingkan-pm-baru"
+          }
+        }
+      ],
+      "action": "Pantau perkembangan demonstrasi di Tel Aviv dan cermati pernyataan resmi kedua kubu sebelum menarik kesimpulan.",
+      "image": {
+        "url": "assets/0a9cc24a02.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Netanyahu Serukan Demo Tolak PM Baru Gadi Eisenkot"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/netanyahu-janji-lawan-pemerintahan-baru-gadi-eisenkot-di-israel-ieNk",
+          "published_at": "2026-12-13T15:45:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261213062949-4-793653/netanyahu-melawan-serukan-demo-besar-besaran-gulingkan-pm-baru",
+          "published_at": "2026-12-13T07:40:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://news.harianjogja.com/r-1282391/netanyahu-ancam-guncang-pemerintahan-baru-israel-16-orang-ditangkap",
+          "published_at": "2026-12-13T15:37:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Netanyahu Janji Lawan Pemerintahan Baru Gadi Eisenkot di Israel",
+          "url": "https://tirto.id/netanyahu-janji-lawan-pemerintahan-baru-gadi-eisenkot-di-israel-ieNk",
+          "at": "2026-12-13T15:45:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "harianjogja.com",
+          "title": "Netanyahu Ancam Guncang Pemerintahan Baru Israel, 16 Orang Ditangkap",
+          "url": "https://news.harianjogja.com/r-1282391/netanyahu-ancam-guncang-pemerintahan-baru-israel-16-orang-ditangkap",
+          "at": "2026-12-13T15:37:02+07:00",
+          "owner": "Bisnis Indonesia",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Netanyahu Melawan! Serukan Demo Besar-besaran Gulingkan PM Baru",
+          "url": "https://www.cnbcindonesia.com/news/20261213062949-4-793653/netanyahu-melawan-serukan-demo-besar-besaran-gulingkan-pm-baru",
+          "at": "2026-12-13T07:40:30+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_bgn_sidak_dapur_program_mbg_81cb",
+      "angle": "Kepala BGN meninjau dapur SPPG di Bogor; temuan, sanksi, dan porsi belum diumumkan",
+      "kicker": "Kesehatan",
+      "title": "Kepala BGN Tinjau Dapur SPPG Bogor, Mutu Makanan Belum Dirinci",
+      "status": "belum",
+      "truth": {
+        "claim": "Kepala BGN Sudaryono meninjau dapur SPPG di Bogor untuk memastikan standar keamanan pangan dan kualitas makanan MBG, tetapi jumlah dapur, temuan, sanksi, dan po",
+        "status": "belum",
+        "confidence": 0.25,
+        "band": "kemungkinan_tidak",
+        "basis": {
+          "strongest": "tier3_only",
+          "primary": 0,
+          "tier2": 0,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Kepala Badan Gizi Nasional (BGN) Sudaryono meninjau langsung sebuah dapur SPPG di Bogor untuk memastikan standar keamanan pangan dan kualitas makanan Program Makan Bergizi Gratis terpenuhi. Namun bahan yang tersedia tidak menyebutkan berapa jumlah dapur yang diperiksa maupun alamat rincinya; lokasi hanya disebut Bogor. Temuan utama inspeksi juga belum dirinci, karena peninjauan digambarkan sebagai langkah memastikan mutu, bukan laporan hasil pemeriksaan. Begitu pula soal pelanggaran higiene atau standar gizi: tidak ada keterangan apakah ditemukan pelanggaran, dan tidak ada angka porsi makanan yang diproduksi setiap hari. Detail-detail itu belum tersedia dalam bahan.",
+        "Perihal sanksi, belum ada keterangan apa pun: bahan tidak menyebut apakah pengelola dapur dikenai teguran, denda, atau pembinaan. Soal keluhan penerima manfaat, BGN baru menyampaikan langkah umum, yakni berkoordinasi dengan Dinas Komunikasi dan Informatika Jambi untuk memperkuat layanan pengaduan masyarakat dan penyebaran informasi MBG. Bahan tidak memuat tanggapan atas keluhan spesifik dari penerima manfaat di Bogor. Di sisi lain, BGN menetapkan batas biaya operasional dapur SPPG Rp3.000 per penerima manfaat, sementara kendaraan distribusi tidak masuk biaya operasional karena menjadi kewajiban SPPG. BGN juga meminta mitra SPPG mewaspadai email palsu yang meminta biaya administrasi dan pembelian peralatan dapur atas namanya, serta menyebut penguatan standar keamanan pangan sebagai bagian dari MBG 2.0."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu SPPG?",
+          "a": "Bahan hanya menyebut SPPG sebagai dapur yang menjadi objek peninjauan Kepala BGN; kepanjangan dan rincian tugasnya tidak dijelaskan dalam bahan.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8351835/gandeng-diskominfo-jambi-bgn-perkuat-layanan-pengaduan-dan-informasi-program-mbg"
+          }
+        },
+        {
+          "q": "Apa peran Diskominfo Jambi yang disebut BGN?",
+          "a": "Bahan menyebut koordinasi dengan Diskominfo Jambi untuk memperkuat layanan pengaduan masyarakat dan penyebarluasan informasi MBG.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8351835/gandeng-diskominfo-jambi-bgn-perkuat-layanan-pengaduan-dan-informasi-program-mbg"
+          }
+        }
+      ],
+      "action": "Pantau pengumuman resmi BGN soal hasil pemeriksaan dapur SPPG di Bogor sebelum menyimpulkan ada pelanggaran.",
+      "image": {
+        "url": "assets/36537a7a86.webp",
+        "credit": "liputan6.com",
+        "alt": "Kepala BGN Tinjau Dapur SPPG Bogor, Mutu Makanan Belum Dirinci"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8351835/gandeng-diskominfo-jambi-bgn-perkuat-layanan-pengaduan-dan-informasi-program-mbg",
+          "published_at": "2026-12-13T08:00:00+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_kementan_laporkan_lira_ke_poli_4c12",
+      "angle": "Kementan membawa tuduhan korupsi Rp22,96 triliun ke polisi; LIRA belum menjawab.",
+      "kicker": "Kriminal",
+      "title": "Kementan Laporkan Samsudin dari LIRA ke Polisi soal Tuduhan Rp22,96 T",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kementan melaporkan Samsudin dari LIRA ke Polda Metro Jaya pada 10 Desember 2026 dengan nomor LP/B/9622/XII/2026/SPKT/POLDA METRO JAYA.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Kementerian Pertanian resmi menempuh jalur hukum atas tuduhan korupsi senilai Rp22,96 triliun yang disampaikan Wakil Presiden LSM LIRA, Samsudin. Laporan itu diterima Sentra Pelayanan Kepolisian Terpadu Polda Metro Jaya pada Kamis, 10 Desember, pukul 15.36 WIB, dan tercatat dengan nomor LP/B/9622/XII/2026/SPKT/POLDA METRO JAYA. Yang dilaporkan bukan tuduhan korupsinya, melainkan dugaan tindak pidana penyebaran berita bohong sebagaimana dimaksud dalam Pasal 263 Undang-Undang Nomor 1 Tahun 2023 tentang KUHP. Dengan kata lain, sengketa ini berangkat dari angka yang sama: nominal kerugian yang disebut Samsudin dan dibantah kementerian.",
+        "Angka yang menjadi pangkal perkara adalah Rp22,96 triliun. Menurut pemberitaan, Samsudin menyebut jumlah itu sebagai nilai korupsi di Kementerian Pertanian pada periode 2014-2019. Pemberitaan CNBC Indonesia dan detik.com mengutip pernyataan kementerian yang sama, tetapi tidak memuat rincian bagaimana angka tersebut dihitung, program apa saja yang dipersoalkan, atau dokumen apa yang menjadi dasarnya. Karena itu, sampai saat ini yang bisa dipastikan baru nominal dan rentang waktu yang disebut, bukan komponen perhitungannya. Tidak ada dalam bahan keterangan tentang siapa yang menyusun angka itu atau lembaga mana yang memverifikasinya.",
+        "Direktur Jenderal Prasarana dan Sarana Pertanian Kementan, Andi Nur Alam Syah, membantah keras tuduhan itu. Ia menilainya sebagai fitnah yang menyesatkan publik sekaligus mencederai kehormatan pegawai kementerian. \"Kami akan kejar persoalan ini sampai ke lubang semut melalui jalur hukum. Tidak bisa dibiarkan. Ingat, ada sekitar 70 ribu pegawai Kementerian Pertanian yang tersinggung dengan tuduhan ini,\" kata Andi, dikutip Minggu, 13 Desember 2026. Pernyataan itu muncul tiga hari setelah laporan diterima kepolisian, dan menjadi bantahan resmi pertama yang tercatat di pemberitaan. Bahan tidak memuat pernyataan pembelaan dari pihak mana pun selain kementerian.",
+        "Andi mempertanyakan dasar perhitungan angka Rp22,96 triliun. Menurutnya, anggaran Kementan tersebar ke banyak pos: bantuan benih, pupuk, alat dan mesin pertanian, pembangunan infrastruktur dan irigasi, pengendalian hama dan penyakit, pelayanan kepada petani, hingga belanja pegawai dan operasional kementerian. \"Bagaimana mungkin berbagai pos anggaran tersebut serta-merta diklaim sebagai korupsi senilai Rp22,96 triliun? Atas dasar perhitungan apa? Jangan menyamakan anggaran negara dengan kerugian negara tanpa bukti yang dapat dipertanggungjawabkan,\" ujarnya. Inti bantahan ini bukan membantah angka secara aritmetika, melainkan mempersoalkan cara angka itu disusun. Ia tidak menyebut satu pos anggaran pun yang menurutnya disalahgunakan.",
+        "Sebagai penopang bantahan, Andi merujuk hasil pemeriksaan Badan Pemeriksa Keuangan. Menurutnya, pada periode anggaran 2016-2018 yang dipersoalkan Samsudin, Kementan konsisten memperoleh opini Wajar Tanpa Pengecualian. Ia menambahkan bahwa pada tahun anggaran 2016 kementerian itu meraih WTP tanpa paragraf penjelasan untuk pertama kalinya sejak pemeriksaan laporan keuangan oleh BPK dimulai pada 2006, lalu mempertahankannya tujuh tahun berturut-turut hingga 2022. Bahan tidak memuat tanggapan pihak lain atas klaim opini audit tersebut.",
+        "Ada satu perbedaan yang perlu dicatat. Pemberitaan menyebut tuduhan Samsudin menyangkut periode 2014-2019, sementara Andi secara khusus mempersoalkan periode anggaran 2016-2018. Bahan tidak menjelaskan mengapa rentang waktu itu berbeda, apakah karena bagian perhitungannya memang berbeda atau karena penyebutan dalam pemberitaan tidak lengkap. Pembaca sebaiknya memperlakukan kedua rentang itu sebagai dua versi yang belum dipertemukan, bukan sebagai satu periode yang sama.",
+        "Bahan juga memuat angka pembanding: total anggaran Kementan tahun 2019 disebut Rp21,83 triliun, sedikit di bawah nominal Rp22,96 triliun yang dipersoalkan. Andi juga menyatakan bahwa menteri pertanian bukan pengguna anggaran, sehingga anggaran terbagi ke berbagai sektor dan satuan kerja yang melibatkan sekitar 70 ribu pegawai. Bahan tidak menjelaskan hubungan antara angka anggaran 2019 dan angka kerugian yang dituduhkan, jadi belum bisa disimpulkan bahwa keduanya saling menggugurkan. Andi juga menilai Samsudin terlihat tidak memahami mekanisme pengelolaan anggaran negara, meski bahan tidak merinci dasar penilaian itu.",
+        "Andi menyebut tuduhan itu memicu kemarahan di kalangan pegawai dan melabeli Samsudin sebagai pengacau bangsa yang dinilai menyebarkan informasi bohong serta merusak kepercayaan publik terhadap institusi negara. Ia lalu mengingatkan pengalaman buruk di Papua sebagai pelajaran tentang bahaya hoaks yang dapat memicu konflik sosial hingga jatuhnya korban jiwa. Bagian ini adalah penilaian Andi, bukan temuan penyelidikan, dan bahan tidak merinci peristiwa di Papua yang dimaksud. Ia menegaskan Samsudin harus mempertanggungjawabkan tuduhannya secara hukum.",
+        "Kementan menyatakan tetap menghormati hak masyarakat untuk mengawasi, mengkritik, dan melaporkan dugaan pelanggaran hukum. Namun menurut Andi, kebebasan itu harus disertai tanggung jawab atas kebenaran informasi yang disampaikan ke publik. \"Jangan karena berstatus sebagai LSM, seseorang merasa bebas melontarkan tuduhan tanpa bukti. Kita semua sama di hadapan hukum dan wajib taat hukum,\" ujarnya. Ia menegaskan laporan akan dikawal sampai tuntas dan menyatakan tidak ada yang kebal hukum, termasuk aktivis lembaga swadaya masyarakat. Ia juga menyebut laporan sudah disampaikan dan akan dikawal hingga tuntas.",
+        "Pertanyaan berikutnya menyangkut bukti awal yang diserahkan kementerian. Bahan hanya menyebut bahwa laporan resmi telah disampaikan dan diterima Polda Metro Jaya, tanpa merinci dokumen, saksi, atau alat bukti apa pun yang dilampirkan. Rincian itu belum tersedia dalam pemberitaan yang ada. Hal serupa berlaku untuk isi surat laporan: yang diketahui publik baru nomor registrasi, tanggal, jam penerimaan, dan pasal yang dirujuk.",
+        "Bantahan dari pihak LIRA belum tersedia. Bahan tidak memuat pernyataan Samsudin, kuasa hukumnya, atau pengurus LIRA lain yang menanggapi laporan tersebut. Karena itu, posisi mereka atas tuduhan korupsi Rp22,96 triliun maupun atas laporan berita bohong masih belum diketahui dari bahan ini. Ketiadaan tanggapan itu bukan bukti apa pun; ia hanya berarti pertanyaan soal bantahan belum bisa diisi selain dengan keterangan bahwa detailnya belum ada.",
+        "Selain nama dan jabatannya sebagai Wakil Presiden, bahan hampir tidak memberi keterangan tentang LSM LIRA. Tidak dijelaskan sejak kapan lembaga itu berdiri, apa bidang kerjanya, apakah Samsudin berbicara atas nama organisasi atau pribadi, dan apakah LIRA punya tim hukum yang mendampingi. Karena itu, pertanyaan tentang siapa sebenarnya pihak yang dilaporkan belum bisa dijawab lebih jauh daripada sebutan yang dikutip pemberitaan, yaitu Wakil Presiden LSM LIRA.",
+        "Respons kepolisian juga baru sebatas penerimaan laporan. Bahan menyebut laporan diterima SPKT Polda Metro Jaya dengan nomor registrasi tertentu, tetapi tidak memuat keterangan resmi polisi tentang langkah lanjutan, jadwal pemeriksaan, atau status penyelidikan. Apakah laporan itu naik ke tahap penyelidikan, siapa yang ditunjuk menangani, dan kapan pemanggilan dilakukan, belum diumumkan dalam bahan yang tersedia. Status hukumnya saat ini adalah laporan yang telah diterima dan tercatat, belum lebih dari itu. Bahan juga tidak menyebut apakah polisi sudah meminta klarifikasi kepada pelapor maupun terlapor.",
+        "Perkara ini layak diikuti karena menempatkan dua hal berdampingan: tuduhan angka kerugian negara yang besar dan bantahan yang bersandar pada opini audit. Keduanya belum diuji dalam proses hukum apa pun menurut bahan ini. Yang bisa dikutip hari ini hanyalah apa yang dinyatakan masing-masing pihak, yaitu nominal Rp22,96 triliun, nomor laporan, dan pasal yang dirujuk. Selebihnya, termasuk dasar perhitungan dan pembuktiannya, masih menunggu keterangan resmi berikutnya.",
+        "Dua argumen itu bergerak di tingkat yang berbeda, dan bahan tidak mempertemukannya. Tuduhan Samsudin menyasar dugaan penyimpangan dalam penggunaan anggaran, sedangkan bantahan Andi bertumpu pada opini audit atas laporan keuangan serta daftar pos belanja yang dinilai wajar. Apakah opini WTP menutup kemungkinan penyimpangan, atau sebaliknya apakah tuduhan tanpa rincian cukup kuat, tidak dijawab dalam pemberitaan yang ada. Dapat dibaca sebagai peringatan agar pembaca tidak menyimpulkan lebih jauh daripada yang benar-benar dinyatakan kedua pihak, karena keduanya sama-sama belum menyerahkan bukti ke ruang publik.",
+        "Bagi pembaca yang jarang mengikuti perkara seperti ini, ada dua hal yang mudah tertukar. Pertama, laporan dengan nomor LP/B/9622/XII/2026/SPKT/POLDA METRO JAYA adalah laporan tentang dugaan penyebaran berita bohong, bukan laporan tentang korupsi Rp22,96 triliun. Kedua, angka Rp22,96 triliun sampai sekarang masih berstatus tuduhan yang dibantah, bukan temuan resmi. Bahan tidak memuat satu pun dokumen audit atau putusan pengadilan yang menyatakan angka itu terbukti, dan juga tidak memuat bukti yang membatalkannya secara hitam di atas putih.",
+        "Ke depan, gambaran perkara ini akan berubah bila tiga hal muncul: tanggapan resmi LIRA, keterangan kepolisian tentang langkah lanjutan, dan penjelasan terbuka soal dasar perhitungan Rp22,96 triliun. Selama ketiganya belum ada, membaca perkara ini berarti membaca dua pernyataan yang saling bertentangan dari pihak dengan kepentingan berbeda. Keduanya layak dicatat, dan keduanya belum menjadi kesimpulan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Samsudin dan apa itu LSM LIRA?",
+          "a": "Bahan hanya menyebut Samsudin sebagai Wakil Presiden LSM LIRA yang menyampaikan tuduhan korupsi Rp22,96 triliun; profil lembaga dan riwayatnya tidak dijelaskan.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261213115916-4-793703/kementan-laporkan-wakil-presiden-lira-ke-polisi"
+          }
+        },
+        {
+          "q": "Apa arti opini Wajar Tanpa Pengecualian dari BPK?",
+          "a": "WTP adalah opini tertinggi BPK atas laporan keuangan suatu kementerian; bahan menyebut Kementan meraihnya pada 2016-2022, termasuk WTP tanpa paragraf penjelasan pada 2016.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261213115916-4-793703/kementan-laporkan-wakil-presiden-lira-ke-polisi"
+          }
+        },
+        {
+          "q": "Apa itu SPKT Polda Metro Jaya?",
+          "a": "SPKT adalah Sentra Pelayanan Kepolisian Terpadu, tempat laporan masyarakat pertama kali diterima dan dicatat dengan nomor laporan polisi seperti yang dikutip dalam perkara ini.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261213115916-4-793703/kementan-laporkan-wakil-presiden-lira-ke-polisi"
+          }
+        },
+        {
+          "q": "Apa yang diatur Pasal 263 UU Nomor 1 Tahun 2023?",
+          "a": "Bahan hanya menyebut pasal itu dirujuk untuk dugaan penyebaran berita bohong; rincian unsur dan ancamannya tidak dijelaskan dalam bahan.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261213115916-4-793703/kementan-laporkan-wakil-presiden-lira-ke-polisi"
+          }
+        }
+      ],
+      "action": "Periksa nomor laporan LP/B/9622/XII/2026/SPKT/POLDA METRO JAYA dan tunggu bantahan resmi LIRA sebelum menyimpulkan.",
+      "image": {
+        "url": "assets/675819e2be.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Kementan Laporkan Samsudin dari LIRA ke Polisi soal Tuduhan Rp22,96 T"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261213115916-4-793703/kementan-laporkan-wakil-presiden-lira-ke-polisi",
+          "published_at": "2026-12-13T13:16:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8796432/kementan-laporkan-wakil-presiden-lsm-lira-soal-tuduhan-korupsi-rp-22-96-t",
+          "published_at": "2026-12-13T18:00:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kementan-laporkan-balik-lsm-lira-soal-tudingan-korupsi-rp2296-t-ieNc",
+          "published_at": "2026-12-13T13:26:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Kementan Laporkan Wakil Presiden LSM LIRA soal Tuduhan Korupsi Rp 22,96 T",
+          "url": "https://news.detik.com/berita/d-8796432/kementan-laporkan-wakil-presiden-lsm-lira-soal-tuduhan-korupsi-rp-22-96-t",
+          "at": "2026-12-13T18:00:35+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Kementan Laporkan Balik LSM LIRA soal Tudingan Korupsi Rp22,96 T",
+          "url": "https://tirto.id/kementan-laporkan-balik-lsm-lira-soal-tudingan-korupsi-rp2296-t-ieNc",
+          "at": "2026-12-13T13:26:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_amran_sulaiman_resmi_jadi_wapr_7cd5",
+      "angle": "Bahan hanya memuat tafsir syarat calon wapres; isu pembagian tugas tak dibahas.",
+      "kicker": "Nasional",
+      "title": "Amir Uskara menjelaskan syarat calon wapres, bukan pembagian tugas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bahan hari ini memuat klarifikasi Amir Uskara soal syarat pencalonan wakil presiden, bukan pernyataan Amran soal pembagian tugas.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Bahan yang terkumpul hari ini tidak memuat pernyataan Wakil Presiden Andi Amran Sulaiman yang membantah adanya pembagian tugas dengan Presiden. Tiga artikel yang tersedia, dari kumparan.com, Antara, dan Republika, semuanya membahas satu soal lain: perbedaan penafsiran syarat pencalonan wakil presiden menurut Undang-Undang Nomor 17 Tahun 2014 tentang MPR, DPR, DPD, dan DPRD. Karena itu, isi bantahan Amran soal pembagian tugas belum bisa diuraikan di sini; rinciannya belum tersedia dalam bahan.",
+        "Persoalan yang mencuat hari ini berawal dari pandangan advokat Subhan Palal. Menurut bahan, ia menilai pencalonan Amran tidak memenuhi persyaratan karena Amran dikaitkan dengan status keanggotaan Partai Persatuan Pembangunan, sementara PPP bukan bagian dari partai politik pengusung pasangan Prabowo Subianto dan Gibran Rakabuming pada Pilpres 2024. Dari situ perdebatan bergulir ke penafsiran Pasal 4 huruf e UU MD3, bukan ke pembagian tugas antara presiden dan wakil presiden. Bahan tidak menjelaskan mengapa isu pembagian tugas disebut hari ini, dan tidak menyebut siapa pun yang lebih dulu menyinggung soal itu.",
+        "Menanggapi pandangan tersebut, Amir Uskara, yang dalam bahan disebut mantan Wakil Ketua MPR RI dan Wakil Ketua Umum PPP periode 2020 sampai 2025, menyatakan tidak pernah ada data bahwa Amran terdaftar atau menjadi anggota partai politik mana pun. Ia juga menegaskan seluruh mekanisme yang diatur undang-undang telah dilalui sebelum Amran ditetapkan sebagai wakil presiden. Menurut Amir, Presiden Prabowo Subianto mengundang semua ketua umum partai pengusung untuk meminta nama calon wakil presiden sebelum menetapkan dua nama.",
+        "Amir merujuk Penjelasan Pasal 4 huruf e UU MD3, yang menyebut pengusulan dua calon wakil presiden kepada MPR merupakan prakarsa Presiden dan kedua calon berasal dari satu partai politik atau gabungan partai politik yang mengajukan pasangan dalam pemilu presiden. Ia menilai ketentuan itu tidak semestinya dimaknai bahwa calon wakil presiden harus kader atau anggota partai pengusung. Sebaliknya, pandangan Subhan bertolak dari tafsir bahwa calon wakil presiden harus memiliki keanggotaan pada partai pengusung. Mengenai dasar hukum tugas wakil presiden dalam pemerintahan, bahan hanya menyentuh tahap pengusulan calon dan tidak merinci pasal yang mengatur tugas sehari-hari wakil presiden.",
+        "Yang juga tidak ada dalam bahan adalah tanggapan Istana atas pernyataan Amran, karena pernyataan soal pembagian tugas itu sendiri tidak termuat. Dampaknya bagi koordinasi kementerian pun belum diuraikan; tidak ada keterangan tentang rapat, instruksi, atau penyesuaian tugas antarkementerian. Satu-satunya pernyataan Amran yang dikutip adalah ucapan terima kasih di media sosial atas doa dan dukungan, dengan harapan amanah yang dipercayakan dapat dijalankan sebaik-baiknya. Untuk soal pembagian tugas, keterangan resmi belum tersedia dalam bahan ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Amir Uskara yang menyampaikan klarifikasi ini?",
+          "a": "Bahan menyebutnya sebagai mantan Wakil Ketua MPR RI, anggota DPR periode 2019 sampai 2024, dan Wakil Ketua Umum PPP periode 2020 sampai 2025.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/mantan-wakil-ketua-mpr-tegaskan-proses-penetapan-amran-sulaiman-jadi-wapres-sesuai-konstitusi-28kw2YgzTp7"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto dalam konteks pengusulan calon wakil presiden?",
+          "a": "Bahan menyebut Prabowo sebagai Presiden yang mengundang para ketua umum partai pengusung untuk meminta nama calon wakil presiden sebelum menetapkan dua nama; latar riwayatnya tercatat sebagai presiden kedelapan yang menjabat sejak 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Periksa kembali bahan sebelum menyimpulkan ada pembagian tugas; keterangan resmi soal itu belum tersedia.",
+      "image": {
+        "url": "assets/612c05da0e.webp",
+        "credit": "antaranews.com",
+        "alt": "Amir Uskara menjelaskan syarat calon wapres, bukan pembagian tugas"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5918231/amir-uskara-nilai-penetapan-amran-sesuai-mekanisme-uu-md3",
+          "published_at": "2026-12-13T15:23:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/mantan-wakil-ketua-mpr-tegaskan-proses-penetapan-amran-sulaiman-jadi-wapres-sesuai-konstitusi-28kw2YgzTp7",
+          "published_at": "2026-12-13T13:50:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tpz67i416/mantan-wakil-ketua-mpr-tegaskan-proses-penetapan-amran-sebagai-wapres-sesuai-konstitus",
+          "published_at": "2026-12-13T15:28:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-13",
+      "previous_edition": "2026-12-13",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Mantan Wakil Ketua MPR Tegaskan Proses Penetapan Amran sebagai Wapres Sesuai Konstitus",
+          "url": "https://news.republika.co.id/berita/tpz67i416/mantan-wakil-ketua-mpr-tegaskan-proses-penetapan-amran-sebagai-wapres-sesuai-konstitus",
+          "at": "2026-12-13T15:28:30+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Amir Uskara nilai penetapan Amran sesuai mekanisme UU MD3",
+          "url": "https://www.antaranews.com/berita/5918231/amir-uskara-nilai-penetapan-amran-sesuai-mekanisme-uu-md3",
+          "at": "2026-12-13T15:23:02+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Mantan Wakil Ketua MPR Tegaskan Proses Penetapan Amran Sulaiman Jadi Wapres Sesuai Konstitusi",
+          "url": "https://kumparan.com/kumparannews/mantan-wakil-ketua-mpr-tegaskan-proses-penetapan-amran-sulaiman-jadi-wapres-sesuai-konstitusi-28kw2YgzTp7",
+          "at": "2026-12-13T13:50:56+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_14",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Kabar Salah Diperiksa: Hujan Asam hingga Ujung Kulon",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 14 Desember 2026, tiga kabar yang beredar diperiksa oleh TurnBackHoax dan seluruhnya berstatus salah. Yang pertama, klaim bahwa cloud seeding menghasilkan hujan asam berbahaya. Yang kedua, klaim bahwa Felix Siauw bergabung dengan Partai Solidaritas Indonesia (PSI). Yang ketiga, klaim bahwa Menteri ESDM meresmikan Taman Nasional Ujung Kulon sebagai wilayah tambang.",
+        "Dari ketiganya, satu klaim tercatat sebagai klaim lama yang kembali beredar, yakni soal cloud seeding dan hujan asam. Dua klaim lain menyangkut nama dan lembaga yang mudah dikenali: seorang figur publik yang dikaitkan dengan partai politik, serta seorang menteri yang dikaitkan dengan kebijakan tambang di kawasan konservasi. Untuk klaim terakhir, pemerintah dinyatakan tidak menerbitkan satu pun izin usaha tambang (IUP) di wilayah Taman Nasional Ujung Kulon.",
+        "Sebelum meneruskan kabar semacam ini, sebaiknya periksa dulu apakah sudah ada pemeriksaan fakta dari media yang kredibel, lalu baca alasannya dan bukan hanya putusannya. Bila belum ada pemeriksaan, tahan dulu dan jangan sebarkan."
+      ],
+      "action": "Periksa pemeriksaan fakta sebelum meneruskan kabar, dan jangan sebarkan klaim yang belum terverifikasi.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Cloud Seeding Menghasilkan Hujan Asam Berbahaya",
+          "verdict": "salah",
+          "reason": "Klaim Cloud Seeding menghasilkan hujan asam berbahaya merupakan klaim lama yang kembali beredar dan merupakan informasi yang salah.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37700-salah-cloud-seeding-menghasilkan-hujan-asam-berbahaya"
+        },
+        {
+          "claim": "Felix Siauw Bergabung dengan PSI",
+          "verdict": "salah",
+          "reason": "Felix Siauw tidak bergabung dengan Partai Solidaritas Indonesia (PSI).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37690-salah-felix-siauw-bergabung-dengan-psi"
+        },
+        {
+          "claim": "Menteri ESDM Resmikan Taman Nasional Ujung Kulon Sebagai Wilayah Tambang",
+          "verdict": "salah",
+          "reason": "Pemerintah tidak menerbitkan satu pun izin usaha tambang (IUP) di wilayah kawasan Taman Nasional Ujung Kulon.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37691-salah-menteri-esdm-resmikan-taman-nasional-ujung-kulon-sebagai-wilayah-tambang"
+        }
+      ],
+      "pattern": "Satu dari tiga klaim merupakan klaim lama yang kembali beredar, sementara dua lainnya mencatut nama figur publik dan lembaga negara."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_ajp_2026_beri_penghargaan_jurn_f0d4",
+      "angle": "Liputan BBM Sungai Mahakam antar jurnalis TVRI Kaltim ke Best of the Best AJP 2026",
+      "kicker": "Satu hal baik",
+      "title": "Jurnalis TVRI Kalimantan Timur Raih Best of the Best AJP 2026",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Mardans Whaisman, jurnalis TVRI Kalimantan Timur, meraih Best of the Best AJP 2026 lewat karya “Amanah di Ujung Negeri” tentang distribusi BBM di Sungai Mahakam",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-14T05:45:50+07:00"
+      },
+      "body": [
+        "Penghargaan tertinggi Apresiasi Jurnalistik Pertamina (AJP) 2026 jatuh kepada Mardans Whaisman, kontributor sekaligus jurnalis TVRI Kalimantan Timur. Karya berjudul “Amanah di Ujung Negeri” itu merekam perjuangan distribusi bahan bakar minyak di Sungai Mahakam, Kalimantan Timur. AJP merupakan ajang tahunan yang menurut pemberitaan detik.com menjadi bagian rangkaian HUT ke-69 Pertamina, dengan tema “Energizing Innovation”. Puncak acara digelar di Ballroom Grha Pertamina pada Jumat, 11 Desember. Selain Best of the Best, panitia memberi penghargaan juara pertama, kedua, dan ketiga untuk kategori karya tulis, audio, video, serta esai foto, masing-masing terbagi dalam kelompok Bisnis dan Nonbisnis.",
+        "Liputan itu berangkat dari kondisi Sungai Mahakam, yang disebut sebagai urat nadi kehidupan sekaligus jalur penting distribusi kebutuhan masyarakat, termasuk BBM. Ketika musim kemarau tiba, debit air menyusut sehingga jalur transportasi air semakin sulit dilalui; kabut asap menambah tantangan di lapangan. Meski begitu, penyaluran energi tetap dijalankan karena BBM menjadi penopang aktivitas dan kehidupan masyarakat di wilayah terpencil. Mardans mengatakan dirinya terkesan melihat Pertamina menghadirkan BBM Satu Harga hingga wilayah perbatasan. Menurutnya, banyak pihak terlibat menghadapi tantangan alam agar energi sampai ke masyarakat.",
+        "Proses peliputan tidak berjalan mulus. Dengan waktu pengerjaan terbatas, Mardans harus menyelesaikan pengambilan gambar, wawancara, hingga penyuntingan dalam tenggat yang ketat. Ia sempat mengalami infeksi saluran pernapasan akut (ISPA), tetapi kondisi itu tidak menyurutkan langkahnya. Bagian tersulit adalah merekam perjalanan distribusi BBM lewat jalur sungai. Demi visual yang hanya muncul sekitar empat detik di video, ia menginap semalam di kapal lalu melanjutkan pengambilan gambar sejak dini hari. “Subuh-subuh kami langsung melanjutkan perjalanan,” katanya, seperti dikutip pemberitaan.",
+        "Angka partisipasi disebut cukup besar. Mochamad Iriawan, yang dikenal sebagai Iwan Bule dan dalam pemberitaan detik.com disebut mantan Kapolda Metro Jaya, menyebut AJP 2026 diikuti 829 jurnalis dari sembilan teritori dengan total 1.723 karya. Ia menilai ajang ini bukan sekadar perlombaan, melainkan pengakuan atas peran jurnalis dalam mengawal isu energi. Ketua Dewan Pers Komaruddin Hidayat menilai penyelenggaraan AJP mencerminkan prinsip meritokrasi, yakni pemberian penghargaan berdasarkan kualitas dan keunggulan karya. Menurutnya, karya jurnalistik membuat sebuah peristiwa dapat dikenang serta menjadi catatan lintas generasi.",
+        "Sejumlah detail belum jelas dari bahan yang tersedia. Bahan tidak memuat nama para pemenang kategori lain, susunan dewan juri, maupun bentuk hadiah yang diberikan. Tanggal pun perlu dicatat: puncak acara disebut berlangsung Jumat, 11 Desember, tetapi kutipan Mardans dalam satu pemberitaan bertanggal Jumat (11/12) sementara pemberitaan lain menulis dikutip Minggu (13/12/2026). Untuk langkah berikutnya, Mardans berharap AJP terus digelar dengan jangkauan peliputan yang lebih luas agar makin banyak jurnalis mengangkat kisah tentang energi dan kehidupan masyarakat di pelosok negeri."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Pertamina dan apa perannya?",
+          "a": "Badan usaha milik negara di sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU; harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Di mana Kalimantan Timur dan seperti apa wilayahnya?",
+          "a": "Provinsi di Pulau Kalimantan dengan luas 127.346,92 km² dan ibu kota Samarinda; populasinya pada semester kedua 2025 sebanyak 4.194.958 jiwa.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kalimantan_Timur"
+          }
+        },
+        {
+          "q": "Siapa pemilik Pertamina?",
+          "a": "Pemerintah Indonesia memegang mayoritas saham perusahaan ini melalui Danantara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pertamina"
+          }
+        }
+      ],
+      "action": "Telusuri karya “Amanah di Ujung Negeri” dan pertimbangkan cara mengangkat liputan lapangan serupa di daerahmu.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261213131915-4-793705/jurnalis-raih-best-of-the-best-ajp-2026-berkat-liputan-ini",
+          "published_at": "2026-12-13T13:27:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://ekonomi.republika.co.id/berita/tpz21s416/kisah-distribusi-bbm-di-sungai-mahakam-raih-best-of-the-best-ajp-2026",
+          "published_at": "2026-12-13T14:00:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8796127/iwan-bule-apresiasi-ajp-2026-sebut-jurnalis-mitra-strategis",
+          "published_at": "2026-12-13T14:18:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-14T05:45:50+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Iwan Bule Apresiasi AJP 2026, Sebut Jurnalis Mitra Strategis",
+          "url": "https://news.detik.com/berita/d-8796127/iwan-bule-apresiasi-ajp-2026-sebut-jurnalis-mitra-strategis",
+          "at": "2026-12-13T14:18:01+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "Kisah Distribusi BBM di Sungai Mahakam Raih Best of the Best AJP 2026",
+          "url": "https://ekonomi.republika.co.id/berita/tpz21s416/kisah-distribusi-bbm-di-sungai-mahakam-raih-best-of-the-best-ajp-2026",
+          "at": "2026-12-13T14:00:54+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
