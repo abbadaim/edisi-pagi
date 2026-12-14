@@ -1,0 +1,973 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-15",
+  "scope": "nasional",
+  "published_at": "2026-12-15T00:22:09+07:00",
+  "coverage": {
+    "from": "2026-12-14T00:22:09+07:00",
+    "to": "2026-12-15T00:22:09+07:00"
+  },
+  "generated_at": "2026-12-15T00:22:09+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 23,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_prabowo_di_ktt_g20_miami_41ef",
+      "angle": "Tujuh kesepakatan strategis RI-AS senilai Rp62,56 triliun di sela KTT G20 Miami.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Saksikan Tujuh Kesepakatan RI-AS Rp62,56 Triliun di Miami",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Tujuh kesepakatan strategis RI-AS senilai Rp62,56 triliun disebut mencakup sektor energi, AI, dan pertahanan serta disaksikan Prabowo di sela KTT G20 Miami.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-15T00:22:09+07:00"
+      },
+      "body": [
+        "Tujuh kesepakatan strategis antara Indonesia dan Amerika Serikat (AS) senilai Rp62,56 triliun menjadi salah satu sorotan di sela KTT di Miami, Florida. Menurut laporan tirto.id, Presiden Prabowo Subianto menyaksikan tujuh kesepakatan itu. Laporan yang sama menyebut cakupan kesepakatan meliputi sektor energi, kecerdasan artifisial (AI), hingga pertahanan. Namun, bahan yang tersedia belum memuat rincian nilai untuk masing-masing sektor, bentuk kerja sama, maupun nama pejabat yang menandatangani. Bahan juga tidak menyebut apakah kesepakatan itu berupa kontrak investasi, kerja sama pemerintah, atau bentuk lain. Kabar ini muncul di tengah rangkaian pertemuan para pemimpin dunia di Florida, tempat Indonesia membawa sejumlah agenda ekonomi.",
+        "KTT di Miami menjadi latar pertemuan tersebut. Laporan kumparan.com menyebut para pemimpin dunia mulai berdatangan ke Miami, termasuk Presiden China Xi Jinping, Menteri Luar Negeri Rusia Sergei Lavrov, dan Presiden Prabowo Subianto. Prabowo tiba lebih dahulu pada Sabtu (12/12) dan disambut Duta Besar RI untuk AS Dwisuryo Indroyono Soesilo serta Atase Pertahanan RI di Washington, D.C., Marsma TNI Yose Ridha. Xi disebut tiba pada Minggu (13/12), sedangkan Presiden Rusia Vladimir Putin mengikuti pertemuan secara daring melalui Zoom. Presiden Ukraina Volodymyr Zelensky tidak diundang. Laporan AFP menyebut ketegangan perdagangan dan konflik Ukraina diperkirakan menjadi agenda utama. Pertemuan digelar di resor golf milik Presiden AS Donald Trump di Florida.",
+        "Di sela rangkaian itu, Prabowo berbicara di hadapan para pemimpin perusahaan dan pelaku usaha AS dalam Indonesia-US CEO Forum 2026 di Florida pada Minggu (13/12) waktu setempat, sesuai laporan cnnindonesia.com yang mengutip Sekretariat Presiden. Dalam forum tersebut ia menyatakan Indonesia semakin banyak menemukan cadangan logam tanah jarang, nikel, tembaga, dan emas, lalu mengundang sektor swasta untuk berinvestasi. Ia juga menyebut dalam tiga hingga empat bulan terakhir pemerintah menemukan semakin banyak cadangan baru. Pernyataan ini menunjukkan fokus Indonesia pada pengembangan sumber daya mineral, tetapi bahan belum memastikan apakah seluruh isi forum itu bagian langsung dari tujuh kesepakatan senilai Rp62,56 triliun. Forum tersebut juga menjadi tempat Prabowo memaparkan keyakinan ekonominya.",
+        "Nilai total tujuh kerja sama itu disebut Rp62,56 triliun. Menurut tirto.id, kesepakatan tersebut mencakup sektor energi, AI, dan pertahanan. Di antara bahan yang ada, tidak ditemukan rincian pembagian nilai per bidang, skema pendanaan, atau daftar perusahaan yang terlibat. Bahan juga menyebut Prabowo menyaksikan kesepakatan itu, bukan menandatanganinya sendiri. Pertanyaan tentang siapa pejabat yang menandatangani kesepakatan belum dapat dijawab: nama penandatangan tidak dicantumkan dalam bahan. Begitu pula dengan lokasi resmi penandatanganan, yang hanya disebut berlangsung di sela KTT Miami. Bahan hanya menyebut tiga sektor itu tanpa menjelaskan apakah ada bidang lain yang tidak dirinci. Laporan tirto.id juga tidak memuat pernyataan langsung dari pejabat AS mengenai tujuh kesepakatan tersebut.",
+        "Manfaat yang paling eksplisit disebut dalam bahan berkaitan dengan percepatan hilirisasi. Dalam forum CEO, Prabowo menyatakan Indonesia membutuhkan investasi asing sebesar US$618 miliar untuk mempercepat pelaksanaan program hilirisasi nasional. Menurut dia, pemerintah telah mengantongi sekitar US$300 miliar atau lebih dari Rp5.500 triliun melalui sejumlah forum internasional. Ia menyebut komitmen itu membuka peluang untuk mempercepat program hilirisasi dari semula 20 tahun menjadi 10 tahun atau bahkan lebih cepat. Menurut Prabowo, nilai US$618 miliar direncanakan dicapai dalam kurun waktu 20 tahun. Namun, bahan tidak merinci apakah tujuh kesepakatan Rp62,56 triliun termasuk di dalam komitmen tersebut. Bahan juga tidak menguraikan proyek mana yang akan mendapat aliran investasi lebih dulu.",
+        "Prabowo juga optimistis tentang pertumbuhan ekonomi. Dalam forum yang sama ia menyatakan keyakinan pribadinya bahwa pertumbuhan ekonomi Indonesia dapat mencapai 8 hingga 10 persen, meski ia mengakui masih ada banyak tantangan. Terpisah dari itu, liputan6.com mengutip pernyataan Prabowo bahwa hubungan ekonomi Indonesia dan AS telah terjalin sejak lama. Liputan6.com tidak merinci angka atau proyek tertentu dalam kutipan tersebut. Dua pernyataan ini memberi latar tentang hubungan ekonomi yang sudah berjalan, tetapi tidak menjelaskan bagaimana tujuh kesepakatan terbaru akan berdampak langsung terhadap target pertumbuhan tersebut. Bahan yang tersedia juga tidak memuat proyeksi angka pertumbuhan yang dihitung khusus dari nilai Rp62,56 triliun.",
+        "Agenda Indonesia di KTT juga memberi konteks. Menurut kumparan.com, Indonesia akan menyuarakan agenda pertumbuhan dan deregulasi serta ketahanan dan kelimpahan energi atau energy abundance. Prioritas nasional yang disebut meliputi percepatan investasi, penciptaan lapangan kerja, ketahanan energi, hilirisasi industri, dan pengembangan mineral kritis. Prabowo dijadwalkan mengikuti tiga agenda utama, yaitu Growth and Deregulation, Energy Abundance, dan Innovation, serta menghadiri Leaders' Dinner yang diselenggarakan Presiden AS Donald Trump di Mar-a-Lago, Palm Beach, dan sejumlah pertemuan bilateral. Menurut laporan yang sama, sejumlah agenda tersebut sejalan dengan prioritas pembangunan Indonesia. Agenda itu membuka ruang bagi Indonesia untuk memperkuat perannya dalam pembahasan ekonomi global.",
+        "Selain agenda RI-AS, Prabowo bertemu Presiden Turki Recep Tayyip Erdogan di sela KTT Miami. Menurut tirto.id, keduanya membahas perluasan akses pasar pertanian. cnbcindonesia.com menyebut Prabowo menjalankan empat agenda resmi di Miami, termasuk pertemuan bisnis dan diplomasi dengan Erdogan. Pertemuan ini terpisah dari tujuh kesepakatan strategis RI-AS dan tidak boleh dicampur sebagai bagian dari nilai Rp62,56 triliun. Bahan yang ada juga tidak menjelaskan hasil konkret pertemuan dengan Erdogan atau apakah ada kesepakatan yang ditandatangani. Bahan tidak menyebut apakah Prabowo juga bertemu pemimpin negara lain selain Erdogan. Namun, pertemuan itu menunjukkan bahwa kunjungan Prabowo ke Miami mencakup beberapa jalur diplomasi sekaligus, bukan hanya satu forum bilateral.",
+        "Kapan tujuh kerja sama itu mulai berlaku atau dilaksanakan belum disebutkan dalam bahan. Tirto.id hanya menyebut kesepakatan itu terjadi di sela KTT Miami, sedangkan cnnindonesia.com menyebut banyak proyek akan mulai berjalan pada 2027. Prabowo juga menyatakan program hilirisasi 20 tahun mungkin dapat dipersingkat menjadi 10 tahun atau bahkan lebih cepat. Pernyataan tentang 2027 dan percepatan itu disampaikan dalam konteks hilirisasi dan komitmen investasi, bukan secara spesifik sebagai jadwal berlakunya tujuh kesepakatan. Bahan juga tidak mencantumkan nama lembaga atau pejabat yang akan melaksanakan kerja sama tersebut. Tanggal mulai berlaku dan tahapan pelaksanaan tujuh kesepakatan masih perlu dikonfirmasi melalui keterangan resmi.",
+        "Ada beberapa angka yang perlu dibedakan. Rp62,56 triliun adalah nilai tujuh kesepakatan strategis RI-AS. US$618 miliar adalah kebutuhan investasi asing yang disebut Prabowo untuk mempercepat hilirisasi. Sementara itu, US$300 miliar atau lebih dari Rp5.500 triliun adalah komitmen yang menurut Prabowo telah diperoleh pemerintah melalui sejumlah forum internasional. Bahan tidak menyebut ketiga angka itu sebagai satu paket yang sama. Bahan juga tidak menjelaskan komposisi komitmen tersebut. Pembaca perlu menghindari menyimpulkan bahwa seluruh komitmen US$300 miliar berasal dari tujuh kesepakatan di Miami. Bahan juga tidak memberikan kurs resmi yang dipakai untuk mengonversi angka dolar menjadi rupiah. Perbedaan angka itu penting agar nilai kesepakatan tidak disamakan dengan kebutuhan investasi jangka panjang.",
+        "Beberapa detail lain juga belum jelas. Bahan tidak menyebut nama pejabat yang menandatangani tujuh kesepakatan, rincian bidang di luar energi, AI, dan pertahanan, bentuk hukum kerja sama, serta jadwal pelaksanaannya. Bahan juga tidak memuat penjelasan tentang mekanisme pengawasan atau evaluasi kesepakatan. Pernyataan Prabowo tentang cadangan mineral dan target pertumbuhan 8 hingga 10 persen disampaikan dalam forum bisnis dan tidak otomatis menjadi bagian dari isi tujuh kesepakatan. Hal yang paling pasti dari bahan adalah nilai total, cakupan sektor yang disebut, dan posisi Prabowo sebagai penyaksi. Dengan begitu, pemahaman yang utuh baru akan terbentuk setelah rincian resmi dari pemerintah atau pihak AS tersedia.",
+        "Kesimpulannya, tujuh kesepakatan strategis RI-AS senilai Rp62,56 triliun disebut mencakup energi, AI, dan pertahanan serta disaksikan Prabowo di sela KTT Miami. Bahan belum mengungkap penandatangan, rincian per sektor, atau tanggal berlaku. Pembaca yang ingin memahami dampaknya perlu menunggu keterangan resmi berikutnya, sambil membedakan nilai kesepakatan dari angka kebutuhan investasi dan komitmen yang lebih besar. Bila keterangan resmi belum ada, pembaca sebaiknya tidak menganggap kesepakatan telah berjalan. Yang sudah bisa dipegang adalah angka Rp62,56 triliun, tiga bidang yang disebut, dan konteks bahwa kesepakatan tersebut berlangsung di tengah rangkaian diplomasi ekonomi Indonesia di Miami. Informasi baru dapat mengubah gambaran ini, terutama bila pemerintah merilis rincian resmi."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Prabowo Subianto Djojohadikusumo adalah politikus, pengusaha, dan pensiunan perwira militer Indonesia yang menjabat sebagai Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada era Presiden Joko Widodo, 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa itu Amerika Serikat?",
+          "a": "Amerika Serikat adalah negara republik konstitusional federal yang terdiri dari lima puluh negara bagian dan sebuah distrik federal. Negara ini terletak di bagian tengah Amerika Utara dan diapit Samudra Pasifik serta Atlantik.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Siapa saja pemimpin yang tiba di Miami?",
+          "a": "Laporan menyebut Presiden Prabowo, Presiden China Xi Jinping, dan Menteri Luar Negeri Rusia tiba di Miami untuk rangkaian KTT G20.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/para-pemimpin-dunia-berangsur-tiba-di-miami-untuk-ktt-g20-28lBAFfPfIO"
+          }
+        }
+      ],
+      "action": "Telusuri rincian bidang dan jadwal pelaksanaan tujuh kesepakatan agar tidak berhenti pada angka Rp62,56 triliun.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/ri-as-sepakati-7-kerja-sama-strategis-senilai-rp6256-triliun-ieNY",
+          "published_at": "2026-12-14T11:08:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261214140616-4-794000/hari-pertama-di-miami-prabowo-temui-para-bos-as-jadi-saksi-mou-rp63-t",
+          "published_at": "2026-12-14T14:12:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/para-pemimpin-dunia-berangsur-tiba-di-miami-untuk-ktt-g20-28lBAFfPfIO",
+          "published_at": "2026-12-14T04:32:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8353959/prabowo-apresiasi-kontribusi-perusahaan-as-sejak-sebelum-ri-merdeka",
+          "published_at": "2026-12-14T14:32:19+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261214111720-532-1438518/di-depan-pengusaha-as-prabowo-cerita-temuan-harta-karun-mineral-ri",
+          "published_at": "2026-12-14T13:03:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Tujuh kesepakatan strategis RI-AS bernilai Rp62,56 triliun disaksikan Prabowo di sela KTT G20 Miami, mencakup energi, AI, dan pertahanan.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Apresiasi Kontribusi Perusahaan AS Sejak Sebelum RI Merdeka",
+          "url": "https://www.liputan6.com/news/read/8353959/prabowo-apresiasi-kontribusi-perusahaan-as-sejak-sebelum-ri-merdeka",
+          "at": "2026-12-14T14:32:19+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Hari Pertama di Miami, Prabowo Temui Para Bos AS-Jadi Saksi MoU Rp63 T",
+          "url": "https://www.cnbcindonesia.com/news/20261214140616-4-794000/hari-pertama-di-miami-prabowo-temui-para-bos-as-jadi-saksi-mou-rp63-t",
+          "at": "2026-12-14T14:12:00+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "RI-AS Sepakati 7 Kerja Sama Strategis Senilai Rp62,56 Triliun",
+          "url": "https://tirto.id/ri-as-sepakati-7-kerja-sama-strategis-senilai-rp6256-triliun-ieNY",
+          "at": "2026-12-14T11:08:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Para Pemimpin Dunia Berangsur Tiba di Miami untuk KTT G20",
+          "url": "https://kumparan.com/kumparannews/para-pemimpin-dunia-berangsur-tiba-di-miami-untuk-ktt-g20-28lBAFfPfIO",
+          "at": "2026-12-14T04:32:08+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_dpr_bahas_ruu_pidana_mati_938d",
+      "angle": "RUU pidana mati: beda jadwal pengesahan dan syarat eksekusi usai uji coba 10 tahun.",
+      "kicker": "Nasional",
+      "title": "DPR Disebut Segera Sahkan RUU Pidana Mati, Tanggal Masih Simpang Siur",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Menurut RUU Pelaksanaan Pidana Mati, eksekusi baru dapat dijalankan bila selama masa percobaan 10 tahun terpidana kembali melakukan tindak pidana baru dengan an",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-15T00:22:09+07:00"
+      },
+      "body": [
+        "DPR disebut akan mengesahkan Rancangan Undang-Undang Pelaksanaan Pidana Mati dalam waktu dekat, tetapi tanggal rapat paripurnanya belum seragam antar pernyataan. Ketua Komisi III DPR Habiburokhman memastikan pengesahan dilakukan pada rapat paripurna Selasa besok. Laporan lain menyebut jadwal itu dipercepat dari rencana semula 7 Januari 2027. Namun, Wakil Ketua DPR Sufmi Dasco Ahmad kemudian menyatakan RUU tersebut akan disahkan pada Kamis, 17 Desember 2026. Pemberitaan lain menyebut jadwal pengesahan mundur hingga 17 Desember, sehingga perbedaan versi ini belum jelas ujungnya.",
+        "Secara substansi, RUU ini mengatur pengetatan persyaratan pelaksanaan eksekusi pidana mati. Habiburokhman menyebut regulasi ini punya arti strategis karena membawa Indonesia menuju penghapusan hukuman mati secara faktual atau de facto, sekaligus menegaskan komitmen pembaruan hukum pidana. Ia juga menyebut pengesahan itu sebagai penghormatan terhadap hak asasi manusia. Bahan yang ada tidak memuat penjelasan rinci mengapa masa percobaan ditetapkan 10 tahun; yang disebut adalah kaitan aturan ini dengan penghormatan HAM dan penghapusan hukuman mati secara de facto. Karena itu, detail pertimbangan panjangnya masa percobaan belum dapat dipastikan dari pemberitaan yang ada.",
+        "Pasal 7 RUU tersebut mengatur syarat kumulatif yang ketat sebelum eksekusi dapat dijalankan. Menurut Habiburokhman, eksekusi baru dapat dilakukan apabila selama masa percobaan 10 tahun terpidana kembali melakukan tindak pidana baru dengan ancaman hukuman paling singkat 5 tahun penjara. Ia menilai aturan itu mempersempit ruang gerak terpidana untuk mengulangi perbuatan pidana dan menimbulkan efek jera psikologis karena ancaman eksekusi berlaku otomatis bila syarat dilanggar. Namun, tahapan lain setelah masa percobaan, misalnya prosedur verifikasi atau pelaksanaan eksekusi, tidak diuraikan dalam bahan yang tersedia. Detail tahapan tersebut belum jelas dan tidak dapat disimpulkan dari pemberitaan ini.",
+        "Sejauh bahan yang tersedia, belum ada pernyataan penolakan atau catatan kritis dari pihak tertentu atas pengesahan RUU ini yang dikutip. Pemberitaan yang ada hanya memuat pernyataan pejabat DPR tentang jadwal dan isi aturan, termasuk perbedaan tanggal pengesahan. Karena itu, siapa saja yang menyuarakan penolakan atau catatan atas RUU ini belum dapat disebutkan berdasarkan bahan ini. Informasi mengenai sikap kelompok masyarakat, organisasi hak asasi manusia, atau pihak lain di luar DPR juga belum tersedia dalam bahan yang ada."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat selama lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dengan keputusan DPR?",
+          "a": "Keputusan pemerintah atau DPR bersifat mengikat warga, mulai dari undang-undang hingga peraturan menteri. Dampaknya biasanya baru terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Ikuti pengumuman resmi DPR soal jadwal paripurna dan naskah akhir RUU sebelum menyimpulkan tanggal pengesahannya.",
+      "image": {
+        "url": "assets/43b6d317d2.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "DPR Disebut Segera Sahkan RUU Pidana Mati, Tanggal Masih Simpang Siur"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261214125008-32-1438575/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-besok",
+          "published_at": "2026-12-14T12:57:21+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8353912/ruu-pidana-mati-disahkan-besok-ini-cara-baru-eksekusinya",
+          "published_at": "2026-12-14T13:08:59+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/ruu-pidana-mati-disahkan-besok-eksekusi-butuh-uji-coba-10-tahun-ieNW",
+          "published_at": "2026-12-14T11:05:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-11-25",
+      "previous_edition": "2026-12-14",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "title": "RUU Pidana Mati Menuju Paripurna"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "DPR Sahkan RUU Pidana Mati"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "RUU Pidana Mati Disahkan Besok, Ini Cara Baru Eksekusinya",
+          "url": "https://www.liputan6.com/news/read/8353912/ruu-pidana-mati-disahkan-besok-ini-cara-baru-eksekusinya",
+          "at": "2026-12-14T13:08:59+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "DPR Sahkan RUU Tata Cara Pelaksanaan Pidana Mati Besok",
+          "url": "https://www.cnnindonesia.com/nasional/20261214125008-32-1438575/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-besok",
+          "at": "2026-12-14T12:57:21+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "RUU Pidana Mati Disahkan Besok, Eksekusi Butuh Uji Coba 10 Tahun",
+          "url": "https://tirto.id/ruu-pidana-mati-disahkan-besok-eksekusi-butuh-uji-coba-10-tahun-ieNW",
+          "at": "2026-12-14T11:05:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_listyo_ditangkap_keracunan_mbg_dcbe",
+      "angle": "Prabowo sebut keracunan MBG turun usai Listyo ditangkap, Polri selidiki kaitannya",
+      "kicker": "Kriminal",
+      "title": "Keracunan MBG Disebut Turun Usai Listyo Ditangkap, Polri Selidiki",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kapolri Suyudi Ario Seto menyatakan polisi akan menyelidiki kemungkinan kaitan penangkapan Listyo Sigit dengan penurunan kasus keracunan MBG.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-15T00:22:09+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyinggung penurunan angka keracunan program Makan Bergizi Gratis (MBG) dalam Sidang Kabinet Paripurna pada Jumat (11/12/2026). Menurut Prabowo, pemerintah terus menertibkan dan mengawasi pelaksanaan program itu: pelanggar diproses dan pelaksana yang tidak efisien ditutup. Ia kemudian menyebut insiden keracunan makanan turun cukup drastis, terutama setelah mantan Kapolri Listyo Sigit Prabowo, yang dalam forum itu disebut “Saudara LSP”, ditangkap. Kendati begitu, Prabowo mengaku belum mengetahui apakah ada hubungan langsung atau korelasi antara penangkapan tersebut dan turunnya keracunan. Ia menyerahkan pendalaman soal itu kepada kepolisian dan menilai, bila hubungan itu ada, keadaannya sangat memprihatinkan. Sejauh ini tidak dijelaskan data atau angka yang menjadi dasar pernyataan penurunan tersebut.",
+        "Kapolri Jenderal Suyudi Ario Seto menanggapi pernyataan presiden itu pada Senin (14/12/2026) di Lapangan Bhayangkara, Mabes Polri, Jakarta Selatan. “Ya pastilah kita lakukan penyelidikan kalau memang seperti itu,” ujarnya kepada wartawan, sebagaimana dilaporkan detik.com dan CNN Indonesia. Beberapa laporan menyebut Polri akan menindaklanjuti dan mendalami pernyataan Prabowo mengenai penurunan kasus keracunan MBG yang disebut terjadi setelah Listyo ditangkap. Dengan demikian, hal yang sedang diselidiki adalah ada atau tidaknya kaitan antara penangkapan itu dan penurunan kasus keracunan, termasuk kemungkinan hubungan langsung maupun korelasi. Belum ada penjelasan mengenai cara penyelidikan akan dilakukan atau kapan hasilnya akan disampaikan.",
+        "Listyo Sigit Prabowo adalah mantan Kapolri yang menjabat sejak 2021 dan pernah menjadi ajudan Presiden Joko Widodo. Menurut keterangan latar, pada November 2026 ia ditetapkan sebagai tersangka dugaan penyadapan ilegal. Saat ini ia ditahan atas dugaan keterlibatan dalam perkara penyadapan dan makar terhadap Presiden Prabowo. Menurut laporan, Bareskrim Polri menetapkan enam anggota polisi sebagai tersangka kasus dugaan tindak pidana makar yang merupakan pengembangan dari kasus penyadapan ilegal; Listyo termasuk di antara empat tersangka pelaku penyadapan. Sejumlah anggota polisi juga telah dijatuhi sanksi pemberhentian tidak dengan hormat. Peran Listyo dalam kasus keracunan MBG tidak dijelaskan dalam laporan yang tersedia, dan pangkal perkaranya berbeda dari perkara MBG.",
+        "Apakah Listyo sudah ditetapkan sebagai tersangka? Ya, ia disebut telah ditetapkan sebagai tersangka dugaan penyadapan ilegal dan termasuk tersangka dalam perkara dugaan makar. Status tersangka belum berarti bersalah karena putusan tetap menunggu pengadilan. Adapun jumlah kasus keracunan MBG sebelum dan sesudah penangkapan Listyo belum tersedia dalam laporan yang ada; angka pembanding untuk menguji klaim penurunan itu pun tidak disebutkan. Polri menyatakan akan mendalami kemungkinan keterkaitan, tetapi belum ada keterangan resmi soal hasilnya. Karena itu, klaim bahwa keracunan MBG turun setelah penangkapan Listyo masih berupa pernyataan yang perlu diuji, bukan kesimpulan yang sudah terbukti. Publik perlu membedakan antara korelasi waktu dan hubungan sebab-akibat."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo sebelum kasus ini?",
+          "a": "Mantan Kapolri yang menjabat sejak 2021, pernah menjadi ajudan Presiden Joko Widodo, dan pernah memimpin Bareskrim.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti berstatus tersangka?",
+          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti; belum berarti bersalah karena putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Presiden Indonesia kedelapan yang menjabat sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024 dan berlatar belakang militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Tunggu hasil penyelidikan Polri sebelum menyimpulkan ada-tidaknya kaitan penangkapan Listyo dengan penurunan keracunan MBG.",
+      "image": {
+        "url": "assets/19d8ba0090.webp",
+        "credit": "sindonews.com",
+        "alt": "Keracunan MBG Disebut Turun Usai Listyo Ditangkap, Polri Selidiki"
+      },
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1783407/13/prabowo-sebut-keracunan-mbg-turun-usai-listyo-ditangkap-polri-bakal-selidiki-1797261173",
+          "published_at": "2026-12-14T22:22:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261214182334-12-1438776/keracunan-mbg-disebut-berkurang-usai-listyo-ditangkap-polisi-selidiki",
+          "published_at": "2026-12-14T19:20:43+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8798074/prabowo-singgung-keracunan-mbg-turun-usai-listyo-ditangkap-polri-siap-dalami",
+          "published_at": "2026-12-14T19:14:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8354223/polri-selidiki-kaitan-listyo-sigit-dan-keracunan-mbg",
+          "published_at": "2026-12-14T21:08:48+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/polri-selidiki-hubungan-listyo-sigit-dengan-kasus-keracunan-mbg-ieQt",
+          "published_at": "2026-12-14T20:03:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/14/337/3259922/prabowo-singgung-keracunan-mbg-turun-usai-lsp-ditangkap-ini-respons-kapolri",
+          "published_at": "2026-12-14T23:30:10+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Prabowo Singgung Keracunan MBG Turun Usai LSP Ditangkap, Ini Respons Kapolri",
+          "url": "https://news.okezone.com/read/2026/12/14/337/3259922/prabowo-singgung-keracunan-mbg-turun-usai-lsp-ditangkap-ini-respons-kapolri",
+          "at": "2026-12-14T23:30:10+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Polri Selidiki Kaitan Listyo Sigit dan Keracunan MBG",
+          "url": "https://www.liputan6.com/news/read/8354223/polri-selidiki-kaitan-listyo-sigit-dan-keracunan-mbg",
+          "at": "2026-12-14T21:08:48+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Polri Selidiki Hubungan Listyo Sigit dengan Kasus Keracunan MBG",
+          "url": "https://tirto.id/polri-selidiki-hubungan-listyo-sigit-dengan-kasus-keracunan-mbg-ieQt",
+          "at": "2026-12-14T20:03:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Keracunan MBG Disebut Berkurang Usai Listyo Ditangkap, Polisi Selidiki",
+          "url": "https://www.cnnindonesia.com/nasional/20261214182334-12-1438776/keracunan-mbg-disebut-berkurang-usai-listyo-ditangkap-polisi-selidiki",
+          "at": "2026-12-14T19:20:43+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_kasus_narkoba_bad_boy_dan_adly_025b",
+      "angle": "Polri mengungkap dugaan peran Adly Fairuz dalam jaringan narkoba Bad Boy.",
+      "kicker": "Kriminal",
+      "title": "Adly Fairuz Ditetapkan Tersangka Perintangan Penyidikan Narkoba",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Adly Fairuz ditetapkan sebagai tersangka dugaan perintangan penyidikan dalam kasus jaringan narkoba Bad Boy, dan Polri menyebut jaringan itu diduga dilindungi o",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-15T00:22:09+07:00"
+      },
+      "body": [
+        "Aktor Adly Fairuz ditetapkan sebagai tersangka dalam kasus dugaan perintangan penyidikan terkait jaringan narkoba bandar asal Kalimantan Timur, Muhammad Faturahman alias Fatur alias Boy Mayer Edward alias Bad Boy. Direktur Tindak Pidana Narkoba Bareskrim Polri Brigjen Kristian Siagian membenarkan penangkapan Adly pada Senin (14/12/2026). Menurut pemberitaan, Adly diduga bukan berperan sebagai pengedar, melainkan terlibat upaya menghapus nama Faturahman dari Daftar Pencarian Orang (DPO). Kapolri Jenderal Suyudi Ario Seto juga menyebut Adly diduga berupaya menghapus status DPO Bad Boy. Soal nilai transaksi, bahan menyebut dua angka berbeda: Rp10,5 miliar untuk bukti transaksi pengurusan DPO dan Rp10 miliar yang disebut disiapkan untuk petugas.",
+        "Bad Boy dikenal sebagai bandar narkoba jaringan Kalimantan Timur; pemberitaan menyebut ia berasal dari Samarinda dan mengawali pekerjaan sebagai tukang parkir sebelum dijuluki Robin Hood oleh warga setempat. Dalam jumpa pers, Kapolri menyebut jaringan itu diduga dilindungi sejumlah oknum aparat, termasuk personel Polri. Menurut Suyudi, jaringan tersebut mengedarkan 1,68 ton sabu pada 2022 hingga Agustus 2026, dengan rata-rata satu sampai dua kilogram per hari. Perputaran dananya disebut mencapai Rp15 miliar hingga Rp17 miliar per bulan, dan total perputaran periode 2020–2026 mencapai Rp2,95 triliun. Rincian dasar penghitungan angka Rp4,5 triliun yang disebut dalam topik belum jelas dan tidak dijelaskan dalam bahan.",
+        "Modus yang diungkap adalah dugaan perlindungan oleh oknum aparat. Suyudi menjelaskan oknum tersebut berperan membocorkan rencana operasi dan memantau pergerakan petugas di lapangan. Oknum aparat juga disebut membantu jaringan menguasai peredaran narkoba di lapas serta meloloskan pengiriman narkoba dan uang melalui bandara. Satu oknum anggota Polri disebut berupaya menghapus status DPO Bad Boy. Dengan cara tersebut, jaringan Bad Boy disebut mampu menjalankan bisnis narkotika skala besar. Hingga kini belum ada rincian lebih lanjut mengenai siapa oknum aparat yang dimaksud maupun bentuk bantuan lainnya.",
+        "Brigjen Kristian Siagian menyebut pihaknya telah mengungkap 22 orang yang terkait jaringan bandar narkoba Bad Boy. Namun, bahan tidak merinci nama, peran, atau status hukum tersangka lain selain Adly Fairuz dan Faturahman. Selain itu, ancaman hukuman bagi para tersangka belum disebutkan dalam bahan pemberitaan yang tersedia. Adly Fairuz sendiri adalah pemeran dan penyanyi Indonesia; ia ditangkap dan ditetapkan sebagai tersangka dengan dugaan perintangan proses hukum, bukan sebagai pengedar. Polri dalam bahan digambarkan sebagai lembaga penegak hukum yang antara lain berwenang menegakkan hukum, tetapi detail penanganan perkara ini masih terbatas pada keterangan pejabat kepolisian."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Adly Fairuz?",
+          "a": "Ahmad Adly Fayruz adalah pemeran dan penyanyi Indonesia keturunan Sunda.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Adly_Fairuz"
+          }
+        },
+        {
+          "q": "Apa itu Polri?",
+          "a": "Kepolisian Negara Republik Indonesia adalah kepolisian nasional dan lembaga penegak hukum yang menurut UU Nomor 2 Tahun 2002 berperan memelihara keamanan, menegakkan hukum, serta melindungi dan melayani masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Bagaimana bahan latar menggambarkan keterkaitan Adly Fairuz dengan kasus ini?",
+          "a": "Bahan latar menyebut Adly Fairuz diduga memiliki peran dalam kasus jaringan bandar narkoba asal Kalimantan Timur, Muhammad Faturahman alias Fatur alias Boy Mayer Edward alias Bad Boy.",
+          "source": {
+            "outlet": "okezone.com",
+            "url": "https://news.okezone.com/read/2026/12/14/337/3259847/peran-aktor-adly-fairuz-dalam-kasus-narkoba-bad-boy-diduga-bantu-hapus-status-dpo"
+          }
+        }
+      ],
+      "action": "Baca keterangan resmi polisi dan ikuti perkembangan kasus sebelum menyimpulkan peran Adly Fairuz.",
+      "image": {
+        "url": "assets/e7d4254ab0.webp",
+        "credit": "liputan6.com",
+        "alt": "Adly Fairuz Ditetapkan Tersangka Perintangan Penyidikan Narkoba"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/photo/read/8354015/kasus-bandar-narkoba-bad-boy-seret-aktor-adly-fairuz",
+          "published_at": "2026-12-14T15:31:41+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261214170030-16-1438731/adly-fairuz-ditangkap-terkait-kasus-bandar-narkoba-bad-boy",
+          "published_at": "2026-12-14T17:25:37+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/14/337/3259847/peran-aktor-adly-fairuz-dalam-kasus-narkoba-bad-boy-diduga-bantu-hapus-status-dpo",
+          "published_at": "2026-12-14T15:24:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1783347/13/perjalanan-bandar-narkoba-bad-boy-kaltim-dari-tukang-parkir-hingga-jadi-robin-hood-1797250370",
+          "published_at": "2026-12-14T19:42:12+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Perjalanan Bandar Narkoba Bad Boy Kaltim, dari Tukang Parkir hingga Jadi Robin Hood",
+          "url": "https://nasional.sindonews.com/read/1783347/13/perjalanan-bandar-narkoba-bad-boy-kaltim-dari-tukang-parkir-hingga-jadi-robin-hood-1797250370",
+          "at": "2026-12-14T19:42:12+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Adly Fairuz Ditangkap Terkait Kasus Bandar Narkoba Bad Boy",
+          "url": "https://www.cnnindonesia.com/nasional/20261214170030-16-1438731/adly-fairuz-ditangkap-terkait-kasus-bandar-narkoba-bad-boy",
+          "at": "2026-12-14T17:25:37+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Kasus Bandar Narkoba Bad Boy Seret Aktor Adly Fairuz",
+          "url": "https://www.liputan6.com/photo/read/8354015/kasus-bandar-narkoba-bad-boy-seret-aktor-adly-fairuz",
+          "at": "2026-12-14T15:31:41+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_pertamina_siaga_energi_nataru_9e4d",
+      "angle": "Pertamina Patra Niaga menyiagakan BBM dan LPG lewat Satgas Nataru hingga Maret 2027.",
+      "kicker": "Ekonomi",
+      "title": "Pertamina Siaga BBM dan LPG Lewat Satgas Nataru hingga Maret 2027",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pertamina Patra Niaga membentuk Satgas Nataru yang berjalan 16 Desember 2026 hingga sekitar 25 Maret 2027 dan memperkirakan konsumsi bensin naik 4 persen serta ",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-15T00:22:09+07:00"
+      },
+      "body": [
+        "PT Pertamina (Persero) melalui PT Pertamina Patra Niaga (PPN) memaparkan kesiapan pasokan bahan bakar minyak (BBM) dan liquefied petroleum gas (LPG) dalam konferensi pers di Jakarta pada Senin, 14 Desember 2026. Corporate Secretary Pertamina Patra Niaga Roberth Dumatubun menyampaikan bahwa perusahaannya menyiapkan pola distribusi serta satuan tugas (Satgas) Natal dan Tahun Baru. Menurut Roberth, satgas itu akan berjalan dari 16 Desember 2026 sampai sekitar 25 Maret 2027. Rentang tersebut disebut cukup panjang karena Pertamina akan menyambungkannya dengan Satgas Ramadan dan Idulfitri 2027. Artinya, kesiapan yang diumumkan bukan hanya untuk beberapa hari libur akhir tahun, melainkan untuk periode yang berlanjut hingga awal tahun berikutnya.",
+        "Perusahaan memperkirakan konsumsi bahan bakar akan meningkat selama libur Nataru. Bensin atau gasoline diproyeksikan naik 4 persen, sedangkan avtur melonjak 6,6 persen. LPG dan kerosin atau minyak tanah diperkirakan masing-masing naik 2,8 persen, sementara solar atau gasoil hanya naik 0,2 persen. Dalam konferensi pers, rendahnya kenaikan solar dijelaskan karena penanganannya hampir sama dengan masa Ramadan-Idulfitri, ketika kendaraan berbahan bakar solar tidak beroperasi untuk sementara. Lonjakan avtur dikaitkan dengan masa libur yang panjang sehingga masyarakat tidak hanya merayakan Natal dan Tahun Baru, tetapi juga berlibur dengan pesawat. Adapun kerosin masih dibutuhkan karena ada lokasi di Indonesia yang bahan bakar utamanya minyak tanah.",
+        "Untuk menjaga kelancaran pasokan, Pertamina Patra Niaga menyiapkan pola distribusi Reguler, Alternatif, dan Emergency (RAE). Pola ini disampaikan Roberth dalam konferensi pers yang sama. Perusahaan juga menyebut enam kilang yang beroperasi normal selama masa libur, yaitu RU Dumai, RU III Plaju, Cilacap, Balongan, Balikpapan, dan Kasim di wilayah Papua. Kilang-kilang itu didukung sekitar 125 integrated terminal atau fuel terminal, termasuk 39 terminal LPG, serta delapan floating storage BBM dan tiga floating storage LPG. Roberth menjelaskan floating storage adalah kapal atau kapal kargo besar yang ditempatkan di delapan titik di Indonesia untuk melayani ship-to-ship BBM. Menurutnya, cara itu mempercepat jarak dan waktu tempuh distribusi energi sehingga pengiriman BBM maupun LPG tidak hanya bergantung pada moda transportasi darat yang ada.",
+        "Infrastruktur darat juga disiagakan. Pertamina Patra Niaga mencatat 4.465 mobil tangki disiapkan untuk meluncur ke stasiun pengisian bahan bakar umum (SPBU) dan stasiun pengisian bulk elpiji (SPBE), termasuk skid tank untuk distribusi LPG. Ada 276 tanker BBM yang standby, 47 unit untuk gas dan petrokimia, serta 39 tanker crude yang berfungsi sebagai feedstock ke kilang. Sebagai Subholding Downstream, Pertamina Patra Niaga juga menyiapkan sekitar 18.800 awak mobil tangki. Dari jumlah itu, 4.176 orang ditugaskan melayani pengiriman LPG secara nasional. Rincian armada dan personel tersebut menjadi bagian dari kesiapan operasional yang dipaparkan perusahaan menjelang libur panjang. Namun bahan tidak merinci berapa armada yang dialokasikan khusus untuk tiap pulau atau wilayah, sehingga sebaran operasionalnya belum tergambar.",
+        "Di jaringan pengecer, perusahaan menyiapkan sekitar 1.848 SPBU yang beroperasi 24 jam penuh secara nasional untuk mengatasi kemungkinan antrean pada momen Natal dan Tahun Baru 2027. Selain itu, ada 60 modular BBM yang menurut Roberth bentuknya seperti SPBU yang lebih kompak. Unit itu disebar di luar titik SPBU reguler di jalan raya maupun SPBU di rest area. Roberth menyebut penambahan titik penting karena beberapa rest area menjadi favorit akibat kelengkapannya, luasannya, dan sering dipakai beristirahat saat perjalanan. Karena itu, modular BBM diharapkan mengurangi penumpukan konsumen. Bahan juga tidak menyebut daftar rest area mana yang akan mendapat modular BBM maupun berapa kapasitas tiap unit.",
+        "Pertamina juga menyediakan layanan Pertamina Delivery Service (PDS) untuk BBM dalam bentuk kemasan. Lewat layanan ini, masyarakat tidak perlu mendatangi dispenser SPBU, cukup mendatangi tenda yang disiapkan di SPBU agar dilayani motoris. Layanan serupa juga tersedia untuk Bright Gas melalui 1.779 PDS yang disebut mengalami peningkatan sekitar 2,8 persen. Sementara itu, terdapat 6.408 agen LPG yang disiagakan untuk kebutuhan libur panjang. Untuk jaringan penyalur, Pertamina mencatat sekitar 7.990 SPBU tersedia di jalan non-tol dan jalan tol. Di wilayah area mudik atau area wisata, ada sekitar 6.808 Pertashop. Bahan tidak merinci sebaran jumlah unit tersebut per provinsi atau kabupaten.",
+        "Pada hari yang sama, beberapa pemberitaan memuat penekanan angka yang berbeda. Tirto.id menyebut Pertamina menyiagakan hingga 208 SPBU kantong untuk mengamankan pasokan BBM dan LPG selama libur Nataru. Adapun CNBC Indonesia menyebut 60 modular BBM sebagai bagian dari kesiapan menghadapi antrean. Bahan yang tersedia belum menjelaskan apakah SPBU kantong dan modular BBM merujuk pada hal yang sama atau dua program terpisah. Karena itu, kedua angka layak dicatat apa adanya tanpa digabungkan maupun dianggap saling menggantikan. Untuk angka lain, seperti jumlah kilang, terminal, floating storage, SPBU 24 jam, dan Pertashop, pemberitaan yang ada relatif konsisten menyebut angka yang sama. Kedua media sama-sama memberitakan konferensi pers 14 Desember 2026.",
+        "Dalam struktur perusahaan, PT Pertamina (Persero) menjadi induk, sedangkan PT Pertamina Patra Niaga berperan sebagai Subholding Downstream yang menyampaikan rincian kesiapan. Pemberitaan menyebut Satgas Nataru dibentuk untuk memastikan keberlangsungan pasokan energi nasional dari hulu hingga hilir. Pemaparan teknis disampaikan Roberth Dumatubun sebagai Corporate Secretary Pertamina Patra Niaga dalam konferensi pers 14 Desember 2026. Namun bahan tidak menyebutkan siapa saja anggota satgas, pejabat lain yang hadir, atau kementerian yang terlibat dalam pemaparan tersebut. Dengan begitu, yang tergambar dari bahan adalah koordinasi di lingkup Pertamina, sementara rincian keterlibatan lintas lembaga belum tersedia. Judul berita juga tidak menyebut nama pejabat selain Roberth.",
+        "Sejumlah detail belum jelas dari bahan yang tersedia. Bahan belum memuat rincian anggaran, alokasi armada per daerah, harga jual BBM dan LPG selama libur Nataru, serta mekanisme evaluasi harian satgas. Kesiapan pembangkit listrik juga tidak dibahas dalam pemberitaan yang dihimpun ini. Selain itu, proyeksi kenaikan konsumsi belum disertai angka volume atau dasar perhitungan yang lebih terperinci, sehingga besaran lonjakan baru diketahui dalam persentase. Perusahaan juga belum mengumumkan apakah akan ada posko pemantauan di setiap wilayah atau siapa yang berwenang menyampaikan perkembangan harian. Langkah berikutnya yang sudah disebut adalah operasional Satgas Nataru sejak 16 Desember 2026 hingga sekitar 25 Maret 2027, termasuk melanjutkannya ke masa Ramadan dan Idulfitri 2027.",
+        "Perlu dicatat, seluruh angka kenaikan konsumsi yang disampaikan merupakan proyeksi atau prediksi, bukan realisasi yang diukur setelah libur berakhir. Karena itu, angka 4 persen untuk bensin, 6,6 persen untuk avtur, 2,8 persen untuk LPG dan kerosin, serta 0,2 persen untuk solar sebaiknya dipahami sebagai perkiraan awal. Hal serupa berlaku bagi daftar kesiapan: penempatan kilang, terminal, kapal, armada, dan personel masih berupa rencana yang diumumkan sebelum periode operasi dimulai. Bahan belum memuat laporan hasil pemantauan atau capaian harian. Pembaca baru bisa menilai apakah persiapan itu memadai setelah satgas berjalan dan menghadapi puncak arus libur. Angka proyeksi itu juga tidak disertai perbandingan dengan realisasi tahun sebelumnya dalam bahan.",
+        "Dalam konteks kebijakan energi, informasi ini menunjukkan peran Pertamina lebih pada kesiapan pasokan dan distribusi. Bahan tidak menyinggung apakah harga BBM atau LPG akan berubah selama periode Nataru, juga tidak memuat pernyataan pemerintah mengenai harga. Karena itu, isu harga tidak bisa disimpulkan dari pengumuman ini. Yang bisa dipastikan dari bahan hanyalah bahwa perusahaan menyiapkan jaringan dan layanan tambahan untuk mengantisipasi lonjakan permintaan serta antrean. Rincian operasional seperti jam layanan tiap SPBU, lokasi tepat modular BBM, atau daftar rest area yang dilayani juga belum disebut. Semua itu masih menunggu informasi lanjutan dari perusahaan atau pengumuman resmi berikutnya.",
+        "Secara keseluruhan, Pertamina Patra Niaga menyiapkan kombinasi fasilitas dan layanan: enam kilang beroperasi normal, sekitar 125 terminal, delapan floating storage BBM dan tiga floating storage LPG, ribuan mobil tangki, 1.848 SPBU 24 jam, 60 modular BBM, layanan pengiriman LPG, 6.408 agen LPG, sekitar 7.990 SPBU, serta 6.808 Pertashop. Semua itu berada dalam kerangka Satgas Nataru yang dijadwalkan berjalan 16 Desember 2026 hingga sekitar 25 Maret 2027. Sambil menunggu operasional penuh, pembaca dapat mencermati apakah proyeksi kenaikan bensin 4 persen dan avtur 6,6 persen benar terjadi. Detail yang belum diumumkan, seperti sebaran per daerah, harga, dan evaluasi harian, masih menjadi celah informasi yang perlu ditanyakan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Pertamina Patra Niaga?",
+          "a": "Badan usaha milik negara di sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU; harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Siapa yang menetapkan harga bahan bakar bersubsidi?",
+          "a": "Pemerintah menetapkan batas harga jual bahan bakar bersubsidi; penjualan di atas batas itu melanggar aturan dan bisa dikenai sanksi.",
+          "source": {
+            "outlet": "ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Apa hubungan Pertamina dengan pemerintah?",
+          "a": "PT Pertamina (Persero) adalah badan usaha milik negara di bidang minyak dan gas, dengan pemerintah memegang mayoritas saham melalui Danantara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pertamina"
+          }
+        }
+      ],
+      "action": "Cek ketersediaan SPBU 24 jam dan layanan Pertamina Delivery Service sebelum berangkat saat libur Nataru.",
+      "image": {
+        "url": "assets/cebd9472d2.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Pertamina Siaga BBM dan LPG Lewat Satgas Nataru hingga Maret 2027"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261214145416-4-794028/pertamina-patra-niaga-beberkan-kesiapan-distribusi-bbm-lpg-saat-nataru",
+          "published_at": "2026-12-14T15:00:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261214170301-85-1438733/pertamina-siapkan-1848-spbu-24-jam-selama-nataru-2026-2027",
+          "published_at": "2026-12-14T17:29:37+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/pertamina-prediksi-konsumsi-bensin-naik-4-selama-libur-nataru-iePx",
+          "published_at": "2026-12-14T14:51:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Pertamina Siapkan 1.848 SPBU 24 Jam Selama Nataru 2026/2027",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261214170301-85-1438733/pertamina-siapkan-1848-spbu-24-jam-selama-nataru-2026-2027",
+          "at": "2026-12-14T17:29:37+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Pertamina Prediksi Konsumsi Bensin Naik 4% Selama Libur Nataru",
+          "url": "https://tirto.id/pertamina-prediksi-konsumsi-bensin-naik-4-selama-libur-nataru-iePx",
+          "at": "2026-12-14T14:51:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_bgn_perkuat_operasional_progra_cef5",
+      "angle": "BGN lantik pejabat, operasikan 953 SPPG, gandeng koperasi dan UMKM Sulsel.",
+      "kicker": "Nasional",
+      "title": "BGN Lantik Enam Pejabat, Targetkan 953 SPPG Beroperasi Kembali",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BGN melantik enam pejabat pada November 2026 dan menargetkan 953 SPPG beroperasi kembali untuk menjangkau 1,5 juta penerima MBG.",
+        "status": "sebagian",
+        "confidence": 0.62,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-15T00:22:09+07:00"
+      },
+      "body": [
+        "Badan Gizi Nasional (BGN) memperkuat organisasi dan operasional Program Makan Bergizi Gratis (MBG) melalui beberapa langkah yang tercatat dalam bahan bertanggal 14 Desember 2026. BGN resmi melantik enam pejabat tinggi dan administrator pada November 2026 untuk memperkuat organisasi. BGN juga menargetkan MBG menjangkau 1,5 juta penerima manfaat dengan mengoperasikan kembali 953 SPPG. Pada hari yang sama, bahan menyebut BGN menggandeng koperasi dan UMKM Sulawesi Selatan untuk memasok bahan pangan lokal, serta Dinas Ketahanan Pangan Daerah Sulawesi Utara untuk mengoptimalkan pasokan pangan lokal. Terpisah dari langkah operasional itu, bahan memuat perkembangan perkara dugaan korupsi pengadaan motor listrik di BGN yang berkasnya sudah diterima Pengadilan Tipikor Jakarta Pusat.",
+        "Pelantikan enam pejabat tinggi dan administrator menjadi langkah organisasi yang disebut bahan. Menurut bahan, pelantikan berlangsung pada November 2026 dan ditujukan untuk memperkuat organisasi. Bahan tidak menyebut nama keenam pejabat, jabatan rinci masing-masing, hari pelantikan, lokasi pelantikan, maupun pejabat yang melantik. Bahan juga tidak menjelaskan tugas baru mereka atau perubahan apa yang diharapkan dari pelantikan tersebut. Dengan rincian yang belum tersedia, pembaca baru dapat mengetahui bahwa BGN melantik enam pejabat tinggi dan administrator pada November 2026. Bahan tidak memuat pernyataan pejabat BGN tentang pelantikan itu. Alasan lebih rinci di balik langkah tersebut, termasuk kaitannya dengan Program MBG, belum dapat diketahui dari bahan ini.",
+        "Target operasional MBG yang disebut bahan adalah menjangkau 1,5 juta penerima manfaat. Untuk itu, BGN mengoperasikan kembali 953 SPPG. Angka 1,5 juta dan 953 SPPG disebut berdampingan sebagai target dan cara, tetapi bahan tidak merinci pembagian penerima manfaat per unit, per wilayah, atau per periode. Bahan tidak menjelaskan apa singkatan SPPG, di mana lokasi unit-unit yang dioperasikan kembali, kapan pengoperasian itu dimulai, dan siapa yang menjalankan unit-unit tersebut. Bahan juga tidak menyebut apakah 953 SPPG merupakan seluruh unit yang dikelola BGN atau hanya bagian dari jaringan yang lebih luas. Dengan keterbatasan itu, pembaca dapat memahami target secara garis besar, tetapi belum memperoleh gambaran operasional tentang bagaimana 953 unit itu dapat melayani 1,5 juta penerima manfaat.",
+        "Bahan menyebut BGN sebagai pihak yang melantik, menargetkan, dan menggandeng mitra. Bahan tidak menyebut kementerian, lembaga, atau pihak lain yang terlibat dalam pelaksanaan target 953 SPPG dan 1,5 juta penerima manfaat. Bahan juga tidak menjelaskan siapa yang bertanggung jawab atas pengoperasian kembali SPPG atau bagaimana koordinasi dengan pemerintah daerah. Untuk kemitraan pangan lokal, bahan hanya menyebut mitra di Sulawesi Selatan dan Sulawesi Utara tanpa merinci peran masing-masing pihak. Dengan begitu, gambaran tentang siapa yang terlibat baru mencakup BGN, koperasi dan UMKM Sulawesi Selatan, Dinas Ketahanan Pangan Daerah Sulawesi Utara, serta dalam perkara hukum lima terdakwa dan Kejaksaan Agung. Pihak lain tidak disebut dalam bahan.",
+        "Di Sulawesi Selatan, BGN menggandeng koperasi dan UMKM untuk memasok bahan pangan lokal. Bahan menyebut kerja sama ini sebagai bagian dari upaya menggerakkan ekonomi melalui Program MBG. Namun, bahan tidak menyebut nama koperasi atau UMKM yang terlibat, jumlah mitra, jenis bahan pangan yang dipasok, volume pasokan, nilai kerja sama, maupun skema pembayaran. Bahan juga tidak menjelaskan bagaimana pasokan lokal itu disalurkan ke SPPG atau penerima manfaat. Dengan keterbatasan itu, peran koperasi dan UMKM baru dapat dipahami secara garis besar: mereka disebut sebagai pemasok bahan pangan lokal dalam Program MBG. Bahan tidak memuat pernyataan dari koperasi atau UMKM tersebut. Harapan mereka dan bentuk dukungan yang mereka terima belum diketahui. Rincian pelaksanaan kemitraan ini belum diumumkan dalam bahan.",
+        "Di Sulawesi Utara, BGN menggandeng Dinas Ketahanan Pangan Daerah untuk mengoptimalkan pasokan pangan lokal guna mendukung Program MBG. Bahan menyebut lembaga yang diajak bekerja sama adalah dinas daerah, berbeda dari bahan tentang Sulawesi Selatan yang menyebut koperasi dan UMKM. Bahan tidak merinci bentuk kerja sama dengan dinas tersebut, komoditas yang dioptimalkan, wilayah cakupan, jadwal pelaksanaan, atau nilai kerja sama. Bahan juga tidak menjelaskan apakah kerja sama di Sulawesi Utara dan Sulawesi Selatan merupakan bagian dari satu program yang sama atau skema yang berbeda. Perbedaan yang tampak dalam bahan hanyalah mitra yang disebut: koperasi dan UMKM di Sulawesi Selatan, serta Dinas Ketahanan Pangan Daerah di Sulawesi Utara. Keduanya disebut untuk mendukung pasokan pangan lokal bagi MBG. Bahan tidak memuat keterangan lebih lanjut dari dinas tersebut.",
+        "Di tengah langkah penguatan operasional itu, bahan memuat perkembangan perkara dugaan korupsi pengadaan motor listrik di BGN. Juru Bicara Pengadilan Negeri Jakarta Pusat, Andi Saputra, menjelaskan bahwa sidang perdana akan dilaksanakan setelah Kepaniteraan pada Pengadilan Tipikor Jakarta Pusat menerima berkas perkara baru bernomor 112/Pid.Sus-TPK/2026/PN.Jkt.Pst. Ia juga menyampaikan, 'Kami persilakan rekan media meliput dengan tertib.' Bahan mencatat konfirmasi itu terjadi di Jakarta, Senin (14/10), sementara artikelnya bertanggal 14 Desember 2026. Perbedaan penulisan tanggal tersebut tidak dijelaskan dalam bahan. Bahan tidak menyebut tanggal pasti sidang perdana, nama majelis hakim, atau apakah sidang akan terbuka untuk umum. Yang tercatat adalah berkas perkara sudah diterima dan sidang perdana sedang dinantikan.",
+        "Bahan menyebut lima orang terdakwa dalam perkara tersebut. Mereka adalah Andi Mulyono alias Joan, Komisaris PT ASE sekaligus Komisaris PT YAT; Kolonel Cpl Budi Utomo alias BU, anggota TNI yang disebut sebagai Sekretaris Deputi Bidang Penyediaan dan Penyaluran BGN serta pejabat pembuat komitmen dalam pengadaan sepeda motor listrik; Yenna Yuniana, Direktur PT YAT; Abdullah Alwi, Direktur PT ASE; dan Gunanjar Barokah, Direktur PT ASE. Bahan tidak memuat jabatan lain di luar yang disebutkan, tidak menjelaskan posisi masing-masing dalam perkara, dan tidak memuat tanggapan dari para terdakwa. Bahan juga tidak menyebut siapa yang akan menjadi majelis hakim, apakah para terdakwa ditahan, atau bagaimana hubungan kerja mereka dengan BGN di luar jabatan yang disebut. Untuk membaca daftar ini, pembaca perlu mencatat bahwa Andi Mulyono disebut memiliki dua jabatan komisaris, sedangkan Budi Utomo disebut sebagai anggota TNI sekaligus pejabat di BGN.",
+        "Menurut bahan, Kejaksaan Agung menduga para tersangka bersekongkol mengondisikan proses pengadaan. Dugaan itu mencakup pemenangan, spesifikasi, harga perkiraan sendiri (HPS), hingga perusahaan pembanding untuk memenangkan PT YAT. Bahan juga menyebut jumlah pengadaan semula 25.644 unit diubah menjadi 21.801 unit. Berdasarkan keterangan saksi, sampai 20 Maret 2026 realisasi pekerjaan secara riil baru mencapai 2.117 unit. Penyidik menduga dibuat berita acara serah terima pekerjaan (BAST) yang menyatakan seolah-olah pekerjaan 21.801 unit telah selesai 100 persen, lalu BAST itu digunakan dalam proses pembayaran. Semua keterangan ini disampaikan sebagai dugaan dan keterangan saksi, bukan sebagai putusan pengadilan. Bahan tidak menjelaskan siapa saksi yang dimaksud atau bagaimana selisih antara 21.801 unit dan 2.117 unit dijelaskan oleh pihak-pihak terkait.",
+        "Bahan menyebut para tersangka dijerat dengan Pasal 603 juncto 604 juncto Pasal 20 huruf c Undang-Undang Nomor 1 Tahun 2023 tentang KUHP juncto Pasal 18 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001. Bahan tidak merinci ancaman pidana atau unsur pasal tersebut. Bahan juga tidak menjelaskan mengapa perkara itu baru masuk ke pengadilan pada Desember 2026 atau bagaimana proses penyidikan sebelumnya. Status yang tergambar dari bahan adalah berkas perkara sudah diterima kepaniteraan Pengadilan Tipikor Jakarta Pusat dan sidang perdana sedang dinantikan. Belum ada putusan atau keterangan tentang hasil sidang dalam bahan. Bahan juga tidak memuat keterangan dari Kejaksaan Agung mengenai perkembangan terakhir perkara ini.",
+        "Bahan tidak menyebut perkara pengadaan sepeda motor listrik sebagai bagian dari Program MBG, dan tidak menjelaskan hubungan langsung antara perkara tersebut dan perluasan operasional MBG. Dua hal itu sama-sama melibatkan BGN, tetapi bahan menyajikannya sebagai topik yang berbeda: satu tentang penguatan operasional MBG, satu tentang perkara hukum pengadaan barang. Pembaca perlu memisahkan keduanya sampai ada keterangan resmi yang menghubungkan atau membedakannya. Bahan juga tidak memuat tanggapan BGN atas perkara tersebut. Selain itu, tidak ada keterangan dalam bahan tentang dampak perkara itu terhadap target 953 SPPG, 1,5 juta penerima manfaat, atau kerja sama pangan lokal. Dengan tidak adanya keterangan itu, pembaca belum dapat menyimpulkan apakah perkara hukum tersebut memengaruhi jalannya Program MBG.",
+        "Beberapa hal penting belum jelas dalam bahan. Untuk pelantikan, nama, jabatan rinci, hari, lokasi, dan pejabat yang melantik enam pejabat tinggi dan administrator tidak disebutkan. Untuk target MBG, bahan tidak merinci lokasi 953 SPPG, jadwal pengoperasian kembali, kapasitas unit, atau cara penghitungan 1,5 juta penerima manfaat. Bahan juga tidak menyebut anggaran, tenaga kerja, dan standar layanan yang terkait dengan target tersebut. Untuk kemitraan pangan lokal, bahan tidak menyebut jumlah mitra, komoditas, volume, nilai kerja sama, atau skema penyaluran di Sulawesi Selatan dan Sulawesi Utara. Bahan tidak memuat pernyataan dari koperasi, UMKM, atau dinas daerah yang disebut. Rincian-rincian itu belum tersedia, dan pembaca belum dapat mengetahui bagaimana semua langkah tersebut dijalankan di lapangan.",
+        "Untuk perkara hukum, tanggal sidang perdana belum disebutkan dalam bahan, begitu pula susunan majelis hakim dan sikap para terdakwa. Bahan juga memuat perbedaan penulisan tanggal antara artikel bertanggal 14 Desember 2026 dan kutipan 'Senin (14/10)'. Perbedaan itu belum dijelaskan. Pembaca belum dapat memastikan tanggal mana yang dimaksud untuk konfirmasi Juru Bicara Pengadilan Negeri Jakarta Pusat tersebut. Bahan tidak menjelaskan apakah sidang perdana sudah dijadwalkan atau masih menunggu proses administrasi setelah berkas diterima. Yang disebut bahan hanyalah sidang perdana akan dilaksanakan setelah kepaniteraan menerima berkas perkara. Bahan juga tidak memuat keterangan tentang kemungkinan agenda sidang berikutnya, jumlah saksi yang akan dihadirkan, atau apakah para terdakwa akan mengajukan tanggapan lebih dahulu. Langkah berikutnya yang dapat dipantau adalah keterangan resmi pengadilan tentang jadwal sidang perdana dan perkembangan perkara.",
+        "Secara keseluruhan, bahan menggambarkan BGN sedang melakukan beberapa langkah penguatan sekaligus. BGN melantik enam pejabat tinggi dan administrator pada November 2026, menargetkan 953 SPPG beroperasi kembali untuk menjangkau 1,5 juta penerima manfaat MBG, menggandeng koperasi dan UMKM di Sulawesi Selatan, serta Dinas Ketahanan Pangan Daerah di Sulawesi Utara untuk pasokan pangan lokal. Di sisi lain, perkara dugaan korupsi pengadaan motor listrik di BGN sudah masuk ke Pengadilan Tipikor Jakarta Pusat dengan lima terdakwa, tetapi tanggal sidang perdana belum disebutkan dalam bahan. Dengan banyak rincian yang belum tersedia, pembaca sebaiknya memahami informasi ini sebagai rangkuman dari bahan yang ada, bukan gambaran lengkap pelaksanaan MBG atau putusan perkara. Bahan belum memuat keterangan yang cukup untuk menilai hasil dari langkah-langkah tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Siapa yang dilantik BGN pada November 2026?",
+          "a": "Enam pejabat tinggi dan administrator BGN; nama mereka tidak disebutkan dalam bahan latar.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8352382/upaya-bgn-memperkuat-organisasi-enam-pejabat-pimpinan-tinggi-dan-administrator-resmi-dilantik"
+          }
+        },
+        {
+          "q": "Apa yang perlu diketahui tentang BGN Perkuat Operasional Program MBG?",
+          "a": "Badan Gizi Nasional (BGN) resmi melantik enam pejabat tinggi dan administrator di bulan November 2026, guna upaya memperkuat organisasi.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8352382/upaya-bgn-memperkuat-organisasi-enam-pejabat-pimpinan-tinggi-dan-administrator-resmi-dilantik"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi BGN dan jadwal sidang perdana perkara pengadaan motor listrik.",
+      "image": {
+        "url": "assets/8100e61584.webp",
+        "credit": "liputan6.com",
+        "alt": "BGN Lantik Enam Pejabat, Targetkan 953 SPPG Beroperasi Kembali"
+      },
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8352382/upaya-bgn-memperkuat-organisasi-enam-pejabat-pimpinan-tinggi-dan-administrator-resmi-dilantik",
+          "published_at": "2026-12-14T11:00:00+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261214130645-12-1438580/sidang-perdana-kasus-pengadaan-motor-di-bgn-digelar-16-desember",
+          "published_at": "2026-12-14T13:42:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Sidang Perdana Kasus Pengadaan Motor di BGN Digelar 16 Desember",
+          "url": "https://www.cnnindonesia.com/nasional/20261214130645-12-1438580/sidang-perdana-kasus-pengadaan-motor-di-bgn-digelar-16-desember",
+          "at": "2026-12-14T13:42:34+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Upaya BGN Memperkuat Organisasi, Enam Pejabat Pimpinan Tinggi dan Administrator Resmi Dilantik",
+          "url": "https://www.liputan6.com/news/read/8352382/upaya-bgn-memperkuat-organisasi-enam-pejabat-pimpinan-tinggi-dan-administrator-resmi-dilantik",
+          "at": "2026-12-14T11:00:00+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_prabowo_di_ktt_g20_miami_41ef",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Prabowo di KTT G20 Miami",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 902 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Berasa udah jatuh di jurang sejak bulan lalu 🥲” “Jelas 2 orang militer itu keras keras, not to mention track record 98 sampai diturunkan ha” “We need TL;DR for this TL;DR”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/para-pemimpin-dunia-berangsur-tiba-di-miami-untuk-ktt-g20-28lBAFfPfIO",
+          "published_at": "2026-12-14T04:32:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/ri-as-sepakati-7-kerja-sama-strategis-senilai-rp6256-triliun-ieNY",
+          "published_at": "2026-12-14T11:08:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ykim6w/prabowo_membawa_indonesia_ke_tepi_jurang/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        },
+        {
+          "outlet": "Reddit",
+          "url": "https://www.reddit.com/r/indonesia/comments/1yk4w4a/rangkuman_prabowo_tahun_ini/",
+          "published_at": null,
+          "tier": 3,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 902
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Former-Lavishness973",
+          "platform": "reddit",
+          "text": "Berasa udah jatuh di jurang sejak bulan lalu 🥲",
+          "score": 17
+        },
+        {
+          "author": "Beneficial-Bridge-46",
+          "platform": "reddit",
+          "text": "Jelas 2 orang militer itu keras keras, not to mention track record 98 sampai diturunkan habibie, sampai di usir ke yordania, eh msh dipilih. Jkw juga bunuh diri dari support dia, a",
+          "score": 12
+        },
+        {
+          "author": "magnidwarf1900",
+          "platform": "reddit",
+          "text": "We need TL;DR for this TL;DR",
+          "score": 7
+        }
+      ],
+      "comparison": {
+        "platform": "reddit",
+        "count": 133,
+        "note": "juga aktif"
+      },
+      "reading": "Publik vokal di detik.com (902); reddit: 133 (juga aktif).",
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "RI-AS Sepakati 7 Kerja Sama Strategis Senilai Rp62,56 Triliun",
+          "url": "https://tirto.id/ri-as-sepakati-7-kerja-sama-strategis-senilai-rp6256-triliun-ieNY",
+          "at": "2026-12-14T11:08:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Para Pemimpin Dunia Berangsur Tiba di Miami untuk KTT G20",
+          "url": "https://kumparan.com/kumparannews/para-pemimpin-dunia-berangsur-tiba-di-miami-untuk-ktt-g20-28lBAFfPfIO",
+          "at": "2026-12-14T04:32:08+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "Reddit",
+          "title": "R",
+          "url": "https://www.reddit.com/r/indonesia/comments/1ykim6w/prabowo_membawa_indonesia_ke_tepi_jurang/",
+          "at": null,
+          "owner": null,
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_15",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Cek Fakta Klaim Bunker Jokowi, Label Halal MUI, dan Video Kunjungan",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini, 15 Desember 2026, ada tiga klaim yang diperiksa dan dinyatakan salah oleh TurnBackHoax. Klaim pertama menyebut polisi menemukan bunker berisi harta milik mantan Presiden Joko Widodo (Jokowi) di Solo. Klaim kedua menyebut MUI mencabut label halal semua restoran cepat saji asal Amerika Serikat di Indonesia. Klaim ketiga adalah video yang disebut menampilkan Prabowo mengunjungi Jokowi dan Gibran di Solo.",
+        "Dari tiga klaim itu, dua di antaranya memakai bahan lama yang diangkat kembali. Klaim pencabutan label halal MUI merupakan informasi keliru yang pernah beredar pada Desember 2023. Video kunjungan Prabowo ke kediaman Jokowi di Solo juga merupakan dokumentasi kunjungan pada Oktober 2024, bukan peristiwa baru. Sementara klaim soal bunker harta Jokowi tidak memiliki bukti valid maupun pernyataan resmi polisi yang mendukungnya.",
+        "Karena itu, pembaca sebaiknya tidak langsung membagikan klaim atau video seperti ini. Periksa sumber resmi, cermati tanggal dan konteks, lalu pastikan kebenarannya sebelum meneruskan informasi kepada orang lain. Bila menerima pesan berantai berisi klaim serupa, tahan dulu sebelum membagikannya."
+      ],
+      "action": "Periksa sumber resmi dan tanggal informasi sebelum membagikan klaim atau video.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-15T00:22:09+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-15",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Polisi Temukan Bunker Harta Milik Jokowi",
+          "verdict": "salah",
+          "reason": "Tidak ada bukti valid ataupun pernyataan resmi polisi yang bisa membuktikan klaim bahwa polisi menemukan bunker berisi uang triliunan rupiah milik mantan Presiden Joko Widodo (Jokowi) di Solo.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37704-salah-polisi-temukan-bunker-harta-milik-jokowi"
+        },
+        {
+          "claim": "MUI Cabut Label Halal Semua Restoran Cepat Saji Asal Amerika Serikat di Indonesia",
+          "verdict": "salah",
+          "reason": "Klaim pencabutan sertifikat halal pada jaringan restoran cepat saji asal Amerika Serikat di Indonesia merupakan informasi keliru yang pernah beredar pada Desember 2023.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37705-salah-mui-cabut-label-halal-semua-restoran-cepat-saji-asal-amerika-serikat-di-indonesia"
+        },
+        {
+          "claim": "Video “Prabowo Kunjungi Jokowi dan Gibran di Solo”",
+          "verdict": "salah",
+          "reason": "Video tersebut merupakan dokumentasi kunjungan Prabowo ke kediaman mantan Presiden Jokowi di Solo pada Oktober 2024.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37709-salah-video-prabowo-kunjungi-jokowi-dan-gibran-di-solo"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim memakai bahan lama: informasi Desember 2023 dan video kunjungan Oktober 2024 diangkat kembali seolah peristiwa baru."
+    }
+  ]
+}
