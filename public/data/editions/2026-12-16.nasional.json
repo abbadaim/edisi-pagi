@@ -1,0 +1,747 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-16",
+  "scope": "nasional",
+  "published_at": "2026-12-16T02:29:44+07:00",
+  "coverage": {
+    "from": "2026-12-15T02:29:44+07:00",
+    "to": "2026-12-16T02:29:44+07:00"
+  },
+  "generated_at": "2026-12-16T02:29:44+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 17,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 7,
+  "truncated_reason": "Hanya 7 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_listyo_ditangkap_keracunan_mbg_dcbe",
+      "angle": "Prabowo menargetkan hemat Rp516 triliun di semester I 2027 lewat pengadaan terpusat",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Berencana Hemat Rp516 Triliun Lewat Pengadaan Terpusat",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pemerintah berencana menghemat hingga US$28 miliar atau sekitar Rp516 triliun pada semester pertama 2027 melalui reformasi sistem pengadaan.",
+        "status": "sebagian",
+        "confidence": 0.52,
+        "band": "diragukan",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-16T02:29:44+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyampaikan rencana penghematan anggaran hingga US$28 miliar atau setara Rp516 triliun pada semester pertama 2027. Angka itu ia sampaikan dalam sambutan di hadapan pemimpin perusahaan dan pelaku usaha Amerika Serikat pada Indonesia-US CEO Forum 2026 di Miami, Minggu (13/12), seperti dilaporkan CNN Indonesia. Rencana tersebut bertumpu pada pembenahan sistem pengadaan barang dan jasa pemerintah. Menurut Prabowo, reformasi pengadaan menjadi salah satu prioritas untuk menekan pemborosan anggaran sekaligus memitigasi praktik korupsi. Pemerintah juga menyebut langkah ini sebagai bagian dari upaya mewujudkan tata kelola yang bersih, transparan, dan efisien melalui pemanfaatan teknologi digital dan kecerdasan buatan. Meski demikian, rincian teknis mengenai pelaksanaannya belum diuraikan secara lengkap dalam bahan yang tersedia.",
+        "Bahan menyebut dua hitungan yang perlu dibedakan. CNN Indonesia melaporkan Prabowo memperkirakan penghematan hingga US$28 miliar pada semester pertama 2027. Ia juga menyebut, bila hanya separuh dari potensi tersebut yang terealisasi, pemerintah masih menghemat US$14 miliar atau sekitar Rp257,99 triliun. Sementara itu, catatan latar menyebut rencana penghematan hingga US$28 miliar atau setara Rp516 triliun pada semester pertama 2027. Dengan demikian, Rp257,99 triliun merujuk pada separuh potensi, sedangkan Rp516 triliun merujuk pada potensi penuh. Perbedaan keduanya bukan angka yang saling bertentangan, melainkan menggambarkan skenario yang berbeda. Namun, bahan tidak memuat penjelasan tentang asumsi kurs, dasar perhitungan, atau apakah angka itu sudah masuk dalam dokumen anggaran resmi.",
+        "Menurut Prabowo, mekanisme yang akan dipakai adalah pembentukan satu badan terpusat. Seluruh instansi pemerintah akan mendatangi badan tersebut untuk melakukan negosiasi mengenai kebutuhan mereka. Proses itu akan didukung digitalisasi dan kecerdasan buatan. Ia menyatakan pemerintah akan memberikan harga yang sama di seluruh Indonesia, dengan hanya memperhitungkan biaya transportasi, sehingga perbedaan harga hanya terjadi karena faktor biaya angkut. Gagasan ini dapat dibaca sebagai upaya menggantikan pengadaan yang selama ini dilakukan sendiri-sendiri oleh tiap daerah dengan negosiasi terpusat. Akan tetapi, bahan belum menyebut nama badan itu, dasar hukum pembentukannya, siapa yang memimpin, maupun tenggat waktu pendiriannya. Semua detail tersebut belum diumumkan.",
+        "Prabowo mencontohkan persoalan yang muncul dari pengadaan yang dilakukan secara terpisah oleh masing-masing daerah. Sebanyak 514 rumah sakit daerah disebut membeli obat yang sama secara sendiri-sendiri. Menurut dia, pemerintah menemukan bahwa rumah sakit-rumah sakit itu membayar harga yang berbeda-beda, dengan kemungkinan 18 hingga 25 harga berbeda untuk obat yang sama. Ia menilai kondisi tersebut sama sekali tidak rasional. Contoh ini dipakai untuk menggambarkan bagaimana pengadaan yang terpecah dapat menimbulkan persoalan efisiensi. Namun, bahan tidak merinci jenis obat apa yang dimaksud, daerah mana saja yang terkena, besaran selisih harga, atau bagaimana temuan itu dihitung. Dalam bahan, contoh tersebut baru berfungsi sebagai ilustrasi, bukan data lengkap yang bisa diverifikasi.",
+        "Pemerintah menjelaskan penghematan ini sebagai cara menekan pemborosan anggaran sekaligus memitigasi praktik korupsi. Prabowo menekankan pentingnya rasionalitas, akal sehat, dan bantuan teknologi untuk mewujudkan tata kelola yang baik serta pemerintahan yang efisien. Ia juga mengaitkan keberhasilan negara dengan supremasi hukum yang menjamin iklim keamanan bagi semua orang. Dalam bahan, dua hal itu disebut sama-sama penting. Meski begitu, belum ada penjelasan rinci mengenai bagaimana reformasi pengadaan akan mengurangi korupsi, bagaimana pengawasan dilakukan, atau siapa yang mengawasi badan pengadaan terpusat. Bahan juga tidak memuat data tentang besaran kebocoran anggaran atau kerugian yang selama ini terjadi. Alasan penghematan disampaikan pada tingkat prinsip, belum disertai uraian mekanisme pengendalian.",
+        "Soal pos belanja yang akan dipangkas, bahan hanya menyebut reformasi sistem pengadaan secara umum dan contoh pengadaan obat di rumah sakit daerah. Tidak ada rincian daftar kementerian, program, subsidi, proyek infrastruktur, atau belanja daerah yang disebut akan dipotong. Pemerintah belum mengumumkan pos-pos spesifik dalam laporan yang tersedia. Dengan rincian yang belum ada, besaran penghematan per sektor belum dapat diverifikasi, dan tidak bisa disimpulkan sektor mana yang paling terdampak. Yang dapat dipastikan dari bahan adalah pendekatan yang ditawarkan, yakni negosiasi terpusat dan pembelian kolektif melalui satu badan, bukan pemotongan yang dijelaskan satu per satu. Bahan juga tidak memuat daftar harga acuan atau metode verifikasi penghematan. Rincian ini kemungkinan masih menunggu pengumuman resmi berikutnya.",
+        "Dampak terhadap program publik belum dirinci dalam bahan. Tidak ada keterangan apakah layanan kesehatan, pendidikan, infrastruktur, atau bantuan sosial akan terdampak oleh rencana penghematan ini. Untuk rumah sakit daerah, yang dibahas adalah harga obat, bukan mutu pelayanan atau ketersediaan obat. Perlu diingat bahwa angka penghematan yang disebut bersifat potensi, belum realisasi. Menurut laporan CNN Indonesia, separuh dari potensi itu bernilai US$14 miliar atau sekitar Rp257,99 triliun. Dampak nyata bagi masyarakat baru dapat dinilai setelah pemerintah mengumumkan mekanisme dan pos belanja yang dipangkas. Tanpa rincian itu, belum ada dasar untuk menyimpulkan apakah program publik akan tetap utuh atau justru terpengaruh. Bahan tidak memuat pernyataan pemerintah mengenai jaminan layanan publik.",
+        "Bagi belanja daerah, contoh rumah sakit daerah menunjukkan bahwa pengadaan selama ini dilakukan masing-masing daerah. Dengan adanya badan terpusat, daerah tetap akan menyampaikan kebutuhan, tetapi negosiasi harga dilakukan di pusat. Bahan belum menjelaskan bagaimana pembagian kewenangan antara pemerintah pusat dan daerah, bagaimana pembiayaan ditanggung, atau apa dampak fiskalnya bagi anggaran daerah. Pemerintah belum mengumumkan mekanisme rinci mengenai hal itu. Tanpa rincian itu, klaim bahwa belanja daerah akan menjadi lebih efisien masih berupa rencana yang perlu dibuktikan. Selain itu, bahan tidak menyebut apakah penghematan akan dihitung sebagai pengurangan transfer ke daerah atau pengalihan pengadaan. Ketidakjelasan ini membuat dampak terhadap keuangan daerah belum dapat dihitung.",
+        "Rencana ini disampaikan langsung oleh Presiden Prabowo Subianto. Ia menyebut pembenahan sistem pengadaan sebagai salah satu prioritas pemerintah. Bahan tidak menyebut keterlibatan menteri tertentu, kepala lembaga, atau tim khusus dalam penyusunan rencana tersebut. Penyampaian dilakukan di hadapan pemimpin perusahaan dan pelaku usaha Amerika Serikat dalam Indonesia-US CEO Forum 2026 di Miami. Konteks forum itu menunjukkan rencana disampaikan kepada kalangan usaha, tetapi bahan tidak memuat reaksi, pertanyaan, atau tanggapan mereka. Bahan juga tidak memuat pernyataan dari kementerian keuangan atau anggota kabinet lain mengenai rencana ini. Dengan demikian, informasi yang tersedia terutama berasal dari pernyataan Presiden yang dikutip media, bukan dari dokumen kebijakan atau keterangan pejabat pelaksana.",
+        "Sejumlah hal masih belum jelas dan belum diumumkan. Pertama, nama dan bentuk badan pengadaan terpusat yang akan dibentuk. Kedua, dasar hukum serta jadwal pembentukannya. Ketiga, rincian sektor dan pos belanja yang akan dipangkas. Keempat, cara mengukur dan memverifikasi penghematan. Bahan juga tidak menyebut apakah angka Rp516 triliun sudah tercantum dalam dokumen anggaran resmi atau baru berupa perkiraan. Dengan belum jelasnya dokumen anggaran, angka tersebut sebaiknya dibaca sebagai target potensial, bukan kepastian penerimaan negara atau pemotongan belanja yang sudah ditetapkan. Pemerintah disebut telah menerapkan langkah efisiensi, tetapi rinciannya tidak diuraikan dalam bahan. Pembaca perlu menunggu pengumuman resmi untuk mengetahui pos-pos yang benar-benar terdampak.",
+        "Sebagai latar, Prabowo Subianto Djojohadikusumo adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019 hingga 2024. Latar belakang itu menjelaskan posisinya sebagai pengambil kebijakan yang menyampaikan rencana ini, tetapi bahan tidak menjelaskan bagaimana pengalaman tersebut memengaruhi desain reformasi pengadaan. Bahan juga tidak memuat keterangan mengenai konsultasi dengan ahli pengadaan, pihak swasta, atau pemerintah daerah.",
+        "Ke depan, isu utama bukan hanya besarnya angka penghematan, melainkan bagaimana rencana itu diterjemahkan menjadi aturan yang bisa diperiksa. Bahan menunjukkan tiga hal yang perlu ditelusuri publik: badan terpusat yang akan dibentuk, daftar pos belanja yang dipangkas, dan perlindungan layanan publik di daerah. Tanpa ketiga hal itu, klaim penghematan Rp516 triliun masih sulit dinilai capaiannya. Bahan juga belum memuat mekanisme transparansi atau pelaporan ke publik. Tanpa mekanisme itu, pernyataan tentang tata kelola yang bersih dan efisien baru merupakan tujuan yang dinyatakan pemerintah, belum bukti hasil kebijakan. Bahan tidak memuat penilaian dari ekonom independen, anggota DPR, atau pemerintah daerah mengenai rencana ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan apa jabatan sebelumnya?",
+          "a": "Prabowo Subianto Djojohadikusumo adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019 hingga 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Dari mana angka penghematan US$28 miliar atau Rp516 triliun berasal?",
+          "a": "Angka itu muncul dalam penjelasan latar sebagai rencana penghematan anggaran pada semester pertama 2027.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261215120942-532-1439009/prabowo-berencana-hemat-anggaran-hingga-rp516-t-di-awal-2027"
+          }
+        }
+      ],
+      "action": "Ikuti rincian pos belanja yang dipangkas dan mekanisme badan pengadaan terpusat saat pemerintah mengumumkannya.",
+      "image": {
+        "url": "assets/5415a9d39a.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Berencana Hemat Rp516 Triliun Lewat Pengadaan Terpusat"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261215120942-532-1439009/prabowo-berencana-hemat-anggaran-hingga-rp516-t-di-awal-2027",
+          "published_at": "2026-12-15T13:07:25+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-15",
+      "previous_edition": "2026-12-15",
+      "changes": []
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_dpr_kaji_revisi_uu_md3_dan_omb_9322",
+      "angle": "Baleg kaji aturan anggota DPR jadi rektor; Dasco usul RUU Ombudsman masuk Prolegnas 2027",
+      "kicker": "Nasional",
+      "title": "Baleg Kaji Anggota DPR Jadi Rektor, Dasco Dorong RUU Ombudsman",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Baleg DPR mengkaji aturan anggota DPR, DPD, dan MPR menjadi guru besar hingga rektor, sementara Dasco mendorong revisi UU Ombudsman masuk Prolegnas 2027.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-16T02:29:44+07:00"
+      },
+      "body": [
+        "UU MD3 resmi masuk Program Legislasi Nasional (Prolegnas) Prioritas 2027 setelah dievaluasi pada Senin, 14 Desember. Ketua Badan Legislasi (Baleg) DPR Bob Hasan menyebut salah satu ketentuan yang sedang dibahas adalah aturan yang memungkinkan anggota DPR, DPD, maupun MPR menjadi guru besar hingga rektor untuk pengabdian di kampus atau perguruan tinggi. Pembahasan itu dikemukakan Bob di Kompleks Parlemen, Senayan, Jakarta.",
+        "Menurut Bob, Baleg akan membedah kembali jabatan-jabatan tertentu yang diemban anggota lembaga perwakilan. Ia juga mengaku akan mengkaji posisi lain yang bisa diemban anggota DPR di luar tugas lembaga, termasuk menjadi guru besar. Bob menegaskan, meski saat ini belum ada larangan, aturan ke depan akan dibuat agar ada hak, kewenangan, sekaligus larangannya. Dalam pemberitaan yang sama disebutkan Wakil Ketua DPR Sufmi Dasco Ahmad saat ini menjabat rektor Universitas Kebangsaan Republik Indonesia (UKRI).",
+        "Secara terpisah, Dasco mendorong revisi UU Ombudsman masuk Prolegnas Prioritas 2027. Menurut pemberitaan Liputan6.com dan Antara, usulan itu bertujuan memperkuat pengawasan terhadap maladministrasi pelayanan publik. Dasco disebut mendukung penguatan anggaran dan kelembagaan Ombudsman RI, tetapi menolak pemberian kewenangan penyadapan. Alasan rinci di balik penolakan kewenangan penyadapan tidak dijelaskan dalam bahan.",
+        "Soal tahapan yang harus dilalui sebelum revisi disahkan, bahan yang tersedia belum merinci prosedurnya. Yang tercatat, UU MD3 masuk Prolegnas Prioritas 2027 bersama tiga RUU lain, yaitu UU Nomor 30 Tahun 1999 tentang Arbitrase dan Alternatif Penyelesaian Sengketa, Perubahan Kedua UU Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi, serta RUU tentang Sandang dan Pertekstilan. Keempatnya menggantikan empat RUU yang telah rampung dibahas.",
+        "Dua di antaranya, RUU Statistik dan RUU Kamar Dagang dan Industri (Kadin), sudah disahkan pada sidang paripurna 8 November. Sementara RUU Pemerintahan Aceh dan RUU Tata Cara Pelaksanaan Pidana Mati dijadwalkan disahkan Kamis, 17 Desember. Bahan tidak menjelaskan apakah revisi UU MD3 dan RUU Ombudsman akan melalui pengesahan paripurna yang sama maupun kapan jadwalnya. Rincian pasal yang hendak diubah dalam revisi UU Ombudsman maupun UU MD3 juga belum diumumkan dalam bahan yang tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Apa fungsi dan susunan DPR RI?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun, serta bersama DPD membentuk MPR.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dengan keputusan DPR yang mengikat warga?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri, dengan dampak yang biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa kaitan UU MD3 dengan tugas anggota DPR?",
+          "a": "UU MD3 mengatur tugas anggota DPR, termasuk kemungkinan menjadi guru besar, dan resmi masuk Prolegnas prioritas 2027.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261215091705-32-1438926/uu-md3-bakal-direvisi-baleg-kaji-anggota-dpr-bisa-jadi-rektor"
+          }
+        }
+      ],
+      "action": "Pantau pengesahan RUU di sidang paripurna dan cermati rincian aturan anggota DPR yang boleh mengajar di kampus.",
+      "image": {
+        "url": "assets/23de9b89e7.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Baleg Kaji Anggota DPR Jadi Rektor, Dasco Dorong RUU Ombudsman"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261215091705-32-1438926/uu-md3-bakal-direvisi-baleg-kaji-anggota-dpr-bisa-jadi-rektor",
+          "published_at": "2026-12-15T09:34:29+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8354805/dasco-dorong-revisi-uu-ombudsman-tapi-tolak-kewenangan-penyadapan",
+          "published_at": "2026-12-15T18:51:00+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5922782/dasco-usul-ruu-ombudsman-masuk-prolegnas-prioritas-2027",
+          "published_at": "2026-12-15T22:46:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-16",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Dasco usul RUU Ombudsman masuk Prolegnas Prioritas 2027",
+          "url": "https://www.antaranews.com/video/5922782/dasco-usul-ruu-ombudsman-masuk-prolegnas-prioritas-2027",
+          "at": "2026-12-15T22:46:48+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Dasco Dorong Revisi UU Ombudsman, Tapi Tolak Kewenangan Penyadapan",
+          "url": "https://www.liputan6.com/news/read/8354805/dasco-dorong-revisi-uu-ombudsman-tapi-tolak-kewenangan-penyadapan",
+          "at": "2026-12-15T18:51:00+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "UU MD3 Bakal Direvisi, Baleg Kaji Anggota DPR Bisa Jadi Rektor",
+          "url": "https://www.cnnindonesia.com/nasional/20261215091705-32-1438926/uu-md3-bakal-direvisi-baleg-kaji-anggota-dpr-bisa-jadi-rektor",
+          "at": "2026-12-15T09:34:29+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_jejaring_narkoba_bandar_bad_bo_187a",
+      "angle": "Jaringan Bad Boy disebut menjual 2 kg sabu per hari lewat enam loket.",
+      "kicker": "Kriminal",
+      "title": "Jaringan Bad Boy: Enam Loket dan 2 Kg Sabu per Hari",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polisi dan BNN mengungkap jaringan Bad Boy yang disebut mengedarkan sekitar 2 kg sabu per hari melalui enam loket di Samarinda.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-16T02:29:44+07:00"
+      },
+      "body": [
+        "Polisi dan Badan Narkotika Nasional mengungkap jaringan narkoba yang dikendalikan Muhammad Faturahman, dikenal sebagai Fatur, Boy Mayer Edward, atau Bad Boy. Menurut bahan, pria yang disebut sebagai bandar besar di Kalimantan Timur itu ditangkap di sebuah penginapan di Kebayoran Baru, Jakarta Selatan. Satu bahan menyebut penangkapan terjadi Minggu (29/12), sedangkan konferensi pers diselenggarakan Senin (14/12), sehingga tanggal pastinya belum konsisten antarbahan. Soal jumlah orang yang diamankan, Direktur Tindak Pidana Narkoba Bareskrim Polri Brigjen Kristian Siagian menyebut polisi menangkap 22 orang yang terdiri dari 12 tersangka dan 10 narapidana, sementara bahan lain menyebut total 22 tersangka, sehingga rincian status ke-22 orang itu belum konsisten antarbahan. BNN juga menetapkan aktor Adly Fairuz dan seorang berinisial IH sebagai tersangka terkait dugaan pencucian uang dan perintangan penyidikan, lalu menahan keduanya.",
+        "Besaran peredaran disebut berbeda-beda. Satu bahan menyebut jaringan ini mengedarkan 1,68 ton sabu sepanjang 2022 hingga Agustus 2026, dengan rata-rata satu sampai dua kilogram per hari. Bahan lain menyebut sekitar dua kilogram per hari dengan total 1,6 ton sejak Agustus 2022 hingga Desember 2026, sementara bahan ketiga menyebut 1,68 ton pada 2022–2026. Fatur disebut mulai terlibat pada 2016 sebagai pengatur parkir lapak penjualan sabu dengan upah Rp75 ribu–Rp100 ribu per hari, lalu mengambil alih kendali setelah kakaknya meninggal pada 2022. Aliran uangnya juga dilaporkan besar: menurut PPATK, perputaran dana mencapai Rp15 miliar hingga Rp17 miliar per bulan, dengan total Rp2,95 triliun pada 2020–2026.",
+        "Operasi jaringan itu berjalan lewat enam loket yang disebut berada di Lambung Mangkurat, Pulau Kesejahteraan, Pasar Kedondong, Merak, Padaelo 1 dan Padaelo 2, serta Gunung Jalan Pesut. Lokasi dipilih di kawasan permukiman padat dan dekat lapangan atau sungai agar anggota bisa memantau kedatangan aparat dan melarikan diri. Aktivitas loket dijaga regu sniper atau benteng selama 24 jam dalam tiga shift, sekitar 20 orang per shift, dipimpin komandan berinisial H alias EJ. Ada pula anggota bermotor sebagai kurir paket kecil, admin perekap setoran, dan narapidana yang mengendalikan dari lapas. Satu bahan menyebut 10 narapidana, bahan lain menyebut sembilan. Warga sekitar diberi Rp500 ribu per kepala keluarga per bulan, total Rp150 juta per bulan, agar tidak melapor.",
+        "Barang bukti yang disebut mencakup puluhan kendaraan, alat berat, empat kilogram emas, dan vila mewah di Uluwatu, Bali, sebagai bagian dari aset hasil pencucian uang. Polisi juga memeriksa 12 anggota kepolisian dari jenjang perwira menengah hingga bintara yang diduga terlibat. Khusus Adly, BNN menyebut ia diduga berupaya menghapus status daftar pencarian orang Fatur dan menyiapkan Rp10 miliar bagi petugas; ia dijerat dugaan perintangan penyidikan Pasal 138 yang dikaitkan dengan TPPU. Adapun ancaman pidana bagi Fatur dan para tersangka lain belum dirinci dalam bahan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Adly Fairuz?",
+          "a": "Ahmad Adly Fayruz adalah pemeran dan penyanyi Indonesia keturunan Sunda.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Adly_Fairuz"
+          }
+        },
+        {
+          "q": "Siapa pemilik jaringan yang disebut dalam bahan latar?",
+          "a": "Bahan latar menyebut jaringan bandar narkoba Kalimantan Timur itu sebagai jaringan Muhammad Faturahman alias Bad Boy.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261214212615-12-1438838/bandar-narkoba-bad-boy-edarkan-sabu-2-kilogram-per-hari"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan penetapan tersangka dan pemeriksaan aparat sebelum menyimpulkan siapa saja yang terlibat.",
+      "image": {
+        "url": "assets/16a5f79d64.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Jaringan Bad Boy: Enam Loket dan 2 Kg Sabu per Hari"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261214212615-12-1438838/bandar-narkoba-bad-boy-edarkan-sabu-2-kilogram-per-hari",
+          "published_at": "2026-12-15T06:15:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/15/337/3260116/bareskrim-dalami-keterlibatan-12-polisi-dalam-jaringan-narkoba-fatur-bad-boy",
+          "published_at": "2026-12-15T21:05:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1783779/13/bareskrim-periksa-12-polisi-diduga-terlibat-bandar-narkoba-faturahman-ada-bintara-hingga-pamen-1797340351",
+          "published_at": "2026-12-15T20:53:22+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-16",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Bareskrim Dalami Keterlibatan 12 Polisi dalam Jaringan Narkoba Fatur amp;039;Bad Boyamp;039;",
+          "url": "https://news.okezone.com/read/2026/12/15/337/3260116/bareskrim-dalami-keterlibatan-12-polisi-dalam-jaringan-narkoba-fatur-bad-boy",
+          "at": "2026-12-15T21:05:00+07:00",
+          "owner": "MNC",
+          "media": 2
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Bandar Narkoba Bad Boy Edarkan Sabu 2 Kilogram per Hari",
+          "url": "https://www.cnnindonesia.com/nasional/20261214212615-12-1438838/bandar-narkoba-bad-boy-edarkan-sabu-2-kilogram-per-hari",
+          "at": "2026-12-15T06:15:11+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_prabowo_di_ktt_g20_miami_41ef",
+      "angle": "Klaim pertumbuhan 5% dan deregulasi Prabowo di G20; rincian kesepakatan belum tersedia",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Sebut Pertumbuhan RI 5% di G20, Rincian Kesepakatan Belum Ada",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut pertumbuhan ekonomi Indonesia hampir satu dekade terakhir di sekitar lima persen per tahun dan lebih tinggi dari rata-rata global.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 5,
+          "independent_owners": 5,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-16T02:29:44+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menghadiri Konferensi Tingkat Tinggi di Miami, Amerika Serikat, Senin (14/12) waktu setempat. Sebelumnya ia hadir dalam Leaders' Dinner yang digelar Presiden AS Donald Trump. Laporan menyebut Prabowo melanjutkan kehadiran pada hari kedua di Trump National Doral. Dalam forum itu ia menyerukan perdamaian dan kerja sama antarnegara. Namun, laporan yang tersedia belum memuat rincian tujuh kesepakatan maupun nilai total kesepakatan dengan Amerika Serikat. Kedua detail itu belum diumumkan secara resmi.",
+        "Dalam pidatonya, Prabowo menyebut pertumbuhan ekonomi Indonesia selama hampir satu dekade terakhir berada di sekitar lima persen setiap tahun. Dua laporan menyajikan angkanya dengan cara berbeda: satu menyebut \"berkisar lima persen\", laporan lain menyebut \"di atas 5 persen\". Menurut Prabowo, laju itu lebih tinggi dari rata-rata global. Ia menambahkan utang negara dijaga sekitar 40 persen dari PDB dan defisit kurang dari 3 persen. Soal kemiskinan, ia mengeklaim angkanya turun ke persentase terendah. Data Badan Pusat Statistik yang dikutip laporan mencatat penduduk miskin 22,93 juta orang atau 8,07 persen pada Maret 2026, turun dari 8,25 persen pada September 2025.",
+        "Prabowo juga menekankan pemerintahan di bawah kepemimpinannya menaruh perhatian penuh pada deregulasi, yakni membasmi aturan yang dinilai tidak efektif. Ia mencontohkan pemangkasan 145 regulasi distribusi pupuk dari pabrik ke petani, yang melibatkan persetujuan 14 kementerian, 38 provinsi, dan 514 kabupaten/kota. Menurut klaimnya, harga pupuk kini turun 20 persen. Ia menyebut pertumbuhan membutuhkan keadilan karena tanpa keadilan pertumbuhan hanya akan meninggalkan banyak orang, sedangkan keadilan tanpa pertumbuhan tidak berjalan maksimal. Ia juga menyoroti BUMN yang dinilai kurang efektif: 450 BUMN telah ditutup, dengan target total 600 pada akhir tahun dan 1.000 pada Agustus 2027.",
+        "Di luar isu ekonomi, laporan Tirto menyebut Prabowo mendorong mediasi Donald Trump dalam konflik Thailand-Kamboja dan penyelesaian konflik Gaza menuju solusi dua negara. Ia juga menyerukan perdamaian dan kerja sama antarnegara. Dalam laporan lain, Prabowo menyatakan Indonesia sepenuhnya mendukung strategi pertumbuhan melalui deregulasi; pernyataan itu tidak dijelaskan sebagai komitmen khusus kepada negara mitra. Bentuk konkret komitmen atau kontribusi Indonesia untuk kedua konflik belum dijelaskan dalam laporan yang tersedia, begitu pula rincian kerja sama lainnya."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa itu Amerika Serikat?",
+          "a": "Republik konstitusional federal berisi 50 negara bagian dan satu distrik federal, beribu kota Washington, D.C., terletak di Amerika Utara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Apa itu Leaders' Dinner?",
+          "a": "Jamuan makan malam para pemimpin yang digelar Presiden AS Donald Trump dan dihadiri sejumlah pemimpin negara anggota G20.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8354314/intip-penampilan-prabowo-di-jamuan-makan-malam-ktt-g20"
+          }
+        }
+      ],
+      "action": "Tunggu keterangan resmi soal rincian kesepakatan dan nilai totalnya sebelum menyimpulkan hasil KTT G20.",
+      "image": {
+        "url": "assets/d06c1cbb63.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Sebut Pertumbuhan RI 5% di G20, Rincian Kesepakatan Belum Ada"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261215140252-8-794367/video-prabowo-hadiri-ktt-g20-di-as-serukan-perdamaian-di-gaza",
+          "published_at": "2026-12-15T14:50:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8354314/intip-penampilan-prabowo-di-jamuan-makan-malam-ktt-g20",
+          "published_at": "2026-12-15T08:30:14+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tq3j8g2830000/prabowo-hadiri-hari-kedua-ktt-g20-di-miami-bahas-energi-dan-ai",
+          "published_at": "2026-12-16T00:00:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5922935/presiden-prabowo-lanjut-hadiri-ktt-g20-di-miami-bahas-energi-dan-ai",
+          "published_at": "2026-12-15T23:57:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261215110437-532-1438981/di-ktt-g20-prabowo-pamer-harga-pupuk-petani-turun-hingga-20-persen",
+          "published_at": "2026-12-15T14:02:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/prabowo-minta-trump-jadi-mediator-konflik-thailand-kamboja-ieRn",
+          "published_at": "2026-12-15T10:30:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-15",
+      "previous_edition": "2026-12-15",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Prabowo Hadiri Hari Kedua KTT G20 di Miami, Bahas Energi dan AI",
+          "url": "https://news.republika.co.id/berita/tq3j8g2830000/prabowo-hadiri-hari-kedua-ktt-g20-di-miami-bahas-energi-dan-ai",
+          "at": "2026-12-16T00:00:16+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Presiden Prabowo lanjut hadiri KTT G20 di Miami bahas energi dan AI",
+          "url": "https://www.antaranews.com/berita/5922935/presiden-prabowo-lanjut-hadiri-ktt-g20-di-miami-bahas-energi-dan-ai",
+          "at": "2026-12-15T23:57:28+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Hadiri KTT G20 di AS, Serukan Perdamaian di Gaza",
+          "url": "https://www.cnbcindonesia.com/news/20261215140252-8-794367/video-prabowo-hadiri-ktt-g20-di-as-serukan-perdamaian-di-gaza",
+          "at": "2026-12-15T14:50:02+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Prabowo Minta Trump Jadi Mediator Konflik Thailand-Kamboja",
+          "url": "https://tirto.id/prabowo-minta-trump-jadi-mediator-konflik-thailand-kamboja-ieRn",
+          "at": "2026-12-15T10:30:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Intip Penampilan Prabowo di Jamuan Makan Malam KTT G20",
+          "url": "https://www.liputan6.com/news/read/8354314/intip-penampilan-prabowo-di-jamuan-makan-malam-ktt-g20",
+          "at": "2026-12-15T08:30:14+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_sidang_tppu_febrie_adriansyah_c008",
+      "angle": "Kesaksian Tatang Sobandi menyebut Don Ritto, bukan Febrie, sebagai pemberi perintah.",
+      "kicker": "Kriminal",
+      "title": "Saksi sebut dua koper di Sentul dipindah atas perintah Don Ritto",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Saksi Tatang Sobandi menyebut Don Ritto, bukan Febrie Adriansyah, sebagai pihak yang meminta pemindahan dua koper di rumah Sentul.",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-16T02:29:44+07:00"
+      },
+      "body": [
+        "Saksi Tatang Sobandi mengungkap peristiwa pemindahan dua koper di sebuah rumah di kawasan Sentul, Bogor, saat bersaksi dalam sidang perkara dugaan tindak pidana pencucian uang (TPPU) yang menjerat mantan Jampidsus Kejaksaan Agung Febrie Adriansyah. Di hadapan majelis hakim, Tatang menyebut dirinya diminta membantu membawa dua koper itu ke lantai dua untuk disimpan di dalam brankas. Ia menyatakan perintah tersebut berasal dari Don Ritto, bukan dari Febrie Adriansyah. Keterangan itu disampaikan Tatang sebagai saksi dalam persidangan perkara tersebut.",
+        "Menurut keterangan Tatang, Don Ritto meminta bantuannya secara langsung. \"Saya diminta oleh Pak Don Ritto untuk membantu membawa dua koper ke lantai dua,\" kata Tatang dalam persidangan pada Senin, 14 Desember 2026. Tatang juga menyebut Don Ritto berada di lantai dua ketika proses pemindahan koper berlangsung. Dalam kesaksiannya, ia tidak menyebut Febrie sebagai pihak yang memerintahkan pemindahan kedua koper tersebut, dan tidak menyebut Febrie berada di lokasi saat peristiwa itu terjadi.",
+        "Kesaksian itu menarik perhatian sebab keberadaan dua koper tersebut dalam bahan dikaitkan dengan konstruksi perkara yang menjerat Febrie. Berdasarkan keterangan Tatang, instruksi pemindahan koper disebut berasal dari Don Ritto. Sementara itu, Febrie tidak disebut berada di lokasi ketika peristiwa tersebut berlangsung. Bahan yang tersedia juga menyebut bahwa koper itu diduga berisi barang bukti terkait kasus TPPU yang menjerat Febrie, tetapi tidak merinci lebih jauh bagaimana kaitan itu diuraikan dalam persidangan.",
+        "Yang belum jelas, bahan tidak merinci jenis barang bukti yang diduga ada di dalam kedua koper, siapa pemiliknya, atau bagaimana kaitannya dengan perkara. Bahan juga belum mengungkap langkah hukum berikutnya setelah kesaksian Tatang, misalnya apakah ada saksi lain yang akan didengar atau apakah Don Ritto akan diperiksa. Bahan tidak memuat penjelasan tentang siapa yang menyimpan koper di brankas atau kapan tepatnya pemindahan dilakukan. Bahan juga belum menjelaskan agenda sidang berikutnya atau pihak yang akan dihadirkan. Hingga keterangan ini ditulis, detail tersebut belum diumumkan dalam bahan yang tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu TPPU?",
+          "a": "TPPU adalah singkatan dari tindak pidana pencucian uang, yaitu jenis perkara yang dalam bahan disebut menjerat Febrie Adriansyah.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8354345/saksi-ungkap-pemberi-perintah-pemindahan-koper-berisi-bukti-tppu-febrie"
+          }
+        },
+        {
+          "q": "Mengapa koper disebut sebagai barang bukti?",
+          "a": "Bahan hanya menyebut koper itu diduga berisi barang bukti terkait kasus TPPU; alasan atau rinciannya belum dijelaskan.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8354345/saksi-ungkap-pemberi-perintah-pemindahan-koper-berisi-bukti-tppu-febrie"
+          }
+        },
+        {
+          "q": "Apa status perkara Febrie Adriansyah menurut bahan?",
+          "a": "Bahan menyebut Febrie Adriansyah dijerat kasus TPPU, tetapi tidak menjelaskan status hukum atau langkah lanjutannya.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8354345/saksi-ungkap-pemberi-perintah-pemindahan-koper-berisi-bukti-tppu-febrie"
+          }
+        }
+      ],
+      "action": "Pantau perkembangan sidang TPPU Febrie Adriansyah untuk mengetahui keterangan saksi berikutnya dan langkah hukum lanjutan.",
+      "image": {
+        "url": "assets/051bdc87c9.webp",
+        "credit": "okezone.com",
+        "alt": "Saksi sebut dua koper di Sentul dipindah atas perintah Don Ritto"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/15/337/3260109/sidang-tppu-febrie-adriansyah-don-ritto-minta-dua-koper-dipindahkan-eks-jampidsus-tak-di-lokasi",
+          "published_at": "2026-12-15T20:07:24+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8354345/saksi-ungkap-pemberi-perintah-pemindahan-koper-berisi-bukti-tppu-febrie",
+          "published_at": "2026-12-15T09:48:54+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-16",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Sidang TPPU Febrie Adriansyah: Don Ritto Minta Dua Koper Dipindahkan, Eks Jampidsus Tak di Lokasi",
+          "url": "https://news.okezone.com/read/2026/12/15/337/3260109/sidang-tppu-febrie-adriansyah-don-ritto-minta-dua-koper-dipindahkan-eks-jampidsus-tak-di-lokasi",
+          "at": "2026-12-15T20:07:24+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Saksi Ungkap Pemberi Perintah Pemindahan Koper Berisi Bukti TPPU Febrie",
+          "url": "https://www.liputan6.com/news/read/8354345/saksi-ungkap-pemberi-perintah-pemindahan-koper-berisi-bukti-tppu-febrie",
+          "at": "2026-12-15T09:48:54+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_polri_kerahkan_383_ribu_person_79dd",
+      "angle": "Kesiapan personel Polri dan simulasi mitigasi Korlantas menjelang Nataru 2026/2027.",
+      "kicker": "Nasional",
+      "title": "Kapolri Sebut Kesiapan Personel, Korlantas Gelar Simulasi Nataru",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Korlantas Polri menggelar Tactical Floor Game di Gedung NTMC Polri pada 15 Desember 2026 untuk menyimulasikan mitigasi pengamanan Nataru.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-16T02:29:44+07:00"
+      },
+      "body": [
+        "Kepolisian Negara Republik Indonesia menyatakan kesiapan pengamanan untuk perayaan Natal 2026 dan Tahun Baru 2027. Kapolri Jenderal Polisi Suyudi Ario Seto menyampaikan bahwa kesiapan itu mencakup personel dan perlengkapan pengamanan. Pernyataan itu disampaikan dalam program Profit CNBC Indonesia. Pada hari yang sama, Korps Lalu Lintas (Korlantas) Polri menggelar rapat koordinasi Operasi Lilin sekaligus Tactical Floor Game (TFG) untuk mematangkan strategi pengamanan Natal dan Tahun Baru. Kegiatan tersebut melibatkan sejumlah pemangku kepentingan terkait.",
+        "Menurut Kakorlantas Polri Brigjen Aries Syahbudin, TFG merupakan simulasi terhadap mitigasi yang disiapkan guna mengantisipasi segala kemungkinan selama pengamanan Natal dan Tahun Baru. Ia menjelaskan, penyusunan skenario mengacu pada hasil mitigasi dan evaluasi pelaksanaan operasi tahun-tahun sebelumnya. Simulasi itu sekaligus menjadi sarana menguji kesiapan dan efektivitas langkah mitigasi yang telah disusun. Setiap Polda telah memetakan titik-titik rawan serta lokasi yang membutuhkan perhatian khusus. Dalam simulasi itu, sejumlah skenario diuji, termasuk penanganan potensi gangguan di pelabuhan penyeberangan melalui penerapan situasi hijau, kuning, dan merah.",
+        "Kegiatan TFG berlangsung di Gedung NTMC Polri pada Selasa, 15 Desember 2026. Sejumlah Direktur Lalu Lintas (Dirlantas) Polda memaparkan kesiapan pengamanan di wilayah masing-masing, yaitu Polda Jawa Timur, Bali, Banten, Lampung, Metro Jaya, Jawa Barat, Jawa Tengah, dan Daerah Istimewa Yogyakarta. Hingga bahan ini disusun, belum ada keterangan tentang jumlah personel yang disiagakan, jadwal operasi, rincian pos pengamanan, maupun hasil simulasi. Langkah berikutnya yang terlihat dari bahan adalah pengujian kesiapan melalui TFG; belum dijelaskan apakah hasilnya akan diumumkan atau ditindaklanjuti dengan operasi lapangan.",
+        "Keterangan Kapolri menekankan kesiapan personel dan perlengkapan, sedangkan rapat Korlantas menekankan simulasi strategi serta mitigasi. Dua penekanan itu dapat dibaca sebagai bagian dari persiapan menyambut periode libur Nataru, meskipun bahan tidak menjelaskan bagaimana keduanya terhubung secara teknis. Operasi Lilin disebut sebagai kerangka kegiatan yang dibahas dalam rapat koordinasi, tetapi rincian cakupan operasinya belum diuraikan. Identitas pemangku kepentingan lain yang hadir juga belum dirinci dalam bahan. Pada titik ini, gambaran yang tersedia baru menyangkut siapa yang terlibat dan apa yang disimulasikan, belum sampai pada pelaksanaan di lapangan."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut Undang-Undang Nomor 2 Tahun 2002?",
+          "a": "Polri adalah alat negara yang berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Kapan Tahun Baru diperingati dalam kalender Gregorian?",
+          "a": "Tahun Baru jatuh pada 1 Januari, yang juga merupakan hari pertama tahun dalam kalender Julian asli dan kalender Romawi.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Tahun_baru"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Polri untuk mengetahui jadwal dan jumlah personel Operasi Lilin.",
+      "image": {
+        "url": "assets/ef6b117d34.webp",
+        "credit": "okezone.com",
+        "alt": "Kapolri Sebut Kesiapan Personel, Korlantas Gelar Simulasi Nataru"
+      },
+      "sources": [
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/15/337/3260081/korlantas-polri-gelar-tfg-simulasikan-mitigasi-pengamanan-nataru",
+          "published_at": "2026-12-15T19:10:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261215131615-8-794343/kapolri-pastikan-kesiapan-polri-amankan-natal-2026-dan-tahun-baru-2027",
+          "published_at": "2026-12-15T14:30:58+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-15",
+      "previous_edition": "2026-12-15",
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "Korlantas Polri Gelar TFG, Simulasikan Mitigasi Pengamanan Nataru",
+          "url": "https://news.okezone.com/read/2026/12/15/337/3260081/korlantas-polri-gelar-tfg-simulasikan-mitigasi-pengamanan-nataru",
+          "at": "2026-12-15T19:10:05+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Kapolri Pastikan Kesiapan Polri Amankan Natal 2026 dan Tahun Baru 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261215131615-8-794343/kapolri-pastikan-kesiapan-polri-amankan-natal-2026-dan-tahun-baru-2027",
+          "at": "2026-12-15T14:30:58+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_16",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah: Video Papua, Foto Prabowo, Surat Aceh",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 16 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar dan memutuskan ketiganya salah. Klaim pertama menyebut semua pendatang beramai-ramai meninggalkan Papua; videonya ternyata merekam kemacetan di Kota Pandan, Tapanuli Tengah, dan tidak berhubungan dengan peristiwa di Papua. Klaim kedua menyebut Prabowo menjenguk Jokowi di rumah sakit, tetapi fotonya merupakan hasil manipulasi digital. Klaim ketiga berupa surat pernyataan pelepasan wilayah Aceh dari pemerintah, yang ternyata hasil rekayasa AI dengan probabilitas 97 persen.",
+        "Dari ketiga kasus itu terlihat pola yang mirip: materi visual atau dokumen dipakai di luar konteks aslinya. Video peristiwa di satu daerah dikaitkan dengan peristiwa di daerah lain, foto dimanipulasi secara digital, dan surat dibuat dengan kecerdasan buatan. Dalam setiap kasus, pemeriksaan atas konteks dan keaslian materi membantah klaim yang menyertainya.",
+        "Pembaca sebaiknya tidak langsung membagikan video, foto, atau surat yang beredar sebelum memeriksa sumber aslinya. Hasil pemeriksaan lengkap ketiga klaim ini dapat dibaca di laman TurnBackHoax yang tercantum pada tautan terkait."
+      ],
+      "action": "Periksa sumber asli sebelum membagikan video, foto, atau surat yang beredar, dan jangan teruskan konten yang sudah terbukti salah.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-16T02:29:44+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-16",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "\"Semua Pendatang Beramai Ramai Tinggalkan Papua\"",
+          "verdict": "salah",
+          "reason": "Video tersebut merupakan video kemacetan terjadi di Kota Pandan, Tapanuli Tengah, dan tidak berhubungan dengan peristiwa yang terjadi di Papua.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37710-salah-semua-pendatang-beramai-ramai-tinggalkan-papua"
+        },
+        {
+          "claim": "Prabowo Jenguk Jokowi di Rumah Sakit",
+          "verdict": "salah",
+          "reason": "Foto yang diklaim menunjukkan Prabowo menjenguk Jokowi di rumah sakit merupakan hasil manipulasi digital.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37711-salah-prabowo-jenguk-jokowi-di-rumah-sakit"
+        },
+        {
+          "claim": "Surat Pernyataan Pelepasan Wilayah Aceh dari Pemerintah",
+          "verdict": "salah",
+          "reason": "Konten merupakan hasil rekayasa AI, probabilitas atau kemungkinannya mencapai 97 persen.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37715-salah-surat-pernyataan-pelepasan-wilayah-aceh-dari-pemerintah"
+        }
+      ],
+      "pattern": "Materi visual dan dokumen dipakai di luar konteks: video dari lokasi lain, foto hasil manipulasi digital, dan surat buatan AI."
+    }
+  ]
+}
