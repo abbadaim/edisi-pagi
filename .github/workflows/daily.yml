@@ -49,6 +49,9 @@ jobs:
       LLM_PROVIDER: opencode
       OPENCODE_AUTH_JSON: ${{ secrets.OPENCODE_AUTH_JSON }}
       OPENCODE_MODEL: opencode-go/deepseek-v4.1-flash
+      # Adjudikasi 83 klaster (2026-12-17) melewati 240 s. 360 s memberi margin;
+      # timeout tetap tidak diulang (DEC-0026, rencana 026).
+      OPENCODE_TIMEOUT_MS: 360000
       VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
       PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTION }}
 

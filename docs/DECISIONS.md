@@ -479,3 +479,15 @@ UPDATE — policy baru berarti pengguna bisa menulis ulang state pipeline.
 mengulangnya hanya membakar panggilan model. Jangan menambahkan tombol itu tanpa
 mengubah `DEC-0033` lebih dulu.
 _Tanggal: 2026-11-18. Rencana: `docs/plans/025-failed-retry.md`._
+
+## DEC-0043 — Batas waktu adjudikasi 360 detik
+
+Build ulang 2026-12-17 (run `49958664098`) memakai OpenCode untuk penulis dan
+verifikator, tetapi adjudikasi atas 83 klaster melewati batas 240 s dan jatuh
+ke `fallback` (`deterministic-adjudicate` di health check). Panggilan model
+lain hari itu terukur sampai 230 s.
+
+`daily.yml` kini menyetel `OPENCODE_TIMEOUT_MS=360000` untuk panggilan
+non-writer. Timeout tetap tidak diulang (`DEC-0026`); batas per kedalaman
+writer (`WRITER_TIMEOUT_MS`, `DEC-0038`) tidak berubah.
+_Tanggal: 2026-12-17. Rencana: `docs/plans/026-timeout-adjudikasi.md`._
