@@ -1,22 +1,22 @@
 {
   "date": "2026-12-17",
-  "checked_at": "2026-12-17T02:39:28.446Z",
+  "checked_at": "2026-12-17T03:00:21.977Z",
   "ok": false,
-  "cards": 7,
+  "cards": 8,
   "providers": {
-    "adjudicate": "fallback",
-    "write": "opencode",
+    "adjudicate": "opencode",
+    "write": "opencode+deterministic",
     "verify": "opencode"
   },
   "reasons": [
-    "deterministic-adjudicate"
+    "deterministic-writer"
   ],
-  "summary": "2026-12-17 nasional · 7 kartu · tulis: opencode · adjudikasi: fallback · ALASAN: deterministic-adjudicate",
+  "summary": "2026-12-17 nasional · 8 kartu · tulis: opencode+deterministic · adjudikasi: opencode · ALASAN: deterministic-writer",
   "latest": "2026-12-17",
   "latest_by_scope": {
     "nasional": "2026-12-17",
     "lokal": null,
     "mingguan": "2026-12-13"
   },
-  "run_url": "https://github.com/abbadaim/edisi-pagi/actions/runs/49958664098"
+  "run_url": "https://github.com/abbadaim/edisi-pagi/actions/runs/49961461895"
 }

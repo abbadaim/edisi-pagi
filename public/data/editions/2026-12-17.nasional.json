@@ -2,25 +2,25 @@
   "schema_version": 1,
   "edition_id": "2026-12-17",
   "scope": "nasional",
-  "published_at": "2026-12-17T09:23:04+07:00",
+  "published_at": "2026-12-17T09:42:58+07:00",
   "coverage": {
-    "from": "2026-12-16T09:23:04+07:00",
-    "to": "2026-12-17T09:23:04+07:00"
+    "from": "2026-12-16T09:42:58+07:00",
+    "to": "2026-12-17T09:42:58+07:00"
   },
-  "generated_at": "2026-12-17T09:23:04+07:00",
+  "generated_at": "2026-12-17T09:42:58+07:00",
   "locale": "id-ID",
   "place": {
     "kabupaten": "Sleman",
     "province": "DI Yogyakarta"
   },
-  "reading_time_min": 23,
+  "reading_time_min": 16,
   "generated_by": {
     "adjudicate": {
-      "provider": "fallback",
-      "model": "none"
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "write": {
-      "provider": "opencode",
+      "provider": "opencode+deterministic",
       "model": "opencode-go/deepseek-v4.1-flash"
     },
     "verify": {
@@ -32,134 +32,248 @@
       "model": "none"
     }
   },
-  "card_count": 7,
-  "truncated_reason": "Hanya 7 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "card_count": 8,
+  "truncated_reason": null,
   "cards": [
     {
       "id": "c1",
       "type": "news",
-      "topic_id": "t_sekjen_kowani_yenny_wahid_dise_b2a3",
-      "angle": "Kepengurusan KOWANI saling menuduh dan melapor polisi usai kantor sekretariat diduduki.",
+      "topic_id": "t_kpk_usut_korupsi_kepala_daerah_b146",
+      "angle": "KPK menelusuri aliran dana ke Bupati Pekalongan nonaktif dan memeriksa empat legislator.",
       "kicker": "Nasional",
-      "title": "Kisruh Kantor KOWANI: Kubu Nannie dan Yenny Saling Lapor Polisi",
+      "title": "KPK Telusuri Aliran Uang ke Bupati Nonaktif Pekalongan Fadia Arafiq",
       "status": "sebagian",
       "truth": {
-        "claim": "Kubu Nannie Hadi Tjahjanto dan kubu Yenny Wahid sama-sama mengklaim kepengurusan sah KOWANI dan saling melapor ke polisi setelah kisruh di kantor sekretariat.",
+        "claim": "KPK memeriksa empat anggota DPRD Kabupaten Pekalongan untuk mendalami dugaan aliran uang mencurigakan kepada Bupati nonaktif Fadia Arafiq.",
         "status": "sebagian",
-        "confidence": 0.8,
+        "confidence": 0.83,
         "band": "kemungkinan_besar",
         "basis": {
           "strongest": "two_independent_tier2",
           "primary": 0,
-          "tier2": 2,
-          "independent_outlets": 2,
-          "independent_owners": 2,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
           "contradicting": 0
         },
         "gaps": [],
         "would_change_if": null,
-        "assessed_at": "2026-12-17T09:23:04+07:00"
+        "assessed_at": "2026-12-17T09:42:58+07:00"
       },
       "body": [
-        "Kisruh di kantor sekretariat Kongres Wanita Indonesia (KOWANI) di Jalan Imam Bonjol Nomor 58, Menteng, Jakarta Pusat, memunculkan dua versi yang saling bertolak belakang. Kubu Nannie Hadi Tjahjanto menyebut kubu Yenny Wahid menyerobot dan menduduki kantor itu secara sepihak sejak Selasa, 15 Desember 2026, pukul 06.00 WIB. Sebaliknya, pihak Yenny menyatakan para pengurus dan pegawai justru terkunci di dalam kantor dan baru bisa keluar setelah polisi membuka gembok pintu pada pukul 00.00 WIB. Kubu Nannie menegaskan pengambilalihan itu tidak didasarkan pada putusan pengadilan yang berkekuatan hukum tetap maupun penetapan eksekusi resmi. Hingga bahan ini disusun, belum ada keterangan yang memastikan bagaimana sengketa kepengurusan akan berakhir.",
-        "Perselisihan ini berakar pada dualisme kepengurusan yang sudah berlangsung sejak pertengahan 2026. Kubu Nannie menyebut Nannie Hadi Tjahjanto terpilih sebagai ketua umum melalui kongres pada 4 Desember 2024 dengan masa bakti 2024–2029 dan dukungan 72 persen suara dari 108 organisasi anggota. Sementara itu, sebagian pengurus menggelar Kongres Luar Biasa (KLB) di gedung The Tribrata, Jakarta, pada 3 Juni 2026, dan memilih Yenny Wahid sebagai ketua umum. Menteri Hukum kemudian menerbitkan Keputusan Nomor AHU-00001993.AH.01.08 Tahun 2026 tertanggal 29 Oktober 2026 yang disebut mengesahkan kepengurusan Yenny. Kedua kubu pun sama-sama mengklaim sebagai pengurus yang sah dan saling mempertanyakan dasar hukum pihak lain.",
-        "Ketua Tim Hukum kubu Nannie, Elza Syarief, menegaskan bahwa Nannie adalah Ketua Umum KOWANI yang sah sehingga pihaknya berhak penuh atas kantor sekretariat dan jalannya kegiatan organisasi. Ia mempertanyakan dasar hukum dan legal standing pihak yang berada di dalam ruangan, lalu mendesak pihak yang disebut menyerobot segera keluar. Elza menekankan sengketa harus diselesaikan lewat jalur hukum resmi. Kubu Nannie menempuh gugatan Perbuatan Melawan Hukum (PMH) di Pengadilan Negeri Jakarta Selatan yang disebut kini memasuki proses banding, serta gugatan ke Pengadilan Tata Usaha Negara (PTUN) terkait SK Menteri Hukum. Mereka juga mengajukan keberatan administratif.",
-        "Elza Syarief mengecam penguasaan sekretariat itu karena, menurutnya, tidak didasarkan pada putusan pengadilan yang berkekuatan hukum tetap (inkrah) maupun penetapan eksekusi resmi. Tanpa putusan inkrah yang memuat amar pengosongan dan eksekusi, ia menyebut tindakan pengambilalihan di lapangan sebagai bentuk premanisme dan pelanggaran koridor hukum. Ia juga mempertanyakan bagaimana pihak yang berada di dalam kantor dapat bertindak tanpa dasar hukum yang jelas. Pernyataan itu disampaikan Elza melalui keterangan resmi pada Rabu, 16 Desember 2026, sehari setelah kisruh di kantor sekretariat dilaporkan mencuat.",
-        "Anggota tim hukum lainnya, Risma Sihotang, membuat laporan polisi (LP) di Polda Metro Jaya terkait insiden tersebut. Menurut Risma, laporan itu mencakup dugaan masuk tanpa izin, perusakan, hingga perbuatan yang menimbulkan kecemasan di lokasi. Laporan itu juga memuat keterangan mengenai pihak internal yang sempat tertahan atau terkunci di dalam ruangan serta perayaan tumpengan oleh sekitar 20 orang dari kubu lawan. Risma menjelaskan langkah tersebut sebagai bagian dari upaya kubu Nannie menempuh jalur hukum pidana. Bahan yang tersedia belum memuat rincian pasal yang dilaporkan atau identitas pihak yang dilaporkan.",
-        "Di luar jalur pidana, kubu Nannie menempuh beberapa langkah administratif. Mereka mengajukan keberatan administratif, mengadu ke Ombudsman, melayangkan gugatan terkait SK Menteri Hukum ke PTUN, dan berkirim surat kepada Presiden Prabowo Subianto. Langkah-langkah itu disebut sebagai bagian dari upaya menempuh jalur resmi. Namun, bahan yang tersedia tidak memuat rincian isi keberatan, aduan, gugatan, maupun surat tersebut. Bahan juga belum menjelaskan bagaimana tanggapan Ombudsman, PTUN, Kementerian Hukum, atau Istana Presiden terhadap langkah-langkah itu. Karena itu, hasil dari jalur administratif ini masih belum jelas.",
-        "Kubu Nannie juga menolak tawaran mediasi di dalam gedung kantor. Kuasa hukum Enita Adyalaksmita menilai permintaan agar Nannie hadir seorang diri untuk menemui Yenny Wahid dan rombongan di ruangan yang sudah dikuasai pihak lawan sebagai tidak adil, tidak wajar, dan melanggar etika karena tanpa pendampingan kuasa hukum. Enita juga menyayangkan sikap aparat kepolisian di lokasi yang dinilai kurang proporsional dalam menjembatani negosiasi kedua kubu. Menurutnya, pengamanan baru dipertebal setelah Kapolsek Metro Menteng AKBP Agta Bhuwana Putra turun ke lokasi menjelang magrib. Bahan tidak memuat pernyataan polisi yang membantah atau mengonfirmasi penilaian tersebut.",
-        "Dari sisi kubu Yenny, Sekretaris Jenderal KOWANI Tantri Dyah Kiranadewi menyatakan pintu kantor digembok dari luar oleh pengikut Nannie Hadi Tjahjanto saat Yenny dan sekitar 30 orang pengurus serta pegawai masih berada di dalam. Ia menyebut mereka disekap berjam-jam dan berterima kasih kepada polisi yang membuka akses hingga mereka bisa keluar pada pukul 00.00 WIB. Tantri juga menyatakan pihaknya telah berkoordinasi dengan kepolisian untuk membuat laporan mengenai dugaan penyekapan dan penghilangan kebebasan. Pernyataan itu sekaligus merespons kabar yang beredar bahwa Yenny disekap orang tak dikenal. Menurut versi ini, yang menghalangi pintu bukan orang luar, melainkan pihak internal KOWANI.",
-        "Seorang pengurus dari kubu Yenny, Sylvie Gordon Mogot, memberi kronologi berbeda. Ia mengatakan para pengurus datang ke kantor sekretariat untuk mengikuti agenda rapat kerja sebelum pagar digembok. Kedatangan mereka, menurut Sylvie, sempat dihadang seorang pria yang diklaim sebagai staf Nannie Hadi Tjahjanto. Versi ini berbeda dari pernyataan kubu Nannie yang menyebut kantor diduduki sejak pukul 06.00 WIB, sedangkan pemberitaan lain menyebut peristiwa berlangsung sejak Selasa siang. Perbedaan jam dan urutan kejadian itu belum dijelaskan oleh pihak-pihak yang bersangkutan dalam bahan yang tersedia. Bahan juga tidak memuat keterangan dari pria yang disebut menghadang tersebut.",
-        "Pada Rabu, 16 Desember 2026, Yenny Wahid juga mengaku mendapat bantuan dari sejumlah pejabat negara untuk bebas dari dugaan penyekapan. Ia juga memberi penjelasan perihal dualisme kepengurusan yang diduga menjadi pemicu ketegangan di internal KOWANI. Namun, bahan yang tersedia tidak merinci siapa pejabat negara yang dimaksud, bentuk bantuan yang diberikan, maupun isi penjelasan Yenny tentang dualisme kepengurusan tersebut. Karena itu, detail mengenai bantuan pejabat dan penjelasan Yenny belum dapat dipastikan dari bahan ini. Bahan juga tidak memuat nama pejabat yang disebut membantu maupun waktu pasti bantuan itu diberikan.",
-        "Yenny Wahid juga dilaporkan membuat laporan dugaan kekerasan dalam peristiwa tersebut, dan laporan itu ditangani Polda Metro Jaya. Laporan dari kubu Nannie dan kubu Yenny membuat kedua pihak saling melapor ke polisi. Hingga pemberitaan terakhir, belum ada keterangan dalam bahan tentang hasil penyelidikan, siapa yang ditetapkan sebagai tersangka, atau bagaimana laporan-laporan itu diproses lebih lanjut. Kapolsek Metro Menteng AKBP Agta Bhuwana Putra disebut turun mempertebal pengamanan menjelang magrib, tetapi bahan tidak memuat pernyataan resmi polisi mengenai duduk perkara. Langkah berikutnya yang dapat dipantau adalah perkembangan laporan kedua kubu dan proses hukum di pengadilan.",
-        "Untuk memahami konteksnya, KOWANI adalah federasi organisasi perempuan Indonesia yang didirikan pada tahun 1946 dan berkantor pusat di Jakarta. Nama itu juga merujuk pada kongres nasional yang rutin diadakan sejak tahun 1928. Sejak didirikan, kongres ini mencakup perempuan dari berbagai latar belakang politik dan agama. Dalam sengketa kali ini, kedua kubu sama-sama mengklaim memiliki legitimasi, tetapi bahan yang tersedia belum memuat putusan pengadilan yang menyelesaikan sengketa kepengurusan secara final. Karena itu, status kepengurusan yang diakui secara hukum masih menjadi inti persoalan yang belum terjawab.",
-        "Yenny Wahid, yang bernama lengkap Zannuba Ariffah Chafsoh, dikenal sebagai politikus, aktivis Nahdlatul Ulama, dan direktur The Wahid Institute. Ia juga disebut sebagai pendiri Partai Kemakmuran Bangsa Nusantara (PKBN) yang kemudian melebur dengan Partai Perjuangan Indonesia Baru (PPIB) menjadi Partai Kedaulatan Bangsa Indonesia Baru (PKBIB). Dalam pemberitaan, Yenny juga disebut sebagai putri Presiden ke-4 RI Abdurrahman Wahid (Gus Dur). Di sisi lain, Nannie Hadi Tjahjanto diklaim kubu pendukungnya sebagai Ketua Umum KOWANI yang sah berdasarkan kongres 4 Desember 2024. Bahan tidak memuat profil lengkap Nannie Hadi Tjahjanto.",
-        "Secara garis besar, yang bisa dipastikan dari bahan adalah adanya dua kubu yang mengklaim kepemimpinan KOWANI, saling menuduh, dan sama-sama menempuh jalur hukum. Yang belum jelas mencakup hasil akhir gugatan di pengadilan, isi penjelasan Yenny tentang dualisme kepengurusan, identitas pejabat negara yang disebut membantu Yenny, serta tindak lanjut laporan polisi kedua pihak. Bahan juga tidak memuat keterangan resmi dari Kementerian Hukum atau Ombudsman. Pembaca perlu membedakan klaim masing-masing kubu dari fakta yang sudah diverifikasi, karena hingga kini belum ada penyelesaian hukum yang tuntas dalam bahan."
+        "Komisi Pemberantasan Korupsi (KPK) memeriksa empat anggota DPRD Kabupaten Pekalongan untuk mendalami dugaan aliran uang yang mencurigakan kepada Bupati nonaktif Fadia Arafiq. Pemeriksaan itu berlangsung dalam penyidikan kasus pencucian uang atau TPPU. Dalam rentang 7–13 Desember, KPK juga menggeledah sejumlah lokasi yang terkait dengan pihak-pihak yang membantu Fadia Arafiq menyamarkan aset. Penyidikan perkara ini masih terus berjalan; KPK belum merinci siapa saja pihak yang diperiksa maupun hasil penggeledahan.",
+        "Kasus ini penting karena menyeret kepala daerah berstatus nonaktif dan sejumlah legislator daerah. Dugaan aliran uang ke pejabat publik menyangkut penggunaan kekuasaan daerah untuk kepentingan pribadi. Bagi warga Pekalongan, penyidikan ini menentukan apakah anggaran dan pelayanan publik dikelola dengan benar. Penetapan tersangka dan pemeriksaan saksi adalah bagian dari proses hukum yang perlu diikuti sampai tuntas.",
+        "Yang belum jelas adalah berapa besar aliran uang yang diduga diterima, dari mana sumbernya, dan siapa saja yang akan ditetapkan sebagai tersangka berikutnya. KPK belum mengumumkan hasil akhir pemeriksaan empat legislator itu. Publik perlu memahami bahwa status saksi atau diperiksa belum berarti seseorang terbukti bersalah; pembuktian tetap harus selesai di pengadilan. Langkah berikutnya adalah menunggu pengumuman resmi KPK soal perkembangan penyidikan."
       ],
       "explain": [
         {
-          "q": "Apa itu KOWANI?",
-          "a": "KOWANI adalah federasi organisasi perempuan Indonesia yang didirikan pada 1946 dan berkantor pusat di Jakarta; namanya juga merujuk pada kongres nasional yang rutin diadakan sejak 1928.",
+          "q": "Apa itu KPK dan apa kewenangannya?",
+          "a": "Komisi Pemberantasan Korupsi adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
           "source": {
-            "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/Kongres_Wanita_Indonesia"
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
           }
         },
         {
-          "q": "Siapa Yenny Wahid?",
-          "a": "Yenny Wahid bernama lengkap Zannuba Ariffah Chafsoh, seorang politikus, aktivis Nahdlatul Ulama, dan direktur The Wahid Institute, serta pendiri PKBN yang melebur menjadi PKBIB.",
+          "q": "Apa arti status tersangka dalam perkara pidana?",
+          "a": "Seseorang ditetapkan sebagai tersangka oleh penyidik berdasarkan minimal dua alat bukti. Status itu belum berarti bersalah; putusan tetap di pengadilan.",
           "source": {
-            "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/Yenny_Wahid"
-          }
-        },
-        {
-          "q": "Di mana kantor sekretariat KOWANI?",
-          "a": "Kantor sekretariat KOWANI berada di Jalan Imam Bonjol Nomor 58, Menteng, Jakarta Pusat.",
-          "source": {
-            "outlet": "cnnindonesia.com",
-            "url": "https://www.cnnindonesia.com/nasional/20261216100226-20-1439431/kisruh-kantor-kowani-memanas-kubu-nannie-hadi-tjahjanto-buka-suara"
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
           }
         }
       ],
-      "action": "Ikuti perkembangan sengketa ini lewat putusan pengadilan dan keterangan resmi kepolisian, bukan hanya klaim kedua kubu.",
+      "action": "Ikuti pengumuman resmi KPK soal penetapan tersangka dan hasil pemeriksaan empat legislator Pekalongan.",
       "image": {
-        "url": "assets/7df397f0fc.webp",
-        "credit": "cnnindonesia.com",
-        "alt": "Kisruh Kantor KOWANI: Kubu Nannie dan Yenny Saling Lapor Polisi"
+        "url": "assets/a4afe7008c.webp",
+        "credit": "antaranews.com",
+        "alt": "KPK Telusuri Aliran Uang ke Bupati Nonaktif Pekalongan Fadia Arafiq"
       },
       "sources": [
         {
-          "outlet": "cnnindonesia.com",
-          "url": "https://www.cnnindonesia.com/nasional/20261216100226-20-1439431/kisruh-kantor-kowani-memanas-kubu-nannie-hadi-tjahjanto-buka-suara",
-          "published_at": "2026-12-16T10:19:32+07:00",
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5924828/kpk-telah-geledah-lokasi-pihak-bantu-fadia-arafiq-samarkan-aset",
+          "published_at": "2026-12-17T00:21:44+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
-          "outlet": "sindonews.com",
-          "url": "https://nasional.sindonews.com/read/1784227/13/polemik-kowani-yenny-wahid-balik-dilaporkan-ke-polisi-1797466338",
-          "published_at": "2026-12-17T07:18:37+07:00",
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8355638/kpk-duga-fadia-arafiq-palak-pengembang-perumahan-ratusan-juta",
+          "published_at": "2026-12-17T08:27:25+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8801277/kpk-duga-kelebihan-honor-dprd-klaten-dari-bupati-hamenang-capai-rp-5-m",
+          "published_at": "2026-12-16T19:02:09+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261216204529-12-1439752/kpk-periksa-pimpinan-dprd-klaten-usut-bayar-honor-tak-sesuai-aturan",
+          "published_at": "2026-12-17T00:01:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         }
       ],
       "place": "nasional",
-      "revision": 2,
+      "revision": 1,
       "first_seen": "2026-12-17",
-      "previous_edition": "2026-12-16",
+      "previous_edition": null,
       "changes": [],
       "frames": [
         {
-          "outlet": "sindonews.com",
-          "title": "Polemik Kowani, Yenny Wahid Balik Dilaporkan ke Polisi",
-          "url": "https://nasional.sindonews.com/read/1784227/13/polemik-kowani-yenny-wahid-balik-dilaporkan-ke-polisi-1797466338",
-          "at": "2026-12-17T07:18:37+07:00",
-          "owner": "MNC",
+          "outlet": "liputan6.com",
+          "title": "KPK Duga Fadia Arafiq Palak Pengembang Perumahan Ratusan Juta",
+          "url": "https://www.liputan6.com/news/read/8355638/kpk-duga-fadia-arafiq-palak-pengembang-perumahan-ratusan-juta",
+          "at": "2026-12-17T08:27:25+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "KPK telah geledah lokasi pihak bantu Fadia Arafiq samarkan aset",
+          "url": "https://www.antaranews.com/berita/5924828/kpk-telah-geledah-lokasi-pihak-bantu-fadia-arafiq-samarkan-aset",
+          "at": "2026-12-17T00:21:44+07:00",
+          "owner": "LKN Antara",
           "media": 1
         },
         {
           "outlet": "cnnindonesia.com",
-          "title": "Kisruh Kantor KOWANI Memanas, Kubu Nannie Hadi Tjahjanto Buka Suara",
-          "url": "https://www.cnnindonesia.com/nasional/20261216100226-20-1439431/kisruh-kantor-kowani-memanas-kubu-nannie-hadi-tjahjanto-buka-suara",
-          "at": "2026-12-16T10:19:32+07:00",
+          "title": "KPK Periksa Pimpinan DPRD Klaten Usut Bayar Honor Tak Sesuai Aturan",
+          "url": "https://www.cnnindonesia.com/nasional/20261216204529-12-1439752/kpk-periksa-pimpinan-dprd-klaten-usut-bayar-honor-tak-sesuai-aturan",
+          "at": "2026-12-17T00:01:51+07:00",
           "owner": "CT Corp",
-          "media": 1
+          "media": 2
         }
       ]
     },
     {
       "id": "c2",
       "type": "news",
-      "topic_id": "t_kpk_usut_honor_6_anggota_dprd_a94c",
-      "angle": "KPK menelusuri dugaan kelebihan honorarium DPRD Klaten terkait perkara Bupati Hamenang.",
-      "kicker": "Kriminal",
-      "title": "KPK Duga Rp5 Miliar Honor DPRD Klaten Tak Sesuai Aturan",
+      "topic_id": "t_parlemen_eropa_setujui_ieu_cep_ebdf",
+      "angle": "Parlemen Eropa setujui IEU-CEPA; RI kejar ratifikasi agar tarif 0% berlaku 2027",
+      "kicker": "Ekonomi",
+      "title": "Parlemen Eropa Disebut Setujui IEU-CEPA, RI Kejar Ratifikasi",
       "status": "sebagian",
       "truth": {
-        "claim": "KPK menduga sekitar Rp5 miliar dari total honorarium sekitar Rp9 miliar untuk DPRD Klaten tidak sesuai ketentuan.",
+        "claim": "Parlemen Eropa disebut menyetujui IEU-CEPA dan IPA, sementara pemerintah Indonesia mengebut ratifikasi agar tarif nol persen berlaku 1 Januari 2027.",
         "status": "sebagian",
-        "confidence": 0.67,
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-17T09:42:58+07:00"
+      },
+      "body": [
+        "Parlemen Eropa disebut telah menyetujui Perjanjian Kemitraan Ekonomi Komprehensif Indonesia–Uni Eropa (IEU-CEPA) dan Perjanjian Perlindungan Investasi (IPA) dengan Indonesia. Menurut pemberitaan Tirto, kesepakatan itu menghapus 98 persen tarif bea masuk dan ditargetkan berlaku 1 Januari 2027. Di Jakarta, Asosiasi Pengusaha Indonesia (Apindo) menilai persetujuan Parlemen Eropa dan proses ratifikasi di Indonesia merupakan pencapaian besar. Dalam keterangan itu, koalisi menyerukan agar seluruh tahapan yang tersisa segera dituntaskan dan pemberlakuan sementara perjanjian dimulai 1 Januari 2027.",
+        "Pemerintah Indonesia mengebut penyelesaian regulasi domestik agar target itu tercapai. Sekretaris Kementerian Koordinator Bidang Perekonomian Susiwijono Moegiarso mengatakan dalam dua hingga tiga minggu terakhir pemerintah terus mendorong penyelesaian Peraturan Presiden untuk ratifikasi. Menteri Perdagangan Budi Santoso juga telah bertemu Komisi VI DPR untuk memperoleh dukungan legislatif. Menurut Susiwijono, proses domestik berjalan paralel dengan langkah legislasi di Eropa, dan dokumen ratifikasi telah diserahkan kepada Parlemen Eropa menjelang masa reses 18 Desember. Ia menyebut transisi ini kritis karena status GSP Indonesia berakhir pada akhir Desember.",
+        "Bagi eksportir, kepastian pemberlakuan tarif itu penting. Susiwijono mencontohkan produk alas kaki Indonesia saat ini menghadapi tarif impor rata-rata sekitar 17 persen di pasar Uni Eropa. Di bawah skema IEU-CEPA, tarif produk tersebut diharapkan turun menjadi nol persen mulai 1 Januari 2027. Apindo meminta kejelasan pelaksanaan di lapangan, termasuk sistem pendukung, preferensi tarif, hambatan non-tarif, serta kerangka kerja dan perlindungan investasi. Ketua Umum Apindo Shinta W. Kamdani menilai setiap penundaan pemberlakuan CEPA berisiko membuat dunia usaha terkena bea masuk lebih tinggi, memperpanjang ketidakpastian, dan menunda manfaat ekonomi perjanjian.",
+        "Bahan lain menunjukkan perjanjian ini juga disorot dari sisi otomotif. Wakil Menteri Perindustrian Faisol Riza menyebut IEU-CEPA sebagai salah satu perjanjian dagang yang dapat dimanfaatkan untuk membuka pasar ekspor mobil nasional, bersama perjanjian ASEAN–India dan perjanjian dengan Uni Ekonomi Eurasia. Namun, IEU-CEPA juga akan menghapus bea masuk mobil asal Uni Eropa. Sejumlah pengamat menilai dampaknya terutama terasa di segmen mobil premium sehingga persaingan pasar otomotif dalam negeri makin ketat. Kesimpulan substansial perundingan IEU-CEPA sendiri ditandatangani di Bali pada 23 September 2025, dengan target berlaku efektif 1 Januari 2027.",
+        "Ada perbedaan rumusan soal batas akhir GSP dalam bahan yang tersedia. Pemerintah menyebut fasilitas GSP berakhir pada akhir Desember ini, sementara Apindo menyatakan Indonesia keluar dari skema preferensi umum Uni Eropa pada 1 Januari 2027. Tirto juga menulis kesepakatan berlaku 1 Januari 2027, sedangkan Apindo menyebut pemberlakuan sementara atau provisional application pada tanggal tersebut. Meski begitu, seluruh bahan menempatkan 1 Januari 2027 sebagai titik waktu utama. Detail teknis lain, termasuk penyelesaian akhir prosedur ratifikasi, belum dipaparkan lengkap dalam bahan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu IEU-CEPA?",
+          "a": "Perjanjian Kemitraan Ekonomi Komprehensif Indonesia–Uni Eropa, yang dalam bahan latar dikaitkan dengan upaya memastikan tarif impor nol persen bagi produk Indonesia di pasar Uni Eropa.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://news.republika.co.id/berita/tq5t6g2130000/indonesia-kebut-ratifikasi-ieucepa-targetkan-tarif-0-persen-berlaku-1-januari-2027"
+          }
+        },
+        {
+          "q": "Apa itu Uni Eropa?",
+          "a": "Organisasi antarpemerintahan dan supranasional beranggotakan negara-negara Eropa; sejak 31 Januari 2020 beranggotakan 27 negara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Uni_Eropa"
+          }
+        }
+      ],
+      "action": "Cermati kesiapan ratifikasi IEU-CEPA dan minta kepastian skema tarif bagi sektor ekspor sebelum 1 Januari 2027.",
+      "image": {
+        "url": "assets/5cdc143e50.webp",
+        "credit": "republika.co.id",
+        "alt": "Parlemen Eropa Disebut Setujui IEU-CEPA, RI Kejar Ratifikasi"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/parlemen-eropa-setujui-ieu-cepa-98-persen-tarif-dihapus-ieVA",
+          "published_at": "2026-12-17T08:46:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tq5t6g2130000/indonesia-kebut-ratifikasi-ieucepa-targetkan-tarif-0-persen-berlaku-1-januari-2027",
+          "published_at": "2026-12-17T05:30:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5924963/apindo-ieu-cepa-sinyal-kuat-bagi-perdagangan-berbasis-aturan",
+          "published_at": "2026-12-17T08:35:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-17",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Parlemen Eropa Setujui IEU-CEPA, 98 Persen Tarif Dihapus",
+          "url": "https://tirto.id/parlemen-eropa-setujui-ieu-cepa-98-persen-tarif-dihapus-ieVA",
+          "at": "2026-12-17T08:46:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Apindo: IEU-CEPA sinyal kuat bagi perdagangan berbasis aturan",
+          "url": "https://www.antaranews.com/berita/5924963/apindo-ieu-cepa-sinyal-kuat-bagi-perdagangan-berbasis-aturan",
+          "at": "2026-12-17T08:35:31+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "Indonesia Kebut Ratifikasi IEU-CEPA, Targetkan Tarif 0 Persen Berlaku 1 Januari 2027",
+          "url": "https://news.republika.co.id/berita/tq5t6g2130000/indonesia-kebut-ratifikasi-ieucepa-targetkan-tarif-0-persen-berlaku-1-januari-2027",
+          "at": "2026-12-17T05:30:16+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_potret_80_kg_emas_di_skandal_p_ff68",
+      "angle": "Dugaan penghindaran bea masuk lewat Yordania dan Hong Kong yang menyeret UBS Gold.",
+      "kicker": "Kriminal",
+      "title": "UBS Gold Disebut Terlibat Skema Penghindaran Bea Masuk AS",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dokumen pengadilan AS yang dirilis pada 16 Desember 2026 menyebut para petinggi Alishaev Brothers diduga berkonspirasi menghindari bea masuk dan menyeret UBS Go",
+        "status": "sebagian",
+        "confidence": 0.7,
         "band": "belum_pasti",
         "basis": {
           "strongest": "two_independent_tier2",
@@ -171,189 +285,196 @@
         },
         "gaps": [],
         "would_change_if": null,
-        "assessed_at": "2026-12-17T09:23:04+07:00"
+        "assessed_at": "2026-12-17T09:42:58+07:00"
       },
       "body": [
-        "Komisi Pemberantasan Korupsi (KPK) menduga sekitar Rp5 miliar dari total honorarium sekitar Rp9 miliar bagi anggota DPRD Kabupaten Klaten tidak sesuai dengan ketentuan. Juru bicara KPK, Budi Prasetyo, menyebut porsi itu lebih dari separuh total honorarium yang menjadi sorotan. Pendalaman dilakukan setelah penyidik memeriksa pimpinan dan sejumlah anggota DPRD Klaten pada Rabu, 16 Desember 2026, di Kantor KPPN Surakarta. Menurut KPK, kelebihan honorarium itu terjadi pada tahun anggaran 2025 dan 2026.",
-        "Menurut KPK, yang menerima kelebihan honor adalah anggota DPRD Klaten yang diundang sebagai narasumber dalam kegiatan Pemerintah Kabupaten Klaten. Honor narasumber itu bersumber dari anggaran kecamatan hingga anggaran organisasi perangkat daerah (OPD). Penyidik mendalami pembayaran honor kegiatan sosialisasi yang menjadi temuan audit BPK. Namun, bahan belum merinci siapa yang mengatur atau memerintahkan pembayaran tersebut. KPK meminta seluruh anggota Dewan yang menerima kelebihan honor pada tahun anggaran 2025 dan 2026 mengembalikannya kepada Inspektorat Klaten.",
-        "Kelebihan honorarium ini menjadi salah satu temuan penyidik dalam pengusutan perkara korupsi Bupati Klaten nonaktif, Hamenang Wajar Ismoyo. KPK telah menetapkan Hamenang sebagai tersangka kasus suap perubahan hasil audit BPK. Menurut KPK, Hamenang meminta BPK menghapus temuan dari laporan hasil pemeriksaan (LHP) terkait kelebihan pembayaran honorarium. Dalam ringkasan perkara, kelebihan honorarium itu disebut dibayarkan Bupati Klaten nonaktif kepada anggota DPRD, sedangkan laporan lain menyebut sumber dananya berasal dari anggaran kecamatan hingga OPD. Keterkaitan langsung Hamenang dengan mekanisme pembayaran honor belum diuraikan lebih jauh dalam bahan.",
-        "Sejauh ini KPK telah menetapkan tiga tersangka dalam perkara suap perubahan hasil audit BPK: Hamenang Wajar Ismoyo selaku Bupati Klaten periode 2025–2030, Ahmad Luthfi H Rahmatullah selaku Kepala Perwakilan BPK Jawa Tengah, dan Muhammad Amin Wahyu Utomo selaku pihak swasta dari PT Madani Winasis Creative. Bahan tidak menyebut adanya tersangka baru khusus untuk kelebihan honorarium. Penyidik masih memeriksa saksi, antara lain Ketua DPRD Klaten Edy Sasongko, tiga Wakil Ketua DPRD Klaten, serta sejumlah ketua fraksi dan Ketua Komisi I. Bahan juga belum memuat keterangan tentang penahanan para tersangka.",
-        "Juru bicara KPK, Budi Prasetyo, menyampaikan bahwa sebagian anggota DPRD sudah mengembalikan kelebihan honorarium. Meski begitu, jumlah yang dikembalikan masih dalam proses penghitungan dan KPK menunggu pihak lain yang belum mengembalikan. Budi menilai sikap kooperatif itu penting untuk membantu efektivitas penyidikan. Sementara itu, bahan tidak memuat pernyataan resmi DPRD Klaten sebagai lembaga mengenai dugaan kelebihan honorarium ini. Perlu dicatat, angka Rp5 miliar adalah bagian yang diduga tidak sesuai ketentuan dari total sekitar Rp9 miliar, bukan keseluruhan honorarium."
+        "Kantor Kejaksaan Amerika Serikat untuk Distrik New Jersey mengumumkan pada 11 Desember bahwa tiga orang yang mengelola sebuah perusahaan perhiasan di Diamond District, New York City, didakwa dalam skema penghindaran bea cukai. Dokumen pengadilan yang dibuka pada Rabu (16/12) lalu menyebut para petinggi Alishaev Brothers diduga berkonspirasi menghindari bea masuk, dan nama perusahaan emas asal Indonesia, UBS Gold, ikut terseret dalam perkara tersebut. UBS Gold dalam pemberitaan disebut sebagai PT Untung Bersama Sejahtera, produsen dan eksportir perhiasan emas yang berbasis di Surabaya, Jawa Timur. Kasus ini menjadi sorotan karena melibatkan aliran barang yang diproduksi di Indonesia lalu dikirim ke pasar Amerika Serikat.",
+        "Menurut keterangan Kementerian Kehakiman AS yang dikutip media, ketiga terdakwa adalah Yuri Alishaev (55), Natanielle S. Elishaev (30), dan Eliyahu Elishaev (22), semuanya dari Queens, New York. Ada perbedaan penulisan nama di antara sumber: pemberitaan CNBC Indonesia menulis Natanielle Alishaev dan Eliyahu Alishaev, sedangkan CNN Indonesia menulis Natanielle S. Elishaev dan Eliyahu Elishaev. Perusahaan yang mereka kelola, Alishaev Brothers, beroperasi melalui sejumlah badan usaha, antara lain Alishaev Brothers AY Inc., Alishaev Brothers, Inc., dan Alishaev Brothers Aye Corp. Menurut dokumen pengadilan, para terdakwa memiliki, mengendalikan, atau mengarahkan perusahaan perhiasan bernama Alishaev Brothers di New York City itu.",
+        "Inti dugaan skema berlangsung sejak sekitar 2021. Menurut Kejaksaan AS, para terdakwa diduga bersekongkol dengan PT Untung Bersama Sejahtera yang dikenal sebagai UBS Gold, serta sebuah perusahaan perhiasan dari Yordania, untuk mengalihkan pengiriman perhiasan yang diproduksi di Indonesia agar melewati Yordania. Pada periode itu, impor perhiasan dari Indonesia dikenakan bea masuk oleh Amerika Serikat, sementara Yordania memiliki fasilitas bebas bea masuk. Dalam skema tersebut, para terdakwa diduga secara palsu menyatakan bahwa perhiasan emas itu dibuat atau diproduksi di Yordania. Akibatnya, menurut pernyataan kejaksaan, mereka membayar bea masuk per gram lebih rendah daripada tarif normal yang seharusnya dikenakan atas barang yang dikirim langsung dari Indonesia ke Amerika Serikat.",
+        "Skema itu disebut berubah sekitar tahun 2025. Menurut Kejaksaan AS, pada sekitar 2025 para terdakwa dan UBS Gold mengubah cara penghindaran bea masuk karena adanya tarif perdagangan baru Amerika Serikat pada masa pemerintahan Presiden Donald Trump. Mereka disebut mulai mengalihkan pengiriman melalui Hong Kong untuk menghindari tarif baru AS tersebut, sekaligus menghindari pembayaran bea masuk penuh atas barang impor dari Hong Kong. Sumber yang sama menyebut rentang waktu skema pertama berlangsung dari sekitar 2021 hingga pertengahan 2025, sedangkan pemberitaan lain hanya menyebut sejak sekitar 2021 tanpa merinci kapan skema melalui Yordania berakhir. Perbedaan penekanan tanggal ini perlu dicatat karena kedua media mengutip keterangan Kejaksaan AS yang sama.",
+        "Ketiga terdakwa didakwa dengan tiga dakwaan pidana: konspirasi melakukan wire fraud, konspirasi memasukkan barang dengan pernyataan palsu dan menyelundupkan barang ke Amerika Serikat, serta konspirasi pencucian uang promosi internasional. Menurut keterangan resmi Kementerian Kehakiman AS yang dikutip media, nilai penghindaran bea cukai dalam perkara ini lebih dari 6,5 juta dolar AS atau sekitar Rp119 miliar, atas impor perhiasan senilai lebih dari 119 juta dolar AS atau sekitar Rp2,1 triliun. Bahan yang tersedia tidak merinci berat emas dalam kilogram, jumlah pengiriman, atau negara asal pengiriman selain yang disebut di bagian lain. Perlu dicatat, kedua angka nilai itu disebut dalam satu pemberitaan yang mengutip keterangan resmi, sedangkan pemberitaan lain tidak mencantumkannya.",
+        "Dalam keterangan yang sama, Kejaksaan AS juga menyebut UBS Gold bersama sejumlah karyawan dan agennya telah didakwa secara terpisah pada November 2025 dalam perkara yang terkait dengan skema yang sama. Rincian identitas karyawan dan agen tersebut, jumlah dakwaan, serta status perkara pidana itu tidak dijelaskan lebih lanjut dalam bahan yang tersedia. CNN Indonesia menyebut adanya sengketa kepabeanan yang melibatkan UBS Gold di Amerika Serikat pada 2025, tetapi tidak merinci apakah yang dimaksud persis sama dengan dakwaan terpisah November 2025 tersebut. Perusahaan kemudian menyatakan sedang menempuh mekanisme non-criminal resolution untuk sengketa itu melalui kuasa hukum yang ditunjuk. Perlu dicatat, istilah dakwaan terpisah dan sengketa kepabeanan berasal dari dua kalimat berbeda dalam bahan, sehingga hubungan persisnya belum jelas.",
+        "Legal Head PT Untung Bersama Sejahtera, Debora Hariyadi, mengatakan UBS Gold menghormati sepenuhnya proses hukum yang berlangsung di Amerika Serikat. Perusahaan telah menunjuk kuasa hukum Eric Snyder dari firma hukum Arnold Potter di AS. Debora menegaskan UBS Gold tidak terlibat dalam tindakan yang dilakukan Alishaev Brothers dalam perkara hukum tahun 2026, dan menyerahkan sepenuhnya pembuktian fakta kepada proses peradilan. Sebagai produsen dan eksportir perhiasan emas yang memasok produk kepada berbagai mitra bisnis di pasar global, ia menyebut UBS Gold menjalankan kegiatan perdagangan dengan mengacu pada prosedur dan ketentuan yang berlaku. Pernyataan ini disampaikan pada Rabu (16/12).",
+        "Debora juga menyatakan UBS Gold selama lebih dari empat dekade menjalankan kegiatan usaha dengan komitmen menerapkan tata kelola perusahaan yang baik serta mematuhi ketentuan perdagangan dan kepabeanan, baik di Indonesia maupun di negara tujuan ekspor, termasuk Amerika Serikat. Sebagai bagian dari komitmen itu, perusahaan menyatakan sedang melakukan peninjauan internal terhadap sistem kepatuhan perdagangan internasional dan akan terus memperkuat langkah kepatuhan sesuai ketentuan yang berlaku. Ia menambahkan seluruh produk emas batangan maupun perhiasan UBS Gold yang beredar di pasar domestik tetap terjamin keasliannya dan memenuhi standar kadar kemurnian tersertifikasi. Perusahaan juga menyatakan tetap melayani transaksi jual dan beli kembali atau buyback melalui jaringan resmi UBS Gold.",
+        "Terkait dampak ke dalam negeri, Debora menegaskan persoalan yang diberitakan berkaitan dengan aspek perdagangan dan kepabeanan di luar negeri serta tidak memengaruhi kegiatan operasional perusahaan di Indonesia. Ia menambahkan, karena proses hukum di Amerika Serikat masih berlangsung, UBS Gold belum dapat menyampaikan informasi lebih lanjut mengenai substansi perkara, dan menyebut sikap itu sebagai bentuk penghormatan terhadap proses hukum. Pernyataan-pernyataan tersebut merupakan posisi perusahaan, bukan temuan pengadilan. Bahan yang tersedia belum memuat putusan yang membuktikan atau membantah klaim itu, sehingga pembaca perlu memperlakukannya sebagai penjelasan pihak yang namanya disebut dalam perkara.",
+        "Bahan yang tersedia belum menjelaskan beberapa hal penting. Pertama, belum ada rincian bukti yang diajukan Kejaksaan AS, seperti dokumen kepabeanan atau catatan pengiriman yang mendasari dakwaan. Kedua, belum jelas siapa saja karyawan dan agen UBS Gold yang disebut didakwa terpisah pada November 2025, serta bagaimana kedudukan hukum mereka. Ketiga, tidak ada keterangan tentang pengacara ketiga terdakwa Alishaev Brothers, sikap mereka terhadap dakwaan, atau jadwal sidang berikutnya. Keempat, berat emas dalam kilogram, jumlah transaksi, dan pihak-pihak lain yang mungkin diperiksa tidak disebut dalam bahan. Kelima, belum ada informasi tentang penegakan hukum di Indonesia terkait perkara ini. Semua rincian itu belum diumumkan dalam sumber yang tersedia.",
+        "Perlu ditegaskan bahwa UBS Gold dalam perkara ini adalah PT Untung Bersama Sejahtera, perusahaan perhiasan emas asal Surabaya yang menyebut dirinya telah beroperasi lebih dari empat dekade dan memasok produk ke berbagai mitra di pasar global. Perusahaan menyatakan menjalankan perdagangan dengan mengacu pada prosedur dan ketentuan yang berlaku di Indonesia maupun negara tujuan ekspor. Dari sisi status hukum, keterangan Kejaksaan AS yang dikutip media menyebut dakwaan terhadap tiga pengelola Alishaev Brothers serta dakwaan terpisah terhadap UBS Gold beserta karyawan dan agennya pada November 2025. UBS Gold membantah terlibat dalam tindakan Alishaev Brothers dalam perkara 2026 dan menyatakan tengah menempuh mekanisme non-criminal resolution untuk sengketa kepabeanan 2025. Karena proses di AS masih berjalan, perusahaan belum dapat menyampaikan informasi lebih lanjut mengenai substansi perkara.",
+        "Jika disusun kronologisnya, skema penghindaran bea masuk disebut berlangsung sejak sekitar 2021 hingga pertengahan 2025 melalui Yordania, lalu sekitar 2025 beralih melalui Hong Kong setelah tarif perdagangan baru AS. Pada November 2025, UBS Gold bersama sejumlah karyawan dan agennya disebut didakwa secara terpisah. Pada 11 Desember, Kementerian Kehakiman AS mengumumkan dakwaan terhadap tiga pengelola Alishaev Brothers, dan pada 16 Desember dokumen pengadilan AS yang dirilis menyebut dugaan konspirasi yang menyeret UBS Gold, lalu perusahaan menyampaikan bantahan serta penunjukan kuasa hukum. Urutan ini membantu membedakan peristiwa yang sudah berlangsung dari tahap proses hukum yang masih berjalan. Namun, bahan tidak memuat tanggal mulai persidangan atau tenggat proses hukum berikutnya.",
+        "Langkah berikutnya adalah berjalannya proses peradilan di Amerika Serikat dan penyelesaian sengketa kepabeanan 2025 melalui mekanisme non-criminal resolution. UBS Gold menyatakan akan memperkuat langkah kepatuhan sesuai ketentuan yang berlaku dan sedang meninjau sistem kepatuhan perdagangan internasionalnya. Pembaca yang mengikuti kasus ini perlu membedakan antara dakwaan, bantahan perusahaan, dan putusan pengadilan yang belum ada dalam bahan. Hal yang layak ditunggu ialah apakah Kejaksaan AS atau otoritas lain merilis rincian mengenai karyawan dan agen UBS Gold yang disebut didakwa terpisah, serta apakah ada perkembangan terkait pengiriman melalui Yordania dan Hong Kong. Sampai informasi itu tersedia, belum ada tanggal sidang atau hasil pemeriksaan lanjutan yang dapat dipastikan."
       ],
       "explain": [
         {
-          "q": "Apa itu Komisi Pemberantasan Korupsi?",
-          "a": "Lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "q": "Apa itu UBS Group AG yang sering muncul saat nama UBS dibahas?",
+          "a": "UBS Group AG adalah perusahaan perbankan investasi dan jasa keuangan asal Swiss yang berkantor pusat di Zürich dan Basel, salah satu bank terbesar di Swiss dan bank privat terbesar di dunia. Bahan ini tidak memuat keterangan yang menghubungkannya dengan UBS Gold.",
           "source": {
-            "outlet": "KPK",
-            "url": "https://www.kpk.go.id/"
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/UBS"
           }
         },
         {
-          "q": "Apa arti status tersangka dalam perkara ini?",
-          "a": "Status yang ditetapkan penyidik berdasarkan minimal dua alat bukti; belum berarti bersalah karena putusan tetap di pengadilan.",
+          "q": "Di mana Amerika Serikat berada dan bagaimana bentuk negaranya?",
+          "a": "Amerika Serikat adalah negara republik konstitusional federal yang terdiri dari lima puluh negara bagian dan sebuah distrik federal, terletak di bagian tengah Amerika Utara, diapit Samudra Pasifik dan Atlantik, dengan ibu kota Washington, D.C.",
           "source": {
-            "outlet": "Polri",
-            "url": "https://www.polri.go.id/"
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
           }
         }
       ],
-      "action": "Pantau perkembangan pemeriksaan saksi dan status tersangka perkara honorarium DPRD Klaten dari pernyataan resmi KPK.",
+      "action": "Pantau rilis resmi Kejaksaan AS dan pernyataan UBS Gold untuk memisahkan dakwaan dari putusan pengadilan.",
       "image": {
-        "url": "assets/eca7e94bf9.webp",
-        "credit": "cnnindonesia.com",
-        "alt": "KPK Duga Rp5 Miliar Honor DPRD Klaten Tak Sesuai Aturan"
+        "url": "assets/6f2089908b.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "UBS Gold Disebut Terlibat Skema Penghindaran Bea Masuk AS"
       },
       "sources": [
         {
-          "outlet": "cnnindonesia.com",
-          "url": "https://www.cnnindonesia.com/nasional/20261216204529-12-1439752/kpk-periksa-pimpinan-dprd-klaten-usut-bayar-honor-tak-sesuai-aturan",
-          "published_at": "2026-12-17T00:01:51+07:00",
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261216152822-7-794812/potret-80-kg-emas-di-skandal-penyelundupan-as-yang-seret-ubs-gold",
+          "published_at": "2026-12-16T17:05:00+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
-          "outlet": "detik.com",
-          "url": "https://news.detik.com/berita/d-8801277/kpk-duga-kelebihan-honor-dprd-klaten-dari-bupati-hamenang-capai-rp-5-m",
-          "published_at": "2026-12-16T19:02:09+07:00",
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261216164107-92-1439623/ubs-buka-suara-usai-terseret-kasus-impor-ilegal-di-as",
+          "published_at": "2026-12-16T17:15:42+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         }
       ],
       "place": "nasional",
-      "revision": 2,
+      "revision": 3,
       "first_seen": "2026-12-17",
       "previous_edition": "2026-12-16",
       "changes": []
     },
     {
-      "id": "c3",
+      "id": "c4",
       "type": "news",
-      "topic_id": "t_bandar_bad_boy_rela_4_kali_cic_6975",
-      "angle": "Cicilan empat tahap, kuitansi, dan klaim kenal pejabat dalam kasus Rp10 miliar.",
-      "kicker": "Nasional",
-      "title": "BNN Sebut Adly Fairuz Terima Cicilan Rp10 Miliar untuk Hapus DPO",
+      "topic_id": "t_perbanas_proyeksi_bi_rate_temb_d82c",
+      "angle": "Bahan tak menyebut kenaikan 6,25%; BI memproyeksikan rupiah menguat",
+      "kicker": "Ekonomi",
+      "title": "Kenaikan 6,25% Tak Disebut di Bahan, BI Proyeksikan Rupiah Menguat",
       "status": "sebagian",
       "truth": {
-        "claim": "BNN menyebut Faturahman alias Bad Boy mencicil Rp10 miliar dalam empat tahap pada 2024 kepada Adly Fairuz untuk menghapus status DPO.",
+        "claim": "Bahan tidak memuat keputusan kenaikan bunga acuan ke 6,25%; BI memproyeksikan rupiah kembali menguat.",
         "status": "sebagian",
-        "confidence": 0.77,
+        "confidence": 0.8,
         "band": "kemungkinan_besar",
         "basis": {
           "strongest": "two_independent_tier2",
           "primary": 0,
           "tier2": 4,
-          "independent_outlets": 2,
-          "independent_owners": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
           "contradicting": 0
         },
         "gaps": [],
         "would_change_if": null,
-        "assessed_at": "2026-12-17T09:23:04+07:00"
+        "assessed_at": "2026-12-17T09:42:58+07:00"
       },
       "body": [
-        "Badan Narkotika Nasional (BNN) mengungkap dugaan aliran uang Rp10 miliar dari bandar narkoba Muhammad Faturahman alias Bad Boy atau Fatur kepada aktor Adly Fairuz. Menurut BNN, uang itu bukan diberikan sekali jalan, melainkan dicicil dalam empat tahap sepanjang 2024. Tujuan pembayaran, menurut penyidik, adalah membantu menghapus status daftar pencarian orang (DPO) Fatur. Pengungkapan ini disampaikan Plt Deputi Pemberantasan BNN Brigjen Adri Irniadi kepada wartawan pada Rabu, 16 Desember 2026, dan dilaporkan sejumlah media pada hari itu hingga sehari berikutnya. Dalam pemberitaan tersebut, Fatur disebut sebagai bandar narkoba jaringan Kalimantan Timur, sedangkan Adly disebut sebagai makelar kasus yang kini berstatus tersangka.",
-        "Rincian cicilan disampaikan Adri berdasarkan kuitansi yang disita penyidik. Tahap pertama berlangsung pada Januari 2024 sebesar Rp2,5 miliar, tahap kedua pada Februari 2024 dengan nominal yang sama, tahap ketiga pada Maret 2024 sebesar Rp3 miliar, dan tahap keempat pada April 2024 sebesar Rp2 miliar. Jika dikumulatifkan, seluruh pembayaran berjumlah Rp10 miliar. Namun ada catatan yang perlu dibaca hati-hati: dalam salah satu pemberitaan, pernyataan Adri dikutip menyebut pembayaran dilakukan tiga kali, padahal di bagian lain artikel yang sama ia merinci empat tahap. Perbedaan penyebutan jumlah tahap itu muncul dalam bahan yang sama, sehingga rincian empat tahap dengan nominal dan bulan yang lengkap lebih konsisten untuk dipegang, sambil tetap mencatat adanya versi tiga kali yang tidak disertai rincian.",
-        "Menurut BNN, Adly disebut berperan sebagai makelar kasus. Untuk membuat Fatur percaya, Adly disebut mengaku mengenal sejumlah pejabat di BNN maupun di Bareskrim. Dengan klaim itu, ia disebut bisa memberikan perbantuan untuk meringankan proses hukum hingga mengurus pencabutan status DPO. Adri menggambarkan bahwa dari modal kepercayaan tersebut Fatur mengiyakan dan kemudian menyiapkan dana. BNN juga membantah kabar yang menyebut Adly tinggal bersama Fatur. Menurut Adri, keduanya tidak tinggal bersama, meski mungkin pernah bertemu saat nongkrong pada waktu sebelumnya. Bantahan itu disampaikan pada Rabu, 16 Desember 2026, dan dilaporkan beberapa media nasional. Hingga keterangan itu, belum ada penjelasan tentang bagaimana hubungan keduanya pertama kali terungkap.",
-        "Adly Fairuz kini berstatus tersangka. Dalam pemberitaan yang sama, BNN disebut telah lebih dulu menetapkan aktor itu sebagai tersangka bersama rekannya berinisial IH terkait kasus makelar kasus yang melibatkan Fatur. Adly dijerat dengan dugaan tindak pidana perintangan penyidikan atau obstruction of justice dan tindak pidana pencucian uang (TPPU). Bahan tidak memuat uraian resmi tentang unsur pasal, ancaman hukuman, atau peran spesifik masing-masing tersangka. Sebagai latar, Adly disebut sebagai pemeran dan penyanyi Indonesia keturunan Sunda dengan nama lengkap Ahmad Adly Fayruz. Namun bahan tidak menjelaskan kapan penetapan tersangka diumumkan secara resmi, hanya menyebut bahwa penetapan itu dilakukan sebelum pernyataan terbaru soal rincian cicilan.",
-        "Ada perbedaan angka yang perlu dicatat. Sebuah pemberitaan menyebut Adly menerima jatah Rp800 juta dalam kasus yang sama, sementara pernyataan BNN yang dikutip media lain menyebut uang Rp10 miliar diserahkan Fatur kepada Adly. Bahan yang tersedia tidak menjelaskan apakah Rp800 juta itu bagian dari Rp10 miliar, uang terpisah, atau merujuk pada peran yang berbeda. Karena itu, kedua angka sebaiknya tidak digabungkan begitu saja. Bisa jadi Rp800 juta adalah bagian yang diterima Adly dari total Rp10 miliar, tetapi dugaan itu belum dikonfirmasi dalam bahan. Selain itu, satu laporan menyebut Adly meminta Rp10 miliar untuk menghapus status DPO, sedangkan laporan lain menyebut Fatur yang mencicil uang tersebut kepada Adly. Bahan tidak menjelaskan apakah rumusan itu merujuk pada permintaan awal atau hal yang sama dengan pembayaran bertahap.",
-        "Fatur sendiri disebut sebagai bandar narkoba jaringan Kalimantan Timur. Sejumlah pemberitaan menyebut ia mencicil uang Rp10 miliar kepada Adly untuk jasa menghapus status daftar pencarian orang (DPO) oleh BNN. Status DPO itu menjadi inti persoalan karena BNN menyebut upaya pencabutannya sebagai tujuan pembayaran. Namun bahan tidak menjelaskan sejak kapan Fatur masuk daftar pencarian orang, perkara apa yang membuatnya berstatus buronan, atau apakah statusnya benar-benar sudah dicabut. Bahan juga tidak memuat keterangan tentang status hukum Fatur saat ini, misalnya apakah ia sudah ditangkap, ditahan, atau masih buron. Semua keterangan yang tersedia berfokus pada aliran uang dan peran Adly sebagai pihak yang disebut menjadi perantara.",
-        "Menurut BNN, penyerahan uang itu tercatat dalam kuitansi yang disita penyidik. Kuitansi tersebut menjadi dasar rincian empat tahap pembayaran yang disampaikan Adri. Meski demikian, bahan tidak memuat keterangan tentang siapa yang menandatangani kuitansi, di mana transaksi berlangsung, atau melalui rekening dan perantara apa pembayaran dilakukan. Bahan juga tidak menjelaskan siapa pejabat BNN atau Bareskrim yang disebut Adly kenal. Klaim tentang kedekatan dengan pejabat itu disampaikan sebagai pengakuan Adly menurut BNN, bukan sebagai pernyataan pejabat yang bersangkutan. Selain itu, belum ada keterangan apakah kuitansi tersebut sudah diverifikasi dan apakah ada dokumen lain yang ikut disita. Detail soal aliran dana dan pihak yang menerima dana di luar Adly masih belum diumumkan.",
-        "Kasus ini menyentuh persoalan kepercayaan pada proses hukum. Menurut BNN, Fatur bersedia membayar karena percaya pada klaim Adly bahwa ia mengenal pejabat di BNN dan Bareskrim. Jika klaim itu benar, hal tersebut dapat dibaca sebagai gambaran bagaimana akses atau kesan dekat dengan pejabat bisa dijadikan modal untuk meyakinkan seseorang. Namun bahan tidak memuat bukti bahwa pejabat yang disebut benar-benar terlibat atau menerima uang. Karena itu, tuduhan dalam perkara ini masih terbatas pada peran Adly dan rekannya berinisial IH sebagaimana disampaikan BNN. Publik perlu membedakan antara klaim Adly tentang kedekatan dengan pejabat, penetapan tersangka oleh BNN, dan pembuktian di proses hukum yang belum diuraikan dalam bahan.",
-        "Semua keterangan dalam pemberitaan yang tersedia berasal dari pernyataan BNN, khususnya Plt Deputi Pemberantasan Brigjen Adri Irniadi. Bahan tidak memuat tanggapan dari Adly Fairuz, kuasa hukumnya, atau pernyataan resmi dari Bareskrim mengenai klaim kedekatan dengan pejabat. Bahan juga tidak memuat keterangan dari Fatur atau pihak yang mewakilinya. Selain itu, belum ada penjelasan apakah IH memiliki peran yang sama dengan Adly atau berbeda. Karena pemberitaan bertumpu pada satu sumber utama, pembaca sebaiknya memperlakukan rincian dalam kasus ini sebagai keterangan penyidik yang masih dapat berkembang. Perkembangan berikutnya kemungkinan akan muncul ketika ada keterangan resmi baru atau tanggapan dari pihak yang disebut.",
-        "Yang belum jelas hingga kini cukup banyak. Bahan tidak memuat tanggapan Adly Fairuz atau kuasa hukumnya atas penetapan tersangka dan tuduhan tersebut. Bahan juga tidak menjelaskan apakah uang Rp10 miliar dikembalikan, disita, atau sudah berpindah tangan, serta apakah ada pihak lain yang diperiksa. Langkah hukum berikutnya tidak diuraikan secara rinci. BNN menyebut Adly dan IH sebagai tersangka, tetapi belum menjelaskan peran masing-masing, jadwal pemeriksaan lanjutan, atau kemungkinan penahanan. Selain itu, tidak ada keterangan tentang apakah status DPO Fatur sudah dicabut atau masih berlaku. Pembaca perlu menunggu keterangan resmi berikutnya untuk mengetahui perkembangan perkara dan nasib uang yang disebut dicicil dalam empat tahap itu.",
-        "Jika diringkas, angka dan tanggal yang tersedia dari BNN adalah total Rp10 miliar yang diserahkan dalam empat tahap: Rp2,5 miliar pada Januari 2024, Rp2,5 miliar pada Februari 2024, Rp3 miliar pada Maret 2024, dan Rp2 miliar pada April 2024. Fatur disebut sebagai bandar narkoba jaringan Kalimantan Timur, Adly dan IH disebut sebagai tersangka, dan Adly dijerat dugaan perintangan penyidikan serta pencucian uang. Satu laporan menyebut Adly menerima jatah Rp800 juta, sementara pernyataan BNN menyebut Rp10 miliar diserahkan kepada Adly. Karena dua versi angka itu belum dijelaskan, keduanya sebaiknya dicatat sebagai klaim yang berbeda. Tidak ada keterangan lain soal bentuk uang, rekening, atau lokasi penyerahan.",
-        "Untuk memahami istilah dalam kasus ini, bahan menyebut DPO sebagai singkatan dari daftar pencarian orang dan mengaitkan status itu dengan Fatur. Bahan juga menyebut dua dugaan tindak pidana yang menjerat Adly, yaitu perintangan penyidikan atau obstruction of justice dan tindak pidana pencucian uang (TPPU). Bahan tidak menjelaskan prosedur penetapan maupun pencabutan status DPO, tidak menguraikan unsur pasal, dan tidak menyebut ancaman hukuman bagi tersangka. Karena itu, istilah-istilah tersebut baru bisa dipahami sebatas konteks pemberitaan, tanpa penjelasan teknis dari BNN atau ahli hukum. Penjelasan lebih lanjut mengenai prosedur dan dampak hukumnya belum tersedia dalam bahan.",
-        "Dari keterangan BNN, inti perkaranya adalah dugaan pembayaran Rp10 miliar dalam empat tahap pada 2024 untuk menghapus status DPO Fatur, dengan Adly dan IH berstatus tersangka. Adapun langkah berikutnya belum dapat dijelaskan karena bahan tidak memuat jadwal pemeriksaan, penahanan, atau keterangan dari pihak Adly. Hal yang bisa dipegang adalah bahwa semua angka dan nama dalam pemberitaan bersumber dari pernyataan BNN, dan belum ada putusan pengadilan yang disebut dalam bahan. Pembaca sebaiknya menunggu keterangan resmi baru dan tidak menganggap klaim tentang kedekatan dengan pejabat sebagai fakta yang sudah terbukti. Kasus ini masih berjalan dan rinciannya bisa berubah seiring pemeriksaan lanjutan."
+        "Bahan yang tersedia tidak memuat keputusan Bank Indonesia menaikkan bunga acuan ke 6,25% maupun level bunga acuan setelah keputusan itu. Sebuah bahan ekonomi menyebut ekonom memperkirakan suku bunga acuan BI bisa naik ke kisaran 6% hingga 6,5% pada 2027, sementara untuk rapat Desember BI diperkirakan menahan suku bunga. Bahan itu mencantumkan keterangan acara 16/12/2025 meski tanggal artikelnya 16 Desember 2026, sedangkan bahan lain menyebut Rabu (16/12) tanpa tahun. Alasan BI menaikkan bunga acuan juga tidak tersedia dalam bahan. Bahan hanya memuat pernyataan Gubernur BI Destry Damayanti bahwa tekanan terhadap rupiah dipicu tingginya ketidakpastian global akibat arah kebijakan suku bunga Amerika Serikat serta berlanjutnya sentimen investor di pasar saham domestik.",
+        "Untuk proyeksi nilai tukar, Destry mengatakan BI memperkirakan rupiah kembali menguat dengan mempertimbangkan posisi saat ini yang dinilai undervalued atau melampaui nilai wajar. Ia menyebut dukungan berasal dari komitmen BI, imbal hasil yang menarik, inflasi yang terkendali dalam sasaran, dan prospek perekonomian domestik yang tetap baik. Guna memperkuat stabilitas rupiah, BI akan mengoptimalkan berbagai instrumen moneter, termasuk intervensi di pasar valuta asing melalui transaksi Non-Deliverable Forward di pasar luar negeri serta transaksi spot dan Domestic Non-Deliverable Forward di pasar domestik. BI juga menyiapkan fasilitas pembelian valuta asing tanpa kewajiban penyediaan dokumen underlying bagi eksportir yang memenuhi kriteria, dengan target implementasi Februari 2027, untuk mendorong penguatan pasokan valuta asing domestik.",
+        "Bahan tidak memuat analisis dampak kenaikan bunga acuan terhadap kredit dan pertumbuhan ekonomi. Yang tercatat, BI memperpanjang kebijakan kartu kredit dan tarif Sistem Kliring Nasional Bank Indonesia sampai 30 Juni 2027. Dalam kebijakan kartu kredit, BI mempertahankan batas minimum pembayaran oleh pemegang kartu sebesar 5% dari total tagihan, dengan denda keterlambatan maksimal 1% dari total tagihan dan tidak boleh melebihi Rp100 ribu. Untuk transaksi melalui SKNBI, tarif dari BI kepada bank ditetapkan Rp1, sedangkan tarif yang dikenakan bank kepada nasabah maksimal Rp2.900. Destry mengatakan perpanjangan kebijakan itu merupakan bagian dari upaya memperkuat digitalisasi sistem pembayaran untuk mendukung pertumbuhan ekonomi dan memperluas kegiatan ekonomi serta keuangan digital. Bahan tidak menjelaskan kaitan langsung kebijakan tersebut dengan kenaikan bunga acuan.",
+        "Bahan lain mencatat BI mengoptimalkan insentif untuk instrumen Swap Lindung Nilai Konvensional dan DNDF lindung nilai kepada BI. Insentif itu ditujukan untuk mendukung pendanaan luar negeri yang mencakup transaksi investasi portofolio, pinjaman luar negeri oleh perbankan, dan investasi langsung asing, termasuk transaksi melalui bank mitra. BI juga memberikan insentif untuk transaksi Local Currency Transaction dengan negara mitra guna mendorong diversifikasi transaksi valuta asing. Sejak diberlakukan pada Juni 2026, kebijakan insentif tersebut disebut telah mendorong transaksi lindung nilai di pasar domestik sekitar US$15,67 miliar hingga 15 Desember 2026. Terpisah dari itu, bahan lain menyebut BI telah menyusun simulasi terkait potensi dampak penyesuaian harga BBM bersubsidi pada 2027, yang diawali penelaahan bobot Survei Biaya Hidup untuk Pertalite dan solar subsidi. Bahan-bahan tersebut tidak memuat keputusan kenaikan bunga acuan ke 6,25%."
       ],
       "explain": [
         {
-          "q": "Siapa Adly Fairuz berdasarkan latar belakang yang tersedia?",
-          "a": "Adly Fairuz disebut sebagai pemeran dan penyanyi Indonesia keturunan Sunda dengan nama lengkap Ahmad Adly Fayruz.",
+          "q": "Apa itu Bank Indonesia?",
+          "a": "Bank Indonesia adalah bank sentral Republik Indonesia sesuai Pasal 23D UUD 1945 dan UU Nomor 23 Tahun 1999. Sebelum sahamnya dibeli pemerintah, bank ini berasal dari De Javasche Bank N.V.",
           "source": {
             "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/Adly_Fairuz"
+            "url": "https://id.wikipedia.org/wiki/Bank_Indonesia"
           }
         },
         {
-          "q": "Apa yang diungkapkan BNN dalam latar pemberitaan ini?",
-          "a": "BNN mengungkap dugaan suap Rp10 miliar untuk menghapus status buronan bandar narkoba Faturahman, dan aktor Adly Fairuz ditetapkan sebagai tersangka.",
+          "q": "Apa itu rupiah?",
+          "a": "Rupiah adalah mata uang resmi Indonesia yang diterbitkan dan dikendalikan Bank Indonesia. Namanya berasal dari kata Sanskerta rupyakam yang berarti perak.",
           "source": {
-            "outlet": "cnnindonesia.com",
-            "url": "https://www.cnnindonesia.com/nasional/20261216131045-12-1439528/bandar-bad-boy-rela-4-kali-cicil-rp10-m-ke-adly-fairuz-demi-hapus-dpo"
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Rupiah"
           }
         }
       ],
-      "action": "Ikuti terus keterangan resmi BNN dan tunggu konfirmasi mengenai status DPO Faturahman serta langkah hukum berikutnya.",
+      "action": "Periksa pengumuman resmi Bank Indonesia untuk memastikan level bunga acuan terbaru.",
       "image": {
-        "url": "assets/16a5f79d64.webp",
+        "url": "assets/01bf8342e7.webp",
         "credit": "cnnindonesia.com",
-        "alt": "BNN Sebut Adly Fairuz Terima Cicilan Rp10 Miliar untuk Hapus DPO"
+        "alt": "Kenaikan 6,25% Tak Disebut di Bahan, BI Proyeksikan Rupiah Menguat"
       },
       "sources": [
         {
-          "outlet": "cnnindonesia.com",
-          "url": "https://www.cnnindonesia.com/nasional/20261216131045-12-1439528/bandar-bad-boy-rela-4-kali-cicil-rp10-m-ke-adly-fairuz-demi-hapus-dpo",
-          "published_at": "2026-12-16T13:35:39+07:00",
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/bi-simulasikan-dampak-kenaikan-harga-bbm-subsidi-ke-inflasi-ieUY",
+          "published_at": "2026-12-16T19:00:00+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261216173935-78-1439655/bi-pede-rupiah-bisa-bangkit-meski-sempat-lesu-ke-rp18415",
+          "published_at": "2026-12-16T18:17:47+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
           "outlet": "sindonews.com",
-          "url": "https://nasional.sindonews.com/read/1784263/13/bandar-narkoba-bad-boy-cicil-uang-rp10-miliar-sebanyak-4-kali-ke-adly-fairuz-buat-hilangkan-status-dpo-1797469956",
-          "published_at": "2026-12-17T09:01:22+07:00",
+          "url": "https://ekbis.sindonews.com/read/1784205/33/bi-siapkan-simulasi-dampak-kenaikan-harga-bbm-subsidi-pertalite-dan-solar-di-2027-1797437531",
+          "published_at": "2026-12-16T23:57:44+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
-          "outlet": "detik.com",
-          "url": "https://news.detik.com/berita/d-8801608/adly-fairuz-dapat-jatah-rp-800-juta-untuk-hapus-status-dpo-kartel-maboy",
-          "published_at": "2026-12-17T06:15:15+07:00",
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261216082539-8-794595/video-ekonom-proyeksi-bi-rate-bisa-naik-ke-6-65-pada-2027",
+          "published_at": "2026-12-16T12:20:04+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
-        },
-        {
-          "outlet": "okezone.com",
-          "url": "https://news.okezone.com/read/2026/12/16/337/3260304/bnn-tegaskan-adly-fairuz-dan-bandar-narkoba-bad-boy-tidak-tinggal-bareng",
-          "published_at": "2026-12-16T17:55:26+07:00",
-          "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         }
       ],
       "place": "nasional",
-      "revision": 2,
+      "revision": 3,
       "first_seen": "2026-12-17",
       "previous_edition": "2026-12-16",
       "changes": [],
       "frames": [
         {
           "outlet": "sindonews.com",
-          "title": "Bandar Narkoba Bad Boy Cicil Uang Rp10 Miliar sebanyak 4 Kali ke Adly Fairuz Buat Hilangkan Status DPO",
-          "url": "https://nasional.sindonews.com/read/1784263/13/bandar-narkoba-bad-boy-cicil-uang-rp10-miliar-sebanyak-4-kali-ke-adly-fairuz-buat-hilangkan-status-dpo-1797469956",
-          "at": "2026-12-17T09:01:22+07:00",
+          "title": "BI Siapkan Simulasi Dampak Kenaikan Harga BBM Subsidi Pertalite dan Solar di 2027",
+          "url": "https://ekbis.sindonews.com/read/1784205/33/bi-siapkan-simulasi-dampak-kenaikan-harga-bbm-subsidi-pertalite-dan-solar-di-2027-1797437531",
+          "at": "2026-12-16T23:57:44+07:00",
           "owner": "MNC",
-          "media": 2
+          "media": 1
         },
         {
-          "outlet": "detik.com",
-          "title": "Adly Fairuz Dapat Jatah Rp 800 Juta untuk Hapus Status DPO Kartel Maboy",
-          "url": "https://news.detik.com/berita/d-8801608/adly-fairuz-dapat-jatah-rp-800-juta-untuk-hapus-status-dpo-kartel-maboy",
-          "at": "2026-12-17T06:15:15+07:00",
+          "outlet": "tirto.id",
+          "title": "BI Simulasikan Dampak Kenaikan Harga BBM Subsidi ke Inflasi",
+          "url": "https://tirto.id/bi-simulasikan-dampak-kenaikan-harga-bbm-subsidi-ke-inflasi-ieUY",
+          "at": "2026-12-16T19:00:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "BI Pede Rupiah Bisa Bangkit Meski Sempat Lesu ke Rp18.415",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261216173935-78-1439655/bi-pede-rupiah-bisa-bangkit-meski-sempat-lesu-ke-rp18415",
+          "at": "2026-12-16T18:17:47+07:00",
           "owner": "CT Corp",
           "media": 2
         }
       ]
     },
     {
-      "id": "c4",
+      "id": "c5",
       "type": "news",
       "topic_id": "t_puan_terima_ketua_npc_china_se_6231",
-      "angle": "Puan Maharani dan Zhao Leji Sepakati Pertukaran Informasi Legislasi",
+      "angle": "Puan menerima Ketua NPC China dan menyerahkan sosok Mentan baru ke Prabowo",
       "kicker": "Nasional",
-      "title": "Puan Maharani dan Zhao Leji Sepakati Pertukaran Informasi Legislasi",
+      "title": "Puan Terima Ketua NPC China",
       "status": "sebagian",
       "truth": {
-        "claim": "Ketua DPR RI Puan Maharani menerima kunjungan Ketua NPC Tiongkok Zhao Leji dan menyepakati kerja sama legislasi serta pertukaran informasi antarparlemen.",
+        "claim": "Puan menerima Ketua NPC China dan menyerahkan sosok Mentan baru ke Prabowo",
         "status": "sebagian",
         "confidence": 0.83,
         "band": "kemungkinan_besar",
@@ -367,17 +488,16 @@
         },
         "gaps": [],
         "would_change_if": null,
-        "assessed_at": "2026-12-17T09:23:04+07:00"
+        "assessed_at": "2026-12-17T09:42:58+07:00"
       },
       "body": [
-        "Ketua DPR RI Puan Maharani menerima kunjungan Ketua NPC Tiongkok Zhao Leji. Dalam pertemuan itu keduanya sepakat menjalin kerja sama legislasi dan pertukaran informasi antarparlemen untuk mempererat hubungan Indonesia dan Tiongkok. Pertemuan tersebut disebut sebagai tindak lanjut atas kesepakatan Prabowo-Xi Jinping. Namun, waktu dan tempat pertemuan tidak dirinci dalam pemberitaan yang tersedia.",
-        "Kerja sama ini menempatkan DPR sebagai salah satu jalur diplomasi, bukan sekadar pembuat undang-undang. Sebagai lembaga legislatif, DPR memiliki kewenangan membentuk undang-undang dan mengawasi pemerintah, sehingga kesepahaman dengan parlemen negara lain membuka akses informasi dan pengalaman dalam menyusun regulasi. Bagi publik, pertukaran informasi antarparlemen menjadi cara agar kebijakan yang dibahas DPR tidak berjalan tanpa pembanding. Pertemuan ini menunjukkan hubungan kedua negara tidak hanya dibangun lewat jalur pemerintah, tetapi juga lewat parlemen.",
-        "Yang belum jelas, rincian pelaksanaan kerja sama ini belum diungkap. Pemberitaan tidak menjelaskan bentuk konkret pertukaran informasi, lingkup legislasi yang dibahas, mekanisme pengawasan, maupun jadwal tindak lanjut setelah pertemuan. Publik juga belum memperoleh keterangan apakah hasil kesepahaman dituangkan dalam dokumen resmi atau cukup berupa komitmen lisan. Karena itu, langkah berikutnya yang perlu ditunggu adalah penjelasan resmi DPR mengenai isi dan bentuk nyata kerja sama tersebut."
+        "Ketua DPR Puan Maharani bertemu Zhao Leji dari China. Mereka sepakat untuk kerja sama legislasi dan pertukaran informasi demi mempererat hubungan kedua negara.",
+        "Ketua DPR Puan Maharani merespons pemeriksaan lima orang lingkar Istana terkait kasus dugaan makar, menyerahkan proses hukum kepada polisi."
       ],
       "explain": [
         {
           "q": "Siapa Puan Maharani?",
-          "a": "Puan Maharani adalah Ketua DPR RI periode 2024–2029, politikus PDI-P, dan putri Megawati Soekarnoputri. Sebagai ketua, ia berperan menentukan apakah usulan masuk agenda paripurna.",
+          "a": "Ketua DPR RI periode 2024–2029, politikus PDI-P, dan putri Megawati Soekarnoputri. Sebagai ketua, ia menentukan apakah usulan masuk agenda paripurna.",
           "source": {
             "outlet": "DPR RI",
             "url": "https://www.dpr.go.id/"
@@ -385,26 +505,18 @@
         },
         {
           "q": "Apa itu DPR?",
-          "a": "DPR adalah Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "a": "Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
           "source": {
             "outlet": "DPR RI",
             "url": "https://www.dpr.go.id/"
           }
-        },
-        {
-          "q": "Bagaimana kedudukan DPR dalam sistem ketatanegaraan?",
-          "a": "DPR adalah salah satu lembaga tinggi negara yang terdiri atas anggota partai politik hasil pemilihan umum lima tahunan. Bersama Dewan Perwakilan Daerah, DPR membentuk Majelis Permusyawaratan Rakyat.",
-          "source": {
-            "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
-          }
         }
       ],
-      "action": "Pantau penjelasan resmi DPR soal rincian kerja sama legislasi dengan parlemen Tiongkok, lalu sampaikan pertanyaanmu kepada wakil rakyat di DPR.",
+      "action": "Cek dokumen atau rilis resminya sebelum menyebarkan.",
       "image": {
         "url": "assets/bc3552c5c0.webp",
         "credit": "detik.com",
-        "alt": "Puan Maharani dan Zhao Leji Sepakati Pertukaran Informasi Legislasi"
+        "alt": "Puan Terima Ketua NPC China"
       },
       "sources": [
         {
@@ -412,32 +524,32 @@
           "url": "https://news.detik.com/berita/d-8801350/puan-terima-ketua-npc-china-sepakati-pertukaran-informasi-antarparlemen",
           "published_at": "2026-12-16T19:51:32+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
           "outlet": "liputan6.com",
           "url": "https://www.liputan6.com/news/read/8355576/puan-bahas-tindak-lanjut-kesepakatan-prabowo-xi-dengan-parlemen-china",
           "published_at": "2026-12-16T23:16:14+07:00",
           "tier": 3,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
           "outlet": "antaranews.com",
           "url": "https://www.antaranews.com/video/5924747/puan-minta-jalur-mudik-dan-stok-pangan-disiapkan-jelang-nataru",
           "published_at": "2026-12-16T23:10:52+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
           "outlet": "kumparan.com",
           "url": "https://kumparan.com/kumparannews/puan-soal-amran-ke-papua-sejak-beliau-dilantik-memang-sudah-berkomitmen-28mKUMxztag",
           "published_at": "2026-12-17T02:14:45+07:00",
           "tier": 3,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         }
       ],
       "place": "nasional",
-      "revision": 2,
+      "revision": 3,
       "first_seen": "2026-12-17",
       "previous_edition": "2026-12-16",
       "changes": [],
@@ -477,242 +589,200 @@
       ]
     },
     {
-      "id": "c5",
+      "id": "c6",
       "type": "news",
-      "topic_id": "t_perbanas_proyeksi_bi_rate_temb_d82c",
-      "angle": "Ekonom proyeksi BI Rate 6–6,5% pada 2027; BI fokus jaga rupiah dan insentif kredit.",
-      "kicker": "Ekonomi",
-      "title": "Ekonom Proyeksi BI Rate 6–6,5 Persen pada 2027, BI Jaga Rupiah",
+      "topic_id": "t_bappenas_soroti_pembangunan_da_c53a",
+      "angle": "Kepala Bappenas soroti krisis iklim dan nilai tambah mobil nasional",
+      "kicker": "Nasional",
+      "title": "Bappenas Paparkan Konsep Peta Jalan Mobil Nasional, Soroti Iklim",
       "status": "sebagian",
       "truth": {
-        "claim": "Ekonom memperkirakan BI Rate naik ke 6–6,5 persen pada 2027, sementara Bank Indonesia memperpanjang kebijakan kartu kredit dan tarif SKNBI hingga 30 Juni 2027.",
+        "claim": "Kepala Bappenas Rachmat Pambudy membuka acara penyampaian konsep peta jalan pengembangan ekosistem industri mobil nasional pada 15 Desember 2026 dan memaparkan ",
         "status": "sebagian",
-        "confidence": 0.77,
-        "band": "kemungkinan_besar",
+        "confidence": 0.65,
+        "band": "belum_pasti",
         "basis": {
-          "strongest": "two_independent_tier2",
+          "strongest": "one_tier2",
           "primary": 0,
-          "tier2": 3,
+          "tier2": 1,
           "independent_outlets": 2,
           "independent_owners": 2,
           "contradicting": 0
         },
         "gaps": [],
         "would_change_if": null,
-        "assessed_at": "2026-12-17T09:23:04+07:00"
+        "assessed_at": "2026-12-17T09:42:58+07:00"
       },
       "body": [
-        "Ekonom memperkirakan suku bunga acuan Bank Indonesia bisa naik ke kisaran 6 persen hingga 6,5 persen pada 2027. Namun untuk rapat Desember, Bank Indonesia diperkirakan masih menahan suku bunga. Level BI Rate terbaru pada Desember belum dirinci dalam bahan yang tersedia; topik edisi ini menyebut angka 6,25 persen, tetapi artikel yang dikutip tidak memuat rincian hasil Rapat Dewan Gubernur Desember. Bank Indonesia menilai posisi rupiah saat ini sudah undervalued atau melampaui nilai wajar dan memperkirakan mata uang Garuda kembali menguat.",
-        "Alasan ekonom memperkirakan kenaikan ke 6–6,5 persen tidak dijelaskan secara rinci dalam bahan yang ada. Konteks yang tersedia datang dari Gubernur Bank Indonesia Destry Damayanti, yang mengatakan tekanan terhadap rupiah dipicu tingginya ketidakpastian global akibat arah kebijakan suku bunga Amerika Serikat serta berlanjutnya sentimen investor di pasar saham domestik. Menurut BI, rupiah diperkirakan menguat dengan dukungan komitmen bank sentral, imbal hasil yang menarik, inflasi yang terkendali dalam sasaran, dan prospek perekonomian domestik yang tetap baik.",
-        "Untuk memperkuat stabilitas rupiah, Bank Indonesia akan mengoptimalkan berbagai instrumen moneter, termasuk intervensi di pasar valuta asing melalui transaksi Non-Deliverable Forward di pasar luar negeri serta transaksi spot dan Domestic Non-Deliverable Forward di pasar domestik. Bank sentral juga menyiapkan fasilitas pembelian valuta asing tanpa kewajiban penyediaan dokumen underlying bagi eksportir yang memenuhi kriteria, dengan target implementasi Februari 2027. Selain itu, BI mengoptimalkan insentif untuk swap lindung nilai konvensional dan DNDF lindung nilai kepada BI, serta insentif transaksi Local Currency Transaction dengan negara mitra. Sejak Juni 2026 hingga 15 Desember 2026, insentif tersebut mendorong transaksi lindung nilai di pasar domestik sekitar US$15,67 miliar.",
-        "Bahan yang tersedia tidak merinci bagaimana kenaikan BI Rate berdampak langsung terhadap kredit dan cicilan masyarakat. Yang tercatat adalah perpanjangan kebijakan kartu kredit dan tarif Sistem Kliring Nasional Bank Indonesia sampai 30 Juni 2027. Untuk kartu kredit, batas minimum pembayaran oleh pemegang kartu tetap 5 persen dari total tagihan, sementara denda keterlambatan maksimal 1 persen dari total tagihan dan tidak boleh melebihi Rp100 ribu. Untuk transaksi SKNBI, tarif dari BI kepada bank ditetapkan Rp1 dan tarif yang dikenakan bank kepada nasabah maksimal Rp2.900. Catatan latar dari OJK menyebut perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha.",
-        "Bank Indonesia juga menyatakan telah menyusun sejumlah simulasi terkait potensi dampak penyesuaian harga BBM bersubsidi pada 2027, tetapi rincian simulasi dan kaitannya dengan proyeksi suku bunga belum dijelaskan dalam bahan. Respons Bank Indonesia atas proyeksi ekonom tersebut juga belum dinyatakan secara khusus; langkah yang tampak adalah menjaga pasokan valuta asing, memperkuat lindung nilai, dan memperpanjang insentif sistem pembayaran. Belum ada keterangan lebih lanjut dalam bahan."
+        "Menteri Perencanaan Pembangunan Nasional/Kepala Bappenas Rachmat Pambudy membuka acara Penyampaian Konsep Peta Jalan Pengembangan Ekosistem Industri Mobil Nasional di Kementerian PPN/Bappenas, Jakarta, Selasa (15/12/2026). Dalam kesempatan itu ia menilai krisis iklim perlu menjadi pertimbangan utama pembangunan nasional. Ia juga memaparkan empat harapan bagi program mobil nasional: kepemilikan hak kekayaan intelektual dari mesin hingga desain industri; kemandirian rekayasa yang bertahap menjadi bagian kemampuan engineering nasional; peningkatan nilai tambah; serta tanggung jawab atas seluruh siklus produk, termasuk pengawasan agar produk unggul di tingkat nasional dan global.",
+        "Untuk nilai tambah, Rachmat menyebut mobil nasional dapat diproduksi lewat fasilitas milik sendiri maupun skema contract manufacturing, dengan syarat kandungan komponen dalam negeri memenuhi standar yang ditetapkan. Ia meminta peta jalan memuat sejarah panjang upaya membangun mobil nasional, termasuk gagasan Menteri Perindustrian Hartarto dan Menteri Muda Urusan Peningkatan Penggunaan Produksi Dalam Negeri Ginandjar Kartasasmita pada 1985. Keduanya duduk di Kabinet Pembangunan IV (1983–1988). Menurut Rachmat, cita-cita itu tidak kandas, melainkan naik turun, dan dilanjutkan Presiden Prabowo Subianto sejak menjabat Menteri Pertahanan. Prabowo memakai mobil Maung Garuda buatan Pindad seusai dilantik sebagai presiden pada 20 Oktober 2024.",
+        "Dalam forum yang sama, Wakil Menteri Perindustrian Faisol Riza mengatakan produksi massal model pertama pada 2028 akan memanfaatkan ekosistem perakitan dan komponen yang sudah ada. Direktur Jenderal ILMATE Kementerian Perindustrian Setia Diarta menyebut PT Pindad (Persero) akan mencoba memproduksi secara penuh, lalu membandingkannya dengan Proton dari Malaysia yang pada awalnya membeli lisensi teknologi. Rachmat meminta Plt. Deputi Bidang Ekonomi dan Transformasi Digital Bappenas Maliki menyusun peta jalan lengkap, mencakup sejarah otomotif nasional dari para pendiri bangsa, insinyur, hingga tokoh yang menurutnya memiliki visi jangka panjang membangun industri otomotif sendiri.",
+        "Rachmat menegaskan peta jalan itu tidak statis, melainkan dinamis. Menurutnya, mobil nasional harus dimaknai melampaui penciptaan merek: sebagai instrumen peningkatan kapasitas industri untuk membangun kedaulatan rekayasa, rantai pasok komponen dalam negeri, dan sumber daya manusia berkeahlian tinggi. Namun, bahan yang tersedia belum menjelaskan rincian peta jalan, target produksi, besaran investasi, standar kandungan komponen dalam negeri, maupun nama pelaksana proyek. Status persetujuan dan jadwal pengumuman konsep itu juga belum jelas. Langkah berikutnya yang tercatat adalah penyusunan peta jalan lengkap, termasuk sejarah otomotif nasional yang diminta Rachmat."
       ],
       "explain": [
         {
-          "q": "Apa itu Bank Indonesia dan apa dasar hukumnya?",
-          "a": "Bank Indonesia adalah bank sentral Republik Indonesia berdasarkan Pasal 23D UUD 1945 dan Undang-Undang Nomor 23 Tahun 1999 tentang Bank Indonesia.",
+          "q": "Apa kedudukan Bappenas dan kepada siapa lembaga itu bertanggung jawab?",
+          "a": "Bappenas adalah kementerian/badan yang berada di bawah dan bertanggung jawab kepada Presiden.",
           "source": {
             "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/Bank_Indonesia"
+            "url": "https://id.wikipedia.org/wiki/Kementerian_Perencanaan_Pembangunan_Nasional%2FBadan_Perencanaan_Pembangunan_Nasional_Republik_Indonesia"
           }
         },
         {
-          "q": "Mengapa perubahan suku bunga penting bagi rumah tangga dan pelaku usaha?",
-          "a": "Perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha; angka awalnya juga bisa direvisi setelah data lengkap masuk.",
+          "q": "Mengapa krisis iklim dinilai perlu menjadi pertimbangan utama pembangunan nasional?",
+          "a": "Bahan hanya memuat penilaian Rachmat Pambudy bahwa krisis iklim perlu menjadi pertimbangan utama; alasan rincinya belum dijelaskan.",
           "source": {
-            "outlet": "OJK",
-            "url": "https://www.ojk.go.id/"
-          }
-        },
-        {
-          "q": "Apa yang dimaksud dengan batas harga jual BBM bersubsidi?",
-          "a": "Batas harga jual bahan bakar bersubsidi ditetapkan pemerintah; penjualan di atas batas itu melanggar aturan dan bisa dikenai sanksi.",
-          "source": {
-            "outlet": "ESDM",
-            "url": "https://www.esdm.go.id/"
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8355552/pembangunan-nasional-harus-perhatikan-krisis-iklim"
           }
         }
       ],
-      "action": "Pantau pengumuman suku bunga Bank Indonesia dan perhatikan dampaknya pada cicilan serta daya beli rumah tangga.",
+      "action": "Ikuti keterangan resmi Bappenas dan Kementerian Perindustrian untuk mengetahui rincian peta jalan mobil nasional.",
       "image": {
-        "url": "assets/424f6ef6b4.webp",
-        "credit": "cnbcindonesia.com",
-        "alt": "Ekonom Proyeksi BI Rate 6–6,5 Persen pada 2027, BI Jaga Rupiah"
+        "url": "assets/70cba36b44.webp",
+        "credit": "republika.co.id",
+        "alt": "Bappenas Paparkan Konsep Peta Jalan Mobil Nasional, Soroti Iklim"
       },
       "sources": [
         {
-          "outlet": "cnbcindonesia.com",
-          "url": "https://www.cnbcindonesia.com/news/20261216082539-8-794595/video-ekonom-proyeksi-bi-rate-bisa-naik-ke-6-65-pada-2027",
-          "published_at": "2026-12-16T12:20:04+07:00",
+          "outlet": "republika.co.id",
+          "url": "https://ekonomi.republika.co.id/berita/tq64c2475/kepala-bappenas-nilai-tambah-mobil-nasional-bisa-lewat-contract-manufacturing",
+          "published_at": "2026-12-17T09:31:14+07:00",
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         },
         {
-          "outlet": "cnnindonesia.com",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261216173935-78-1439655/bi-pede-rupiah-bisa-bangkit-meski-sempat-lesu-ke-rp18415",
-          "published_at": "2026-12-16T18:17:47+07:00",
-          "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
-        },
-        {
-          "outlet": "sindonews.com",
-          "url": "https://ekbis.sindonews.com/read/1784205/33/bi-siapkan-simulasi-dampak-kenaikan-harga-bbm-subsidi-pertalite-dan-solar-di-2027-1797437531",
-          "published_at": "2026-12-16T23:57:44+07:00",
-          "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8355552/pembangunan-nasional-harus-perhatikan-krisis-iklim",
+          "published_at": "2026-12-16T21:52:53+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         }
       ],
       "place": "nasional",
-      "revision": 2,
+      "revision": 1,
       "first_seen": "2026-12-17",
-      "previous_edition": "2026-12-16",
+      "previous_edition": null,
       "changes": [],
       "frames": [
         {
-          "outlet": "sindonews.com",
-          "title": "BI Siapkan Simulasi Dampak Kenaikan Harga BBM Subsidi Pertalite dan Solar di 2027",
-          "url": "https://ekbis.sindonews.com/read/1784205/33/bi-siapkan-simulasi-dampak-kenaikan-harga-bbm-subsidi-pertalite-dan-solar-di-2027-1797437531",
-          "at": "2026-12-16T23:57:44+07:00",
-          "owner": "MNC",
-          "media": 1
-        },
-        {
-          "outlet": "cnnindonesia.com",
-          "title": "BI Pede Rupiah Bisa Bangkit Meski Sempat Lesu ke Rp18.415",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261216173935-78-1439655/bi-pede-rupiah-bisa-bangkit-meski-sempat-lesu-ke-rp18415",
-          "at": "2026-12-16T18:17:47+07:00",
-          "owner": "CT Corp",
-          "media": 2
-        }
-      ]
-    },
-    {
-      "id": "c6",
-      "type": "news",
-      "topic_id": "t_fifa_siapkan_6_4_miliar_dolar_4d12",
-      "angle": "Dana 6,4 miliar dolar AS terbagi dua program untuk pengembangan sepak bola hingga 2030.",
-      "kicker": "Olahraga",
-      "title": "FIFA Siapkan 6,4 Miliar Dolar AS untuk Sepak Bola hingga 2030",
-      "status": "sebagian",
-      "truth": {
-        "claim": "Dewan FIFA menyetujui dana pengembangan sepak bola 6,4 miliar dolar AS hingga 2030, terdiri atas FIFA Forward 4.0 senilai 2,7 miliar dolar AS dan FIFA Surplus S",
-        "status": "sebagian",
-        "confidence": 0.8,
-        "band": "kemungkinan_besar",
-        "basis": {
-          "strongest": "two_independent_tier2",
-          "primary": 0,
-          "tier2": 3,
-          "independent_outlets": 3,
-          "independent_owners": 3,
-          "contradicting": 0
-        },
-        "gaps": [],
-        "would_change_if": null,
-        "assessed_at": "2026-12-17T09:23:04+07:00"
-      },
-      "body": [
-        "Federasi Sepak Bola Internasional (FIFA) menyiapkan dana 6,4 miliar dolar AS untuk pengembangan sepak bola dunia hingga akhir 2030. Keputusan itu disetujui dalam pertemuan Dewan FIFA di Doha, Qatar, pada Rabu (16/12), berdasarkan laman resmi FIFA yang dikutip Antara. Dalam pertemuan yang sama, Dewan FIFA juga menyetujui Program Solidaritas Piala Dunia Antarklub 2025 senilai 250 juta dolar AS. Presiden FIFA Gianni Infantino menyebut FIFA Forward sebagai kisah sukses besar yang membantu menjadikan sepak bola mendunia dan menciptakan persaingan lebih seimbang melalui dukungan finansial sejak diluncurkan pada 2016.",
-        "Dana pengembangan itu terdiri atas dua program. FIFA Forward 4.0 berlaku mulai 1 Januari 2027 dengan total pendanaan 2,7 miliar dolar AS, dan setiap asosiasi anggota FIFA mendapat alokasi 10 juta dolar AS. Sementara itu, FIFA Surplus Solidarity Programme memiliki total alokasi 3,7 miliar dolar AS untuk asosiasi anggota, konfederasi, asosiasi regional, serta pemangku kepentingan lainnya. Infantino menyebut dukungan finansial bagi setiap asosiasi anggota melalui kedua program itu akan mencapai 25 juta dolar AS pada periode 2027-2030. Kedua program memprioritaskan pengembangan sepak bola putri dan pembangunan infrastruktur, dengan penyaluran yang harus memenuhi persyaratan tata kelola dan kepatuhan FIFA.",
-        "Untuk klub, Dewan FIFA menyetujui dana solidaritas Piala Dunia Antarklub 2025 sebesar 250 juta dolar AS. Konfederasi Sepak Bola Asia (AFC), Konfederasi Sepak Bola Afrika (CAF), Concacaf, dan CONMEBOL masing-masing memperoleh 30 juta dolar AS, sedangkan Konfederasi Sepak Bola Oseania (OFC) mendapat 5 juta dolar AS. Sisa 125 juta dolar AS didistribusikan kepada klub-klub Eropa berdasarkan kesepakatan antara FIFA dan Asosiasi Klub Sepak Bola Eropa (EFC). FIFA menyebut lebih dari 650 klub dari 55 asosiasi anggota di Eropa akan menerima dana itu pada kuartal pertama 2027.",
-        "Dalam pertemuan yang sama, Dewan FIFA juga menetapkan format dan kuota kualifikasi Piala Dunia 2030. Turnamen akan diikuti 48 negara, dengan 46 tiket kelolosan langsung dan dua tiket melalui playoff antarkonfederasi. Enam negara lolos otomatis sebagai tuan rumah, yaitu Maroko, Portugal, dan Spanyol sebagai tuan rumah utama, serta Argentina, Paraguay, dan Uruguay sebagai tuan rumah pertandingan perayaan satu abad. UEFA mendapatkan kuota terbesar dengan 16 tiket langsung, diikuti CAF sembilan tiket, AFC delapan tiket, Concacaf dan CONMEBOL masing-masing enam tiket, serta OFC satu tiket.",
-        "Jalur playoff antarkonfederasi pada 2030 diikuti delapan tim, bertambah dari enam tim pada 2026. CAF dan CONMEBOL masing-masing mendapat dua tempat, sedangkan AFC, Concacaf, OFC, dan UEFA masing-masing satu tempat. Pertandingan dijadwalkan terpusat pada kalender internasional FIFA Maret 2030 dan dibagi ke dua jalur, masing-masing berisi dua semifinal dan satu final; dua pemenang final lolos ke putaran final. Penentuan jalur memakai peringkat dunia FIFA terbaru, dan peringkat FIFA juga menggantikan undian sebagai kriteria terakhir bila ada tim dengan catatan sama di fase grup. Detail yang belum jelas: mekanisme distribusi dana bagi klub di luar Eropa masih dibahas FIFA bersama konfederasi dan pemangku kepentingan terkait, sedangkan rincian persyaratan tata kelola dan kepatuhan belum diuraikan. Langkah berikutnya adalah mulai berlakunya FIFA Forward 4.0 pada 1 Januari 2027 dan penyaluran dana klub Eropa pada kuartal pertama 2027."
-      ],
-      "explain": [
-        {
-          "q": "Apa itu FIFA?",
-          "a": "FIFA adalah badan pengendali internasional sepak bola yang bermarkas di Zurich dan memiliki 211 anggota asosiasi.",
-          "source": {
-            "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/FIFA"
-          }
-        },
-        {
-          "q": "Berapa banyak asosiasi anggota FIFA dan di mana kantor pusatnya?",
-          "a": "FIFA memiliki 211 anggota asosiasi dan berpusat di Zurich.",
-          "source": {
-            "outlet": "Wikipedia",
-            "url": "https://id.wikipedia.org/wiki/FIFA"
-          }
-        }
-      ],
-      "action": "Ikuti rincian penyaluran dana FIFA Forward 4.0 dan program solidaritas klub menjelang realisasi kuartal pertama 2027.",
-      "image": {
-        "url": "assets/c0e5371d10.webp",
-        "credit": "antaranews.com",
-        "alt": "FIFA Siapkan 6,4 Miliar Dolar AS untuk Sepak Bola hingga 2030"
-      },
-      "sources": [
-        {
-          "outlet": "antaranews.com",
-          "url": "https://www.antaranews.com/berita/5924840/fifa-siapkan-64-miliar-dolar-as-untuk-pengembangan-sepak-bola-dunia",
-          "published_at": "2026-12-17T01:15:13+07:00",
-          "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
-        },
-        {
           "outlet": "republika.co.id",
-          "url": "https://news.republika.co.id/berita/tq5k5k2630000/fifa-resmi-tetapkan-format-kualifikasi-dan-kuota-piala-dunia-2030",
-          "published_at": "2026-12-17T02:15:20+07:00",
-          "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
-        },
-        {
-          "outlet": "harianjogja.com",
-          "url": "https://sport.harianjogja.com/r-1282880/fifa-tetapkan-kuota-piala-dunia-2030-asia-dapat-8-tiket-langsung",
-          "published_at": "2026-12-17T08:17:19+07:00",
-          "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
-        }
-      ],
-      "place": "nasional",
-      "revision": 2,
-      "first_seen": "2026-12-17",
-      "previous_edition": "2026-12-16",
-      "changes": [],
-      "frames": [
-        {
-          "outlet": "harianjogja.com",
-          "title": "FIFA Tetapkan Kuota Piala Dunia 2030, Asia Dapat 8 Tiket Langsung",
-          "url": "https://sport.harianjogja.com/r-1282880/fifa-tetapkan-kuota-piala-dunia-2030-asia-dapat-8-tiket-langsung",
-          "at": "2026-12-17T08:17:19+07:00",
-          "owner": "Bisnis Indonesia",
-          "media": 1
-        },
-        {
-          "outlet": "republika.co.id",
-          "title": "FIFA Resmi Tetapkan Format Kualifikasi dan Kuota Piala Dunia 2030",
-          "url": "https://news.republika.co.id/berita/tq5k5k2630000/fifa-resmi-tetapkan-format-kualifikasi-dan-kuota-piala-dunia-2030",
-          "at": "2026-12-17T02:15:20+07:00",
+          "title": "Kepala Bappenas: Nilai Tambah Mobil Nasional Bisa Lewat Contract Manufacturing",
+          "url": "https://ekonomi.republika.co.id/berita/tq64c2475/kepala-bappenas-nilai-tambah-mobil-nasional-bisa-lewat-contract-manufacturing",
+          "at": "2026-12-17T09:31:14+07:00",
           "owner": "Mahaka",
           "media": 1
         },
         {
-          "outlet": "antaranews.com",
-          "title": "FIFA siapkan 6,4 miliar dolar AS untuk pengembangan sepak bola dunia",
-          "url": "https://www.antaranews.com/berita/5924840/fifa-siapkan-64-miliar-dolar-as-untuk-pengembangan-sepak-bola-dunia",
-          "at": "2026-12-17T01:15:13+07:00",
-          "owner": "LKN Antara",
+          "outlet": "liputan6.com",
+          "title": "Pembangunan Nasional Harus Perhatikan Krisis Iklim",
+          "url": "https://www.liputan6.com/news/read/8355552/pembangunan-nasional-harus-perhatikan-krisis-iklim",
+          "at": "2026-12-16T21:52:53+07:00",
+          "owner": "Emtek",
           "media": 1
         }
       ]
     },
     {
       "id": "c7",
+      "type": "gap",
+      "topic_id": "t_gap_t_ky_dukung_sidang_terbuka_pembu_4cfc",
+      "angle": "Ramai di Detik · 2 artikel",
+      "kicker": "Yang luput",
+      "title": "Yang luput: KY Dukung Sidang Terbuka Pembunuhan Silva",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Topik ini ramai di luar media: Detik: 902 komentar.",
+        "Liputannya hanya 2 artikel dari 2 media. Peringkat amplifikasi 6, peringkat liputan 1 — selisih 5.",
+        "Angka sosial bukan sampel representatif publik Indonesia. Yang bisa disimpulkan: ada perhatian yang tidak sebanding dengan liputan, bukan bahwa klaimnya benar."
+      ],
+      "action": "Cari sumber primer sebelum menyimpulkan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8800981/ketua-ky-dukung-sidang-kasus-pembunuhan-silva-digelar-terbuka",
+          "published_at": "2026-12-16T16:32:57+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/16/337/3260314/ky-minta-sidang-kasus-pembunuhan-silva-hingga-vonis-digelar-terbuka",
+          "published_at": "2026-12-16T23:00:12+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-17T09:42:58+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-17",
+      "previous_edition": null,
+      "changes": [],
+      "social": {
+        "reddit_score": null,
+        "reddit_comments": null,
+        "detik_comments": 902,
+        "trend_interest": null,
+        "tiktok_delta": null
+      },
+      "coverage": {
+        "article_count": 2,
+        "outlets": [
+          "detik.com",
+          "okezone.com"
+        ]
+      },
+      "gap_rank": 5,
+      "absent_angle": "Ramai di Detik tetapi hanya 2 artikel dari 2 media.",
+      "first_detected": "2026-12-17T09:42:58+07:00",
+      "days_watched": 1,
+      "state": "luput",
+      "coverage_timeline": [
+        {
+          "at": "2026-12-16T16:32:57+07:00",
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8800981/ketua-ky-dukung-sidang-kasus-pembunuhan-silva-digelar-terbuka"
+        },
+        {
+          "at": "2026-12-16T23:00:12+07:00",
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/16/337/3260314/ky-minta-sidang-kasus-pembunuhan-silva-hingga-vonis-digelar-terbuka"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "okezone.com",
+          "title": "KY Minta Sidang Kasus Pembunuhan Silva hingga Vonis Digelar Terbuka",
+          "url": "https://news.okezone.com/read/2026/12/16/337/3260314/ky-minta-sidang-kasus-pembunuhan-silva-hingga-vonis-digelar-terbuka",
+          "at": "2026-12-16T23:00:12+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Ketua KY Dukung Sidang Kasus Pembunuhan Silva Digelar Terbuka",
+          "url": "https://news.detik.com/berita/d-8800981/ketua-ky-dukung-sidang-kasus-pembunuhan-silva-digelar-terbuka",
+          "at": "2026-12-16T16:32:57+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c8",
       "type": "hoax_roundup",
       "topic_id": "t_hoaks_2026_12_17",
       "angle": "3 pemeriksaan fakta hari ini",
       "kicker": "Kabar beredar",
-      "title": "Tiga Klaim Viral Dinyatakan Salah, Termasuk Video Demo Jakarta",
+      "title": "Yang beredar, dan yang sudah dibantah",
       "status": "dibantah",
       "truth": null,
       "body": [
-        "Hari ini, 17 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar dan menyatakan ketiganya salah. Klaim pertama adalah video yang disebut menunjukkan ribuan perantau meninggalkan Papua usai kerusuhan; faktanya video itu merekam momen mudik lebaran penumpang Kapal Motor Bukit Siguntang di Pelabuhan Nusantara Parepare pada 3 Maret 2026 dan tidak terkait kerusuhan di Papua. Klaim kedua, video aksi demo memanas di Jakarta, ternyata memperlihatkan demonstrasi di Belgrade, Serbia, yang tidak berhubungan dengan peristiwa di Jakarta. Klaim ketiga menyebut Singapura menyuap MSCI demi menjatuhkan IHSG; menurut pemeriksaan, tidak ada bukti valid bahwa MSCI akan dibubarkan akibat skandal penyuapan tersebut.",
-        "Pola yang terlihat dari dua klaim video hari ini adalah penggunaan rekaman dari peristiwa lain yang kemudian dikaitkan dengan situasi di Indonesia. Rekaman mudik di Parepare dipakai untuk menggambarkan kerusuhan di Papua, sedangkan rekaman demonstrasi di Belgrade dipakai untuk menggambarkan aksi demo di Jakarta. Sementara itu, klaim soal penyuapan MSCI tidak disertai bukti valid. Ketiga klaim diperiksa TurnBackHoax dan sama-sama diputus salah.",
-        "Pembaca sebaiknya tidak langsung membagikan video atau klaim semacam ini. Periksa lokasi, waktu, dan konteks asli rekaman, lalu bandingkan dengan hasil fact-check sebelum menyebarkannya."
+        "3 klaim diperiksa hari ini. Semuanya dari TurnBackHoax.",
+        "Rincian klaim, putusan, dan alasannya ada di daftar di bawah."
       ],
-      "action": "Periksa sumber, lokasi, dan konteks asli sebelum membagikan video atau klaim viral.",
+      "action": "Balas dengan tautan pemeriksaannya; jangan debat isinya.",
       "image": null,
       "sources": [
         {
@@ -720,7 +790,7 @@
           "url": "https://turnbackhoax.id/",
           "published_at": null,
           "tier": 2,
-          "accessed_at": "2026-12-17T09:23:04+07:00"
+          "accessed_at": "2026-12-17T09:42:58+07:00"
         }
       ],
       "revision": 1,
@@ -750,7 +820,7 @@
           "url": "https://turnbackhoax.id/articles/37731-salah-singapura-menyuap-msci-demi-jatuhkan-ihsg"
         }
       ],
-      "pattern": "Rekaman peristiwa di lokasi lain dikaitkan dengan situasi di Indonesia, sementara klaim lain disampaikan tanpa bukti valid."
+      "pattern": null
     }
   ]
 }
