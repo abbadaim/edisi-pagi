@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-18",
+  "scope": "nasional",
+  "published_at": "2026-12-18T05:45:55+07:00",
+  "coverage": {
+    "from": "2026-12-17T05:45:55+07:00",
+    "to": "2026-12-18T05:45:55+07:00"
+  },
+  "generated_at": "2026-12-18T05:45:55+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 1,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "deterministic",
+      "model": "glossary"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 3,
+  "truncated_reason": "Hanya 3 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_dpr_bahas_ruu_anak_dan_siber_7832",
+      "angle": "DPR gelar Paripurna soal RUU Cara Pidana Mati hingga RUU Aceh hari ini",
+      "kicker": "Kriminal",
+      "title": "DPR gelar Paripurna soal RUU Cara Pidana Mati hingga RUU Aceh hari",
+      "status": "sebagian",
+      "truth": {
+        "claim": "DPR gelar Paripurna soal RUU Cara Pidana Mati hingga RUU Aceh hari ini",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-18T05:45:55+07:00"
+      },
+      "body": [
+        "Dewan Perwakilan Rakyat Republik Indonesia (DPR RI) pada Kamis ini dijadwalkan menggelar Rapat Paripurna Ke-15 DPR RI...",
+        "DPR RI menggelar rapat paripurna ke-15 hari ini. Rapat membahas pengesahan sejumlah RUU termasuk RUU Tata Cara Pelaksanaan Pidana Mati"
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR?",
+          "a": "Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Hindari menyebar identitas korban atau tersangka.",
+      "image": {
+        "url": "assets/f533c5511b.webp",
+        "credit": "antaranews.com",
+        "alt": "DPR gelar Paripurna soal RUU Cara Pidana Mati hingga RUU Aceh hari"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5924969/dpr-gelar-paripurna-soal-ruu-cara-pidana-mati-hingga-ruu-aceh-hari-ini",
+          "published_at": "2026-12-17T08:40:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261217104001-32-1439925/paripurna-terakhir-2026-hari-ini-dpr-akan-sahkan-ruu-pidana-mati",
+          "published_at": "2026-12-17T10:49:10+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-jadi-uu-ieVU",
+          "published_at": "2026-12-17T11:29:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261217140413-4-795099/tok-rapat-paripurna-dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati",
+          "published_at": "2026-12-17T14:07:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8355727/revisi-uu-aceh-disahkan-dana-otsus-lanjut-hingga-20-tahun",
+          "published_at": "2026-12-17T11:34:36+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-08",
+      "previous_edition": "2026-12-17",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Tok! Rapat Paripurna DPR Sahkan RUU Tata Cara Pelaksanaan Pidana Mati",
+          "url": "https://www.cnbcindonesia.com/news/20261217140413-4-795099/tok-rapat-paripurna-dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati",
+          "at": "2026-12-17T14:07:44+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Revisi UU Aceh Disahkan, Dana Otsus Lanjut Hingga 20 Tahun",
+          "url": "https://www.liputan6.com/news/read/8355727/revisi-uu-aceh-disahkan-dana-otsus-lanjut-hingga-20-tahun",
+          "at": "2026-12-17T11:34:36+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "DPR Sahkan RUU Tata Cara Pelaksanaan Pidana Mati Jadi UU",
+          "url": "https://tirto.id/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-jadi-uu-ieVU",
+          "at": "2026-12-17T11:29:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "DPR gelar Paripurna soal RUU Cara Pidana Mati hingga RUU Aceh hari ini",
+          "url": "https://www.antaranews.com/berita/5924969/dpr-gelar-paripurna-soal-ruu-cara-pidana-mati-hingga-ruu-aceh-hari-ini",
+          "at": "2026-12-17T08:40:08+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_promo_kpr_spesial_hut_bri_ke_1_fec8",
+      "angle": "Promo KPR Spesial HUT BRI ke-131: Suku Bunga mulai 1,31% dan 'Reward'",
+      "kicker": "Nasional",
+      "title": "Promo KPR Spesial HUT BRI ke-131: Suku Bunga mulai 1,31% dan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Promo KPR Spesial HUT BRI ke-131: Suku Bunga mulai 1,31% dan 'Reward'",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-18T05:45:55+07:00"
+      },
+      "body": [
+        "Promo yang berlaku nasional pada 1-31 Desember 2026 ini memiliki dua skema bunga dalam SPPK, yaitu Fixed dan Floating serta bunga berjenjang",
+        "BRI menawarkan promo KPR spesial HUT ke-131 dengan suku bunga mulai 1,31% dan bebas biaya administrasi. Dapatkan reward hingga Rp15 juta untuk hunian baru."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dimaksud laba bersih bank?",
+          "a": "Selisih pendapatan bunga dan biaya operasional setelah pajak. Angka kuartalan dipakai pasar untuk menilai efisiensi dan kualitas kredit.",
+          "source": {
+            "outlet": "OJK",
+            "url": "https://www.ojk.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud kebijakan publik?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri. Dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Cek dokumen atau rilis resminya sebelum menyebarkan.",
+      "image": {
+        "url": "assets/d3e5d68b1f.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Promo KPR Spesial HUT BRI ke-131: Suku Bunga mulai 1,31% dan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261217114243-625-1439956/promo-kpr-spesial-hut-bri-ke-131-suku-bunga-mulai-131-dan-reward",
+          "published_at": "2026-12-17T12:11:13+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/promo-kpr-bri-hut-ke-131-bunga-mulai-131-dan-reward-rp15-juta-ieWp",
+          "published_at": "2026-12-17T14:13:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261217121721-4-795057/hut-ke-131-bri-tebar-promo-bunga-kpr-131-reward-hingga-rp15-juta",
+          "published_at": "2026-12-17T12:28:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-18",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Promo KPR BRI HUT ke-131, Bunga Mulai 1,31% dan Reward Rp15 Juta",
+          "url": "https://tirto.id/promo-kpr-bri-hut-ke-131-bunga-mulai-131-dan-reward-rp15-juta-ieWp",
+          "at": "2026-12-17T14:13:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "HUT ke-131, BRI Tebar Promo Bunga KPR 1,31% dan Reward Hingga Rp15 Juta",
+          "url": "https://www.cnbcindonesia.com/news/20261217121721-4-795057/hut-ke-131-bri-tebar-promo-bunga-kpr-131-reward-hingga-rp15-juta",
+          "at": "2026-12-17T12:28:44+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_18",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Yang beredar, dan yang sudah dibantah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "3 klaim diperiksa hari ini. Semuanya dari TurnBackHoax.",
+        "Rincian klaim, putusan, dan alasannya ada di daftar di bawah."
+      ],
+      "action": "Balas dengan tautan pemeriksaannya; jangan debat isinya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-18T05:45:55+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-18",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Seskab Teddy Tinggalkan Istana Awal Desember 2026",
+          "verdict": "salah",
+          "reason": "Klaim itu merupakan narasi yang ramai beredar pada Kamis (10/12/2026) dan dinyatakan sebagai informasi yang keliru.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37733-salah-seskab-teddy-tinggalkan-istana-awal-desember-2026"
+        },
+        {
+          "claim": "Foto Aktivitas Pertambangan di Taman Nasional Ujung Kulon",
+          "verdict": "salah",
+          "reason": "Klaim tambang di kawasan Taman Nasional Ujung Kulon merupakan narasi yang berulang kali beredar.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37735-salah-foto-aktivitas-pertambangan-di-taman-nasional-ujung-kulon"
+        },
+        {
+          "claim": "Video Ribuan Perantau Tinggalkan Papua Usai Kerusuhan",
+          "verdict": "salah",
+          "reason": "Akun Facebook “Sutri Ningsi” pada Senin (7/12/2026) membagikan video [ arsip ] yang menampilkan informasi ribuan perantau yang meninggalkan Papua usai kerusuhan terjadi. Berikut narasi lengkapnya: “ribuan perantau berbondong bondong pulang, karna papua makin memanas” Unggahan disertai takarir: “",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37726-salah-video-ribuan-perantau-tinggalkan-papua-usai-kerusuhan"
+        }
+      ],
+      "pattern": null
+    }
+  ]
+}
