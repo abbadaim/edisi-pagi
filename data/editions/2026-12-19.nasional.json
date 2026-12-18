@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-19",
+  "scope": "nasional",
+  "published_at": "2026-12-19T05:46:10+07:00",
+  "coverage": {
+    "from": "2026-12-18T05:46:10+07:00",
+    "to": "2026-12-19T05:46:10+07:00"
+  },
+  "generated_at": "2026-12-19T05:46:10+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 2,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "deterministic",
+      "model": "glossary"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 5,
+  "truncated_reason": "Hanya 5 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_5_orang_lingkar_istana_bocorka_8b45",
+      "angle": "Eks Kadiv Propam Abdul Karim Tak Terima Dipecat, Ajukan Banding",
+      "kicker": "Nasional",
+      "title": "Eks Kadiv Propam Abdul Karim Tak Terima Dipecat, Ajukan Banding",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Eks Kadiv Propam Abdul Karim Tak Terima Dipecat, Ajukan Banding",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-19T05:46:10+07:00"
+      },
+      "body": [
+        "Mantan Kadiv Propam Polri Irjen Abdul Karim mengajukan banding atas sanksi PTDH dari KKEP. Dia terbukti melakukan penyalahgunaan wewenang dalam mutasi jabatan.",
+        "Sepanjang tahun 2026, belasan perwira Polri dijatuhi sanksi pemecatan atau PTDH. Simak daftar nama dan rangkaian kasusnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa dasar hukum penyadapan di Indonesia?",
+          "a": "Penyadapan hanya sah jika dilakukan aparat penegak hukum dengan izin pengadilan dalam perkara tertentu, seperti korupsi dan narkotika. Penyadapan tanpa dasar hukum dapat dipidana.",
+          "source": {
+            "outlet": "UU ITE",
+            "url": "https://www.kominfo.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Listyo Sigit Prabowo?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021 dan mantan ajudan Presiden Joko Widodo. Ia pernah memimpin Bareskrim; pada November 2026 ia ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Cek dokumen atau rilis resminya sebelum menyebarkan.",
+      "image": {
+        "url": "assets/20d08aa37e.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Eks Kadiv Propam Abdul Karim Tak Terima Dipecat, Ajukan Banding"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261217215221-12-1440246/eks-kadiv-propam-abdul-karim-tak-terima-dipecat-ajukan-banding",
+          "published_at": "2026-12-18T06:40:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/daftar-perwira-polri-dipecat-tahun-2026-ada-kapolri-kadiv-propam-ieX9",
+          "published_at": "2026-12-18T12:12:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261218155317-4-795444/ekonomi-ri-era-prabowo-tumbuh-56-posisi-kedua-di-g20",
+          "published_at": "2026-12-18T16:34:17+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8804450/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-baru-kasus-makar",
+          "published_at": "2026-12-18T20:53:10+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1784985/13/breaking-news-bareskrim-tetapkan-kombes-pol-ferli-hidayat-tersangka-makar-1797599549",
+          "published_at": "2026-12-18T20:57:44+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-12-17",
+      "previous_edition": "2026-12-18",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Breaking News! Bareskrim Tetapkan Kombes Pol Ferli Hidayat Tersangka Makar",
+          "url": "https://nasional.sindonews.com/read/1784985/13/breaking-news-bareskrim-tetapkan-kombes-pol-ferli-hidayat-tersangka-makar-1797599549",
+          "at": "2026-12-18T20:57:44+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Bareskrim Tetapkan Kombes Ferli Hidayat Tersangka Baru Kasus Makar",
+          "url": "https://news.detik.com/berita/d-8804450/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-baru-kasus-makar",
+          "at": "2026-12-18T20:53:10+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Daftar Perwira Dipecat Sepanjang 2026: Ada Kapolri-Kadiv Propam",
+          "url": "https://tirto.id/daftar-perwira-polri-dipecat-tahun-2026-ada-kapolri-kadiv-propam-ieX9",
+          "at": "2026-12-18T12:12:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_bgn_pasang_cctv_ai_di_mbg_2ec3",
+      "angle": "BGN Kembali Lakukan Efisiensi Anggaran MBG Lebih dari Rp20 Triliun",
+      "kicker": "Ekonomi",
+      "title": "BGN Kembali Lakukan Efisiensi Anggaran MBG Lebih dari Rp20 Triliun",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BGN Kembali Lakukan Efisiensi Anggaran MBG Lebih dari Rp20 Triliun",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-19T05:46:10+07:00"
+      },
+      "body": [
+        "Badan Gizi Nasional sesuaikan anggaran 2026, turunkan pagu dari Rp229,75 triliun menjadi Rp209,40 triliun untuk efisiensi Program Makan Bergizi Gratis.",
+        "Analis menilai efisiensi anggaran Program Makan Bergizi Gratis (MBG) sebesar Rp20,35 triliun berpotensi jadi sentimen pendukung penguatan rupiah ke depan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021 dan mantan ajudan Presiden Joko Widodo. Ia pernah memimpin Bareskrim; pada November 2026 ia ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Mengapa angka ekonomi ini penting?",
+          "a": "Perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha. Angka awal sering direvisi setelah data lengkap masuk.",
+          "source": {
+            "outlet": "OJK",
+            "url": "https://www.ojk.go.id/"
+          }
+        }
+      ],
+      "action": "Angka ini bisa berubah; cek rilis resmi sebelum mengambil keputusan.",
+      "image": {
+        "url": "assets/f9e0cce5bf.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "BGN Kembali Lakukan Efisiensi Anggaran MBG Lebih dari Rp20 Triliun"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261218110951-25-1440385/bgn-kembali-lakukan-efisiensi-anggaran-mbg-lebih-dari-rp20-triliun",
+          "published_at": "2026-12-18T11:56:53+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8804007/anggaran-mbg-disesuaikan-bgn-alihkan-rp-20-35-triliun",
+          "published_at": "2026-12-18T16:11:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/bgn-kembalikan-rp6435-triliun-anggaran-mbg-2026-ke-kas-negara-ieZV",
+          "published_at": "2026-12-18T23:16:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261218163105-4-795461/genjot-mbg-prasmanan-bgn-1000-dapur-sekolah-siap-terapkan-ini",
+          "published_at": "2026-12-18T16:53:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/bgn-perketat-tata-kelola-mbg-ubah-skema-mitra-hingga-awasi-dapur-lewat-cctv-berbasis-ai-28n65YzhlbM",
+          "published_at": "2026-12-19T01:30:01+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-11-25",
+      "previous_edition": "2026-12-18",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "BGN Perketat Tata Kelola MBG: Ubah Skema Mitra hingga Awasi Dapur Lewat CCTV Berbasis AI",
+          "url": "https://kumparan.com/kumparannews/bgn-perketat-tata-kelola-mbg-ubah-skema-mitra-hingga-awasi-dapur-lewat-cctv-berbasis-ai-28n65YzhlbM",
+          "at": "2026-12-19T01:30:01+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "BGN Kembalikan Rp64,35 Triliun Anggaran MBG 2026 ke Kas Negara",
+          "url": "https://tirto.id/bgn-kembalikan-rp6435-triliun-anggaran-mbg-2026-ke-kas-negara-ieZV",
+          "at": "2026-12-18T23:16:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Genjot MBG Prasmanan, BGN: 1.000 Dapur Sekolah Siap Terapkan Ini",
+          "url": "https://www.cnbcindonesia.com/news/20261218163105-4-795461/genjot-mbg-prasmanan-bgn-1000-dapur-sekolah-siap-terapkan-ini",
+          "at": "2026-12-18T16:53:05+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_bahlil_buka_suara_soal_isu_ken_fb2f",
+      "angle": "Bahlil Buka Suara Soal Isu Kenaikan Harga BBM Pertalite di 2027",
+      "kicker": "Ekonomi",
+      "title": "Bahlil Buka Suara Soal Isu Kenaikan Harga BBM Pertalite di 2027",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bahlil Buka Suara Soal Isu Kenaikan Harga BBM Pertalite di 2027",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-19T05:46:10+07:00"
+      },
+      "body": [
+        "Menko Hilirisasi dan Energi Bahlil Lahadalia Bahlil angkat suara soal isu kenaikan harga BBM bersubsidi di 2027.",
+        "Langkah ini menyusul membengkaknya anggaran subsidi energi lebih dari 100 persen akibat lonjakan harga minyak mentah dunia."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Bahlil Lahadalia?",
+          "a": "Menteri Energi dan Sumber Daya Mineral sejak 2024 dan Ketua Umum Partai Golkar. Sebelumnya menjabat Menteri Investasi.",
+          "source": {
+            "outlet": "Kementerian ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Apa itu harga eceran tertinggi BBM?",
+          "a": "Batas harga jual bahan bakar bersubsidi yang ditetapkan pemerintah. Penjualan di atas batas itu melanggar aturan dan bisa dikenai sanksi.",
+          "source": {
+            "outlet": "ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        }
+      ],
+      "action": "Angka ini bisa berubah; cek rilis resmi sebelum mengambil keputusan.",
+      "image": {
+        "url": "assets/8d9957a07b.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Bahlil Buka Suara Soal Isu Kenaikan Harga BBM Pertalite di 2027"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261218152915-4-795435/bahlil-buka-suara-soal-isu-kenaikan-harga-bbm-pertalite-di-2027",
+          "published_at": "2026-12-18T15:33:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/bahlil-beri-sinyal-evaluasi-harga-bbm-pada-2027-ieYU",
+          "published_at": "2026-12-18T16:15:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261218164821-85-1440584/bahlil-janji-hitung-lagi-skema-subsidi-bbm-untuk-2027",
+          "published_at": "2026-12-18T17:47:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/populer-bahlil-jamin-bbm-tak-naik-sampai-31-desember-target-19-juta-wisman-28mzIsnGi48",
+          "published_at": "2026-12-19T05:00:05+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-19",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Populer: Bahlil Jamin BBM Tak Naik sampai 31 Desember; Target 19 Juta Wisman",
+          "url": "https://kumparan.com/kumparanbisnis/populer-bahlil-jamin-bbm-tak-naik-sampai-31-desember-target-19-juta-wisman-28mzIsnGi48",
+          "at": "2026-12-19T05:00:05+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Bahlil Janji Hitung Lagi Skema Subsidi BBM untuk 2027",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261218164821-85-1440584/bahlil-janji-hitung-lagi-skema-subsidi-bbm-untuk-2027",
+          "at": "2026-12-18T17:47:33+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Bahlil Beri Sinyal Evaluasi Harga BBM pada 2027",
+          "url": "https://tirto.id/bahlil-beri-sinyal-evaluasi-harga-bbm-pada-2027-ieYU",
+          "at": "2026-12-18T16:15:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_kpk_ungkap_eks_rektor_unsoed_p_0b0b",
+      "angle": "KPK Ungkap Eks Rektor Unsoed 'Pasang Tarif' untuk Calon Maba Sejak 2022",
+      "kicker": "Kriminal",
+      "title": "KPK Ungkap Eks Rektor Unsoed 'Pasang Tarif' untuk Calon Maba Sejak",
+      "status": "sebagian",
+      "truth": {
+        "claim": "KPK Ungkap Eks Rektor Unsoed 'Pasang Tarif' untuk Calon Maba Sejak 2022",
+        "status": "sebagian",
+        "confidence": 0.52,
+        "band": "diragukan",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-19T05:46:10+07:00"
+      },
+      "body": [
+        "KPK ungkap kasus pemerasan calon mahasiswa oleh mantan Rektor Unsoed, Ahmad Sodiq. Sodiq diduga 'pasang tarif' untuk calon maba sejak 2022.",
+        "Mantan Rektor Unsoed, Ahmad Sodiq, dan lima tersangka lainnya jadi tersangka terkait pemerasan calon mahasiswa baru. Mereka meraup Rp 21 miliar sejak 2022."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK?",
+          "a": "Komisi Pemberantasan Korupsi, lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Hindari menyebar identitas korban atau tersangka.",
+      "image": {
+        "url": "assets/39d2924b8b.webp",
+        "credit": "detik.com",
+        "alt": "KPK Ungkap Eks Rektor Unsoed 'Pasang Tarif' untuk Calon Maba Sejak"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8804351/kpk-ungkap-eks-rektor-unsoed-pasang-tarif-untuk-calon-maba-sejak-2022",
+          "published_at": "2026-12-18T19:50:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-19",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c5",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_19",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Yang beredar, dan yang sudah dibantah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "3 klaim diperiksa hari ini. Semuanya dari TurnBackHoax.",
+        "Rincian klaim, putusan, dan alasannya ada di daftar di bawah."
+      ],
+      "action": "Balas dengan tautan pemeriksaannya; jangan debat isinya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-19T05:46:10+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-19",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Seskab Teddy Tinggalkan Istana Awal Desember 2026",
+          "verdict": "salah",
+          "reason": "Beredar unggahan gambar [ arsip ] dari akun Facebook “Armawi Armawi” pada Kamis (10/12/2026) yang menampilkan Sekretaris Kabinet (Seskab) Teddy Indra Wijaya seolah meninggalkan Istana Negara. Unggahan disertai narasi: SESKAB TEDDY MENINGGALKAN ISTANA PETISI 'KEMBALIKAN TEDDY KE BARAK' TEMBUS RIBUAN",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37733-salah-seskab-teddy-tinggalkan-istana-awal-desember-2026"
+        },
+        {
+          "claim": "Foto Aktivitas Pertambangan di Taman Nasional Ujung Kulon",
+          "verdict": "salah",
+          "reason": "Akun Threads “tigapagimusic” pada Senin (16/11/2026) mengunggah foto [ arsip ] yang menampilkan adanya aktivitas pertambangan di Taman Nasional Ujung Kulon. Unggahan disertai dengan narasi berikut: “Yes, We Were Lost in Our Hometown”. Hingga Jumat (17/12/2026), unggahan tersebut telah disukai",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37735-salah-foto-aktivitas-pertambangan-di-taman-nasional-ujung-kulon"
+        },
+        {
+          "claim": "Video Ribuan Perantau Tinggalkan Papua Usai Kerusuhan",
+          "verdict": "salah",
+          "reason": "Akun Facebook “Sutri Ningsi” pada Senin (7/12/2026) membagikan video [ arsip ] yang menampilkan informasi ribuan perantau yang meninggalkan Papua usai kerusuhan terjadi. Berikut narasi lengkapnya: “ribuan perantau berbondong bondong pulang, karna papua makin memanas” Unggahan disertai takarir: “",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37726-salah-video-ribuan-perantau-tinggalkan-papua-usai-kerusuhan"
+        }
+      ],
+      "pattern": null
+    }
+  ]
+}
