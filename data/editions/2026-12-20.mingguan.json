@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-20",
+  "scope": "mingguan",
+  "published_at": "2026-12-20T05:00:00+07:00",
+  "coverage": {
+    "from": "2026-12-13T05:00:00+07:00",
+    "to": "2026-12-20T05:00:00+07:00"
+  },
+  "generated_at": "2026-12-20T05:00:00+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 2,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "rules",
+      "model": "evidence-class"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 3,
+  "truncated_reason": "Korpus terbatas: 3 thread dengan >=2 media",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_pertamina_jaga_pasokan_bbm_nat_fa3a",
+      "angle": "Rekap 5 hari",
+      "kicker": "Rekap pekan",
+      "title": "Pertamina Patra Niaga Beberkan Kesiapan Distribusi BBM-LPG Saat Nata",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pertamina Patra Niaga Beberkan Kesiapan Distribusi BBM-LPG Saat Nataru",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-20T05:00:00+07:00"
+      },
+      "body": [
+        "Pertamina Patra Niaga membeberkan kesiapan distribusi BBM dan LPG saat Natal dan Tahun Baru 2027",
+        "PT Pertamina Patra Niaga memperkuat kesiapan infrastruktur, personel, serta layanan untuk mendukung kebutuhan energi masyarakat selama Nataru 2026-2027.",
+        "Sebelum sampai ke SPBU, produk BBM Pertamina melalui proses yang panjang untuk menjaga keandalan dan kualitasnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Pertamina?",
+          "a": "Badan usaha milik negara di sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU. Harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Apa itu harga eceran tertinggi BBM?",
+          "a": "Batas harga jual bahan bakar bersubsidi yang ditetapkan pemerintah. Penjualan di atas batas itu melanggar aturan dan bisa dikenai sanksi.",
+          "source": {
+            "outlet": "ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Kenapa perusahaan asing keluar dari bisnis SPBU Indonesia?",
+          "a": "Margin bahan bakar ritel tipis dan diatur harga jualnya, sementara biaya investasi jaringan besar. Beberapa pemain memilih menjual saham ke mitra lokal daripada menambah modal.",
+          "source": {
+            "outlet": "ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261214145416-4-794028/pertamina-patra-niaga-beberkan-kesiapan-distribusi-bbm-lpg-saat-nataru",
+          "published_at": "2026-12-14T15:00:46+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kawal-nataru-pertamina-siagakan-6-kilang-dan-125-terminal-bbm-iePN",
+          "published_at": "2026-12-14T16:05:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261214173149-85-1438742/nataru-pertamina-siap-antar-bbm-pakai-motor-saat-macet-di-tol",
+          "published_at": "2026-12-14T18:57:55+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://ekbis.harianjogja.com/r-1282593/pertamina-siagakan-1848-spbu-24-jam-selama-libur-nataru-20262027",
+          "published_at": "2026-12-14T23:27:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5922917/pertamina-patra-niaga-tanggapi-isu-kenaikan-harga-bbm-pada-2027",
+          "published_at": "2026-12-15T23:53:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-14",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Pertamina Patra Niaga membeberkan kesiapan distribusi BBM dan LPG saat Natal dan Tahun Baru 2027",
+      "optional": true,
+      "read_min": 4,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        },
+        {
+          "value": "5 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "deep_dive",
+      "topic_id": "t_prabowo_temui_presiden_sierra_d3da",
+      "angle": "Rekap 6 hari",
+      "kicker": "Rekap pekan",
+      "title": "Tiba di Miami, Prabowo Siap Suarakan Ketahanan Energi hingga Inovasi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Tiba di Miami, Prabowo Siap Suarakan Ketahanan Energi hingga Inovasi di G20",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-20T05:00:00+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto tiba di Miami untuk KTT G20. Agenda mencakup pertumbuhan ekonomi dan kerja sama internasional demi pembangunan Indonesia.",
+        "Bareskrim memeriksa lima orang dari lingkar Istana terkait dugaan makar terhadap Presiden Prabowo Subianto. Kasus ini melibatkan penyadapan ilegal.",
+        "Bareskrim Polri menetapkan Kombes Ferli Hidayat sebagai tersangka makar terhadap Presiden Prabowo Subianto. Ferli tersangka ke-10 dalam kasus ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Listyo Sigit Prabowo?",
+          "a": "Jenderal polisi yang menjabat Kapolri sejak 2021 dan mantan ajudan Presiden Joko Widodo. Ia pernah memimpin Bareskrim; pada November 2026 ia ditetapkan sebagai tersangka kasus dugaan penyadapan ilegal.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud kebijakan publik?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri. Dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8795990/tiba-di-miami-prabowo-siap-suarakan-ketahanan-energi-hingga-inovasi-di-g20",
+          "published_at": "2026-12-13T12:34:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5918043/prabowo-tiba-di-miami-untuk-suarakan-kepentingan-indonesia-di-ktt-g20",
+          "published_at": "2026-12-13T12:36:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261213225807-4-793768/presiden-prabowo-tiba-di-miami-untuk-ktt-g20-bidik-peluang-kerja-sama",
+          "published_at": "2026-12-13T19:05:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1783405/15/presiden-prabowo-paparkan-reformasi-indonesia-ke-investor-as-berantas-korupsi-hingga-pangkas-bumn-1797257551",
+          "published_at": "2026-12-14T21:55:47+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261215120942-532-1439009/prabowo-berencana-hemat-anggaran-hingga-rp516-t-di-awal-2027",
+          "published_at": "2026-12-15T13:07:25+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Presiden Prabowo Subianto tiba di Miami untuk KTT G20. Agenda mencakup pertumbuhan ekonomi dan kerja sama internasional demi pembangunan Indonesia.",
+      "optional": true,
+      "read_min": 4,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "6",
+          "label": "media"
+        },
+        {
+          "value": "6 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_dpr_bahas_ruu_pidana_mati_938d",
+      "angle": "Rekap 4 hari",
+      "kicker": "Rekap pekan",
+      "title": "Baleg DPR-Pemerintah Finalisasi RUU Aceh, Sempat Debat Alot soal Kew",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Baleg DPR-Pemerintah Finalisasi RUU Aceh, Sempat Debat Alot soal Kewenangan Otsus",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-20T05:00:00+07:00"
+      },
+      "body": [
+        "Revisi UU Pemerintahan Aceh rampung dibahas. Dana Otsus direncanakan naik menjadi 2,25 persen. #newsupdate #update #news #text",
+        "DPR resmi mengesahkan RUU Tata Cara Pelaksanaan Pidana Mati. RUU ini memberikan landasan hukum jelas dan melindungi hak terpidana mati, termasuk perempuan.",
+        "DPR RI setujui RUU perubahan UU Pemerintahan Aceh untuk dukung pembangunan dan kesejahteraan, Perubahan ini juga jamin keberlanjutan dana Otsus Aceh."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR?",
+          "a": "Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/baleg-dpr-pemerintah-finalisasi-ruu-aceh-sempat-debat-alot-soal-kewenangan-otsus-28ky1T8sc1z",
+          "published_at": "2026-12-13T15:38:01+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261214125008-32-1438575/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-besok",
+          "published_at": "2026-12-14T12:57:21+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8797710/dasco-pimpin-rapat-pleno-tingkat-1-ruu-pemerintahan-aceh",
+          "published_at": "2026-12-14T16:06:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/14/337/3259902/tok-ruu-pemerintahan-aceh-disetujui-dibawa-ke-paripurna-dpr",
+          "published_at": "2026-12-14T19:05:48+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/dpr-sahkan-ruu-pemerintahan-aceh-pidana-mati-pada-17-desember-ieQl",
+          "published_at": "2026-12-14T19:10:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T05:00:00+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-13",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Revisi UU Pemerintahan Aceh rampung dibahas. Dana Otsus direncanakan naik menjadi 2,25 persen. #newsupdate #update #news #text",
+      "optional": true,
+      "read_min": 4,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "9",
+          "label": "media"
+        },
+        {
+          "value": "4 hari",
+          "label": "berjalan"
+        }
+      ]
+    }
+  ]
+}
