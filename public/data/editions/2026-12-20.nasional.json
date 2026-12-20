@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-20",
+  "scope": "nasional",
+  "published_at": "2026-12-20T08:28:30+07:00",
+  "coverage": {
+    "from": "2026-12-19T08:28:30+07:00",
+    "to": "2026-12-20T08:28:30+07:00"
+  },
+  "generated_at": "2026-12-20T08:28:30+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 2,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "deterministic",
+      "model": "glossary"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 4,
+  "truncated_reason": "Hanya 4 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_dapat_bintang_bhayangkara_utam_95c7",
+      "angle": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap Polri Makin Baik",
+      "kicker": "Nasional",
+      "title": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap Polri Makin Baik",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-20T08:28:30+07:00"
+      },
+      "body": [
+        "Habiburokhman menerima penghargaan Bintang Bhayangkara Utama dari Kapolri. Dia mengatakan penghargaan itu simbol kemitraan antara Komisi III DPR dan Polri.",
+        "Kapolri Jenderal Suyudi Ario Seto menerima tanda kehormatan tertinggi di lingkungan Polri, Bintang Bhayangkara Utama."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR?",
+          "a": "Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud kebijakan publik?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri. Dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Cek dokumen atau rilis resminya sebelum menyebarkan.",
+      "image": {
+        "url": "assets/4525c71260.webp",
+        "credit": "detik.com",
+        "alt": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8804923/dapat-bintang-bhayangkara-utama-dari-kapolri-habiburokhman-harap-polri-makin-baik",
+          "published_at": "2026-12-19T12:33:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1785297/13/kapolri-suyudi-terima-bintang-bhayangkara-utama-pakar-apresiasi-presiden-prabowo-1797693178",
+          "published_at": "2026-12-19T22:12:54+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5929271/komisi-iii-penghargaan-bintang-bhayangkara-simbol-kemitraan-kuat",
+          "published_at": "2026-12-19T22:28:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-20",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Komisi III: Penghargaan Bintang Bhayangkara simbol kemitraan kuat",
+          "url": "https://www.antaranews.com/berita/5929271/komisi-iii-penghargaan-bintang-bhayangkara-simbol-kemitraan-kuat",
+          "at": "2026-12-19T22:28:26+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Kapolri Suyudi Terima Bintang Bhayangkara Utama, Pakar Apresiasi Presiden Prabowo",
+          "url": "https://nasional.sindonews.com/read/1785297/13/kapolri-suyudi-terima-bintang-bhayangkara-utama-pakar-apresiasi-presiden-prabowo-1797693178",
+          "at": "2026-12-19T22:12:54+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Dapat Bintang Bhayangkara Utama dari Kapolri, Habiburokhman Harap Polri Makin Baik",
+          "url": "https://news.detik.com/berita/d-8804923/dapat-bintang-bhayangkara-utama-dari-kapolri-habiburokhman-harap-polri-makin-baik",
+          "at": "2026-12-19T12:33:40+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_anggota_dpr_harap_sidang_abh_p_8b94",
+      "angle": "Anggota DPR harap sidang ABH penganiaya siswi digelar terbuka",
+      "kicker": "Kriminal",
+      "title": "Anggota DPR harap sidang ABH penganiaya siswi digelar terbuka",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Anggota DPR harap sidang ABH penganiaya siswi digelar terbuka",
+        "status": "sebagian",
+        "confidence": 0.65,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-20T08:28:30+07:00"
+      },
+      "body": [
+        "Anggota DPR RI Moreno Soeprapto berharap persidangan empat anak berhadapan dengan hukum (ABH) pelaku penganiayaan yang...",
+        "REPUBLIKA.CO.ID, MALANG, – Anggota DPR RI Moreno Soeprapto mendesak agar persidangan empat anak berhadapan dengan hukum (ABH) pelaku penganiayaan terhadap siswi asal Kota Malang berinisial SN (17) digelar secara..."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR?",
+          "a": "Dewan Perwakilan Rakyat, lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Hindari menyebar identitas korban atau tersangka.",
+      "image": {
+        "url": "assets/a243836d53.webp",
+        "credit": "republika.co.id",
+        "alt": "Anggota DPR harap sidang ABH penganiaya siswi digelar terbuka"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5929319/anggota-dpr-harap-sidang-abh-penganiaya-siswi-digelar-terbuka",
+          "published_at": "2026-12-19T23:49:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqayly6330000/dpr-desak-sidang-terbuka-untuk-4-abh-penganiaya-siswi-malang",
+          "published_at": "2026-12-20T00:15:34+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-20",
+      "previous_edition": "2026-12-19",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "DPR Desak Sidang Terbuka untuk 4 ABH Penganiaya Siswi Malang",
+          "url": "https://news.republika.co.id/berita/tqayly6330000/dpr-desak-sidang-terbuka-untuk-4-abh-penganiaya-siswi-malang",
+          "at": "2026-12-20T00:15:34+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Anggota DPR harap sidang ABH penganiaya siswi digelar terbuka",
+          "url": "https://www.antaranews.com/berita/5929319/anggota-dpr-harap-sidang-abh-penganiaya-siswi-digelar-terbuka",
+          "at": "2026-12-19T23:49:08+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "debate",
+      "topic_id": "t_debate_t_breaking_news_polda_metro_teta_a9f6",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Breaking News! Polda Metro Tetapkan Enji",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 27 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Niat mau nagih hutang jadinya malah bunuh diri pakai senjata yang berhutang. Logika berfik” “Penetapan sbg tak ini menunjukkan bhw Polisi tdk melindungi HBH & penetapan tsb bs sbg pin” “Ceritanya akan berbeda kalau kasus ini ditangani detektif Conan & Judge Bao”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8805429/enji-jadi-tersangka-kepemilikan-senjata-api-di-kasus-bos-showroom-tewas",
+          "published_at": "2026-12-19T20:52:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1785285/6/breaking-news-polda-metro-tetapkan-enji-tersangka-dugaan-kepemilikan-senpi-ilegal-1797689547",
+          "published_at": "2026-12-19T21:15:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-20",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 27
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Bukan TerMul",
+          "platform": "detik.com",
+          "text": "Niat mau nagih hutang jadinya malah bunuh diri pakai senjata yang berhutang. Logika berfikir siapa yang dipakai ?",
+          "score": 9
+        },
+        {
+          "author": "Zette",
+          "platform": "detik.com",
+          "text": "Penetapan sbg tak ini menunjukkan bhw Polisi tdk melindungi HBH & penetapan tsb bs sbg pintu masuk utk membuka kasus penembakan. Sy yakin era pak Suyudi, Kepolisian akan dibesihkan",
+          "score": 5
+        },
+        {
+          "author": "Dimaz Slamet",
+          "platform": "detik.com",
+          "text": "Ceritanya akan berbeda kalau kasus ini ditangani detektif Conan & Judge Bao",
+          "score": 4
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di detik.com (27); tidak ada sinyal pembanding.",
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Breaking News! Polda Metro Tetapkan Enji Tersangka Dugaan Kepemilikan Senpi Ilegal",
+          "url": "https://daerah.sindonews.com/read/1785285/6/breaking-news-polda-metro-tetapkan-enji-tersangka-dugaan-kepemilikan-senpi-ilegal-1797689547",
+          "at": "2026-12-19T21:15:40+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Enji Jadi Tersangka Kepemilikan Senjata Api di Kasus Bos Showroom Tewas",
+          "url": "https://news.detik.com/berita/d-8805429/enji-jadi-tersangka-kepemilikan-senjata-api-di-kasus-bos-showroom-tewas",
+          "at": "2026-12-19T20:52:48+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_20",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Yang beredar, dan yang sudah dibantah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "3 klaim diperiksa hari ini. Semuanya dari TurnBackHoax.",
+        "Rincian klaim, putusan, dan alasannya ada di daftar di bawah."
+      ],
+      "action": "Balas dengan tautan pemeriksaannya; jangan debat isinya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-20T08:28:30+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-20",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video “Guru Pamit Tinggalkan Papua pada Desember 2026”",
+          "verdict": "salah",
+          "reason": "Video tersebut merupakan video saat tokoh masyarakat Kuyawage, Lanny Jaya, Papua Pegunungan menyampaikan keluhannya terkait layanan pendidikan.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37740-salah-video-guru-pamit-tinggalkan-papua-pada-desember-2026"
+        },
+        {
+          "claim": "Menkeu Suahasil Usulkan Pajak Mobil Listrik Mulai 2029",
+          "verdict": "salah",
+          "reason": "Menteri Keuangan Suahasil Nazara tidak pernah mengusulkan pajak mobil listrik pada 2029.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37741-salah-menkeu-suahasil-usulkan-pajak-mobil-listrik-mulai-2029"
+        },
+        {
+          "claim": "Seskab Teddy Tinggalkan Istana Awal Desember 2026",
+          "verdict": "salah",
+          "reason": "Klaim itu merupakan narasi yang ramai beredar pada Kamis (10/12/2026) dan dinyatakan sebagai informasi yang keliru.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37733-salah-seskab-teddy-tinggalkan-istana-awal-desember-2026"
+        }
+      ],
+      "pattern": null
+    }
+  ]
+}

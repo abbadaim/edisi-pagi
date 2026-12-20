@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-19",
-  "checked_at": "2026-12-18T22:47:14.577Z",
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20T01:30:24.258Z",
   "ok": false,
-  "cards": 5,
+  "cards": 4,
   "providers": {
     "adjudicate": "fallback",
     "write": "deterministic",
@@ -12,12 +12,12 @@
     "deterministic-writer",
     "deterministic-adjudicate"
   ],
-  "summary": "2026-12-19 nasional · 5 kartu · tulis: deterministic · adjudikasi: fallback · ALASAN: deterministic-writer, deterministic-adjudicate",
-  "latest": "2026-12-19",
+  "summary": "2026-12-20 nasional · 4 kartu · tulis: deterministic · adjudikasi: fallback · ALASAN: deterministic-writer, deterministic-adjudicate",
+  "latest": "2026-12-20",
   "latest_by_scope": {
-    "nasional": "2026-12-19",
+    "nasional": "2026-12-20",
     "lokal": null,
-    "mingguan": "2026-12-13"
+    "mingguan": "2026-12-20"
   },
-  "run_url": "https://github.com/abbadaim/edisi-pagi/actions/runs/50404272252"
+  "run_url": "https://github.com/abbadaim/edisi-pagi/actions/runs/50564979562"
 }
