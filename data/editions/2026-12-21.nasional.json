@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-21",
+  "scope": "nasional",
+  "published_at": "2026-12-21T05:46:13+07:00",
+  "coverage": {
+    "from": "2026-12-20T05:46:13+07:00",
+    "to": "2026-12-21T05:46:13+07:00"
+  },
+  "generated_at": "2026-12-21T05:46:13+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 1,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "deterministic",
+      "model": "glossary"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 2,
+  "truncated_reason": "Hanya 2 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_adik_gubernur_kaltim_rudy_mas_607e",
+      "angle": "Adik Gubernur Kaltim Rudy Mas ud Jadi Tersangka Korupsi Alkes",
+      "kicker": "Kriminal",
+      "title": "Adik Gubernur Kaltim Rudy Mas ud Jadi Tersangka Korupsi Alkes",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Adik Gubernur Kaltim Rudy Mas ud Jadi Tersangka Korupsi Alkes",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-21T05:46:13+07:00"
+      },
+      "body": [
+        "Hijrah Mas'ud ditetapkan sebagai tersangka dugaan korupsi pengadaan barang dan jasa di Pemprov Kaltim.",
+        "Adik Rudy Mas'ud bernama Hijrah Mas'ud."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Kejaksaan Agung?",
+          "a": "Lembaga yang melakukan penuntutan pidana dan penyelidikan pada perkara tertentu, termasuk korupsi yang merugikan keuangan negara.",
+          "source": {
+            "outlet": "Kejaksaan Agung",
+            "url": "https://www.kejaksaan.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Hindari menyebar identitas korban atau tersangka.",
+      "image": {
+        "url": "assets/229b22e68d.webp",
+        "credit": "liputan6.com",
+        "alt": "Adik Gubernur Kaltim Rudy Mas ud Jadi Tersangka Korupsi Alkes"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/adik-gubernur-kaltim-rudy-masud-jadi-tersangka-korupsi-alkes-ie2b",
+          "published_at": "2026-12-20T13:15:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-21T05:46:13+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8357372/ott-kejagung-di-kaltim-adik-gubernur-kaltim-rudy-masud-jadi-tersangka",
+          "published_at": "2026-12-20T13:30:57+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-21T05:46:13+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261220134910-12-1441079/barbuk-ott-kasus-dugaan-korupsi-alkes-kaltim-uang-rp1-miliar",
+          "published_at": "2026-12-20T14:18:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-21T05:46:13+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-21",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Barbuk OTT Kasus Dugaan Korupsi Alkes Kaltim: Uang Rp1 Miliar",
+          "url": "https://www.cnnindonesia.com/nasional/20261220134910-12-1441079/barbuk-ott-kasus-dugaan-korupsi-alkes-kaltim-uang-rp1-miliar",
+          "at": "2026-12-20T14:18:07+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "OTT Kejagung di Kaltim, Adik Gubernur Kaltim Rudy Mas'ud jadi Tersangka",
+          "url": "https://www.liputan6.com/news/read/8357372/ott-kejagung-di-kaltim-adik-gubernur-kaltim-rudy-masud-jadi-tersangka",
+          "at": "2026-12-20T13:30:57+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Adik Gubernur Kaltim Rudy Mas ud Jadi Tersangka Korupsi Alkes",
+          "url": "https://tirto.id/adik-gubernur-kaltim-rudy-masud-jadi-tersangka-korupsi-alkes-ie2b",
+          "at": "2026-12-20T13:15:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_21",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Yang beredar, dan yang sudah dibantah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "3 klaim diperiksa hari ini. Semuanya dari TurnBackHoax.",
+        "Rincian klaim, putusan, dan alasannya ada di daftar di bawah."
+      ],
+      "action": "Balas dengan tautan pemeriksaannya; jangan debat isinya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-21T05:46:13+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-21",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
+          "verdict": "salah",
+          "reason": "Foto yang dibagikan tersebut merupakan foto Anies Baswedan saat masih menjabat Gubernur DKI Jakarta pada 2020 bersama Kapolda Metro Jaya Inspektur Jenderal Nana Sudjana usai rapat terkait kewaspadaan penularan virus Corona, di Kantor Dinas ",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo"
+        },
+        {
+          "claim": "Purbaya Diangkat Menjadi Sekjen PSI",
+          "verdict": "salah",
+          "reason": "Beredar foto [ arsip ] dari akun TikTok “pro jokowi” pada Minggu (8/11/2026) yang menampilkan Mantan Presiden Republik Indonesia Joko Widodo (Jokowi) bersama dengan Mantan Menteri Keuangan Purbaya Yudhi Sadewa melakukan salam komando. Unggahan disertai narasi: “MENGEJUTKAN PUBLIK PURBAYA DIANGKAT",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37749-salah-purbaya-diangkat-menjadi-sekjen-psi"
+        },
+        {
+          "claim": "Video “Guru Pamit Tinggalkan Papua pada Desember 2026”",
+          "verdict": "salah",
+          "reason": "Video tersebut merupakan video saat tokoh masyarakat Kuyawage, Lanny Jaya, Papua Pegunungan menyampaikan keluhannya terkait layanan pendidikan.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37740-salah-video-guru-pamit-tinggalkan-papua-pada-desember-2026"
+        }
+      ],
+      "pattern": null
+    }
+  ]
+}
