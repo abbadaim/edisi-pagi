@@ -1,0 +1,773 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-22",
+  "scope": "nasional",
+  "published_at": "2026-12-22T05:46:21+07:00",
+  "coverage": {
+    "from": "2026-12-21T05:46:21+07:00",
+    "to": "2026-12-22T05:46:21+07:00"
+  },
+  "generated_at": "2026-12-22T05:46:21+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 23,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 7,
+  "truncated_reason": "Hanya 7 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_dkpp_pecat_ketua_dan_anggota_k_9ba9",
+      "angle": "DKPP memberhentikan Ketua KPU Afifuddin dan anggota KPU Idham Holik.",
+      "kicker": "Nasional",
+      "title": "DKPP Berhentikan Ketua KPU dan Idham Holik soal Etik Pencalonan Gibran",
+      "status": "sebagian",
+      "truth": {
+        "claim": "DKPP memberhentikan Mochammad Afifuddin dari jabatan Ketua KPU RI dan Idham Holik dari jabatan anggota KPU RI pada 21 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-22T05:46:21+07:00"
+      },
+      "body": [
+        "Dewan Kehormatan Penyelenggara Pemilu (DKPP) menjatuhkan sanksi kepada sejumlah komisioner KPU RI dalam sidang pembacaan putusan di Jakarta pada Senin, 21 Desember 2026. Sidang itu digelar di gedung DKPP, Jakarta Pusat. Ketua KPU RI Mochammad Afifuddin diberhentikan dari jabatan ketua, sedangkan Idham Holik diberhentikan tetap dari jabatan anggota KPU RI. Empat komisioner lain, yakni Yulianto Sudrajat, August Mellaz, Betty Epsilon Idroos, dan Parsadaan Harahap, mendapat sanksi peringatan keras. DKPP menyatakan mengabulkan pengaduan para pengadu untuk sebagian. Putusan itu dibacakan dalam empat perkara, yaitu Nomor 26-PKE-DKPP/XI/2026, 27-PKE-DKPP/XI/2026, 29-PKE-DKPP/XI/2026, dan 31-PKE-DKPP/XI/2026. Perkara Nomor 31-PKE-DKPP/XI/2026 sebelumnya dijadwalkan dibacakan pukul 10.00 WIB. Perkara-perkara tersebut terkait pencalonan Gibran Rakabuming Raka sebagai calon wakil presiden pada Pemilu 2024.",
+        "Dalam kutipan yang dibacakan Ketua DKPP RI Heddy Lugito, Afifuddin dijatuhi sanksi peringatan keras terakhir dan pemberhentian dari jabatan ketua, tetapi tetap berstatus anggota KPU RI. Sementara itu, Idham Holik dijatuhi sanksi pemberhentian tetap sebagai anggota KPU RI. Keduanya disebut sebagai Ketua dan Anggota KPU RI, dan sanksi itu berlaku terhitung sejak putusan dibacakan. Rumusan ini menegaskan posisi Afifuddin: ia kehilangan kursi ketua, tetapi tidak diberhentikan sebagai anggota. Adapun empat komisioner lainnya mendapat peringatan keras, bukan pemberhentian. Bahan tidak menjelaskan mengapa Afifuddin hanya diberhentikan dari kursi ketua dan tetap menjadi anggota, sedangkan Idham Holik diberhentikan tetap. Keduanya juga tidak disebut menerima sanksi tambahan selain yang dibacakan.",
+        "Susunan teradu dan pengadu menjadi salah satu titik yang perlu dicermati. Pemberitaan pagi hari menyebut tujuh teradu, yaitu Afifuddin, Yulianto Sudrajat, August Mellaz, Betty Epsilon Idroos, Parsadaan Harahap, Idham Holik, dan Iffa Rosita, yang semuanya disebut sebagai ketua dan anggota KPU RI. Pemberitaan setelah putusan menyebut enam komisioner KPU sebagai teradu, tanpa Iffa Rosita, dan tidak menjelaskan sebab perbedaan daftar itu. Bahan juga menyebut satu perkara dengan lima anggota Bawaslu RI sebagai teradu, yakni Rahmat Bagja, Puadi, Lolly Suhenty, Herwyn J.H. Malonda, dan Totok Hariyon, tetapi tidak merinci hasil atau sanksi bagi mereka. Dengan demikian, status Iffa Rosita dan hasil perkara Bawaslu belum dapat dipastikan dari bahan. Perbedaan daftar itu meninggalkan ketidakpastian tentang jumlah teradu KPU.",
+        "Perkara ini berawal dari aduan delapan pengadu atau prinsipal, antara lain Brahma Aryana dan Denny Indrayana, sebagaimana disebut dalam pemberitaan CNN Indonesia. Mereka memberikan kuasa kepada 16 orang, termasuk Bambang Widjojanto, Refly Harun, dan Heriyanto. Pemeriksaan perkara berlangsung pada 23 November hingga 1 Desember 2026. DKPP menyatakan dalil aduan dalam perkara ini beririsan dengan perkara Nomor 26, 27, dan 29-PKE-DKPP/XI/2026. Sidang pemeriksaan keempat pada 1 Desember 2026 juga menghadirkan pejabat Sekretariat Jenderal KPU RI, Dewi Mayangsari, yang menjelaskan asal-usul salah satu pasal yang dipersoalkan. Keterangan itu muncul dalam pemberitaan pagi hari, sebelum sidang pembacaan putusan.",
+        "Ada dua pokok aduan dalam putusan: Pasal 18 ayat (3) Peraturan KPU Nomor 19 Tahun 2023 atau PKPU 19/2023, dan verifikasi atas persyaratan ijazah Gibran. Pasal tersebut dikenal sebagai Pasal Gibran Banget karena dinilai mengakomodasi Gibran Rakabuming Raka ketika menjadi calon wakil presiden. Isinya mengatur pengecualian bukti kelulusan bagi calon yang tidak memiliki bukti kelulusan SMA dari sekolah di luar negeri. Dalam perkara ini, para teradu dari KPU RI diduga tidak membahas isi pasal tersebut dalam berbagai kegiatan penyusunan peraturan yang melibatkan pihak luar. Bahan tidak memuat bunyi lengkap pasal maupun penjelasan terperinci tentang perdebatan dalam penyusunannya. Bahan juga tidak memuat siapa pihak luar yang dimaksud dalam penyusunan peraturan tersebut.",
+        "Dalil lain yang disebut dalam pemberitaan adalah soal akses Sistem Informasi Pencalonan atau SILON. Ketua dan Anggota KPU RI diduga tidak menyerahkan akses SILON kepada Bawaslu RI, sehingga tidak ada proses verifikasi faktual terhadap berkas calon wakil presiden oleh Bawaslu RI. Mereka juga diduga tidak melakukan verifikasi faktual kepada Kementerian Pendidikan dan Kebudayaan, yang sekarang bernama Kementerian Pendidikan Dasar dan Menengah, mengenai keterangan penyetaraan ijazah Gibran. Bahan tidak menjelaskan bagaimana masing-masing dalil itu dinilai dalam pertimbangan putusan. Yang tersedia adalah dua pokok aduan dan sanksi yang dijatuhkan kepada para teradu. Soal akses SILON dan verifikasi ijazah itu disebut dalam pemberitaan pagi, sebelum putusan dibacakan.",
+        "Dalam sidang pemeriksaan, Dewi Mayangsari, pejabat Sekretariat Jenderal KPU RI yang saat itu berperan sebagai penanggung jawab Biro Teknis Penyelenggaraan Pemilu dalam penyusunan rancangan PKPU, mengaku mendapat arahan dari Idham Holik. Menurut keterangannya, Idham saat itu menjabat Kepala Divisi Teknis KPU RI dan menyampaikan bahwa tidak masalah bila kontestan tidak memiliki ijazah setara SMA sebagai syarat pencalonan pilpres. Arahan itu, kata Mayang, ia terima dalam rapat pada 15 September 2023. Ia memeragakan ucapan Idham: \"Ini kan di sini berpendidikan paling rendah, artinya kalau orang itu lulus enggak masalah tanpa harus SMA. Boleh kan? Ya sudah ini aja.\" Keterangan itu ia sampaikan dalam sidang pemeriksaan keempat, 1 Desember 2026, beberapa pekan sebelum putusan dibacakan.",
+        "Menurut Mayang, ia tidak langsung melakukan perubahan setelah arahan itu dan hanya menulis empat perubahan lain dalam rancangan PKPU. Pada 16 September 2023, ia mengaku mendapat ajakan rapat daring dari atasannya, Tunjung Yulianto, untuk membahas tindak lanjut rapat tersebut. Rapat itu, kata dia, dilangsungkan atas arahan Sekretaris Jenderal KPU RI Bernard Dermawan. Dari rapat tersebut muncul tiga catatan mengenai isi rancangan PKPU tentang pencalonan peserta Pilpres 2024. Salah satunya adalah klausul yang menghilangkan kewajiban penyerahan dokumen ijazah pendidikan menengah bagi calon yang bersekolah di luar negeri, melalui penambahan satu ayat setelah Pasal 19 ayat (1) huruf k.",
+        "Klausul itu kemudian berubah menjadi Pasal 18 ayat (3) PKPU Nomor 19 Tahun 2023. Menurut keterangan Mayang, hasil rapat ditindaklanjuti oleh para legal drafter dari Biro Perundang-undangan KPU RI. Setelah menerima dokumen terbaru, ia sempat menanyakan aturan persyaratan ijazah kepada Kemendikbud untuk mendapat masukan tentang susunan redaksional. Masukan itu, menurutnya, menjadi bahan bagi legal drafter dan terus diproses. Ia lalu menyampaikan masukan itu kepada Biro Perundang-undangan KPU RI. Namun, ia mengaku tidak mengetahui pasti proses di biro tersebut hingga RDP pada 19 September 2023. Keterangan ini menjelaskan salah satu jalur bagaimana pasal yang dipersoalkan masuk ke dalam rancangan aturan, tanpa memberi kesimpulan hukum sendiri.",
+        "Bahan tidak memuat pertimbangan hukum lengkap DKPP, termasuk pasal atau alasan terperinci yang menjadi dasar sanksi. Yang tersedia adalah rumusan bahwa DKPP mengabulkan pengaduan untuk sebagian, dua pokok aduan, serta sanksi yang dijatuhkan kepada para teradu. Bahan juga tidak menjelaskan apakah seluruh dalil aduan, termasuk soal akses SILON dan verifikasi ijazah ke Kemendikbud, dinyatakan terbukti. Bahan juga tidak memuat amar putusan lengkap untuk setiap nomor perkara atau kemungkinan pendapat berbeda di internal majelis. Dengan bahan yang ada, dasar putusan tidak dapat direkonstruksi secara utuh. Pembaca perlu merujuk pada salinan putusan resmi atau pemberitaan yang memuat pertimbangan majelis untuk mengetahui alasan lengkapnya.",
+        "Bahan yang tersedia sampai pemberitaan terakhir belum memuat tanggapan resmi KPU RI maupun pihak Gibran Rakabuming Raka atas putusan tersebut. Tidak ada kutipan pernyataan dari Afifuddin, Idham Holik, komisioner lain, atau juru bicara kubu Gibran di dalam bahan. Pemberitaan awal masih menunggu pembacaan putusan, sedangkan pemberitaan setelahnya sudah memuat rincian sanksi. Tanpa reaksi dalam bahan, pembaca belum bisa mengetahui apakah pihak-pihak tersebut menerima, menolak, atau akan menempuh langkah lain. Ketiadaan keterangan dalam bahan bukan berarti para pihak tidak akan memberi tanggapan di luar cakupan pemberitaan ini. Pemberitaan yang tersedia berfokus pada isi putusan dan sanksi, bukan reaksi setelahnya.",
+        "Terkait tindak lanjut, bahan hanya menyebut bahwa sanksi berlaku terhitung sejak putusan dibacakan. Bahan tidak merinci siapa yang akan menggantikan Afifuddin sebagai Ketua KPU RI, bagaimana posisi Idham Holik setelah pemberhentian tetap, atau apakah ada penugasan baru bagi keduanya. Bahan juga tidak menjelaskan dampak putusan terhadap tahapan penyelenggaraan pemilu, lembaga KPU, atau koordinasi dengan Bawaslu. Bahan juga tidak menyebut apakah Afifuddin tetap menjalankan tugas sebagai anggota KPU setelah kehilangan kursi ketua. Selain itu, tidak ada keterangan apakah putusan DKPP dapat diajukan banding, keberatan, atau upaya hukum lain. Untuk kepastian soal banding dan tindak lanjut, diperlukan keterangan resmi dari DKPP atau KPU RI yang tidak tersedia dalam bahan ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Gibran Rakabuming Raka?",
+          "a": "Wakil Presiden RI sejak 2024; sebelumnya Wali Kota Surakarta dan pengusaha, serta putra Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wapres RI",
+            "url": "https://www.wapresri.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dengan keputusan pemerintah atau DPR yang mengikat warga?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga mencakup undang-undang sampai peraturan menteri, dan dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Periksa nomor perkara, daftar teradu, dan status sanksi tiap komisioner sebelum menyimpulkan dampaknya bagi tahapan pemilu.",
+      "image": {
+        "url": "assets/9ae7e32690.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "DKPP Berhentikan Ketua KPU dan Idham Holik soal Etik Pencalonan Gibran"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261221144408-4-796011/dkpp-berhentikan-ketua-kpu-mochammad-afifuddin-kasus-ijazah-gibran",
+          "published_at": "2026-12-21T14:47:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261221084334-32-1441230/dkpp-bakal-bacakan-putusan-kasus-etik-anggota-kpu-soal-pasal-gibran",
+          "published_at": "2026-12-21T08:50:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_bulog_pastikan_ri_tak_impor_be_8aa9",
+      "angle": "Dirut Bulog menyatakan tak ada impor beras 2027 dengan stok melimpah",
+      "kicker": "Ekonomi",
+      "title": "Bulog Klaim Tak Akan Impor Beras pada 2027, Stok 4 Juta Ton",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Direktur Utama Bulog Ahmad Rizal Ramdhani menyatakan Bulog siap mengikuti arahan pemerintah untuk tidak mengimpor beras pada 2027, dengan CBP 4.078.615 ton per ",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-22T05:46:21+07:00"
+      },
+      "body": [
+        "Perum Bulog menyatakan siap mengikuti arahan pemerintah untuk tidak mengimpor beras pada 2027. Pernyataan itu disampaikan Direktur Utama Perum Bulog Ahmad Rizal Ramdhani dalam acara Kaleidoskop Capaian Kinerja Perum Bulog di Kawasan Pergudangan Sunter Timur Bulog, Jakarta, Senin (21/12/2026). Rizal menegaskan, selama ia menjabat, perintah yang dipegang adalah tidak ada impor dalam bentuk apa pun. Dalam kesempatan yang sama, Bulog mengklaim capaian swasembada pangan Indonesia sepanjang 2026 telah mencapai 99,9%. Klaim itu disebut didukung oleh peningkatan penyerapan beras dalam negeri serta penguatan cadangan pangan yang dikelola pemerintah. Pernyataan ini menyangkut pasokan pangan nasional. Namun, bahan yang tersedia belum memuat dokumen kebijakan resmi yang merinci larangan impor tersebut atau jadwal pemberlakuannya.",
+        "Untuk stok, Rizal memaparkan bahwa hingga 21 Desember 2026 Cadangan Beras Pemerintah (CBP) yang dikelola Bulog sebanyak 4.078.615 ton. Jumlah itu sempat mencapai puncak sekitar 5,34 juta ton pada Juli 2026. Untuk akhir tahun atau hingga 31 Desember mendatang, Bulog memperkirakan stok beras berada di kisaran 4.036.390 ton. Proyeksi angka akhir tahun tersebut juga dilaporkan Antara dan Republika. Dengan demikian, angka stok yang beredar bukan satu angka tunggal: ada posisi per 21 Desember, ada puncak pertengahan tahun, dan ada proyeksi untuk 31 Desember. Bahan tidak menjelaskan apakah selisih antara angka 21 Desember dan proyeksi akhir tahun berasal dari perkiraan penerimaan dan penyaluran stok, penjadwalan distribusi, atau pembaruan data. Yang jelas, ketiga angka itu merujuk pada waktu yang berbeda dan tidak bisa disamakan begitu saja.",
+        "Dasar klaim stok melimpah yang dipaparkan Bulog adalah realisasi pengadaan beras dari dalam negeri. Menurut Rizal, realisasi pengadaan hingga 19 Desember 2026 mencapai 4.355.183 ton, setara 108,88% dari target pemerintah sebesar 4 juta ton. Bulog membandingkannya dengan pengadaan 2025 yang sebesar 3.191.969 ton dan 2024 yang sebesar 831.598 ton. Bulog menyebut pencapaian itu tidak lepas dari dukungan Kementerian Pertanian, TNI, dan Polri dalam menyerap hasil produksi petani. Meski begitu, bahan yang ada tidak merinci bagaimana angka swasembada 99,9% dihitung, data apa yang dipakai, atau pihak mana yang melakukan verifikasi. Klaim tersebut, dengan demikian, perlu dibaca sebagai pernyataan Bulog, bukan angka yang sudah diaudit secara independen dalam bahan ini. Bahan juga tidak merinci sebaran wilayah atau jenis beras yang diserap.",
+        "Ada perbedaan angka yang perlu dicatat pembaca. Tirto memberitakan serapan beras Bulog mencapai 4,46 juta ton hingga Desember 2026 dan melampaui target pemerintah. Angka itu berbeda dari 4.355.183 ton yang disebut CNBC Indonesia hingga 19 Desember 2026. Bahan tidak menjelaskan apakah selisih tersebut berasal dari perbedaan tanggal, metode penghitungan, cakupan penyerapan, atau pembaruan data. Tirto juga menyebut rencana ekspor beras ke Malaysia masih menunggu izin. Sementara itu, pernyataan Rizal yang dikutip CNBC Indonesia berbunyi tidak ada impor dalam bentuk apa pun. Dua informasi ini dapat dibaca sebagai penegasan bahwa yang dibicarakan adalah impor, bukan ekspor, meski bahan tidak menjelaskan hubungan resmi antara keduanya. Pembaca sebaiknya tidak menggabungkan angka 4,46 juta ton dan 4.355.183 ton seolah-olah berasal dari pencatatan yang sama.",
+        "Alasan Bulog memastikan tidak ada impor tahun depan adalah kesiapan mengikuti arahan pemerintah, ditambah keyakinan bahwa produksi dalam negeri akan meningkat. Rizal mengatakan, \"Kita siapkan, selama kami menjabat perintahnya tidak ada impor. Oke. Ya, tidak ada impor dalam bentuk apapun.\" Ia menambahkan bahwa peningkatan produksi dalam negeri menjadi modal untuk mempertahankan swasembada pangan secara berkelanjutan sesuai arahan Presiden Prabowo Subianto. Perlu dicatat, bahan tidak memuat teks kebijakan resmi yang secara eksplisit melarang impor. Yang tersedia adalah pernyataan Dirut Bulog tentang kesiapan mengikuti arahan pemerintah dan penegasannya bahwa selama ia menjabat tidak ada impor dalam bentuk apa pun. Bahan juga tidak merinci mekanisme, jangka waktu, atau siapa yang berwenang memutuskan jika suatu saat impor diperlukan.",
+        "Faktor pendorong optimisme 2027 yang disebut Bulog adalah penerapan sistem tanam Pertanian Modern Advanced Agriculture System (PM-AAS). Menurut bahan, sistem itu digagas Andi Amran Sulaiman saat masih menjabat sebagai Menteri Pertanian. Melalui sistem tersebut, produktivitas panen disebut dapat meningkat hingga dua kali lipat, dari rata-rata 7 ton menjadi 14 ton per hektare. Peningkatan produktivitas itu diharapkan memperkuat pasokan beras domestik pada tahun depan. Namun, angka 7 dan 14 ton per hektare merupakan klaim yang disebut dalam bahan, belum disertai rincian uji, lokasi penerapan, atau jumlah petani yang terlibat. Bahan juga tidak memuat penjelasan apakah PM-AAS sudah diterapkan secara luas atau masih dalam tahap persiapan. Sampai saat ini, belum ada rincian independen dalam bahan yang bisa dipakai untuk menilai klaim produktivitas tersebut.",
+        "Selain faktor produksi, Bulog menyoroti dukungan sejumlah pihak dalam penyerapan hasil panen. Rizal menyebut Bulog tidak bisa apa-apa tanpa bantuan seluruh pemangku kepentingan, terutama Kementerian Pertanian, TNI, dan Polri. Ia menilai kebijakan yang pro terhadap pengadaan membuat capaian pengadaan bisa mencapai 4.355.000 ton. Dalam acara yang sama, Republika memberitakan Bulog memproyeksikan pendapatan Rp74 triliun pada 2026, yang disebut sebagai angka tertinggi sepanjang sejarah perusahaan. Meski demikian, bahan yang tersedia tidak memuat rincian komposisi pendapatan tersebut, sumber utamanya, atau kaitannya dengan rencana tidak mengimpor beras. Informasi itu lebih tepat dibaca sebagai bagian dari paparan kinerja perusahaan, bukan penjelasan langsung tentang kebijakan pangan 2027.",
+        "Dampak terhadap harga beras belum dapat dijelaskan dari bahan yang tersedia. Tidak ada data harga, baik sebelum maupun sesudah pernyataan Bulog, yang dicantumkan dalam bahan. Deskripsi latar menyebut Bulog sebagai badan usaha milik negara yang ditugasi menjaga stok dan stabilisasi harga pangan, menyerap gabah petani, serta menyalurkan beras program ke pasar. Bahan latar lain mengingatkan bahwa perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha, dan angka awal sering direvisi setelah data lengkap masuk. Dengan demikian, pembaca belum bisa menyimpulkan dari bahan ini apakah rencana tanpa impor akan menurunkan, menahan, atau justru tidak mengubah harga beras. Kaitan langsung antara pernyataan Bulog dan pergerakan harga masih menjadi celah informasi yang perlu ditanyakan kepada sumber resmi.",
+        "Tanggapan pemerintah daerah dan petani juga tidak ada dalam bahan yang tersedia. Bahan hanya menyebut dukungan Kementerian Pertanian, TNI, dan Polri dalam mendukung penyerapan hasil produksi petani. Tidak ada pernyataan langsung dari organisasi petani, pemerintah provinsi, atau pemerintah kabupaten/kota yang dikutip dalam bahan. Bahan juga tidak memuat reaksi petani terhadap rencana tidak mengimpor beras atau terhadap klaim swasembada 99,9%. Dukungan yang disebut dalam bahan berupa keterlibatan dalam menyerap hasil produksi petani, bukan pernyataan politik atau penilaian atas rencana impor. Hingga bahan ini disusun, belum diketahui apakah pemerintah daerah dan petani mendukung, menolak, atau meminta syarat tertentu. Pembaca perlu menunggu pernyataan resmi atau liputan lanjutan untuk mengetahui sikap mereka.",
+        "Yang perlu dicermati, sebagian besar angka dalam pernyataan ini berasal dari Bulog sendiri. Pengadaan 4.355.183 ton, CBP 4.078.615 ton, proyeksi akhir tahun 4.036.390 ton, dan klaim swasembada 99,9% disampaikan dalam acara capaian kinerja perusahaan. Bahan tidak memuat audit independen, data pembanding dari lembaga lain, atau penjelasan metodologi. Sementara itu, angka serapan versi Tirto yang lebih tinggi, yaitu 4,46 juta ton, menunjukkan bahwa pembaca perlu memperhatikan tanggal dan definisi setiap angka sebelum membandingkannya. Perbedaan itu tidak otomatis berarti salah satu pihak keliru; bahan tidak memberi penjelasan cukup untuk menilai. Yang jelas, angka-angka tersebut tidak semuanya diukur pada tanggal yang sama dan tidak semuanya memakai label yang sama. Pembaca perlu membedakan antara posisi stok, realisasi pengadaan, dan proyeksi akhir tahun.",
+        "Dalam bahasa yang lebih sederhana, pernyataan Bulog dapat diringkas menjadi tiga klaim: stok cadangan pemerintah masih sekitar 4 juta ton, pengadaan dalam negeri tahun ini melampaui target, dan Bulog siap mengikuti arahan agar tidak ada impor pangan pada 2027. Ketiga klaim itu saling terkait dalam paparan Bulog, tetapi bahan tidak menyediakan data harga pasar, data konsumsi, atau neraca pangan lengkap yang bisa dipakai untuk menguji klaim tersebut secara mandiri. Pertanyaan yang belum terjawab justru berada di sekitar dampak: bagaimana harga beras bergerak di pasar, bagaimana tanggapan pemerintah daerah, dan bagaimana petani menilai rencana ini. Pertanyaan-pertanyaan itu tidak bisa dijawab hanya dengan angka stok atau angka pengadaan. Pembaca memerlukan data pasar dan pernyataan pihak lain untuk melengkapinya.",
+        "Frasa \"selama kami menjabat\" dalam pernyataan Rizal juga penting untuk dicatat. Pernyataan itu disampaikan dalam konteks masa jabatannya dan arahan Presiden Prabowo Subianto, bukan sebagai jaminan tanpa batas waktu. Bahan tidak menjelaskan apa yang terjadi jika produksi dalam negeri tidak sesuai proyeksi, apakah impor bisa dibuka kembali, atau bagaimana mekanisme pengambilan keputusan impor dijalankan. Bahan juga tidak memuat jadwal, target operasional, atau dokumen resmi yang merinci rencana tersebut. Dengan demikian, pernyataan tersebut sebaiknya dibaca sebagai posisi Bulog saat ini mengikuti arahan pemerintah, bukan sebagai kepastian yang sudah lengkap detailnya. Bahan tidak memuat keterangan dari pejabat lain yang bisa mengonfirmasi atau mengoreksi penekanan tersebut.",
+        "Secara keseluruhan, berita ini memberi gambaran tentang posisi Bulog menjelang 2027: pengadaan dalam negeri naik, cadangan pemerintah berada di kisaran 4 juta ton, dan perusahaan menyatakan siap mengikuti arahan untuk tidak melakukan impor. Namun, beberapa hal masih perlu dikonfirmasi, terutama dampak terhadap harga beras, tanggapan pemerintah daerah dan petani, serta kejelasan dasar penghitungan klaim swasembada. Pembaca yang mengikuti isu pangan sebaiknya menunggu pernyataan resmi, data pasar, dan penjelasan metodologi sebelum menilai apakah klaim tersebut sepenuhnya menggambarkan kondisi lapangan. Bahan yang ada belum memuat semua informasi itu. Yang bisa dipegang dari bahan ini adalah pernyataan Dirut Bulog beserta angka-angka yang dipaparkannya, bukan kesimpulan akhir tentang harga atau kesejahteraan petani."
+      ],
+      "explain": [
+        {
+          "q": "Apa tugas utama Perum Bulog?",
+          "a": "Badan usaha milik negara yang ditugasi menjaga stok dan stabilisasi harga pangan, menyerap gabah petani, serta menyalurkan beras program ke pasar.",
+          "source": {
+            "outlet": "Bulog",
+            "url": "https://www.bulog.co.id/"
+          }
+        },
+        {
+          "q": "Seberapa luas jaringan kantor Bulog?",
+          "a": "Bulog memiliki 26 kantor divisi regional dan 133 kantor cabang yang tersebar di seluruh Indonesia.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Bulog"
+          }
+        },
+        {
+          "q": "Mengapa angka awal perlu dibaca hati-hati?",
+          "a": "Perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha, dan angka awal sering direvisi setelah data lengkap masuk.",
+          "source": {
+            "outlet": "OJK",
+            "url": "https://www.ojk.go.id/"
+          }
+        }
+      ],
+      "action": "Pantau pernyataan resmi Bulog dan Kementerian Pertanian soal impor beras 2027 serta perkembangan harga beras sebelum menyimpulkan dampaknya.",
+      "image": {
+        "url": "assets/aabde2511f.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Bulog Klaim Tak Akan Impor Beras pada 2027, Stok 4 Juta Ton"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261221161214-4-796057/bos-bulog-pastikan-ri-tak-impor-beras-tahun-depan-ini-alasannya",
+          "published_at": "2026-12-21T16:21:41+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/serapan-beras-bulog-capai-446-juta-ton-siap-ekspor-ke-malaysia-ie3Z",
+          "published_at": "2026-12-21T21:37:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5931932/stok-beras-akhir-2026-capai-4-juta-ton-tertinggi-sepanjang-sejarah",
+          "published_at": "2026-12-22T04:53:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqexnn8230000/bulog-proyeksi-pendapatan-rp74-triliun-di-2026-tertinggi-sepanjang-sejarah",
+          "published_at": "2026-12-22T03:45:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Stok beras akhir 2026 capai 4 juta ton, tertinggi sepanjang sejarah",
+          "url": "https://www.antaranews.com/berita/5931932/stok-beras-akhir-2026-capai-4-juta-ton-tertinggi-sepanjang-sejarah",
+          "at": "2026-12-22T04:53:08+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "Bulog Proyeksi Pendapatan Rp74 Triliun di 2026, Tertinggi Sepanjang Sejarah",
+          "url": "https://news.republika.co.id/berita/tqexnn8230000/bulog-proyeksi-pendapatan-rp74-triliun-di-2026-tertinggi-sepanjang-sejarah",
+          "at": "2026-12-22T03:45:23+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Serapan Beras Bulog Capai 4,46 Juta Ton, Siap Ekspor ke Malaysia",
+          "url": "https://tirto.id/serapan-beras-bulog-capai-446-juta-ton-siap-ekspor-ke-malaysia-ie3Z",
+          "at": "2026-12-21T21:37:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Bos Bulog Pastikan RI Tak Impor Beras Tahun Depan, Ini Alasannya",
+          "url": "https://www.cnbcindonesia.com/news/20261221161214-4-796057/bos-bulog-pastikan-ri-tak-impor-beras-tahun-depan-ini-alasannya",
+          "at": "2026-12-21T16:21:41+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_prabowo_panggil_jaksa_agung_ke_5def",
+      "angle": "Prabowo memberi arahan soal kelanjutan Satgas PKH dan penertiban hutan.",
+      "kicker": "Nasional",
+      "title": "Prabowo Panggil Jaksa Agung ke Hambalang, Minta Lanjutkan Satgas PKH",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Presiden Prabowo Subianto bertemu Jaksa Agung ST Burhanuddin di Hambalang pada 21 Desember 2026 untuk membahas laporan perkembangan Satgas PKH.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-22T05:46:21+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menerima Jaksa Agung ST Burhanuddin di kediamannya di Hambalang, Kabupaten Bogor, Jawa Barat, pada Senin (21/12/2026). Pertemuan itu membahas laporan perkembangan pelaksanaan tugas Satuan Tugas Penertiban Kawasan Hutan (Satgas PKH), termasuk arahan agar penertiban kawasan hutan dilanjutkan dan dana denda disetorkan ke negara.",
+        "Dalam pertemuan tersebut, Prabowo menekankan agar Satgas PKH mengedepankan transparansi dan kepastian hukum menjelang penyerahan hasil penertiban kawasan hutan. Ia juga meminta aset negara dijaga dan dana denda dari penertiban disetorkan ke negara. Arahan langsung presiden ini penting karena menyangkut kelanjutan tugas satuan yang menangani penertiban hutan dan penyelamatan aset negara.",
+        "Belum jelas dari pemberitaan sejauh mana hasil penertiban yang dilaporkan, berapa nilai denda yang akan disetorkan, kapan tenggat penyerahannya, dan apa langkah lanjutan setelah arahan presiden itu. Karena itu, pembaca sebaiknya tidak menyimpulkan bahwa pertemuan tersebut sudah menghasilkan keputusan akhir soal penertiban hutan; informasi yang tersedia baru menyebut laporan perkembangan dan arahan agar tugas Satgas PKH berlanjut."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Prabowo Subianto adalah politikus dan pensiunan perwira militer yang menjabat sebagai Presiden Indonesia sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa peran seorang jaksa agung?",
+          "a": "Di banyak sistem hukum, jaksa agung adalah penasihat hukum utama pemerintah dan dapat memegang tanggung jawab eksekutif atas penegakan hukum serta penuntutan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Jaksa_agung"
+          }
+        },
+        {
+          "q": "Apa itu Satgas PKH?",
+          "a": "Satgas PKH adalah Satuan Tugas Penertiban Kawasan Hutan yang menjalankan tugas penertiban kawasan hutan; perkembangan pelaksanaannya dilaporkan kepada Presiden melalui Jaksa Agung.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261221193806-12-1441562/prabowo-panggil-jaksa-agung-ke-hambalang-minta-lanjut-tertibkan-hutan"
+          }
+        }
+      ],
+      "action": "Pantau pernyataan resmi Kejaksaan Agung atau Istana soal rincian hasil penertiban kawasan hutan dan setoran denda ke negara.",
+      "image": {
+        "url": "assets/a7f3015f65.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Panggil Jaksa Agung ke Hambalang, Minta Lanjutkan Satgas PKH"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261221193806-12-1441562/prabowo-panggil-jaksa-agung-ke-hambalang-minta-lanjut-tertibkan-hutan",
+          "published_at": "2026-12-21T19:57:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261221215954-4-796165/prabowo-beri-arahan-ke-jaksa-agung-soal-satgas-pkh-ini-bocorannya",
+          "published_at": "2026-12-21T22:05:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8358136/prabowo-beri-arahan-ke-jaksa-agung-soal-kelanjutan-tugas-satgas-pkh",
+          "published_at": "2026-12-21T22:21:23+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://news.harianjogja.com/r-1283419/prabowo-minta-satgas-pkh-transparan-dan-jaga-aset-negara",
+          "published_at": "2026-12-21T22:37:38+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1785973/13/prabowo-jaksa-agung-bahas-penertiban-kawasan-hutan-penyelamatan-aset-di-hambalang-1797869551",
+          "published_at": "2026-12-21T23:22:16+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Prabowo-Jaksa Agung Bahas Penertiban Kawasan Hutan-Penyelamatan Aset di Hambalang",
+          "url": "https://nasional.sindonews.com/read/1785973/13/prabowo-jaksa-agung-bahas-penertiban-kawasan-hutan-penyelamatan-aset-di-hambalang-1797869551",
+          "at": "2026-12-21T23:22:16+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "harianjogja.com",
+          "title": "Prabowo Minta Satgas PKH Transparan dan Jaga Aset Negara",
+          "url": "https://news.harianjogja.com/r-1283419/prabowo-minta-satgas-pkh-transparan-dan-jaga-aset-negara",
+          "at": "2026-12-21T22:37:38+07:00",
+          "owner": "Bisnis Indonesia",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Beri Arahan ke Jaksa Agung soal Kelanjutan Tugas Satgas PKH",
+          "url": "https://www.liputan6.com/news/read/8358136/prabowo-beri-arahan-ke-jaksa-agung-soal-kelanjutan-tugas-satgas-pkh",
+          "at": "2026-12-21T22:21:23+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Beri Arahan ke Jaksa Agung Soal Satgas PKH, Ini Bocorannya",
+          "url": "https://www.cnbcindonesia.com/news/20261221215954-4-796165/prabowo-beri-arahan-ke-jaksa-agung-soal-satgas-pkh-ini-bocorannya",
+          "at": "2026-12-21T22:05:11+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_irjen_ribut_dipecat_soal_senpi_e4bf",
+      "angle": "Eks Kapolda Jateng Irjen Ribut dipecat tidak hormat soal delapan senpi ilegal",
+      "kicker": "Kriminal",
+      "title": "Irjen Ribut Dipecat Tidak Hormat soal Kepemilikan Delapan Senpi Ilegal",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Irjen Ribut Hari Wibowo dijatuhi sanksi pemberhentian tidak dengan hormat (PTDH) dalam sidang KKEP Polri dan menyatakan banding.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-22T05:46:21+07:00"
+      },
+      "body": [
+        "Polri menjatuhkan sanksi pemberhentian tidak dengan hormat (PTDH) atau pemecatan terhadap mantan Kapolda Jawa Tengah Irjen Ribut Hari Wibowo. Keputusan itu diambil dalam sidang Komisi Kode Etik Profesi (KKEP) di Mabes Polri pada Senin (21/12/2026). Menurut Polri, pelanggaran Ribut adalah menerima, memiliki, menyimpan, dan/atau menguasai senjata api non-organik TNI/Polri tanpa dokumen kepemilikan yang sah. Polri menyebut total ada delapan senjata api tidak berizin yang terkait perkara ini, dan seluruh barang bukti masih disita Propam Polri. Ribut menyatakan banding atas sanksi tersebut.",
+        "Delapan senjata api itu termasuk senjata api non-organik TNI/Polri tanpa dokumen kepemilikan sah. Polri menyebut barang bukti tersebut masih dalam penyitaan Divisi Propam Polri, dan Divisi Propam akan berkoordinasi dengan Bareskrim Polri untuk mendalami kepemilikannya. Namun, bahan tidak menyebutkan kapan dan di mana senjata api ilegal itu ditemukan; detail tersebut belum tersedia. Yang diketahui, sidang KKEP digelar di Ruang Sidang Birowabprof Lantai 2 Gedung Satya Haprabu Mabes Polri pada Senin (21/12/2026).",
+        "Sidang KKEP terhadap Ribut dipimpin Komjen Rudi Darmoko sebagai Ketua Komisi dan Irjen Jayadi sebagai Wakil Ketua. Anggota sidang terdiri dari Irjen Rakhmad Setyadi, Irjen M Zulkarnain, dan Irjen Arie Ardian Rishadi. Polri menyatakan proses sidang dilakukan secara profesional, prosedural, proporsional, objektif, transparan, dan akuntabel. Dalam perkara ini, sanksi administratif yang dijatuhkan mencakup penempatan pada tempat khusus selama 20 hari yang sudah dijalani Ribut, serta pemberhentian tidak dengan hormat sebagai anggota Polri. Sanksi etikanya, perilaku Ribut dinyatakan sebagai perbuatan tercela.",
+        "Setelah dijatuhi PTDH, Ribut berstatus sebagai anggota Polri yang diberhentikan tidak dengan hormat. Ia menyatakan banding atas putusan sidang KKEP tersebut. Bahan belum menjelaskan lebih jauh status hukum lain di luar sanksi etik dan administratif, termasuk apakah perkara senjata api berlanjut ke jalur pidana. Yang disebutkan, Divisi Propam Polri akan berkoordinasi dengan Bareskrim Polri untuk mendalami kepemilikan senjata non-organik itu. Ribut juga disangkakan melanggar Pasal 13 ayat (1) PP Nomor 1 Tahun 2003 tentang Pemberhentian Anggota Polri serta Perpol Nomor 7 Tahun 2022 tentang Kode Etik Profesi dan Komisi Kode Etik Polri, yang telah diubah dengan Perpol Nomor 4 Tahun 2026. Siapa yang akan memimpin Polda Jawa Tengah selanjutnya juga belum diumumkan dalam bahan."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut Undang-Undang Nomor 2 Tahun 2002?",
+          "a": "Polri adalah alat negara yang berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Sidang apa yang digelar Mabes Polri terkait Irjen Ribut?",
+          "a": "Mabes Polri menggelar sidang KKEP terhadap Irjen Ribut Hari Wibowo terkait dugaan pelanggaran kepemilikan senjata api tanpa dokumen sah.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261221090554-12-1441234/eks-kapolda-jateng-irjen-ribut-jalani-sidang-etik-terkait-senpi-ilegal"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan banding Irjen Ribut dan penjelasan Polri soal asal delapan senjata api tersebut.",
+      "image": {
+        "url": "assets/a6096b061e.webp",
+        "credit": "harianjogja.com",
+        "alt": "Irjen Ribut Dipecat Tidak Hormat soal Kepemilikan Delapan Senpi Ilegal"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/simpan-8-senpi-ilegal-eks-kapolda-jateng-dipecat-tidak-hormat-ie3u",
+          "published_at": "2026-12-21T18:47:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://news.harianjogja.com/r-1283415/sita-8-senpi-ilegal-dari-irjen-ribut-hari-wibowo-propam-gandeng-bareskrim",
+          "published_at": "2026-12-21T21:27:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261221090554-12-1441234/eks-kapolda-jateng-irjen-ribut-jalani-sidang-etik-terkait-senpi-ilegal",
+          "published_at": "2026-12-21T09:17:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "harianjogja.com",
+          "title": "Sita 8 Senpi Ilegal dari Irjen Ribut Hari Wibowo, Propam Gandeng Bareskrim",
+          "url": "https://news.harianjogja.com/r-1283415/sita-8-senpi-ilegal-dari-irjen-ribut-hari-wibowo-propam-gandeng-bareskrim",
+          "at": "2026-12-21T21:27:20+07:00",
+          "owner": "Bisnis Indonesia",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Simpan 8 Senpi Ilegal, Eks Kapolda Jateng Dipecat Tidak Hormat",
+          "url": "https://tirto.id/simpan-8-senpi-ilegal-eks-kapolda-jateng-dipecat-tidak-hormat-ie3u",
+          "at": "2026-12-21T18:47:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Eks Kapolda Jateng Irjen Ribut Jalani Sidang Etik Terkait Senpi Ilegal",
+          "url": "https://www.cnnindonesia.com/nasional/20261221090554-12-1441234/eks-kapolda-jateng-irjen-ribut-jalani-sidang-etik-terkait-senpi-ilegal",
+          "at": "2026-12-21T09:17:14+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_banjir_longsor_di_sumbar_dampa_6a25",
+      "angle": "BPBD Sumbar catat 9.765 KK terdampak banjir dan longsor di 14 kabupaten/kota.",
+      "kicker": "Bencana",
+      "title": "BPBD Sumbar Catat 9.765 KK Terdampak Banjir-Longsor, 3 Meninggal",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BPBD Sumatera Barat mencatat 9.765 kepala keluarga terdampak banjir dan longsor di 14 kabupaten dan kota, dengan tiga korban meninggal hingga Senin pagi.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-22T05:46:21+07:00"
+      },
+      "body": [
+        "Badan Penanggulangan Bencana Daerah (BPBD) Provinsi Sumatera Barat mencatat 9.765 kepala keluarga (KK) terdampak bencana banjir dan tanah longsor yang melanda 14 kabupaten dan kota. Angka itu dilaporkan ANTARA pada Senin malam, 21 Desember, dan Republika pada Selasa dini hari, 22 Desember, dengan kutipan yang sama dari pencatatan BPBD. Menurut laporan tersebut, bencana dipicu tingginya intensitas curah hujan dalam beberapa hari terakhir. Belum ada rincian sebaran 9.765 KK untuk masing-masing daerah dalam pemberitaan yang tersedia.",
+        "Laporan menyebut bencana berdampak di 14 kabupaten dan kota, tetapi nama ke-14 daerah tersebut belum dirinci. Dua nama daerah yang muncul dalam pemberitaan adalah Kabupaten Pesisir dan Kabupaten Lima Puluh Kota. Keduanya disebut sebagai asal korban meninggal dunia, bukan sebagai satu-satunya wilayah yang terdampak. Angka 9.765 KK dicatat BPBD di tingkat provinsi untuk 14 daerah; data itu merupakan angka gabungan seluruh Sumatera Barat, bukan angka satu kabupaten atau kota. Pemberitaan juga belum memuat daftar lengkap daerah yang dilanda banjir dan longsor.",
+        "Korban jiwa dilaporkan sebanyak tiga orang hingga Senin pagi. Satu korban berasal dari Kabupaten Pesisir dan dua orang lainnya dari Kabupaten Lima Puluh Kota. Informasi itu dimuat ANTARA dengan mengutip BPBD Provinsi Sumatera Barat. Pemberitaan Republika yang tersedia memuat angka keluarga terdampak dan jumlah daerah, sementara rincian korban meninggal belum tercantum di bagian yang tersedia. Hingga laporan disusun, belum ada keterangan lebih lanjut mengenai identitas korban, jumlah warga yang mengungsi, atau kerusakan rumah dan fasilitas umum.",
+        "Bantuan yang sudah disalurkan BPBD belum dirinci dalam pemberitaan yang tersedia. Kondisi pengungsian, jumlah warga yang mengungsi, dan kebutuhan mendesak warga terdampak juga belum dijelaskan. Dengan demikian, informasi tentang posko, bantuan logistik, atau langkah penanganan lanjutan belum dapat dipastikan dari laporan tersebut. Yang tercatat baru jumlah keluarga terdampak, cakupan 14 kabupaten dan kota, penyebab bencana menurut BPBD, serta korban jiwa hingga Senin pagi. Pembaruan data resmi setelah Senin pagi belum tersedia dalam bahan ini.",
+        "Sumatera Barat merupakan provinsi di Pulau Sumatra dengan ibu kota Padang. Wilayahnya terletak di sepanjang pesisir barat Sumatra bagian tengah, dengan dataran tinggi Bukit Barisan di sebelah timur dan sejumlah pulau di lepas pantai seperti Kepulauan Mentawai. Provinsi ini tercatat seluas 42.120,00 km². Konteks wilayah itu membantu membaca cakupan bencana yang menurut BPBD melanda 14 kabupaten dan kota, meski pemberitaan belum menyebut nama seluruh daerah yang terdampak."
+      ],
+      "explain": [
+        {
+          "q": "Di mana letak Provinsi Sumatera Barat dan apa ibu kotanya?",
+          "a": "Sumatera Barat berada di Pulau Sumatra dengan ibu kota Padang, terletak di sepanjang pesisir barat Sumatra bagian tengah, dengan dataran tinggi Bukit Barisan di sebelah timur dan sejumlah pulau di lepas pantai seperti Kepulauan Mentawai.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sumatera_Barat"
+          }
+        },
+        {
+          "q": "Berapa luas wilayah Sumatera Barat?",
+          "a": "Wilayah Provinsi Sumatera Barat tercatat seluas 42.120,00 km².",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sumatera_Barat"
+          }
+        },
+        {
+          "q": "Siapa yang mencatat data dampak bencana menurut bahan latar ANTARA?",
+          "a": "Badan Penanggulangan Bencana Daerah (BPBD) Provinsi Sumatera Barat.",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/video/5931839/bpbd-sumbar-catat-9765-kk-terdampak-banjir-dan-longsor"
+          }
+        }
+      ],
+      "action": "Pantau pembaruan data resmi BPBD Sumatera Barat untuk memastikan kondisi pengungsian dan bantuan yang tersalurkan.",
+      "image": {
+        "url": "assets/349c5c9414.webp",
+        "credit": "antaranews.com",
+        "alt": "BPBD Sumbar Catat 9.765 KK Terdampak Banjir-Longsor, 3 Meninggal"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5931839/bpbd-sumbar-catat-9765-kk-terdampak-banjir-dan-longsor",
+          "published_at": "2026-12-21T23:30:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqf0j7393/9765-kk-terdampak-banjir-dan-longsor-di-sumbar",
+          "published_at": "2026-12-22T04:47:31+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "9.765 KK Terdampak Banjir dan Longsor di Sumbar",
+          "url": "https://news.republika.co.id/berita/tqf0j7393/9765-kk-terdampak-banjir-dan-longsor-di-sumbar",
+          "at": "2026-12-22T04:47:31+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "BPBD Sumbar catat 9.765 KK terdampak banjir dan longsor",
+          "url": "https://www.antaranews.com/video/5931839/bpbd-sumbar-catat-9765-kk-terdampak-banjir-dan-longsor",
+          "at": "2026-12-21T23:30:33+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_bulog_salurkan_1_1_juta_ton_sp_caa6",
+      "angle": "Realisasi penyaluran beras SPHP Bulog hingga 18 Desember 2026 dan skema harga tiga zona.",
+      "kicker": "Ekonomi",
+      "title": "Bulog Sebut Penyaluran Beras SPHP Capai 1,1 Juta Ton per 18 Desember",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bulog menyebut realisasi penyaluran beras SPHP mencapai 1,1 juta ton hingga 18 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-22T05:46:21+07:00"
+      },
+      "body": [
+        "Perum Bulog melaporkan realisasi penyaluran beras melalui program Stabilisasi Pasokan dan Harga Pangan (SPHP) mencapai 1,1 juta ton hingga 18 Desember 2026. Direktur Utama Bulog Ahmad Rizal Ramdhani menyampaikan angka itu dalam kegiatan Kaleidoskop Capaian Kinerja Perum Bulog Tahun 2026 di Jakarta, Senin (21/12). Menurut Rizal, penyaluran tersebut ditujukan untuk menjaga stabilitas harga beras, membantu memenuhi kebutuhan pangan pokok keluarga, serta melindungi daya beli masyarakat. Namun, bahan yang tersedia tidak merinci sebaran volume antarwilayah; wilayah dengan penyaluran SPHP terbanyak belum dapat dipastikan.",
+        "Pemerintah menetapkan mekanisme harga SPHP berdasarkan tiga zonasi wilayah. Harga pembelian beras SPHP oleh mitra penyalur di gudang Bulog ditetapkan Rp11.000 per kilogram untuk zona 1 yang mencakup Jawa, Lampung, Sumatra Selatan, Bali, NTB, dan Sulawesi; Rp11.300 per kilogram untuk zona 2 yang mencakup Sumatera selain Lampung dan Sumsel, NTT, serta Kalimantan; dan Rp11.500 per kilogram untuk zona 3 yang mencakup Maluku dan Papua. Sementara itu, harga eceran tertinggi di tingkat konsumen ditetapkan Rp12.500 per kilogram untuk zona 1, Rp13.100 per kilogram untuk zona 2, dan Rp13.500 per kilogram untuk zona 3. Bulog menyatakan pengaturan harga itu bertujuan menjaga keberlangsungan rantai distribusi sekaligus memastikan masyarakat memperoleh beras SPHP dengan harga terjangkau.",
+        "Untuk memperluas akses masyarakat, Bulog mengoptimalkan penyaluran melalui sejumlah kanal resmi, antara lain Rumah Pangan Kita, pedagang pengecer di pasar rakyat, ritel modern, Gerakan Pangan Murah, Koperasi Desa/Kelurahan Merah Putih, dan mitra penyalur resmi lainnya. Masyarakat dapat memperoleh beras SPHP dalam kemasan resmi 5 kilogram untuk kebutuhan konsumsi rumah tangga. Bulog juga menyebut pengawasan diperkuat melalui Satuan Tugas Khusus Penertiban SPHP agar penyaluran berjalan sesuai peruntukan, harga, dan ketentuan yang berlaku. Terkait pengaruh terhadap harga beras, bahan hanya menyatakan program ini menjadi instrumen pemerintah untuk menjaga keterjangkauan harga dan membantu mengurangi pengeluaran pangan pokok keluarga; data spesifik mengenai perubahan harga beras tidak disertakan.",
+        "Mengenai kendala penyaluran selama 2026, bahan yang tersedia tidak memuat daftar hambatan yang dihadapi Bulog. Hal yang sama berlaku untuk target penyaluran SPHP tahun depan, yang tidak disebutkan dalam materi yang ada. Bulog hanya mengungkapkan kesiapan stok beras lebih dari 4 juta ton dengan kapasitas pergudangan nasional 6,57 juta ton untuk menghadapi Natal 2026, Tahun Baru 2027, hingga momentum Ramadhan dan Idul Fitri 2027. Hingga keterangan resmi lanjutan tersedia, kendala dan target tahun depan belum dapat dijelaskan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Perum Bulog?",
+          "a": "Badan usaha milik negara yang ditugasi menjaga stok dan stabilisasi harga pangan, menyerap gabah petani, dan menyalurkan beras program ke pasar.",
+          "source": {
+            "outlet": "Bulog",
+            "url": "https://www.bulog.co.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud program SPHP?",
+          "a": "Program Stabilisasi Pasokan dan Harga Pangan, yaitu program Bulog yang menjual beras dengan harga eceran yang ditetapkan pemerintah untuk menahan lonjakan harga.",
+          "source": {
+            "outlet": "Bulog",
+            "url": "https://www.bulog.co.id/"
+          }
+        },
+        {
+          "q": "Seberapa luas jaringan kantor Bulog?",
+          "a": "Menurut Wikipedia, Perum Bulog memiliki 26 kantor divisi regional dan 133 kantor cabang yang tersebar di seluruh Indonesia.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Bulog"
+          }
+        }
+      ],
+      "action": "Pantau harga beras SPHP di kanal resmi Bulog dan laporkan penyaluran yang tidak sesuai ketentuan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5931926/bulog-realisasi-beras-sphp-capai-11-juta-ton-hingga-desember-2026",
+          "published_at": "2026-12-22T04:41:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqf0fk3430000/bulog-salurkan-11-juta-ton-beras-sphp-hingga-desember-2026-jaga-stabilitas-harga",
+          "published_at": "2026-12-22T04:45:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Bulog Salurkan 1,1 Juta Ton Beras SPHP hingga Desember 2026, Jaga Stabilitas Harga",
+          "url": "https://news.republika.co.id/berita/tqf0fk3430000/bulog-salurkan-11-juta-ton-beras-sphp-hingga-desember-2026-jaga-stabilitas-harga",
+          "at": "2026-12-22T04:45:20+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Bulog: Realisasi beras SPHP capai 1,1 juta ton hingga Desember 2026",
+          "url": "https://www.antaranews.com/berita/5931926/bulog-realisasi-beras-sphp-capai-11-juta-ton-hingga-desember-2026",
+          "at": "2026-12-22T04:41:52+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_22",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Video dan Foto soal Jokowi, Prabowo, dan Anies Dinyatakan Salah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini, 22 Desember 2026, tiga klaim yang beredar diperiksa dan semuanya berakhir dengan putusan salah. Klaim pertama menyebut video Jokowi menampar Presiden Prabowo; tidak ada bukti Jokowi pernah melakukan itu. Klaim kedua menyebut video Prabowo takziah ke rumah korban bullying di Malang, padahal video yang diunggah adalah momen Presiden Prabowo saat takziah ke rumah duka ibu mertua Ketua DPR RI Puan Maharani pada Rabu, 25 November 2026, bukan kunjungan takziah ke rumah orang tua korban. Klaim ketiga menyebut foto Anies Baswedan memenuhi panggilan Polda Metro Jaya karena terseret kasus penyadapan Prabowo; faktanya, foto itu adalah Anies saat masih menjabat Gubernur DKI Jakarta pada 2020 bersama Kapolda Metro Jaya Inspektur Jenderal Nana Sudjana usai rapat terkait kewaspadaan penularan virus Corona di kantor dinas.",
+        "Pola yang terlihat dari ketiga kasus ini adalah penggunaan ulang rekaman lama atau peristiwa lain dengan tanggal dan konteks baru. Video takziah yang sebenarnya terjadi pada 25 November 2026 ditempelkan pada peristiwa bullying di Malang, sementara foto Anies dari tahun 2020 dikaitkan dengan pemeriksaan kasus penyadapan. Dua video dan satu foto sama-sama dipakai untuk membangun narasi yang tidak sesuai dengan konteks aslinya.",
+        "Sebelum membagikan konten semacam ini, pembaca sebaiknya memeriksa tanggal, konteks, dan sumber asli foto atau video, lalu merujuk ke klarifikasi TurnBackHoax yang tertaut pada tiap klaim. Jangan menyebarkan ulang konten yang belum terverifikasi."
+      ],
+      "action": "Periksa tanggal dan konteks asli sebelum membagikan, dan rujuk klarifikasi TurnBackHoax.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-22T05:46:21+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-22",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video Jokowi Menampar Presiden Prabowo",
+          "verdict": "salah",
+          "reason": "Tidak ada bukti Jokowi pernah menampar Prabowo.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37762-salah-video-jokowi-menampar-presiden-prabowo"
+        },
+        {
+          "claim": "Video Prabowo Takziah ke Rumah Korban Bullying di Malang",
+          "verdict": "salah",
+          "reason": "Video yang diunggah merupakan momen Presiden Prabowo saat melakukan takziah ke rumah duka ibu mertua Ketua DPR RI Puan Maharani pada Rabu 25 November 2026 dan bukan merupakan kunjungan takziah Presiden Prabowo Subianto ke rumah orang tua Si",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37770-salah-video-prabowo-takziah-ke-rumah-korban-bullying-di-malang"
+        },
+        {
+          "claim": "Foto Anies Baswedan Penuhi Panggilan Polda Metro Jaya karena Terseret Kasus Penyadapan Prabowo",
+          "verdict": "salah",
+          "reason": "Foto yang dibagikan tersebut merupakan foto Anies Baswedan saat masih menjabat Gubernur DKI Jakarta pada 2020 bersama Kapolda Metro Jaya Inspektur Jenderal Nana Sudjana usai rapat terkait kewaspadaan penularan virus Corona, di Kantor Dinas ",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37748-salah-foto-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo"
+        }
+      ],
+      "pattern": "Rekaman lama atau peristiwa lain diberi tanggal dan konteks baru agar tampak seperti kejadian berbeda."
+    }
+  ]
+}
