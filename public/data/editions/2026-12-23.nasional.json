@@ -1,0 +1,678 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-23",
+  "scope": "nasional",
+  "published_at": "2026-12-23T05:46:39+07:00",
+  "coverage": {
+    "from": "2026-12-22T05:46:39+07:00",
+    "to": "2026-12-23T05:46:39+07:00"
+  },
+  "generated_at": "2026-12-23T05:46:39+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 12,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_prabowo_panggil_jaksa_agung_ke_5def",
+      "angle": "Setoran Rp23,9 triliun masuk kas negara, namun peruntukan dan dasar hukumnya belum jelas.",
+      "kicker": "Nasional",
+      "title": "Satgas PKH Setor Rp23,9 Triliun ke Kas Negara, Disaksikan Prabowo",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Satgas PKH menyerahkan setoran Rp23,9 triliun kepada negara melalui Kementerian Keuangan dalam acara di Kejagung yang disaksikan Presiden Prabowo.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-23T05:46:39+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyaksikan penyerahan denda administratif senilai Rp23,9 triliun di Kompleks Kejaksaan Agung, Jakarta Selatan, Selasa (22/12/2026). Dalam acara itu, Jaksa Agung Sanitiar Burhanuddin menyerahkan uang tersebut kepada Menteri Keuangan Suahasil Nazara untuk disetorkan ke kas negara. Penyerahan dilakukan di kawasan Gedung Bundar Tindak Pidana Khusus Kejagung. Di halaman gedung, uang pecahan Rp100 ribu dipajang menyerupai piramida setinggi sekitar 2 meter dan panjang sekitar 4 meter. Acara itu juga dihadiri sejumlah menteri serta pimpinan lembaga penegak hukum.",
+        "Angka yang disebut dalam laporan tidak seragam. Burhanuddin menyebut nilai Rp23.970.953.298.840,38, angka yang juga dipakai Detik.com. Sementara itu, satu laporan CNBC Indonesia menulis Rp23.970.953.293.840,38, berbeda Rp5.000 dari angka pertama. Publikasi ringkas menyebut Rp23,9 triliun. Perbedaan ini menyangkut nilai setoran yang dilaporkan ke kas negara, tetapi belum ada penjelasan angka mana yang paling akurat. Pada bagian tanggal, satu laporan CNBC menulis acara berlangsung Selasa (6/10/2026), sedangkan laporan lain menyebut 22 Desember 2026. Sampai bahan ini disusun, perbedaan angka dan tanggal tersebut belum diklarifikasi.",
+        "Menurut Burhanuddin, setoran itu berasal dari tiga kegiatan. Pertama, penagihan denda administratif di bidang kehutanan oleh Satgas PKH senilai Rp2.335.806.106.159,00. Kedua, penyelamatan keuangan negara melalui penindakan bidang tindak pidana khusus Kejaksaan RI sebesar Rp3.182.991.435.800,38. Ketiga, penerimaan pajak atas wajib pajak tindak lanjut Satgas PKH sebesar Rp18.452.155.756.881,00. Jika ketiga komponen itu dijumlahkan, hasilnya sama dengan angka Rp23.970.953.298.840,38 yang disebut Burhanuddin. Porsi terbesar jelas berasal dari penerimaan pajak, sedangkan denda administratif kehutanan hanya bagian terkecil. Rincian ini menunjukkan bahwa uang yang diserahkan bukan hanya denda kehutanan. Burhanuddin menyampaikan rincian itu dalam paparannya di acara penyerahan.",
+        "Label yang dipakai dalam acara adalah denda administratif, tetapi rincian yang dipaparkan mencakup tiga sumber berbeda: denda kehutanan, penyelamatan keuangan negara, dan penerimaan pajak. Detik.com melaporkan uang Rp23,9 triliun itu dikumpulkan oleh Satgas PKH dari penertiban di Riau. Bahan yang tersedia belum menjelaskan bagaimana penertiban di Riau itu terhubung dengan tiga komponen setoran, maupun berapa bagian yang berasal dari daerah tersebut. Detik juga menyebut uang itu sebagai hasil rampasan, istilah yang berbeda dari denda administratif. Dengan demikian, hubungan antara lokasi penertiban, istilah yang dipakai, dan rincian setoran belum bisa dipastikan dari pemberitaan yang ada.",
+        "Penerima setoran adalah negara. Burhanuddin menyerahkan uang kepada Suahasil Nazara selaku Menteri Keuangan, dan uang itu akan disetorkan ke kas negara. Dalam acara yang sama, Burhanuddin juga menyerahkan lahan hasil penguasaan kembali kepada Menteri Kehutanan Raja Juli Antoni. Penyerahan kepada Menkeu dan Menhut itu disebut dilakukan pada tahap IX. Prabowo hadir menyaksikan kedua penyerahan tersebut. Bahan tidak menjelaskan apakah Suahasil menerima setoran itu atas nama pemerintah secara keseluruhan atau hanya mewakili Kementerian Keuangan. Bahan juga tidak merinci mekanisme penyetoran dari Kementerian Keuangan ke kas negara setelah acara berlangsung.",
+        "Sejauh ini, bahan yang tersedia hanya menyebut dana itu akan disetorkan ke kas negara. Burhanuddin menegaskan setoran itu harus dapat dipertanggungjawabkan secara transparan dan memberikan manfaat nyata bagi negara. Namun, belum ada rincian mengenai program, pos belanja, atau penggunaan spesifik dari Rp23,9 triliun tersebut. Publikasi yang ada juga tidak menyebut apakah dana itu akan dialokasikan untuk sektor tertentu, daerah tertentu, atau program pemulihan kawasan hutan. Jadi, peruntukan dana di luar masuknya ke kas negara masih belum jelas. Pernyataan tentang manfaat bagi negara belum dijabarkan dalam bentuk anggaran atau rencana kerja.",
+        "Bahan yang tersedia tidak memuat dasar hukum penagihan denda oleh Satgas PKH. Laporan hanya menyebut Satgas PKH sebagai satuan tugas yang terdiri dari 12 kementerian dan lembaga. Tidak ada penjelasan tentang peraturan yang menjadi landasan penagihan, mekanisme keberatan, atau dasar kewenangan lainnya. Bahan juga tidak menyebut apakah denda administratif itu dihitung berdasarkan luas lahan, nilai kerugian, atau ketentuan lain. Dengan demikian, pertanyaan tentang dasar hukum belum bisa dijawab dari pemberitaan yang ada. Detail resminya belum tersedia dalam bahan yang ada, dan pembaca perlu merujuk pada keterangan pemerintah atau dokumen resmi untuk memastikannya.",
+        "Susunan pengarah Satgas PKH disebut dalam laporan CNBC Indonesia. Menteri Pertahanan Sjafrie Sjamsoeddin tercatat sebagai Ketua Pengarah Satuan Tugas Penertiban Kawasan Hutan, sedangkan Jaksa Agung Sanitiar Burhanuddin sebagai Wakil Ketua I Pengarah Satgas PKH. Prabowo menyebut Satgas PKH terdiri dari 12 kementerian dan lembaga. Bahan tidak memuat daftar lengkap anggota, pembagian tugas harian, atau siapa yang menandatangani keputusan penagihan. Bahan juga tidak menjelaskan bagaimana koordinasi antara Kejaksaan, Kementerian Keuangan, dan kementerian lain dalam setoran ini. Daftar lengkap kementerian dan lembaga yang tergabung dalam Satgas PKH juga tidak dirinci. Informasi tentang struktur kerja tersebut belum tersedia dalam pemberitaan yang disertakan.",
+        "Selain uang, acara itu mencatat dua penyerahan lain. Lahan hasil penguasaan kembali disebut seluas 445.416,80 hektare oleh CNN Indonesia dan CNBC Indonesia, sedangkan Detik.com menulis 445.461 hektare. Selisihnya sekitar 44,2 hektare, dan belum ada penjelasan dalam bahan mengenai angka mana yang menjadi angka resmi. Untuk perhutanan sosial, CNN menyebut penyerahan SK persetujuan seluas 1.292 hektare kepada 450 penerima tahap IX. Detik juga menyebut luas 1.292 hektare, tetapi tidak merinci jumlah penerimanya. Bahan tidak menjelaskan lokasi lahan yang diserahkan atau jenis hak yang menyertainya.",
+        "Acara di Kejagung dihadiri sejumlah pejabat. Selain Prabowo, Burhanuddin, Suahasil, dan Raja Juli Antoni, hadir Kapolri Jenderal Suyudi Ario Seto, Ketua KPK Setyo Budiyanto, serta Kepala Badan Intelijen Negara yang tidak disebutkan namanya. Tampak pula Menteri ESDM Bahlil Lahadalia, Menteri Transmigrasi Iftitah Sulaeman, Kepala BPKP Muhammad Yusuf Ateh, Menteri ATR/BPN Nusron Wahid, dan Menteri Ketenagakerjaan Yasierli. Sjafrie Sjamsoeddin juga disebut hadir sebagai Ketua Pengarah Satgas PKH. Daftar hadir ini memperlihatkan keterlibatan beberapa kementerian dan lembaga penegak hukum dalam acara tersebut. Bahan tidak menyebut apakah ada pejabat lain yang hadir di luar daftar tersebut.",
+        "Prabowo menyampaikan rasa bangga dan terharu atas capaian Satgas PKH. “Saya berbahagia dan saya bangga serta terharu atas prestasi Saudara-saudara sekalian,” kata Prabowo. Ia juga memuji pidato Burhanuddin dan menilai capaian Satgas PKH sangat baik. Dalam kesempatan itu, Prabowo mengingatkan bahwa Satgas PKH terdiri dari 12 kementerian dan lembaga. Ia menambahkan, “Saudara-saudara, kita ditakdir untuk berperan di saat sekarang, di masa ini.” Laporan lain menyebut Prabowo sempat melontarkan candaan saat memuji pidato Burhanuddin, tetapi isi candaan itu tidak dijelaskan dalam bahan.",
+        "Burhanuddin menegaskan komitmen lembaganya agar setiap hasil penertiban kawasan hutan dapat dipertanggungjawabkan secara transparan. Ia menyebut penyerahan itu sebagai laporan sekaligus setoran kepada negara melalui Kementerian Keuangan. Menurutnya, hasil penertiban harus memberi manfaat nyata bagi negara. Pernyataan ini disampaikan di hadapan Prabowo dan sejumlah menteri. Namun, bahan belum memuat rincian bagaimana transparansi dan manfaat tersebut akan diukur atau dilaporkan ke publik. Tidak ada penjelasan mengenai audit, laporan berkala, atau pihak yang akan mengawasi penggunaan dana dalam bahan yang ada.",
+        "Penampilan uang dalam jumpa pers menjadi bagian menonjol dari acara. CNN Indonesia melaporkan uang kertas Rp100 ribu disusun bak piramida setinggi kurang lebih 2 meter dengan panjang sekitar 4 meter di belakang panggung utama. Pemandangan itu menjadi latar prosesi penyerahan kepada negara. Bahan tidak menjelaskan apakah uang tunai yang dipajang seluruhnya bagian dari Rp23,9 triliun atau hanya simbol dari nilai yang disetorkan. Detail soal jumlah fisik uang yang dipamerkan juga tidak disebutkan. Dengan demikian, tampilan piramida uang itu tidak bisa dipakai untuk memastikan jumlah uang yang benar-benar diserahkan.",
+        "Bagi pembaca yang jarang mengikuti pemberitaan ini, ada tiga hal yang perlu dipisahkan. Pertama, nilai yang disetorkan ke kas negara adalah Rp23,9 triliun dengan rincian yang disampaikan Burhanuddin. Kedua, uang itu berasal dari tiga komponen, dengan penerimaan pajak sebagai komponen terbesar. Ketiga, peruntukan dana setelah masuk kas negara belum dijelaskan. Pembedaan ini penting agar angka besar tidak otomatis dibaca sebagai denda kehutanan semata atau sebagai anggaran yang sudah siap dibelanjakan. Bahan yang ada belum menghubungkan setoran ini dengan program belanja tertentu.",
+        "Beberapa pertanyaan utama masih terbuka. Bahan belum menjelaskan dasar hukum penagihan denda, rincian penggunaan dana setelah masuk kas negara, dan kaitan antara penertiban di Riau dengan tiga komponen setoran. Perbedaan angka ribuan rupiah, luas lahan, dan tanggal acara juga belum diklarifikasi dalam laporan yang tersedia. Yang sudah jelas, penyerahan dilakukan di Kejagung pada 22 Desember 2026 dengan penerima Menkeu Suahasil Nazara. Pembaca perlu menunggu penjelasan resmi berikutnya untuk detail yang belum dipaparkan. Tidak ada keterangan tambahan dari kementerian atau lembaga lain yang disebut dalam bahan mengenai hal-hal tersebut. Sampai saat itu, angka Rp23,9 triliun lebih aman dipahami sebagai nilai setoran ke kas negara, bukan sebagai gambaran lengkap tentang asal dan penggunaannya."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud Satgas PKH dalam bahan latar?",
+          "a": "Bahan latar menyebut Satgas PKH sebagai pihak yang menyerahkan sanksi administrasi Rp23,9 triliun di Kejagung dalam acara yang dihadiri Presiden Prabowo dan jajaran menteri; singkatan lengkapnya tidak diuraikan dalam kutipan latar itu.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261222162237-12-1441928/penampakan-tumpukan-uang-rp239-triliun-hasil-denda-di-kejagung"
+          }
+        }
+      ],
+      "action": "Telusuri rincian resmi setoran dan dasar hukum penagihan sebelum menilai dampaknya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261222162944-4-796423/jaksa-agung-lapor-prabowo-satgas-pkh-setor-rp2397-t-ke-negara",
+          "published_at": "2026-12-22T16:36:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222162237-12-1441928/penampakan-tumpukan-uang-rp239-triliun-hasil-denda-di-kejagung",
+          "published_at": "2026-12-22T16:32:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8809536/prabowo-bangga-dan-terharu-negara-terima-rp-23-9-t-hasil-denda-kawasan-hutan",
+          "published_at": "2026-12-22T17:29:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-22",
+      "previous_edition": "2026-12-22",
+      "changes": [],
+      "dek": "Satgas PKH menyetor Rp23,9 triliun ke kas negara via Kementerian Keuangan, tetapi peruntukan dan dasar hukumnya belum jelas.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "4",
+          "label": "halaman"
+        },
+        {
+          "value": "3",
+          "label": "media"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_uu_keolahragaan_digugat_ke_mk_2051",
+      "angle": "Putusan MK memperketat pelibatan TNI di ruang sipil dan mewajibkan UU khusus perbantuan.",
+      "kicker": "Nasional",
+      "title": "MK Kabulkan Sebagian Uji Materi UU TNI dan Perintahkan UU Perbantuan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "MK mengabulkan sebagian uji materiil UU TNI dan memerintahkan pembentukan UU khusus perbantuan prajurit TNI.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-23T05:46:39+07:00"
+      },
+      "body": [
+        "Mahkamah Konstitusi mengabulkan sebagian permohonan uji materiil UU TNI dalam Perkara Nomor 197/PUU-XXIII/2025. Ketua MK Suhartoyo menyatakan Pasal 74 ayat (1) dan (2) UU Nomor 34 Tahun 2004 tentang TNI bertentangan dengan UUD 1945 dan tidak mempunyai kekuatan hukum mengikat secara bersyarat, sepanjang tidak dimaknai keberlakuannya harus menyesuaikan dengan Putusan MK Nomor 260/PUU-XXIII/2025. Isi Putusan MK Nomor 260/PUU-XXIII/2025 tidak diuraikan dalam bahan. Ada perbedaan penyajian dalam bahan: satu pemberitaan menyebut pasal itu bertentangan dengan UUD 1945 tanpa mengutip frasa secara bersyarat, sedangkan daftar pasal yang diuji menyebut Pasal 74 berada dalam UU Nomor 3 Tahun 2025. Perbedaan penyebutan undang-undang dan rumusan syarat itu belum dijelaskan dalam bahan.",
+        "Untuk Pasal 7 ayat (2) huruf b dan Pasal 7 ayat (4) UU Nomor 3 Tahun 2025, MK menyatakan keduanya tidak bertentangan dengan UUD 1945 dan tetap mempunyai kekuatan hukum mengikat secara bersyarat, yakni dimaknai berlaku hingga dibentuknya undang-undang khusus tentang perbantuan bagi prajurit TNI. Majelis hakim memerintahkan pembentukan undang-undang khusus itu dan menolak beberapa pasal lain yang diujikan. Dalam pertimbangan yang dikutip dari sidang, MK menyebut dalil pemohon terkait Pasal 7 ayat (2) huruf b angka 9 dan angka 15 serta Pasal 7 ayat (4) merupakan dalil yang berdasar. Putusan itu memuat pendapat berbeda: Hakim Konstitusi M. Guntur Hamzah menilai permohonan terkait norma-norma tersebut seharusnya tidak beralasan atau ditolak, sedangkan Suhartoyo, Saldi Isra, Enny Nurbaningsih, dan Ridwan Mansyur berpendapat Pasal 53 ayat (2) huruf b sampai e serta ayat (4) dan (5) UU 3/2025 seharusnya dikabulkan.",
+        "Perubahan utama yang diperintahkan putusan adalah pembentukan undang-undang khusus tentang tugas perbantuan TNI. Menurut Hakim Konstitusi Arsul Sani, UU itu harus memuat definisi tugas perbantuan, batasan dan kewenangan, situasi yang memungkinkan, mekanisme pemberian tugas, serta akuntabilitas hukum. MK menekankan tugas perbantuan sebagai pilihan terakhir, berada di bawah otoritas sipil yang bertanggung jawab, dilakukan dalam situasi terbatas atas permintaan institusi sipil, tidak menempatkan militer sebagai pemimpin, dan memiliki batas waktu.",
+        "MK juga menyatakan prajurit TNI yang melakukan pelanggaran pidana dalam tugas perbantuan tunduk pada peradilan umum. TNI tidak boleh memasuki fungsi penegakan hukum sipil yang menjadi kewenangan Polri, dan penanganan kejahatan siber tetap menjadi tugas pokok Polri. Untuk pengerahan TNI dalam operasi militer untuk perang maupun operasi militer selain perang, MK menyatakan keterlibatan DPR tetap diperlukan untuk menjaga checks and balances. Namun, Pasal 7 ayat (4) UU 3/2025 tetap berlaku secara bersyarat hingga UU perbantuan dibentuk. Koalisi dalam pemberitaan menilai ketiadaan tenggat waktu membuat aturan kabur; identitas koalisi tidak dijelaskan dalam bahan.",
+        "Pemohon dalam perkara ini adalah KontraS, Mochamad Adli Wafi, Ikhsan Yosarie, YLBH APIK Jakarta, AJI Indonesia, YLBHI, Imparsial, dan Muhammad Kevin Setio Haryanto. Mereka mengajukan uji materiil pada 23 Oktober 2025, setelah MK pada September 2025 menolak gugatan uji formil terkait cara UU itu dibuat; LBH Jakarta menyebut empat hakim menyatakan pendapat berbeda. Revisi UU TNI sendiri disahkan DPR pada Maret 2025 di tengah penolakan. Setelah putusan, aktivis KontraS Andrie Yunus disebut menulis surat respons, tetapi isinya belum dimuat dalam bahan. Bahan yang tersedia juga belum memuat tanggapan pemerintah maupun DPR atas putusan ini."
+      ],
+      "explain": [
+        {
+          "q": "Apa istilah yang dipakai bahan latar untuk permohonan ini?",
+          "a": "Bahan latar menyebutnya sebagai permohonan uji materiil UU TNI.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261222083642-12-1441670/mk-gelar-sidang-putusan-gugatan-uu-tni-hari-ini"
+          }
+        },
+        {
+          "q": "Siapa yang disebut mengajukan permohonan ini dalam bahan latar?",
+          "a": "KontraS dan sejumlah organisasi lainnya; bahan latar tidak merinci organisasi tersebut.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261222083642-12-1441670/mk-gelar-sidang-putusan-gugatan-uu-tni-hari-ini"
+          }
+        },
+        {
+          "q": "Apakah bahan latar merinci pasal yang diuji?",
+          "a": "Tidak. Bahan latar hanya menyebut permohonan itu terkait pasal kontroversial.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261222083642-12-1441670/mk-gelar-sidang-putusan-gugatan-uu-tni-hari-ini"
+          }
+        }
+      ],
+      "action": "Pantau pembahasan UU khusus perbantuan TNI dan cermati bagaimana DPR mengatur batas keterlibatan militer di ruang sipil.",
+      "image": {
+        "url": "assets/bdd05ace42.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "MK Kabulkan Sebagian Uji Materi UU TNI dan Perintahkan UU Perbantuan"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222083642-12-1441670/mk-gelar-sidang-putusan-gugatan-uu-tni-hari-ini",
+          "published_at": "2026-12-22T08:46:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/mk-batasi-ketat-tni-di-ranah-sipil-koalisi-soroti-celah-hukum-ie41",
+          "published_at": "2026-12-22T16:42:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-11",
+      "previous_edition": "2026-12-22",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "MK Batasi Ketat TNI di Ranah Sipil, Koalisi Soroti Celah Hukum",
+          "url": "https://tirto.id/mk-batasi-ketat-tni-di-ranah-sipil-koalisi-soroti-celah-hukum-ie41",
+          "at": "2026-12-22T16:42:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "MK Gelar Sidang Putusan Gugatan UU TNI Hari Ini",
+          "url": "https://www.cnnindonesia.com/nasional/20261222083642-12-1441670/mk-gelar-sidang-putusan-gugatan-uu-tni-hari-ini",
+          "at": "2026-12-22T08:46:11+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_siswa_sdn_tajem_meninggal_didu_df4a",
+      "angle": "Polisi mendalami dugaan perundungan yang dialami RZM (8) sebelum meninggal.",
+      "kicker": "Sleman",
+      "title": "Polresta Sleman Usut Kematian Siswa SDN Tajem yang Diduga Dibully",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polresta Sleman menyelidiki dugaan perundungan terhadap RZM (8), siswa SDN Tajem, dan membuka kemungkinan autopsi.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-23T05:46:39+07:00"
+      },
+      "body": [
+        "Kasus kematian RZM (8), siswa kelas I SDN Tajem di Sleman, Daerah Istimewa Yogyakarta, kini diselidiki Polresta Sleman. Polisi mendalami dugaan perundungan yang dialami bocah itu sebelum meninggal pada 14 Desember 2026. Sejumlah saksi telah dimintai keterangan, dan polisi membuka kemungkinan autopsi. Namun, kesimpulan resmi soal sebab kematian belum diumumkan. Keluarga mencurigai RZM menjadi korban perundungan, sedangkan pihak sekolah menyatakan belum menemukan indikasi kesengajaan atau dugaan perundungan.",
+        "Menurut Kepala Dinas Pendidikan Sleman Mustadi, kejadian bermula pada Juli 2026 setelah siswa salat zuhur berjemaah di musala sekolah. Sejumlah anak keluar dan diduga berdesak-desakan hingga R terjatuh di depan musala. Versi keluarga berbeda: ibu korban, Ike Noviana Putri (30), menyebut R didorong siswa kelas II saat hendak ke kamar mandi, lalu dilempari batu hingga mengenai tengkuk. Polisi mencatat keterangan awal keluarga menyebut korban diduga terdorong teman sesama peserta didik dan mengalami persoalan sosial serta psikologis setelah kejadian.",
+        "Ada perbedaan keterangan soal kondisi R setelah insiden. Mustadi mengatakan, berdasarkan penjelasan sekolah, tidak ada laporan cedera pada hari kejadian dan R tetap mengikuti kegiatan belajar. Baru pada sore harinya ibu korban menghubungi wali kelas karena anaknya sakit di bagian kaki. Ia menambahkan, R masih bersekolah pada 11 Desember, tiga hari sebelum meninggal. Sebaliknya, keluarga menyebut R sempat satu hingga dua bulan tidak bisa berjalan, mengeluh sakit di dada serta perut bagian bawah, dan sempat dirawat di rumah sakit. Ibu korban menduga kematian terkait oksigen tidak sampai ke otak dan ada luka dalam, tetapi polisi belum mengumumkan penyebab pasti kematian.",
+        "Disdik Sleman menggelar pertemuan di kantornya pada Senin (21/12) bersama Korwil, pengawas sekolah, Dinas Pemberdayaan Perempuan dan Perlindungan Anak, Pengendalian Penduduk dan Keluarga Berencana (P3AP2KB), Komisi Perlindungan Anak Daerah (KPAD), dan Unit PPA Polresta Sleman. Mustadi menyebut sekolah telah berkomunikasi dengan keluarga, melakukan mediasi, dan mendatangi rumah korban untuk pendampingan pembelajaran. Polisi juga mencatat pihak sekolah menyampaikan adanya bantuan biaya pengobatan serta pendampingan kesehatan. Meski begitu, Disdik belum akan melakukan investigasi sendiri dan menyerahkan pendalaman kasus kepada kepolisian; Disdik berencana memberi pembinaan dan evaluasi kepada sekolah. Mustadi mengonfirmasi sekolah memiliki CCTV, tetapi menurut keterangan sekolah perangkat itu tidak menyorot area kejadian.",
+        "Polresta Sleman menyatakan telah mendatangi keluarga korban sejak Sabtu (19/12). Penyidik meminta keterangan ibu korban, siswa terkait yang didampingi orang tua atau wali, pihak sekolah termasuk kepala sekolah, ketua RT, saksi wali murid, dan Bhabinkamtibmas Depok Timur Brigadir Ilham. Kabid Humas Polda DIY Kombes Memo Ardian menyebut polisi mengumpulkan jejak digital dan rekam medis. Namun, rekam medis yang baru diperoleh baru catatan perawatan di rumah sakit, dan polisi menyebut masih membutuhkan riwayat perawatan sebelumnya. Polisi juga membuka kemungkinan autopsi atau ekshumasi jenazah, serta meminta masyarakat tidak menyebarkan identitas anak-anak yang terlibat."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu polisi menurut bahan latar?",
+          "a": "Badan yang dibentuk negara dan terdiri atas orang-orang yang diberi wewenang menegakkan hukum serta melindungi ketertiban umum.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Polisi"
+          }
+        },
+        {
+          "q": "Apa wewenang hukum polisi yang disebut dalam bahan?",
+          "a": "Polisi memiliki wewenang menangkap dan menggunakan kekuatan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Polisi"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan hasil penyelidikan polisi dan hindari menyebarkan identitas anak-anak yang terlibat.",
+      "image": {
+        "url": "assets/9dfdb6b95d.webp",
+        "credit": "detik.com",
+        "alt": "Polresta Sleman Usut Kematian Siswa SDN Tajem yang Diduga Dibully"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://www.detik.com/jogja/berita/d-8809452/polisi-buka-opsi-autopsi-jasad-siswa-sdn-tajem-diduga-korban-bullying",
+          "published_at": "2026-12-22T16:56:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222093137-12-1441687/klarifikasi-sdn-tajem-soal-siswa-meninggal-diduga-korban-bullying",
+          "published_at": "2026-12-22T09:53:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "place": "lokal",
+      "revision": 1,
+      "first_seen": "2026-12-23",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_yaqut_cholil_qoumas_divonis_6_e6e0",
+      "angle": "Vonis 6 tahun untuk eks Menteri Agama, KPK telaah pertimbangan hakim dan aliran dana.",
+      "kicker": "Kriminal",
+      "title": "Yaqut Cholil Qoumas Divonis 6 Tahun Kasus Kuota Haji",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Majelis hakim menjatuhkan vonis enam tahun penjara dan denda Rp300 juta kepada Yaqut Cholil Qoumas.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-23T05:46:39+07:00"
+      },
+      "body": [
+        "Majelis hakim Pengadilan Tindak Pidana Korupsi Jakarta Pusat menjatuhkan vonis enam tahun penjara kepada mantan Menteri Agama Yaqut Cholil Qoumas pada Selasa, 22 Desember 2026. Ia dinyatakan terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana korupsi secara bersama-sama dalam pengaturan kuota haji 2023–2024. Hakim juga menjatuhkan denda Rp300 juta, yang jika tidak dibayar diganti kurungan 100 hari. Yaqut juga tidak dikenai pidana tambahan uang pengganti. Hakim menilai ia tidak menerima uang sepeser pun. Jaksa KPK mempelajari amar dan pertimbangan hakim serta punya waktu tujuh hari untuk menentukan langkah hukum berikutnya.",
+        "Dalam pertimbangannya, hakim menyatakan Yaqut melakukan perbuatan melawan hukum karena menetapkan pembagian kuota haji khusus tambahan tahun 2024 sebesar 50 persen. Menurut hakim, keputusan itu melampaui batas kuota haji khusus 8 persen dan bertentangan dengan UU Haji. Kebijakan tersebut disebut membuka pengisian di luar urutan pendaftaran nasional, disertai fee percepatan, serta mengalihkan kuota petugas haji khusus kepada jemaah tanpa dasar hukum dan kajian terbuka. Putusan itu juga dikukuhkan lewat Keputusan Menteri Agama yang bertanggal mundur. Bahan yang tersedia tidak menyebut nomor pasal yang terbukti dilanggar; yang disebut adalah tindak pidana korupsi secara bersama-sama dan perbuatan melawan hukum.",
+        "Hakim menyatakan Yaqut tidak memperoleh keuntungan pribadi, tetapi perbuatannya memungkinkan pihak lain, termasuk penyelenggara ibadah haji khusus dan pegawai Kementerian Agama, memperoleh kekayaan. Unsur memperkaya orang lain atau korporasi dinilai terpenuhi. Negara juga dinyatakan dirugikan karena 8.400 kuota yang seharusnya dikelola untuk haji reguler beralih menjadi kuota haji khusus. BPK menghitung kerugian keuangan negara Rp622 miliar; sumber lain menyebut angka Rp622,09 miliar. Hakim menyebut pengembalian sebagian dana tidak menghapus kerugian itu. Soal alokasi USD201.500 yang dalam skema fee percepatan tercantum atas nama Yaqut, majelis hakim tidak memperhitungkannya sebagai perolehan terdakwa karena saksi Ridwan Kurniawan mencabut keterangannya dan bukti uang diterima dinilai tidak cukup.",
+        "Juru bicara KPK Budi Prasetyo menyatakan lembaganya menghormati dan mengapresiasi putusan, lalu akan menganalisis pertimbangan hakim untuk menentukan langkah berikutnya. KPK akan menelaah putusan, termasuk keterkaitan pihak lain, setelah hakim menguraikan aliran dana dalam perkara ini. Namun, bahan belum merinci siapa pihak lain yang dimaksud atau bagaimana bentuk penelaahannya. Bahan juga mencatat perbedaan penekanan: pertimbangan hakim menyebut saksi Ridwan Kurniawan mencabut keterangannya, sedangkan KPK menyatakan sembilan saksi mengoreksi keterangan dan bukan mencabut berita acara pemeriksaan. Bahan belum menjelaskan hubungan kedua keterangan itu.",
+        "Tanggapan Yaqut Cholil Qoumas sendiri atas vonis ini tidak tercantum dalam bahan yang tersedia, sehingga belum dapat dipastikan apakah ia menerima putusan, mengajukan banding, atau memilih langkah lain. Yang ada dalam bahan adalah pernyataan KPK: jaksa menilai putusan majelis hakim monumental karena dinilai memenuhi keadilan prosedural dan substantif, sambil menunggu kajian sebelum menentukan sikap resmi. Bahan juga tidak memuat pernyataan kuasa hukum Yaqut maupun rencana banding dari pihaknya. Karena itu, sikap pribadi terpidana dan langkah hukum yang akan diambil pembelanya masih belum jelas berdasarkan bahan ini."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK?",
+          "a": "KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Siapa Yaqut Cholil Qoumas?",
+          "a": "Ia politikus Partai Kebangkitan Bangsa yang menjabat Menteri Agama dalam Kabinet Indonesia Maju. Menurut keterangan latar, ia ditetapkan sebagai tersangka pada 9 Januari 2026 dan kemudian ditahan KPK terkait kasus korupsi kuota haji.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Yaqut_Cholil_Qoumas"
+          }
+        },
+        {
+          "q": "Apa makna status tersangka sebelum ada putusan pengadilan?",
+          "a": "Status tersangka ditetapkan penyidik berdasarkan minimal dua alat bukti dan belum berarti bersalah; putusan tetap ditentukan di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Cermati pertimbangan hakim soal kuota haji dan tunggu kepastian langkah hukum KPK berikutnya.",
+      "image": {
+        "url": "assets/e05b5f623a.webp",
+        "credit": "harianjogja.com",
+        "alt": "Yaqut Cholil Qoumas Divonis 6 Tahun Kasus Kuota Haji"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8809581/kpk-apresiasi-putusan-hakim-nyatakan-yaqut-bersalah-di-kasus-kuota-haji",
+          "published_at": "2026-12-22T17:51:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://news.harianjogja.com/r-1283536/kpk-apresiasi-vonis-6-tahun-yaqut-jaksa-punya-waktu-7-hari",
+          "published_at": "2026-12-22T22:57:10+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-23",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "harianjogja.com",
+          "title": "KPK Apresiasi Vonis 6 Tahun Yaqut, Jaksa Punya Waktu 7 Hari",
+          "url": "https://news.harianjogja.com/r-1283536/kpk-apresiasi-vonis-6-tahun-yaqut-jaksa-punya-waktu-7-hari",
+          "at": "2026-12-22T22:57:10+07:00",
+          "owner": "Bisnis Indonesia",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "KPK Apresiasi Putusan Hakim Nyatakan Yaqut Bersalah di Kasus Kuota Haji",
+          "url": "https://news.detik.com/berita/d-8809581/kpk-apresiasi-putusan-hakim-nyatakan-yaqut-bersalah-di-kasus-kuota-haji",
+          "at": "2026-12-22T17:51:03+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_pengamanan_nataru_2026_2027_f464",
+      "angle": "Apel di Monas menjadi titik tolak pengamanan libur Natal dan Tahun Baru 2026/2027.",
+      "kicker": "Nasional",
+      "title": "Kapolri dan Panglima TNI Hadiri Apel Gelar Pasukan Nataru di Monas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Pengamanan Nataru 2026/2027 menurut Kapolri melibatkan 145.841 personel, terdiri atas 86.577 personel Polri, 11.600 personel TNI, dan 47.664 personel instansi t",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-23T05:46:39+07:00"
+      },
+      "body": [
+        "Apel gelar pasukan pengamanan Natal dan Tahun Baru 2026/2027 digelar di Monas, Jakarta. Menurut laporan CNN Indonesia, apel itu berlangsung Selasa (21/12) pagi dan dihadiri Kapolri Jenderal Suyudi Ario Seto serta Panglima TNI Jenderal Agus Subiyanto. Turut hadir Menteri Perhubungan Dudy Purwagandhi, Kemenko Polkam Dudung Abdurachman, dan Menko PMK Sugiono. Dalam apel itu, Suyudi memberikan instruksi langsung kepada pasukannya. Dalam laporan yang sama, Suyudi menyebut apel ini bukan sekadar seremoni, melainkan momentum untuk memastikan kesiapan personel, sarana, dan prasarana pendukung.",
+        "Dalam Operasi Lilin, Suyudi mengatakan 145.841 personel diterjunkan. Rinciannya, 86.577 personel Polri, 11.600 personel TNI, dan 47.664 personel instansi terkait. Polri juga menyiapkan 1.590 pos pengamanan, 677 pos pelayanan, dan 325 pos terpadu. Objek pengamanan mencakup 32.827 gereja, 4.588 objek wisata, 2.784 pusat perbelanjaan, 1.741 lokasi perayaan pergantian tahun, 624 terminal, 519 pelabuhan, 297 stasiun, dan 192 bandara. Suyudi menyebut operasi itu mengusung tema \"Polisi Bersama Masyarakat\". Menurutnya, tema itu hadir bukan hanya untuk menjaga keamanan, tetapi juga untuk merawat harmoni, menebarkan kasih, dan melayani dengan hati. Sindonews secara lebih umum menyebut ribuan personel gabungan dikerahkan, tanpa merinci angka seperti CNN Indonesia.",
+        "Panglima TNI Jenderal Agus Subiyanto meminta jajarannya memperkuat koordinasi dengan Polri. Ia juga meminta dukungan untuk sterilisasi gereja dan pengamanan Natal agar umat Kristiani dan masyarakat dapat beribadah serta merayakan tahun baru dengan tenang. Menurut Agus, Operasi Lilin 2026 akan berhasil dengan kekompakan TNI dan Polri. Di Palembang, Selasa (22/12), Danrem 044/Garuda Dempo Brigjen TNI Khabib Mahfud mengatakan penembak jitu dikerahkan sebagai bagian dari 1.000 personel Korem 044/Gapo yang disiapkan membantu pengamanan Nataru. Penempatan dilakukan berdasarkan pemetaan daerah yang dinilai rawan, terutama lokasi jauh dari permukiman. Khabib menyebut langkah itu untuk mengantisipasi kriminalitas, bajing loncat, pelemparan batu, dan premanisme jalanan.",
+        "Sindonews memberitakan Kapolri mengungkapkan ribuan personel gabungan dikerahkan untuk memperketat pengamanan malam pergantian tahun dan lingkungan permukiman selama libur Nataru. Yang belum jelas dari bahan yang tersedia adalah rincian penempatan personel, jadwal operasi harian, hasil pemetaan kerawanan, serta apakah ada evaluasi setelah operasi. Langkah berikutnya yang disebut adalah pelaksanaan Operasi Lilin pada 24 Desember hingga 3 Januari, penguatan koordinasi TNI-Polri, dan sinergi di daerah. Bahan juga tidak memuat keterangan tentang jumlah pos di Sumatera Selatan atau rincian lokasi penempatan penembak jitu. Selain itu, tidak dijelaskan apakah penembak jitu dikerahkan di luar Sumatera Selatan maupun apakah operasi berlanjut setelah 3 Januari."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut bahan latar?",
+          "a": "Polri adalah kepolisian nasional dan lembaga penegak hukum di Indonesia. Menurut UU Nomor 2 Tahun 2002, Polri adalah alat negara yang berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa yang dilakukan Kapolri dalam apel menurut bahan latar?",
+          "a": "Kapolri Jenderal Suyudi Ario Seto hadir dan memberikan instruksi langsung kepada pasukannya dalam apel gelar pasukan untuk pengamanan Natal dan Tahun Baru.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261222092240-20-1441682/kapolri-panglima-tni-gelar-apel-pengamanan-nataru-di-monas"
+          }
+        }
+      ],
+      "action": "Siapkan perjalanan dengan baik, pastikan kendaraan layak jalan, dan jangan memaksakan diri berkendara saat lelah.",
+      "image": {
+        "url": "assets/5b11a9787c.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Kapolri dan Panglima TNI Hadiri Apel Gelar Pasukan Nataru di Monas"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222092240-20-1441682/kapolri-panglima-tni-gelar-apel-pengamanan-nataru-di-monas",
+          "published_at": "2026-12-22T09:28:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1786373/174/malam-tahun-baru-2027-kapolri-perintahkan-patroli-cegah-balap-liar-hingga-petasan-1797952360",
+          "published_at": "2026-12-22T22:36:37+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-23",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Malam Tahun Baru 2027, Kapolri Perintahkan Patroli Cegah Balap Liar hingga Petasan",
+          "url": "https://daerah.sindonews.com/read/1786373/174/malam-tahun-baru-2027-kapolri-perintahkan-patroli-cegah-balap-liar-hingga-petasan-1797952360",
+          "at": "2026-12-22T22:36:37+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Kapolri-Panglima TNI Gelar Apel Pengamanan Nataru di Monas",
+          "url": "https://www.cnnindonesia.com/nasional/20261222092240-20-1441682/kapolri-panglima-tni-gelar-apel-pengamanan-nataru-di-monas",
+          "at": "2026-12-22T09:28:00+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "debate",
+      "topic_id": "t_debate_t_prabowo_panggil_jaksa_agung_ke_5def",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Satgas PKH Setor Rp23,9 Triliun",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 30 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Lha wong cuma pidato sj dipuji-puji. Harusnya yg disampaikan ke PKH itu harus lebih baik d” “Kalau katanya tidak takut mati demi negeri, Seharusnya masalah sadap begini adalah masalah” “Kalau sampai di pengadilan terus tidak ada bukti kuat...takutnya, terus adanya bukti yang ”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222162237-12-1441928/penampakan-tumpukan-uang-rp239-triliun-hasil-denda-di-kejagung",
+          "published_at": "2026-12-22T16:32:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261222162944-4-796423/jaksa-agung-lapor-prabowo-satgas-pkh-setor-rp2397-t-ke-negara",
+          "published_at": "2026-12-22T16:36:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-23",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 30
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Daru Upoyo ",
+          "platform": "detik.com",
+          "text": "Lha wong cuma pidato sj dipuji-puji. Harusnya yg disampaikan ke PKH itu harus lebih baik dari hari ini. Berikan dukungan penuh.... Sehingga mereka semangat u bekerja lbh baik.",
+          "score": 4
+        },
+        {
+          "author": "Balung Wesi",
+          "platform": "detik.com",
+          "text": "Kalau katanya tidak takut mati demi negeri, Seharusnya masalah sadap begini adalah masalah receh secuil Tidak usah diomongkan berulang-kali di setiap pidato Biar pidatonya berbobot",
+          "score": 4
+        },
+        {
+          "author": "Gutomo Harjanto",
+          "platform": "detik.com",
+          "text": "Kalau sampai di pengadilan terus tidak ada bukti kuat...takutnya, terus adanya bukti yang diada-adain, kemudian mau taruh mana muka presiden...azas praduga tidak bersalahnya tidak ",
+          "score": 3
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di detik.com (30); tidak ada sinyal pembanding."
+    },
+    {
+      "id": "c7",
+      "type": "misread",
+      "topic_id": "t_misread_bnpb_salurkan_rp350_miliar_unt_2558",
+      "angle": "“usulan” tidak ada di judul",
+      "kicker": "Salah dipahami",
+      "title": "Yang hilang dari judul: “usulan”",
+      "status": "sebagian",
+      "truth": null,
+      "body": [
+        "Judul yang beredar: “Kasatgas PRR Dorong Percepatan Huntap Usai BNPB Salurkan Rp350 ke BPBD”. Judul itu tidak memuat kata “usulan” yang muncul di isi artikel.",
+        "Isi artikelnya menyebut: “BNPB mencatat 38.086 usulan huntap melalui skema in situ, atau pembangunan di lokasi semula, dan relokasi mandiri.”. Artinya, masih berupa usulan, bukan keputusan.",
+        "Pembaca yang hanya melihat judul bisa menganggap persoalannya lebih final daripada kenyataan. Periksa isi dan sumber primer sebelum menyimpulkan."
+      ],
+      "action": "Baca isi dan cek sumber primer sebelum menyimpulkan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222212518-25-1442051/kasatgas-prr-dorong-percepatan-huntap-usai-bnpb-salurkan-rp350-ke-bpbd",
+          "published_at": "2026-12-22T21:57:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-23",
+      "previous_edition": null,
+      "changes": [],
+      "claim": "Kasatgas PRR Dorong Percepatan Huntap Usai BNPB Salurkan Rp350 ke BPBD",
+      "reality": "BNPB mencatat 38.086 usulan huntap melalui skema in situ, atau pembangunan di lokasi semula, dan relokasi mandiri.",
+      "missing": [
+        "masih berupa usulan, bukan keputusan"
+      ],
+      "trigger": "headline_body_gap"
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_23",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Kabar Salah Beredar: Foto AI hingga Video Lama",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 23 Desember 2026, TurnBackHoax memeriksa tiga kabar yang beredar dan menyatakan ketiganya salah. Kabar pertama adalah klaim bahwa Jokowi dan Gibran mengunjungi Papua usai kerusuhan; pemeriksaan dengan Hive Moderation menunjukkan probabilitas 99,9 persen bahwa gambar tersebut dihasilkan oleh AI. Dua kabar lain berbentuk video, yaitu \"Serangan rudal terbesar dalam sejarah Israel\" dan \"Gunung Semeru meletus beberapa kali hari ini\".",
+        "Dari ketiganya, pola yang terlihat adalah penggunaan konten yang bukan rekaman asli peristiwanya. Video yang disebut serangan rudal terbesar dalam sejarah Israel ternyata video peristiwa terbakarnya gedung Henley College di Coventry, Inggris, pada tahun 2025. Sementara itu, video Gunung Semeru yang disebut meletus beberapa kali hari ini adalah konten fabrikasi yang dibuat menggunakan AI.",
+        "Pembaca sebaiknya memeriksa sumber dan konteks sebelum membagikan kabar semacam ini, serta merujuk pada hasil pemeriksaan TurnBackHoax agar tidak ikut menyebarkan konten yang sudah dinyatakan salah."
+      ],
+      "action": "Periksa sumber dan konteks sebelum membagikan kabar, lalu laporkan konten yang terbukti salah kepada TurnBackHoax.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-23T05:46:39+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-23",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Jokowi Gibran Kunjungi Papua Usai Kerusuhan",
+          "verdict": "salah",
+          "reason": "Pemeriksaan menggunakan Hive Moderation menunjukkan probabilitas 99,9 persen bahwa gambar tersebut dihasilkan oleh AI.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37777-salah-jokowi-gibran-kunjungi-papua-usai-kerusuhan"
+        },
+        {
+          "claim": "Video \"Serangan rudal terbesar dalam sejarah Israel\"",
+          "verdict": "salah",
+          "reason": "Video yang disebarkan adalah video peristiwa terbakarnya gedung Henley College di Coventry, Inggris, pada tahun 2025 lalu.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37778-salah-video-serangan-rudal-terbesar-dalam-sejarah-israel"
+        },
+        {
+          "claim": "Video \"Gunung Semeru meletus beberapa kali hari ini\"",
+          "verdict": "salah",
+          "reason": "Video yang dibagikan adalah konten fabrikasi yang dibuat menggunakan AI.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37779-salah-video-gunung-semeru-meletus-beberapa-kali-hari-ini"
+        }
+      ],
+      "pattern": "Dua dari tiga kabar memakai konten buatan AI, sementara satu memakai ulang video peristiwa 2025 di Coventry dengan narasi baru."
+    }
+  ]
+}
