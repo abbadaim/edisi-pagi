@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-24",
+  "scope": "nasional",
+  "published_at": "2026-12-24T05:46:14+07:00",
+  "coverage": {
+    "from": "2026-12-23T05:46:14+07:00",
+    "to": "2026-12-24T05:46:14+07:00"
+  },
+  "generated_at": "2026-12-24T05:46:14+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 12,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_akad_massal_71_ribu_rumah_subs_40ce",
+      "angle": "Akad massal KPR subsidi dan KUR perumahan Rp1 triliun di Malang.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Resmikan Akad Massal 71.000 Rumah Subsidi di Malang",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Akad massal di Malang mencakup KPR subsidi dan KUR perumahan senilai Rp1 triliun, dengan jumlah unit yang disebut 71.000 hingga 71.080.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-24T05:46:14+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto meresmikan akad massal KPR subsidi dan KUR perumahan di Malang, Jawa Timur, pada Rabu (23/12/2026). Nilai kredit yang disebut dalam acara itu Rp1 triliun. Untuk jumlah unit, bahan mencatat perbedaan: detik.com dan CNBC Indonesia menyebut 71.000 unit, sedangkan CNN Indonesia menulis 71.080 unit. Perbedaan angka itu belum dijelaskan dalam bahan yang tersedia. Acara disebut sebagai bagian dari penyediaan rumah layak bagi masyarakat.",
+        "Penerima manfaat yang disebut dalam bahan adalah masyarakat, tanpa rincian identitas, jumlah keluarga, atau daerah asal. Bahan juga menyebut angka 4.265 UMKM dalam konteks KUR perumahan, tetapi tidak merinci siapa saja penerimanya atau usaha apa yang dicakup. Kriteria penyaluran belum tersedia dalam bahan yang ada; bahan tidak memuat syarat penerima maupun cara pendaftaran. Seleksi penerima belum dapat dijelaskan dari materi ini.",
+        "Peran pemerintah dalam bahan tampak pada peresmian akad massal oleh Presiden Prabowo, yang disebut sebagai bagian dari penyediaan rumah layak bagi masyarakat. Rincian peran BRI dan KPP belum tersedia dalam bahan yang ada. Bahan hanya menyebut KPR subsidi dan KUR perumahan tanpa menguraikan lembaga penyalur atau alurnya. Pembagian peran antarlembaga dalam skema KPR subsidi ini belum dapat dipastikan dari bahan yang tersedia.",
+        "Bahan menyebut lokasi acara secara terbatas: Malang, Jawa Timur. CNN Indonesia dan detik.com sama-sama menyebut Malang, sedangkan CNBC Indonesia melengkapinya dengan keterangan Jawa Timur. Acara berlangsung pada Rabu, 23 Desember 2026. Tidak ada daftar wilayah lain, jumlah penerima per daerah, atau rincian sebaran akad di luar Malang yang dimuat dalam bahan-bahan ini. Pertanyaan tentang wilayah mana saja belum dapat dijawab lebih luas dari satu kota tersebut berdasarkan materi yang tersedia.",
+        "Prabowo menantang para pejabat untuk memikirkan cara meningkatkan capaian hingga 10 kali lipat, dari angka 400.000 menjadi 4 juta. Tantangan itu disampaikan dalam acara yang sama, menurut pemberitaan CNBC Indonesia. Ia juga meminta para pejabat terus mencari terobosan agar target pemerintah tercapai. Namun, bahan tidak menjelaskan status resmi angka 4 juta maupun tenggat pencapaiannya. Target penyaluran rumah subsidi tahun ini belum dapat dipastikan dari bahan yang tersedia. Yang tercatat hanyalah dorongan untuk memperbesar capaian dari 400.000."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Mengapa perubahan suku bunga penting bagi daya beli dan keputusan usaha?",
+          "a": "Menurut bahan latar, perubahan harga, kurs, atau suku bunga memengaruhi daya beli dan keputusan usaha, dan angka awal sering direvisi setelah data lengkap masuk.",
+          "source": {
+            "outlet": "OJK",
+            "url": "https://www.ojk.go.id/"
+          }
+        }
+      ],
+      "action": "Cek rincian syarat penerima dan peran lembaga pembiayaan sebelum mengajukan KPR subsidi.",
+      "image": {
+        "url": "assets/1e0ffa4a46.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Prabowo Resmikan Akad Massal 71.000 Rumah Subsidi di Malang"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261223132818-532-1442252/prabowo-resmikan-akad-massal-71080-unit-rumah-subsidi-di-malang",
+          "published_at": "2026-12-23T14:01:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8810637/prabowo-resmikan-akad-massal-71-ribu-rumah-subsidi-dan-kur-perumahan-rp-1-t",
+          "published_at": "2026-12-23T13:12:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261223124721-4-796758/prabowo-sugiono-hampir-jadi-wakil-presiden-harus-bangga",
+          "published_at": "2026-12-23T13:55:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_penyelidikan_kematian_bos_show_dad3",
+      "angle": "Polisi periksa 25 saksi, forensik sebut luka tembak di pelipis; Enji tersangka senjata",
+      "kicker": "Kriminal",
+      "title": "Polisi Periksa 25 Saksi dalam Penyelidikan Kematian Steven Stefanus",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kedokteran forensik menyebut Steven Stefanus tewas akibat luka tembak di pelipis, dan Enji ditetapkan sebagai tersangka kepemilikan senjata api ilegal.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-24T05:46:14+07:00"
+      },
+      "body": [
+        "Kedokteran forensik menyebut Steven Stefanus (26) tewas akibat luka tembak di pelipis. Temuan itu disampaikan dalam perkembangan penyelidikan Polda Metro Jaya, tetapi rincian hasil autopsi dan pemeriksaan RS Polri belum diuraikan dalam bahan yang tersedia. Sebelumnya, Polres Metro Depok menduga Steven mengakhiri hidupnya dengan senjata api ilegal milik Enji, lalu penanganan perkara dilimpahkan ke Polda Metro Jaya. Dalam pemberitaan sindonews.com, Polda Metro Jaya disebut menyimpulkan Steven bunuh diri. Namun, Enji ditetapkan sebagai tersangka kepemilikan senjata api ilegal, dan bahan yang tersedia belum merinci dasar kesimpulan bunuh diri tersebut.",
+        "Polda Metro Jaya telah memeriksa 25 saksi dan berkoordinasi dengan ahli. Bahan yang tersedia menyebut koordinasi dengan ahli; rincian mengenai enam ahli dan temuan spesifik dari para saksi maupun ahli belum tersedia. Yang terungkap dalam pemaparan penyidik adalah jejak digital Steven: riwayat di ChatGPT pukul 21.17 WIB berisi pertanyaan apakah menembak pistol di pelipis akan sakit sebelum mati, lalu pencarian Google serupa pukul 21.18 WIB. Pada 21.34 WIB, Enji menghubungi Steven lewat WhatsApp untuk menanyakan uang muka pembelian senjata api Rp20 juta, dan Steven sempat membalas. Sekitar pukul 21.42 WIB, CCTV blok AM.13 yang berjarak sekitar 20 meter dari lokasi merekam suara letusan yang diduga berasal dari senjata api di depan rumah Enji.",
+        "Kronologi yang dihimpun polisi menunjukkan Steven ditemukan tewas tertembak di teras kediaman Enji pada Kamis, 17 Desember 2026. Ada perbedaan waktu yang disebut bahan: detik.com menulis penemuan itu pukul 23.19 WIB, sedangkan CNN Indonesia mengutip rekaman CCTV yang merekam suara letusan pukul 21.42 WIB. Pada 21.43 WIB, saksi berinisial D melihat Enji turun dari kamar lantai atas untuk memeriksa bagian depan rumah dan melihat kondisi Steven. Pukul 22.04 WIB, menurut data digital forensik, Enji dan istrinya melihat ponsel almarhum menerima telepon dari saksi A, mengangkatnya, lalu berkomunikasi dengan Acil yang menyebut almarhum telah bunuh diri. Menurut detik.com, Enji sempat keluar setelah mendengar bunyi letusan dan kemudian membuat laporan di Polres Metro Depok.",
+        "Enji telah ditetapkan sebagai tersangka kepemilikan senjata api ilegal dan dijerat Pasal 306 KUHP dengan ancaman 15 tahun penjara; ia ditahan di Polda Metro Jaya. Polisi juga menerbitkan dua laporan polisi model A: laporan pertama terkait dugaan kelalaian yang mengakibatkan orang lain meninggal dunia dalam Pasal 474 KUHP, dengan penanganan oleh Ditreskrimum Polda Metro Jaya, dan laporan kedua terkait kepemilikan senjata api dan amunisi dalam Pasal 306 KUHP. Bahan yang tersedia hanya menyebut Enji ditetapkan sebagai tersangka kepemilikan senjata api ilegal; belum ada keterangan tentang tersangka untuk dugaan kelalaian yang mengakibatkan kematian. Polda Metro Jaya menyebut tidak ada kamera pengawas di rumah Enji saat peristiwa terjadi, tetapi polisi menyita rekaman CCTV rumah tetangga. Barang bukti yang ditampilkan meliputi pistol Glock 26 hitam milik Enji, magasin, 15 butir peluru, satu selongsong, satu butir anak peluru, ratusan butir peluru, dan satu pod.",
+        "Dalam pemberitaan sindonews.com, Polda Metro Jaya disebut menyimpulkan Steven bunuh diri, dan polisi mengungkap temuan surat terakhir Steven. Namun, rincian isi surat, hasil autopsi lengkap, serta temuan para ahli belum diuraikan. Kapolri Jenderal Suyudi Ario Seto menegaskan penyidik akan membuktikan perkara ini secara profesional melalui scientific crime investigation di tengah ramainya opini masyarakat. Hingga bahan ini disusun, tanggapan keluarga maupun pihak showroom belum tersedia atau belum diumumkan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Steven Stefanus dalam pemberitaan ini?",
+          "a": "Bahan latar menyebut Steven Stefanus (26) sebagai bos showroom mobil yang ditemukan tewas di rumah Enji.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8811008/deret-alat-bukti-kasus-kematian-steven-bos-showroom-ada-pistol-milik-enji"
+          }
+        },
+        {
+          "q": "Siapa Enji dalam perkara ini?",
+          "a": "Bahan latar menyebut Henry Baskoro Hendarso (HBH) alias Enji, dan menyebut rumahnya sebagai lokasi Steven ditemukan tewas.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8811008/deret-alat-bukti-kasus-kematian-steven-bos-showroom-ada-pistol-milik-enji"
+          }
+        },
+        {
+          "q": "Apa yang disita Polda Metro Jaya dalam perkara ini?",
+          "a": "Polda Metro Jaya menyita sejumlah barang bukti terkait kasus tewasnya Steven Stefanus (26) di rumah Enji.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8811008/deret-alat-bukti-kasus-kematian-steven-bos-showroom-ada-pistol-milik-enji"
+          }
+        }
+      ],
+      "action": "Telusuri kronologi, temuan forensik, dan status tersangka sebelum menyimpulkan penyebab kematian Steven.",
+      "image": {
+        "url": "assets/6d66f48770.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Polisi Periksa 25 Saksi dalam Penyelidikan Kematian Steven Stefanus"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8811008/deret-alat-bukti-kasus-kematian-steven-bos-showroom-ada-pistol-milik-enji",
+          "published_at": "2026-12-23T16:04:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/polisi-sebut-tak-ada-rekaman-cctv-tewasnya-steven-di-rumah-enji-ie7k",
+          "published_at": "2026-12-23T23:02:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261223191242-12-1442481/polisi-beber-detik-detik-steven-bos-showroom-tewas-di-rumah-enji",
+          "published_at": "2026-12-23T20:02:08+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1786751/6/polda-metro-jaya-simpulkan-bos-showroom-mobil-bunuh-diri-di-rumah-enji-1798035157",
+          "published_at": "2026-12-23T21:41:12+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Polisi Sebut Tak Ada Rekaman CCTV Tewasnya Steven di Rumah Enji",
+          "url": "https://tirto.id/polisi-sebut-tak-ada-rekaman-cctv-tewasnya-steven-di-rumah-enji-ie7k",
+          "at": "2026-12-23T23:02:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Polda Metro Jaya Simpulkan Bos Showroom Mobil Bunuh Diri di Rumah Enji",
+          "url": "https://daerah.sindonews.com/read/1786751/6/polda-metro-jaya-simpulkan-bos-showroom-mobil-bunuh-diri-di-rumah-enji-1798035157",
+          "at": "2026-12-23T21:41:12+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Polisi Beber Detik-detik Steven Bos Showroom Tewas di Rumah Enji",
+          "url": "https://www.cnnindonesia.com/nasional/20261223191242-12-1442481/polisi-beber-detik-detik-steven-bos-showroom-tewas-di-rumah-enji",
+          "at": "2026-12-23T20:02:08+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_kpk_usut_23_lhkpn_terindikasi_a3dd",
+      "angle": "Jumlah temuan diralat dari 23 menjadi 27; seluruhnya masuk tahap penyelidikan.",
+      "kicker": "Kriminal",
+      "title": "KPK Meralat Jumlah LHKPN Terindikasi Korupsi dari 23 Jadi 27",
+      "status": "sebagian",
+      "truth": {
+        "claim": "KPK meralat jumlah LHKPN terindikasi korupsi dari 23 menjadi 27 dan menyatakan seluruhnya sudah masuk ranah penyelidikan.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-24T05:46:14+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi (KPK) menemukan kejanggalan pada Laporan Harta Kekayaan Penyelenggara Negara (LHKPN). Wakil Ketua KPK Fitroh Rohcahyanto dalam konferensi pers capaian kinerja 2026 pada Selasa (22/12) menyebut sekitar 23 laporan beranomali dan perlu diklarifikasi. Sehari kemudian, Direktur Pendaftaran dan Pemeriksaan LHKPN Herda Helmijaya meralat angka itu menjadi 27 laporan terindikasi korupsi. Nama para pejabat yang LHKPN-nya masuk temuan tidak diungkap. Indonesia Corruption Watch (ICW) menyebut seorang pejabat negara tanpa identitas dengan harta Rp1,7 triliun pada 2025, naik dari Rp400 miliar pada 2024; belum jelas apakah ia bagian dari 27 laporan itu.",
+        "Bentuk ketidakwajaran yang disorot adalah penambahan harta yang dinilai tidak wajar. Fitroh menyebut kemungkinan sumber kekeliruan bisa berupa salah ketik atau salah harga, sehingga KPK menilai klarifikasi diperlukan untuk menjelaskan asal harta. Herda menyatakan lonjakan tertinggi pada satu pejabat daerah: hartanya Rp189 miliar, naik dari Rp152 miliar, atau bertambah Rp37 miliar. Lonjakan itu terjadi pada 2025 saat pejabat tersebut menjabat kepala daerah dan terutama pada saldo kas serta kepemilikan tanah atau bangunan. Angka Rp189 miliar berbeda dari kasus Rp1,7 triliun yang disebut ICW; bahan tidak menjelaskan apakah keduanya orang yang sama.",
+        "Status hukum temuan ini bergerak dari klarifikasi ke penyelidikan. Fitroh menegaskan KPK dapat mengklarifikasi temuan LHKPN untuk meminta penjelasan sumber harta, dan penambahan harta yang tidak wajar tidak otomatis berarti harta itu tidak sah. Namun Herda kemudian menyatakan seluruh 27 LHKPN yang terindikasi korupsi sudah dilimpahkan ke ranah penyelidikan. Belum ada keterangan bahwa seseorang telah ditetapkan sebagai tersangka. ICW menilai KPK mungkin hanya bisa memberi peringatan atau sanksi atas LHKPN karena dasar hukum perampasan harta bagi illicit enrichment tidak masuk dalam UU Perampasan Aset yang baru disahkan.",
+        "Langkah berikutnya adalah pendalaman melalui klarifikasi dan penyelidikan, tetapi bahan tidak menyebut apakah ada pejabat yang sudah dipanggil atau dijadwalkan diperiksa. Sepanjang 2026 KPK mendalami 305 LHKPN; selain yang diteruskan ke Kedeputian Penindakan karena indikasi korupsi, 78 laporan ditindaklanjuti lewat pemeriksaan khusus. KPK memandang LHKPN sebagai pintu masuk menyelidiki illicit enrichment atau peningkatan kekayaan secara tidak sah, dan berharap pelaporan tidak sekadar formalitas. Tanggapan pejabat atau instansi terkait tidak tersedia dalam bahan; yang muncul hanya sorotan ICW.",
+        "Data kepatuhan pelaporan juga perlu dibaca hati-hati. Bahan menyebut 432.211 dari total 431.375 penyelenggara negara telah melaporkan LHKPN hingga 4 Desember 2026 dengan tingkat kepatuhan 92 persen. Angka itu menimbulkan pertanyaan: jumlah pelapor melebihi total penyelenggara negara, dan belum ada penjelasan atas selisihnya. Perbedaan angka 23 dan 27, serta ketiadaan identitas pejabat, membuat gambaran kasus ini masih belum utuh. Publik perlu menunggu keterangan resmi KPK berikutnya untuk mengetahui siapa yang diperiksa dan bagaimana temuan berkembang."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Komisi Pemberantasan Korupsi?",
+          "a": "Lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa makna status tersangka dalam perkara pidana?",
+          "a": "Seseorang yang ditetapkan penyidik berdasarkan minimal dua alat bukti. Status ini belum berarti bersalah; putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        }
+      ],
+      "action": "Tunggu keterangan resmi KPK berikutnya untuk mengetahui identitas pejabat dan perkembangan penyelidikan.",
+      "image": {
+        "url": "assets/23f9088f84.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "KPK Meralat Jumlah LHKPN Terindikasi Korupsi dari 23 Jadi 27"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261222203601-12-1442037/kpk-usut-23-lhkpn-terindikasi-korupsi-ada-penambahan-harta-tak-wajar",
+          "published_at": "2026-12-23T06:22:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8811573/kpk-temukan-lhkpn-kepala-daerah-terindikasi-korupsi-harta-naik-tak-wajar",
+          "published_at": "2026-12-23T22:30:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c4",
+      "type": "deep_dive",
+      "topic_id": "t_prabowo_tegaskan_kabinet_merah_17fa",
+      "angle": "Prabowo menepis label 'orang Jokowi'; Menteri Kehakiman tak ada dalam kabinet.",
+      "kicker": "Nasional",
+      "title": "Prabowo Bantah Kabinet Diisi 'Orang Jokowi'; Menteri Kehakiman Tak Ada",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dalam pidato 23 Desember 2026, Prabowo menyatakan kabinetnya tidak berisi 'orang-orang Jokowi' dan menyebut pemilihan menteri berdasarkan kemampuan, bukan afili",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-24T05:46:14+07:00"
+      },
+      "body": [
+        "Pada Rabu, 23 Desember 2026, Presiden Prabowo Subianto menyinggung anggapan bahwa Kabinet Merah Putih diisi 'orang Jokowi'. Pernyataan itu disampaikan dalam pidatonya di acara akad massal 71 ribu unit KPR Rumah Subsidi di Malang, Jawa Timur. Prabowo membantah anggapan tersebut dan menegaskan bahwa seluruh jajaran kabinetnya adalah putra-putri terbaik bangsa. Di hari yang sama, sebuah laporan Liputan6.com menyebut bahwa Menteri Kehakiman tidak ada dalam Kabinet Merah Putih. Dua hal itu sama-sama muncul dalam pemberitaan 23 Desember, tetapi pemberitaan yang tersedia tidak menjelaskan apakah keduanya memiliki kaitan langsung.",
+        "Menurut laporan CNN Indonesia, Prabowo menyatakan tidak ada yang disebut 'orang-orang Jokowi' di kabinetnya. Ia meminta agar jajarannya tidak diganggu dengan pertanyaan soal siapa mereka sebenarnya. Kutipannya: 'ini anak-anak Indonesia terpintar ini yang di tim saya, kabinet saya. Jangan mau diganggu ini orangnya siapa, enggak ada, ini semua orang merah putih.' Dalam kalimat lain, ia menyebut seluruh jajaran kabinet sebagai putra-putri terbaik bangsa yang dipercaya menduduki jabatannya. Pernyataan ini disampaikan sebagai bantahan, bukan pengakuan bahwa ada kelompok tertentu di kabinet. Acara yang menjadi latar pernyataan itu adalah acara perumahan, bukan forum khusus mengenai susunan kabinet.",
+        "Prabowo juga menekankan bahwa kabinetnya diisi orang-orang yang mumpuni dan memiliki kompetensi. Menurut laporan CNN Indonesia, ia tidak mempersoalkan latar belakang maupun afiliasi politik jajarannya selama mereka memiliki kemampuan memimpin. Yang paling penting, katanya, adalah kemauan bekerja keras dan berjuang demi kepentingan rakyat, serta jiwa patriotisme dan kesediaan berkorban untuk bangsa dan negara. Laporan CNBC Indonesia merumuskan pernyataan itu sebagai penegasan bahwa pemilihan menteri didasarkan pada kemampuan, bukan afiliasi politik. Liputan6.com menyebut Prabowo tidak ingin latar belakang politik menteri menjadi persoalan yang mengganggu kinerja kabinet.",
+        "Dalam kutipan yang dilaporkan CNN Indonesia, Prabowo juga menyebut nama Megawati dan SBY ketika membicarakan latar politik. Menurut kutipan itu, mereka 'bukan orangnya Jokowi' dan semua adalah 'orang-orang merah putih', 'anak-anak Indonesia'. Prabowo menyatakan tidak peduli siapa yang pernah menjadi menteri atau siapa yang melantik mereka; yang menjadi ukuran adalah apakah mereka merah putih dan patriot. Kutipan ini dapat dibaca sebagai penegasan bahwa bantahan Prabowo tidak hanya berlaku untuk label 'orang Jokowi', tetapi juga untuk label yang dikaitkan dengan presiden atau tokoh politik lain. Pemberitaan yang tersedia tidak memuat penjelasan lebih lanjut tentang maksud pembicaraan tersebut.",
+        "Latar belakang Prabowo memberi konteks tambahan. Menurut catatan biografis, Prabowo adalah politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya, ia menjabat Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo dari 2019 hingga 2024. Dengan demikian, ia pernah menjadi bagian dari pemerintahan Jokowi sebelum memimpin kabinetnya sendiri. Catatan itu tidak menjelaskan apakah latar belakang tersebut menjadi sasaran anggapan 'orang Jokowi', tetapi fakta itu dapat dibaca sebagai konteks mengapa sebutan tersebut ramai dibicarakan. Prabowo kini memimpin Kabinet Merah Putih, dan ia menegaskan pemilihan menterinya tidak didasarkan pada afiliasi politik.",
+        "Joko Widodo, menurut catatan biografis, adalah politikus dan pengusaha yang menjabat Presiden Indonesia ketujuh dari 2014 sampai 2024. Ia sebelumnya merupakan anggota Partai Demokrasi Indonesia Perjuangan (PDI-P). Catatan itu juga menyebut Jokowi sebagai presiden Indonesia pertama yang bukan berasal dari elite politik atau militer. Namun, belum jelas siapa yang menciptakan sebutan 'orang Jokowi', siapa saja yang dimaksud, atau apa indikator untuk menyebut seseorang sebagai 'orang Jokowi'. Sampai saat ini, sebutan tersebut tampil sebagai label politik yang dibantah Prabowo; pemberitaan tidak menyebutnya sebagai kategori resmi yang diakui dalam kabinet.",
+        "Yang menjadi sorotan lain adalah keberadaan Menteri Kehakiman. Dalam laporan Liputan6.com pada 23 Desember 2026, disebutkan bahwa 'Menteri Kehakiman tak ada dalam Kabinet Merah Putih'. Namun, belum jelas apakah pos itu sedang kosong, apakah jabatannya belum diisi, atau apakah akan ada penunjukan pengganti. Tidak ada pula keterangan tentang nama pejabat yang dimaksud, tanggal pengisian, atau pernyataan resmi tentang pencarian calon menteri kehakiman. Pemberitaan yang tersedia juga tidak memuat pernyataan bahwa Prabowo sedang mencari menteri kehakiman. Sampai di sini, informasi yang bisa dipastikan baru sebatas ketiadaan Menteri Kehakiman dalam susunan kabinet menurut laporan tersebut.",
+        "Pada hari yang sama, Prabowo juga berbicara soal target perumahan. Menurut laporan Tirto.id, ia mengaku tidak memaksakan para menteri Kabinet Merah Putih untuk mencapai target 4 juta unit bedah rumah. Pernyataan itu muncul sebagai catatan tersendiri, meski laporan tidak menjelaskan apakah target tersebut merupakan bagian dari program yang sedang berjalan atau baru berupa rencana. Tidak dijelaskan pula siapa menteri yang dimaksud, bagaimana target itu dihitung, dan apa konsekuensinya bila target tidak tercapai. Yang jelas, angka 4 juta unit bedah rumah disebut dalam konteks pernyataan Prabowo pada 23 Desember 2026.",
+        "Prabowo juga menyoroti keberhasilan India. Menurut laporan Liputan6.com, ia menyebut India mampu membangun 40 juta rumah dalam kurun waktu 12 tahun. Angka itu disebut ketika Prabowo menyoroti keberhasilan India, tetapi pemberitaan yang tersedia tidak memuat rincian program India, sumber data, atau perbandingan dengan capaian Indonesia. Tidak ada pula penjelasan apakah angka 40 juta itu merujuk pada rumah yang selesai dibangun, rumah yang direncanakan, atau definisi lain. Hingga kini belum ada data resmi yang dikutip untuk membandingkan capaian Indonesia dengan angka tersebut. Dalam konteks ini, angka itu sebaiknya dibaca sebagai klaim yang disampaikan Prabowo dan diberitakan media, belum sebagai data yang diverifikasi dalam laporan ini.",
+        "Laporan CNBC Indonesia menambah satu detail yang belum jelas. Judul laporannya menyebut Prabowo meminta 'ini' kepada dua nama, tetapi isi permintaan itu tidak dijelaskan dalam pemberitaan yang tersedia. Nama-nama tersebut juga tidak disertai jabatan dalam judul berita; peran mereka belum bisa dipastikan. Tidak ada keterangan apakah permintaan itu berkaitan dengan target perumahan, pembangunan 40 juta rumah di India, atau hal lain. Judul berita itu juga tidak menjelaskan kapan permintaan disampaikan atau apakah ada dokumen resmi yang menyertainya. Pembaca perlu menunggu laporan lanjutan atau pernyataan resmi sebelum menyimpulkan isi permintaan tersebut.",
+        "Jika ditarik ke isu kabinet, pernyataan Prabowo menegaskan bahwa pemilihan menteri berdasarkan kemampuan, bukan afiliasi politik. Namun, pemberitaan yang tersedia tidak memuat daftar menteri yang dimaksud, latar politik mereka, atau kriteria penilaian yang dipakai. Tidak ada pula keterangan tentang evaluasi formal, audit, atau mekanisme seleksi yang menjelaskan bagaimana kompetensi diukur. Hal yang belum jelas juga mencakup apakah ada menteri yang pernah menjabat di era Jokowi dan bagaimana posisi mereka di kabinet saat ini. Prabowo hanya menyatakan tidak peduli pada latar belakang maupun afiliasi selama kompetensi dan patriotisme terpenuhi.",
+        "Pernyataan Prabowo dapat dibaca sebagai upaya memindahkan ukuran penilaian dari asal-usul politik ke kompetensi dan kesetiaan pada bangsa. Ia menyebut semua anggota kabinet sebagai 'orang-orang merah putih' dan 'anak-anak Indonesia'. Namun, tidak dijelaskan bagaimana istilah 'merah putih' didefinisikan dalam konteks ini, siapa yang berhak menilai, atau apakah ada verifikasi atas klaim tersebut. Dalam konteks ini, pernyataan itu lebih merupakan penegasan politik daripada penjelasan teknis tentang susunan kabinet. Publik belum mendapat rincian mengenai komposisi kabinet atau proses seleksi di balik pernyataan tersebut.",
+        "Beberapa hal masih menunggu penjelasan. Pertama, siapa yang akan mengisi pos Menteri Kehakiman jika memang ada kekosongan, dan kapan penunjukan dilakukan. Kedua, siapa saja menteri yang disebut sebagai 'orang Jokowi' dan apa dasar penilaiannya. Ketiga, bagaimana target 4 juta unit bedah rumah akan dijalankan setelah Prabowo menyatakan tidak memaksakannya. Keempat, apa isi permintaan Prabowo yang disebut dalam judul laporan CNBC Indonesia. Selain itu, belum jelas apakah pernyataan Prabowo akan diikuti perubahan susunan kabinet atau hanya menjadi penegasan politik. Sampai pemberitaan 23 Desember 2026, belum ada keterangan resmi yang menjelaskan hal-hal itu; langkah berikutnya adalah menunggu klarifikasi atau pengumuman resmi.",
+        "Secara ringkas, pidato Prabowo di Malang menjadi panggung untuk membantah anggapan bahwa kabinetnya diisi 'orang Jokowi'. Ia menegaskan kabinetnya terdiri atas orang-orang kompeten dan patriotik, tanpa mempersoalkan latar belakang politik. Di sisi lain, laporan Liputan6.com menyebut Menteri Kehakiman tidak ada dalam Kabinet Merah Putih, tetapi belum ada penjelasan resmi tentang pengisian pos tersebut. Dua hal ini perlu dibedakan: pernyataan Prabowo adalah bantahan politik, sedangkan ketiadaan Menteri Kehakiman adalah laporan yang detailnya masih menunggu konfirmasi. Pembaca sebaiknya menunggu pernyataan resmi sebelum menyimpulkan adanya perubahan susunan kabinet."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto menurut catatan biografis?",
+          "a": "Prabowo adalah politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Siapa Joko Widodo dan bagaimana posisinya sebelum 2024?",
+          "a": "Joko Widodo adalah politikus dan pengusaha yang menjabat Presiden Indonesia ketujuh dari 2014 sampai 2024. Ia sebelumnya merupakan anggota PDI-P dan disebut sebagai presiden pertama yang bukan berasal dari elite politik atau militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Joko_Widodo"
+          }
+        },
+        {
+          "q": "Apa yang diketahui tentang Menteri Kehakiman dalam Kabinet Merah Putih?",
+          "a": "Bahan menyebut bahwa Menteri Kehakiman tidak ada dalam Kabinet Merah Putih. Tidak ada keterangan lebih lanjut tentang apakah pos itu kosong atau akan diisi.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8359063/momen-tak-terduga-prabowo-cari-menteri-kehakiman"
+          }
+        }
+      ],
+      "action": "Cermati pernyataan Prabowo soal 'orang Jokowi' dan tunggu konfirmasi resmi tentang pos Menteri Kehakiman.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8359063/momen-tak-terduga-prabowo-cari-menteri-kehakiman",
+          "published_at": "2026-12-23T12:06:39+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261223130337-32-1442232/prabowo-singgung-orang-jokowi-di-kabinet-mereka-merah-putih",
+          "published_at": "2026-12-23T13:21:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8810729/prabowo-singgung-banyak-orang-jokowi-di-kabinet-bukan-mereka-merah-putih",
+          "published_at": "2026-12-23T13:43:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261223154435-4-796843/prabowo-bicara-soal-banyak-orang-jokowi-di-kabinetnya",
+          "published_at": "2026-12-23T17:55:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/prabowo-tantang-ahy-hingga-ara-bedah-4-juta-rumah-tak-layak-huni-ie6y",
+          "published_at": "2026-12-23T15:31:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Prabowo menegaskan kabinetnya berbasis kompetensi, bukan afiliasi politik, sementara Menteri Kehakiman disebut tak ada.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "1",
+          "label": "halaman"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Bicara Soal Banyak 'Orang Jokowi' di Kabinetnya",
+          "url": "https://www.cnbcindonesia.com/news/20261223154435-4-796843/prabowo-bicara-soal-banyak-orang-jokowi-di-kabinetnya",
+          "at": "2026-12-23T17:55:36+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Prabowo Tantang AHY hingga Ara Bedah 4 Juta Rumah Tak Layak Huni",
+          "url": "https://tirto.id/prabowo-tantang-ahy-hingga-ara-bedah-4-juta-rumah-tak-layak-huni-ie6y",
+          "at": "2026-12-23T15:31:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Momen Tak Terduga Prabowo Cari Menteri Kehakiman",
+          "url": "https://www.liputan6.com/news/read/8359063/momen-tak-terduga-prabowo-cari-menteri-kehakiman",
+          "at": "2026-12-23T12:06:39+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_dpr_kritik_usul_koruptor_cukup_2250",
+      "angle": "Kritik anggota DPR terhadap usul Wakil Ketua KPK soal denda berlipat tanpa penjara",
+      "kicker": "Nasional",
+      "title": "Usul Denda Berlipat Tanpa Penjara bagi Koruptor Dikritik Anggota DPR",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Anggota Komisi III DPR Abdullah menilai usul Wakil Ketua KPK Johanis Tanak agar koruptor cukup didenda berlipat terlalu menyederhanakan tindak pidana korupsi.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-24T05:46:14+07:00"
+      },
+      "body": [
+        "Wakil Ketua Komisi Pemberantasan Korupsi (KPK) Johanis Tanak mengusulkan pendekatan baru dalam penanganan korupsi: pelaku tidak perlu dipenjara, melainkan cukup dikenai denda berlipat dari nilai uang yang dikorupsi. Usulan itu menempatkan pemulihan aset sebagai prioritas dibandingkan pemidanaan penjara. Gagasan tersebut kemudian menjadi bahan perdebatan dan mendapat tanggapan dari sejumlah anggota Dewan Perwakilan Rakyat (DPR).",
+        "Anggota Komisi III DPR Abdullah mempertanyakan konsekuensi usulan itu. Ia menanyakan bagaimana jika pelaku korupsi tidak mampu membayar denda yang dijatuhkan, lalu apakah ia tidak perlu dipidana. Abdullah menilai gagasan tersebut terlalu menyederhanakan korupsi sebagai kejahatan luar biasa atau extraordinary crime. Menurutnya, ada tiga persoalan yang perlu diperhatikan: ketidakjelasan pertanggungjawaban pidana, pemidanaan yang hanya berorientasi pada aspek ekonomi, serta potensi melemahnya efek jera. Ia juga menyoroti dampak korupsi yang bukan hanya kerugian ekonomi, tetapi merampas hak masyarakat dan merusak kepercayaan publik terhadap negara. Abdullah juga mempertanyakan siapa yang bisa menjamin pelaku tidak mengulangi perbuatannya dengan memanfaatkan jejaring dan pengaruh yang masih dimilikinya jika hanya mengandalkan pembayaran denda. Ia merujuk UNCAC yang menegaskan sanksi harus mempertimbangkan tingkat keseriusan tindak pidana.",
+        "Anggota Komisi III DPR Rudianto Lallo menempatkan usulan Tanak sebagai bagian dari perspektif dan dialektika dalam pembahasan sistem hukum. Menurutnya, sistem hukum nasional sudah mengatur jenis dan bentuk pemidanaan terhadap pelaku tindak pidana, termasuk korupsi, sehingga usulan itu perlu diposisikan sebagai gagasan yang masih dapat diperdebatkan. Meski demikian, Rudianto berpandangan pemberantasan korupsi seharusnya tetap mengombinasikan hukuman badan dengan pengembalian kerugian negara. Keduanya, katanya, perlu berjalan beriringan agar pelaku tetap bertanggung jawab secara pidana dan negara dapat memulihkan aset yang dikorupsi. Ia menegaskan pemulihan kerugian negara tidak boleh dimaknai sebagai penghapusan hukuman badan. Rudianto juga menyebut berbagai instrumen hukum sudah tersedia, mulai dari KUHP, UU Tipikor, UU Tindak Pidana Pencucian Uang, hingga UU Perampasan Aset. Menurutnya, persoalan utama bukan semata-mata substansi aturan, melainkan struktur dan penegakan hukumnya.",
+        "Rudianto menjelaskan bahwa penerapan hukuman badan dan sanksi denda selama ini sudah berjalan, namun masih terjadi banyak korupsi. Ia menyebut KUHAP baru berparadigma restoratif dan restitutif, serta mencontohkan Satgas PKH yang telah mengembalikan kerugian bernilai triliunan. Meski begitu, ia menegaskan praktik pemulihan itu tidak menghapus hukuman badan. Belum ada keterangan apakah usulan itu sudah dibahas resmi oleh KPK atau parlemen. Abdullah menilai gagasan itu perlu dikaji secara kritis dan mengingatkan agar korupsi tidak tampak sebagai kejahatan yang bisa diselesaikan hanya dengan kemampuan membayar. Ia menegaskan hukum tidak boleh memberi kesan bahwa keadilan dapat dibeli dengan uang."
+      ],
+      "explain": [
+        {
+          "q": "Apa fungsi utama DPR?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih melalui pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran KPK?",
+          "a": "KPK adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Bagaimana DPR dibentuk?",
+          "a": "DPR terdiri atas anggota partai politik yang dipilih melalui pemilihan umum setiap lima tahun; bersama DPD, DPR membentuk MPR.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Pantau pembahasan usul ini dan tanyakan kepada wakil rakyat bagaimana denda berlipat menjamin efek jera serta pemulihan kerugian negara.",
+      "image": {
+        "url": "assets/000522b2ec.webp",
+        "credit": "kumparan.com",
+        "alt": "Usul Denda Berlipat Tanpa Penjara bagi Koruptor Dikritik Anggota DPR"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8810612/legislator-tak-setuju-koruptor-cukup-denda-berlipat-harus-ada-efek-jera",
+          "published_at": "2026-12-23T12:57:25+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/anggota-dpr-kritik-usulan-kpk-koruptor-tak-perlu-dipenjara-bagaimana-jika-tak-mampu-bayar-denda-28p8lxNJf6W",
+          "published_at": "2026-12-24T04:43:17+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Anggota DPR Kritik Usulan KPK Koruptor Tak Perlu Dipenjara: Bagaimana Jika Tak Mampu Bayar Denda?",
+          "url": "https://kumparan.com/kumparannews/anggota-dpr-kritik-usulan-kpk-koruptor-tak-perlu-dipenjara-bagaimana-jika-tak-mampu-bayar-denda-28p8lxNJf6W",
+          "at": "2026-12-24T04:43:17+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Legislator Tak Setuju Koruptor Cukup Denda Berlipat: Harus Ada Efek Jera",
+          "url": "https://news.detik.com/berita/d-8810612/legislator-tak-setuju-koruptor-cukup-denda-berlipat-harus-ada-efek-jera",
+          "at": "2026-12-23T12:57:25+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_pasokan_bbm_avtur_dan_spklu_na_ebab",
+      "angle": "Pemerintah dan Pertamina memperkuat cadangan serta distribusi agar BBM aman selama Nataru.",
+      "kicker": "Nasional",
+      "title": "Pemerintah Pastikan Pasokan 5,89 Juta Kiloliter BBM Aman saat Nataru",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kementerian ESDM memastikan pasokan BBM selama libur Natal 2026 dan Tahun Baru 2027 aman dengan volume 5,89 juta kiloliter.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-24T05:46:14+07:00"
+      },
+      "body": [
+        "Pemerintah melalui Kementerian ESDM memastikan pasokan bahan bakar minyak tetap aman selama libur Natal 2026 dan Tahun Baru 2027. Volume yang disiapkan mencapai 5,89 juta kiloliter. Pemerintah bersama Pertamina juga memperkuat cadangan dan skema distribusi agar kebutuhan masyarakat tidak terganggu pada periode ramai perjalanan itu.",
+        "Pengamanan pasokan ini penting karena bagi pembaca yang merencanakan perjalanan, ketersediaan BBM di SPBU menjadi kebutuhan utama selama libur Nataru. Pertamina juga menekankan distribusi Pertalite harus tepat sasaran. Di Solo Raya, SPBU diminta mencegah penimbunan dan praktik pembelian untuk dijual kembali secara eceran, agar stok tidak disalahgunakan oleh pihak yang mencari keuntungan.",
+        "Namun, rincian sebaran 5,89 juta kiloliter per wilayah, harga, serta mekanisme pengawasan di setiap SPBU belum dijelaskan dalam informasi yang tersedia. Belum jelas pula apakah ada sanksi khusus bagi pelaku penimbunan. Yang perlu dipahami, Pertamina adalah BUMN energi yang mengelola kilang, distribusi, dan jaringan SPBU, sedangkan harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Pertamina dalam pasokan bahan bakar?",
+          "a": "Pertamina adalah BUMN sektor energi yang mengelola kilang, distribusi BBM, dan jaringan SPBU. Harga BBM bersubsidi ditetapkan pemerintah, bukan perusahaan.",
+          "source": {
+            "outlet": "Pertamina",
+            "url": "https://www.pertamina.com/"
+          }
+        },
+        {
+          "q": "Siapa pemegang saham mayoritas Pertamina?",
+          "a": "PT Pertamina (Persero) adalah BUMN energi yang mayoritas sahamnya dipegang pemerintah Indonesia melalui Danantara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Pertamina"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud penyaluran Pertalite tepat sasaran?",
+          "a": "Penyaluran Pertalite diarahkan agar tidak dimanfaatkan pihak yang mencari keuntungan dengan menjualnya kembali secara eceran.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/spbu-pertamina-di-solo-raya-cegah-penimbunan-bbm-saat-nataru-ie6t"
+          }
+        }
+      ],
+      "action": "Beli BBM di SPBU resmi sesuai kebutuhan dan hindari penimbunan agar pasokan tetap terjaga selama libur Nataru.",
+      "image": {
+        "url": "assets/ea05cf7727.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "Pemerintah Pastikan Pasokan 5,89 Juta Kiloliter BBM Aman saat Nataru"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261223214752-85-1442502/kementerian-esdm-pastikan-pasokan-bbm-aman-untuk-libur-nataru",
+          "published_at": "2026-12-23T22:16:43+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5935325/pemerintah-perkuat-cadangan-dan-skema-distribusi-bbm-jelang-nataru",
+          "published_at": "2026-12-23T23:37:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/spbu-pertamina-di-solo-raya-cegah-penimbunan-bbm-saat-nataru-ie6t",
+          "published_at": "2026-12-23T15:03:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://ototekno.harianjogja.com/r-1283671/isi-daya-mobil-listrik-di-spbu-bakal-makin-mudah-ini-rencananya",
+          "published_at": "2026-12-23T22:57:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Pemerintah perkuat cadangan dan skema distribusi BBM jelang Nataru",
+          "url": "https://www.antaranews.com/video/5935325/pemerintah-perkuat-cadangan-dan-skema-distribusi-bbm-jelang-nataru",
+          "at": "2026-12-23T23:37:18+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "harianjogja.com",
+          "title": "Isi Daya Mobil Listrik di SPBU Bakal Makin Mudah, Ini Rencananya",
+          "url": "https://ototekno.harianjogja.com/r-1283671/isi-daya-mobil-listrik-di-spbu-bakal-makin-mudah-ini-rencananya",
+          "at": "2026-12-23T22:57:54+07:00",
+          "owner": "Bisnis Indonesia",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Kementerian ESDM Pastikan Pasokan BBM Aman untuk Libur Nataru",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261223214752-85-1442502/kementerian-esdm-pastikan-pasokan-bbm-aman-untuk-libur-nataru",
+          "at": "2026-12-23T22:16:43+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "SPBU Pertamina di Solo Raya Cegah Penimbunan BBM saat Nataru",
+          "url": "https://tirto.id/spbu-pertamina-di-solo-raya-cegah-penimbunan-bbm-saat-nataru-ie6t",
+          "at": "2026-12-23T15:03:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_penyelidikan_kematian_bos_show_dad3",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: Penyelidikan Kematian Bos Showroom Steven",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 18 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Yang nembak ... jelas si enji...” “Mungkin ada yg mau makar krn punya pisTOL” “Sepertinya ini jadi 'kasus berat' (di hati) karena berhubungan dengan mantan pembesar APH.”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8811008/deret-alat-bukti-kasus-kematian-steven-bos-showroom-ada-pistol-milik-enji",
+          "published_at": "2026-12-23T16:04:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8811424/25-saksi-dan-6-ahli-diperiksa-terkait-kematian-bos-showroom-di-rumah-enji",
+          "published_at": "2026-12-23T20:01:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 18
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Rachmat Mulyadi",
+          "platform": "detik.com",
+          "text": "Yang nembak ... jelas si enji...",
+          "score": 0
+        },
+        {
+          "author": "Agus Budiarto",
+          "platform": "detik.com",
+          "text": "Mungkin ada yg mau makar krn punya pisTOL",
+          "score": 0
+        },
+        {
+          "author": "Tiarpadan",
+          "platform": "detik.com",
+          "text": "Sepertinya ini jadi 'kasus berat' (di hati) karena berhubungan dengan mantan pembesar APH. Mungkin ini juga jadi cobaan berat bagi APH (dan Polisi 1 RI) 'gerbong baru'.",
+          "score": 0
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di detik.com (18); tidak ada sinyal pembanding."
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_24",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah soal Pejabat, Video, dan Bank Dunia",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Kabar yang Beredar edisi 24 Desember 2026 memuat tiga klaim yang diperiksa TurnBackHoax dan semuanya berlabel salah. Klaim pertama menyebut PM Singapura tertangkap basah danai makar Listyo Sigit; alasannya, Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit. Klaim kedua menyebut video Dedi Mulyadi di Papua naik kendaraan tempur. Faktanya, video yang diunggah adalah momen Gubernur Jawa Barat Dedi Mulyadi menaiki kendaraan tempur amfibi Korps Marinir saat peresmian Monumen Marinir 90 di Majalengka, Jawa Barat, pada Sabtu 28 November 2026, bukan kunjungan Dedi Mulyadi di Papua. Klaim ketiga menyebut Bank Dunia mengeluarkan pernyataan resmi bahwa Prabowo berbohong di KTT G20; tidak ada bukti kredibel yang memberitakan pernyataan resmi tersebut.",
+        "Pola yang terlihat adalah klaim yang menyebut pejabat atau lembaga besar, tetapi tidak didukung bukti yang kuat. Pada klaim video, momen di Majalengka, Jawa Barat, dipindahkan konteksnya seolah terjadi di Papua. Klaim soal PM Singapura tidak sejalan dengan keterangan bahwa Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit, sedangkan klaim soal Bank Dunia tidak memiliki bukti kredibel yang memberitakan pernyataan resminya.",
+        "Karena itu, pembaca sebaiknya berhati-hati terhadap unggahan yang menyebut pejabat atau lembaga besar. Periksa ulang sumber resmi, lokasi, dan tanggal peristiwa sebelum mempercayai atau membagikan klaim tersebut."
+      ],
+      "action": "Periksa sumber resmi serta lokasi dan tanggal peristiwa sebelum membagikan klaim tersebut.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-24T05:46:14+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-24",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "PM Singapura Tertangkap Basah Danai Makar Listyo Sigit",
+          "verdict": "salah",
+          "reason": "Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37786-salah-pm-singapura-tertangkap-basah-danai-makar-listyo-sigit"
+        },
+        {
+          "claim": "Video Dedi Mulyadi di Papua Naik Kendaraan Tempur",
+          "verdict": "salah",
+          "reason": "Video yang diunggah merupakan momen Gubernur Jawa Barat Dedi Mulyadi menaiki kendaraan tempur amfibi Korps Marinir saat peresmian Monumen Marinir 90 di Majalengka, Jawa Barat, pada Sabtu 28 November 2026 dan bukan merupakan kunjungan Dedi M",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37787-salah-video-dedi-mulyadi-di-papua-naik-kendaraan-tempur"
+        },
+        {
+          "claim": "Bank Dunia Mengeluarkan Pernyataan Resmi Bahwa Prabowo Berbohong di KTT G20",
+          "verdict": "salah",
+          "reason": "Tidak ada bukti kredibel yang memberitakan bahwa Bank Dunia telah merilis pernyataan resmi bahwa Prabowo berbohong di KTT G20.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37788-salah-bank-dunia-mengeluarkan-pernyataan-resmi-bahwa-prabowo-berbohong-di-ktt-g20"
+        }
+      ],
+      "pattern": "Klaim menyebut pejabat atau lembaga besar tanpa bukti kuat, dan satu video memindahkan lokasi peristiwa dari Majalengka ke Papua."
+    }
+  ]
+}
