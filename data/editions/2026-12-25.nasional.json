@@ -1,0 +1,775 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-25",
+  "scope": "nasional",
+  "published_at": "2026-12-25T05:46:10+07:00",
+  "coverage": {
+    "from": "2026-12-24T05:46:10+07:00",
+    "to": "2026-12-25T05:46:10+07:00"
+  },
+  "generated_at": "2026-12-25T05:46:10+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 14,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_dapat_bintang_bhayangkara_utam_95c7",
+      "angle": "DPR, MUI, dan NasDem mengapresiasi pengungkapan kasus judi online oleh Polri.",
+      "kicker": "Kriminal",
+      "title": "Bareskrim Sebut Bongkar Sindikat Judol, DPR dan MUI Apresiasi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Bareskrim Polri mengungkap kasus judi online jaringan internasional bermodus situs gacha dan perusahaan fiktif, lalu mendapat apresiasi DPR, MUI, dan NasDem.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "Bareskrim Polri mengungkap sejumlah kasus judi online jaringan internasional dalam tiga bulan terakhir. Dirtipidsiber Bareskrim Brigjen Suhermanto menjelaskan salah satu modusnya lewat situs permainan spin games atau gacha yang ditemukan saat patroli siber pada September 2026. Pemain mengisi ulang saldo untuk mengakses permainan yang hadiahnya dapat ditukar dengan uang. Kantor judi online itu beroperasi di Jakarta Barat dan berkamuflase menjual produk kecantikan. Kasus lain melibatkan delapan website yang diblokir Komdigi RI; tersangka disebut membuat perusahaan fiktif beserta rekening untuk menampung deposit pemain. Namun, informasi yang tersedia tidak merinci nama sindikat atau aktor di baliknya.",
+        "Dalam kasus dengan perusahaan fiktif itu, tiga tersangka ditangkap pada 5, 6, dan 8 November 2026 di Purworejo, Lampung, dan Jakarta Selatan. Informasi yang tersedia tidak menyebut jumlah total tersangka di semua kasus, nama para tersangka, atau rincian penangkapan lainnya; gambaran lengkap jaringannya pun belum tersedia. Pernyataan yang ada baru menyebut ketiga penangkapan tersebut dan delapan website yang diblokir. Dengan begitu, pembaca belum bisa memastikan siapa saja yang ditetapkan sebagai tersangka di luar tiga orang itu.",
+        "Nilai transaksi dan aset yang disita juga belum dijelaskan. Informasi yang tersedia hanya memuat judul video pendamping yang menyebut “perputaran uang Rp 489,9 M” dalam kasus judi online terbesar 2026, tanpa mengaitkannya secara rinci dengan kasus yang diuraikan. Tidak ada angka kerugian, nilai deposit, atau daftar barang sitaan yang disebut. Perbedaan ini perlu dicatat: angka di judul video tidak boleh langsung dianggap sebagai nilai transaksi atau aset sitaan dalam kasus yang dibahas.",
+        "Apresiasi datang dari DPR, MUI, dan NasDem. Wakil Ketua Komisi III DPR Ahmad Sahroni memuji langkah Kapolri Jenderal Suyudi Ario Seto dan meminta pemberantasan judi online tak berhenti. Ia menilai dampak judi online sangat parah dan merusak ekonomi warga. Lola mengatakan Komisi III DPR RI mendorong penelusuran aktor intelektual, bandar, serta aliran dana, dan menyoroti dampak judi online bagi masa depan generasi muda. Ketua Umum MUI Anwar Iskandar mengapresiasi langkah itu untuk menyelamatkan masa depan bangsa serta mendorong sindikat judi online dan pinjaman online terus disikat. Dukungan juga disampaikan Rudianto, Dede Indra Permana, Slamet Ariyadi, dan Ketua PP Muhammadiyah Dadang Kahmad.",
+        "Untuk langkah ke depan, informasi yang tersedia tidak memuat pernyataan resmi Polri tentang rencana berikutnya. Yang tersedia adalah dorongan para tokoh agar Polri konsisten. Rudianto meminta Polri memperkuat pengawasan siber dan mematikan situs judi online. Lola menekankan koordinasi dengan PPATK, Komdigi, dan perbankan untuk memutus aliran dana. Sahroni meminta Polri menangkap bandar besar, sementara MUI mendorong edukasi masyarakat. Semua itu masih berupa harapan dan masukan, bukan program yang sudah dipastikan."
+      ],
+      "explain": [
+        {
+          "q": "Apa tugas dan kedudukan DPR?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah. Anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa sifat fatwa MUI?",
+          "a": "Fatwa adalah ketetapan keagamaan Majelis Ulama Indonesia yang mengikat secara moral bagi umat Islam, tetapi bukan hukum negara dan tidak otomatis menjadi peraturan.",
+          "source": {
+            "outlet": "MUI",
+            "url": "https://mui.or.id/"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut undang-undang?",
+          "a": "Polri adalah kepolisian nasional dan lembaga penegak hukum yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberi perlindungan dan pengayoman kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Simak rincian modus dan dukungan para tokoh, lalu cek pembaruan resmi Polri soal penindakan judi online.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812112/anggota-dpr-dukung-polri-berantas-sindikat-judol-resahkan-masyarakat",
+          "published_at": "2026-12-24T14:09:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-20",
+      "previous_edition": "2026-12-24",
+      "changes": []
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_bgn_pasang_cctv_ai_di_mbg_2ec3",
+      "angle": "BGN menggandeng HKTI memperketat pengawasan operasional dapur program MBG.",
+      "kicker": "Kesehatan",
+      "title": "BGN Gandeng HKTI Perketat Pengawasan Dapur Program MBG",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BGN melibatkan HKTI sebagai saluran laporan masyarakat dan menilai sekitar 27.000 dapur SPPG untuk menentukan tindak lanjut operasional.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "Badan Gizi Nasional (BGN) memperketat pengawasan terhadap pelaksanaan Program Makan Bergizi Gratis (MBG) dengan melibatkan masyarakat, termasuk Himpunan Kerukunan Tani Indonesia (HKTI). Kepala BGN Sudaryono, yang akrab disapa Mas Dar, mengajak pengurus HKTI di daerah mengawasi program dan melaporkan persoalan di lapangan. Menurutnya, HKTI dapat menjadi salah satu saluran penyampaian laporan dan aspirasi masyarakat. Penguatan ini dilakukan untuk menjaga kualitas, keamanan pangan, dan akuntabilitas program.",
+        "Dalam penjelasan yang tersedia, peran HKTI disebut sebagai saluran penyampaian laporan dan aspirasi masyarakat terkait pelaksanaan program di daerah. Sudaryono menyebut BGN terbuka terhadap kritik, saran, dan masukan masyarakat. Ia mencontohkan, jika ditemukan dapur yang jorok, menunya jelek, pengantaran bermasalah, atau limbahnya tidak dikelola dengan baik, laporan melalui saluran itu dapat menjadi dasar untuk menutup dapur. Pernyataan tersebut menunjukkan pengawasan masyarakat dirancang terhubung dengan tindakan operasional BGN, meski rincian alur pelaporan belum dijelaskan dalam bahan.",
+        "Di sisi BGN, pengawasan operasional dilakukan melalui penilaian dan pengelompokan atau grading terhadap sekitar 27.000 Satuan Pelayanan Pemenuhan Gizi (SPPG) di seluruh Indonesia. BGN menilai higienitas dan sanitasi lingkungan dapur, kualitas bahan baku, proses pengolahan makanan, keamanan pangan, instalasi pengolahan air limbah (IPAL), serta tata letak dan alur kerja. Ukuran fisik dapur juga diukur untuk memastikan kapasitas produksi sesuai jumlah penerima manfaat. Menurut Sudaryono, kapasitas dapur harus sebanding dengan jumlah penerima manfaat agar proses pengolahan berjalan sesuai standar dan tidak menimbulkan risiko terhadap kualitas makanan.",
+        "Standar yang diawasi tidak berhenti pada kebersihan. BGN juga menekankan kedisiplinan personel melalui apel rutin harian secara daring bagi seluruh wilayah. Kepala SPPG dan Pengawas Gizi harus hadir pada dua rentang waktu utama, yaitu pukul 02.00–08.00 WIB untuk produksi, pengolahan, dan distribusi, serta pukul 17.00–19.30 WIB untuk penerimaan dan pemeriksaan bahan baku serta pencatatan sisa makanan. Apel dipimpin penanggung jawab wilayah dari pejabat eselon I dan eselon II BGN, dan Kepala BGN kadang memimpin langsung. Menurut Sudaryono, aturan saja tidak cukup tanpa pemantauan yang konsisten di lapangan.",
+        "Hasil grading dibagi ke empat kategori. Kategori A berarti dapur berkualitas baik dan dapat melanjutkan operasional; kategori B memerlukan perbaikan minor; kategori C memerlukan perbaikan mayor; sedangkan kategori D dinilai tidak memenuhi kelayakan dan dapat direkomendasikan untuk ditutup. Sudaryono juga menyebut dapur yang bermasalah, seperti jorok atau pengantaran buruk, dapat ditutup melalui saluran laporan masyarakat. Namun, bahan yang tersedia belum merinci sanksi lain di luar kemungkinan penutupan dan rekomendasi penutupan tersebut. BGN menyatakan hasil evaluasi akan menjadi dasar pembinaan, perbaikan, dan penataan operasional SPPG."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu BGN?",
+          "a": "Badan Gizi Nasional, lembaga yang memperkuat pengawasan Program Makan Bergizi Gratis.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261224131621-4-797030/bgn-gandeng-hkti-perkuat-pengawasan-program-mbg"
+          }
+        },
+        {
+          "q": "Apa yang perlu diketahui tentang BGN perketat pengawasan program MBG?",
+          "a": "MAJOR INDEXES INDO-FX USD-FX COMMODITIES BONDS BGN Gandeng HKTI, Perkuat Pengawasan Program MBG dpu, CNBC Indonesia 24 December 2026 13:21 Link Copied! Foto: Kepala Badan Gizi Nasional (BGN) Sudaryono saat memaparkan kinerja BGN selama 2026 dalam Konferensi Pers di Jakarta, Jumat (18/12/2026). (CNBC Indonesia/Martyasari Rizky) Jakarta, CNBC Indonesia - Badan Gizi Nasional (BGN) terus memperkuat pengawasan terhadap…",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261224131621-4-797030/bgn-gandeng-hkti-perkuat-pengawasan-program-mbg"
+          }
+        }
+      ],
+      "action": "Sampaikan temuan lapangan soal kebersihan, menu, atau distribusi dapur MBG melalui saluran pengaduan masyarakat.",
+      "image": {
+        "url": "assets/b2e4c648f2.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "BGN Gandeng HKTI Perketat Pengawasan Dapur Program MBG"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261224131621-4-797030/bgn-gandeng-hkti-perkuat-pengawasan-program-mbg",
+          "published_at": "2026-12-24T13:21:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 5,
+      "first_seen": "2026-11-25",
+      "previous_edition": "2026-12-24",
+      "changes": []
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_amran_sulaiman_resmi_jadi_wapr_7cd5",
+      "angle": "Prabowo ajak warga rawat persaudaraan dan pererat persatuan lewat pesan Natal 2026.",
+      "kicker": "Budaya",
+      "title": "Prabowo Ucapkan Selamat Natal 2026, Ajak Warga Pererat Persatuan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Presiden Prabowo Subianto mengucapkan Selamat Natal 2026 kepada umat Kristiani melalui video di kanal YouTube Sekretariat Presiden pada 24 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto mengucapkan Selamat Natal 2026 kepada seluruh umat Kristiani di Indonesia dan di mana pun mereka berada. Ucapan itu disampaikan melalui video yang diunggah di kanal YouTube Sekretariat Presiden pada Kamis, 24 Desember 2026. Dalam video tersebut, Prabowo mengatakan ucapan itu ia sampaikan atas nama Pemerintah Republik Indonesia dan atas nama pribadi. detik.com dan CNN Indonesia sama-sama mengutip kalimat itu secara lengkap, dan isi pesan kepala negara dapat dirujuk langsung dari video resmi tersebut. Kedua media menempatkan berita ini sebagai kabar utama pada malam Natal, dengan kutipan panjang dari pernyataan Prabowo. Ucapan diberikan kepada umat Kristiani di dalam negeri maupun yang berada di berbagai penjuru dunia. Dalam kutipan yang sama, Prabowo juga mengajak masyarakat menghayati nilai Natal.",
+        "Prabowo berharap perayaan Natal tahun ini membawa kedamaian dan sukacita bagi seluruh rakyat Indonesia. Ia juga berharap momentum Natal semakin menguatkan keluarga dan mempererat toleransi di tengah keberagaman bangsa. Dalam kutipannya, ia berdoa agar damai dan sukacita Natal memenuhi hati, menguatkan keluarga, mempererat toleransi, serta membawa harapan dan kebahagiaan bagi seluruh rakyat Indonesia. Harapan itu disampaikan dalam satu rangkaian kalimat yang dikutip detik.com dan CNN Indonesia. CNN Indonesia menulis harapan agar Natal membawa kedamaian dan sukacita bagi seluruh masyarakat. Dalam bagian ini tidak ada program, target, atau kebijakan baru yang disebutkan; isinya berupa harapan dan ajakan moral yang bersifat umum. Pilihan kata “semoga” dan “marilah” menunjukkan pesan itu berbentuk doa dan ajakan, bukan instruksi kebijakan.",
+        "Natal, menurut Prabowo, mengajarkan nilai kasih, ketulusan, pengorbanan, dan kepedulian terhadap sesama. Ia menilai nilai-nilai itu penting dalam kehidupan berbangsa, terutama ketika masyarakat menghadapi berbagai tantangan. Dalam kesempatan itu, ia mengajak seluruh rakyat terus menumbuhkan kepedulian dan mengulurkan tangan kepada mereka yang membutuhkan. Ajakan itu juga mencakup menguatkan mereka yang sedang menghadapi kesulitan dan menghadirkan harapan bagi mereka yang sedang berjuang. Himbauan tersebut tidak menyebut kelompok penerima, jumlah bantuan, atau bentuk dukungan tertentu. detik.com dan CNN Indonesia memuat bagian ini dengan kutipan yang hampir sama, dan penekanannya pada solidaritas sosial cukup jelas. Prabowo tidak merinci bentuk kepedulian yang dimaksud, dan kalimat itu terbuka untuk dimaknai sebagai ajakan sosial maupun keagamaan.",
+        "Prabowo menegaskan Indonesia adalah rumah bersama bagi seluruh anak bangsa. Setiap warga negara, kata dia, berhak hidup dengan aman, damai, dan bermartabat, serta menjalankan ibadah sesuai agama dan keyakinannya. Ia mengingatkan bahwa perbedaan agama, suku, budaya, dan latar belakang tidak seharusnya menjadi penghalang untuk menjaga persatuan. Dalam kutipannya, ia menegaskan warga boleh berbeda dalam banyak hal, tetapi tetap satu bangsa, satu tanah air, dan satu keluarga besar Indonesia. Prabowo juga menyebut persatuan rakyat sebagai kekuatan terbesar bangsa Indonesia. Ia mengajak seluruh rakyat saling menghormati, saling menjaga, dan saling menguatkan. Pernyataan ini menempatkan kebebasan beribadah dan rasa aman sebagai bagian dari hidup bersama, bukan sebagai hal yang terpisah dari persatuan. detik.com dan CNN Indonesia menampilkan bagian ini dengan rumusan yang serupa.",
+        "Ajakan persatuan menjadi penutup pesan Natal Prabowo. Ia meminta damai Natal dijadikan semangat untuk merawat persaudaraan, mempererat kebersamaan, dan memperkokoh persatuan bangsa. Ada sedikit perbedaan penekanan di antara media. detik.com dan CNN Indonesia menulis “mempererat kebersamaan”, Sindonews menyebut “mempererat toleransi”, sedangkan kumparan.com memuat versi pendek dengan salah ketik “persaudaraa”. Perbedaan itu tampak pada pilihan kata dalam ringkasan redaksi, bukan pada arahan utamanya yang tetap menekankan persaudaraan dan persatuan. CNBC Indonesia juga merangkum pesan yang sama, yaitu ajakan mempererat toleransi dan persatuan bangsa di tengah keberagaman. Perbedaan kata “kebersamaan” dan “toleransi” dapat dibaca sebagai variasi penekanan redaksi, sedangkan inti ajakannya tetap sama.",
+        "Bahan yang tersedia tentang ucapan Natal hanya memuat pernyataan Presiden Prabowo. Tidak ada kutipan, nama, atau keterangan tentang Wakil Presiden dalam kumpulan berita ini, meskipun topik yang diberikan menyebut keterlibatan Wakil Presiden. Nama Wakil Presiden juga tidak muncul dalam kutipan video yang dikutip detik.com dan CNN Indonesia. Dari bahan yang ada, siapa yang mendampingi Prabowo, apa pesan Wakil Presiden, dan apakah ada acara bersama belum dapat dijelaskan. Sejumlah berita yang ada fokus pada kutipan Prabowo, tanpa menyebut pejabat lain yang turut memberi ucapan. Pembaca perlu menunggu keterangan resmi atau pemberitaan lain untuk memastikan bagian tersebut. Yang dapat dipastikan dari bahan hanyalah bahwa pesan Natal 2026 disampaikan oleh Prabowo melalui video di kanal YouTube Sekretariat Presiden. Bahan latar tentang wakil presiden hanya menjelaskan jabatan itu secara umum, tanpa mengaitkannya dengan peristiwa ini.",
+        "Pemberitaan tentang ucapan Natal itu tersebar pada Kamis malam. detik.com menayangkan artikel pada pukul 20.26 WIB, CNN Indonesia pukul 20.36 WIB, Sindonews pukul 21.00 WIB, CNBC Indonesia pukul 21.25 WIB, dan kumparan.com pukul 21.40 WIB. Meski panjang dan sudut tulisannya berbeda, kelima media itu sama-sama menempatkan ajakan mempererat toleransi dan persatuan sebagai inti pesan. Sebagian media memuat kutipan panjang dari video, sementara media lain hanya merangkum dalam satu atau dua kalimat. Bila ingin mengetahui rumusan lengkap Prabowo, pembaca perlu merujuk beberapa sumber; garis besar pesannya tetap sama. Jam unggah video tidak disebut secara terpisah dalam bahan; yang tersedia adalah waktu tayang masing-masing artikel. Dengan kata lain, bahan tidak memuat transkrip resmi atau keterangan tambahan dari Sekretariat Presiden.",
+        "Pada malam Natal yang sama, Sindonews memberitakan bahwa Prabowo memimpin rapat terbatas di kediamannya di Hambalang, Kabupaten Bogor, Jawa Barat. detik.com memberitakan Prabowo menggelar rapat ekonomi di Hambalang yang membahas kondisi perekonomian dan rencana kerja pemerintah 2027. Bahan tidak menjelaskan apakah kedua pemberitaan itu merujuk pada forum yang sama, bagaimana kaitannya dengan pesan Natal, atau siapa saja yang hadir. Tidak ada penjelasan apakah rapat itu berlangsung sebelum, sesudah, atau bersamaan dengan penyampaian pesan Natal. Kedua berita itu juga tidak memuat kutipan Prabowo tentang Natal maupun tentang hasil rapat. Dengan demikian, kegiatan di Hambalang sebaiknya dibaca sebagai konteks terpisah sampai ada klarifikasi atau laporan lanjutan.",
+        "Yang belum jelas dari bahan adalah langkah berikutnya setelah ucapan Natal itu. Tidak ada keterangan tentang acara ibadah yang dihadiri Prabowo, respons umat Kristiani, pejabat lain yang ikut memberi ucapan, atau kebijakan yang akan menyusul. Bahan juga tidak memuat jadwal lanjutan dari Sekretariat Presiden maupun pihak lain. Bahan juga tidak menyebut apakah ada pernyataan resmi dari pemerintah daerah atau tokoh agama. Selain itu, tidak ada penjelasan apakah pesan Natal akan ditindaklanjuti dengan pertemuan atau program tertentu. Dengan demikian, pesan Natal 2026 ini terbaca terutama sebagai ajakan moral dan kebangsaan, belum sebagai pengumuman program. Pembaca yang mencari informasi tentang langkah konkret perlu menunggu keterangan resmi berikutnya. Ketika informasi belum tersedia, pembaca sebaiknya tidak mengisi kekosongan itu dengan dugaan.",
+        "Ucapan Natal Prabowo juga dapat dipahami dalam konteks posisinya sebagai kepala negara. Menurut bahan latar, Prabowo adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024 dan merupakan pensiunan perwira militer. Bahan latar juga mencatat Prabowo sebagai politikus dan pengusaha. Ucapan itu mendapat liputan dari sejumlah media, tetapi bahan yang ada tidak memuat penilaian politik atau tanggapan kelompok agama terhadap pesan tersebut. Bahan latar itu tidak membahas pandangannya tentang Natal atau hubungan antaragama. Fokus berita tetap pada ajakan merawat persaudaraan, mempererat toleransi, dan memperkokoh persatuan. Dengan begitu, pembaca dapat menempatkan pesan ini sebagai bagian dari komunikasi publik kepala negara pada momen keagamaan.",
+        "Secara keseluruhan, pesan Natal Prabowo 2026 menekankan tiga hal yang saling terkait: damai dan sukacita, kepedulian kepada sesama, serta persatuan di tengah perbedaan. Tidak ada angka, target, atau tenggat yang disebut dalam kutipan yang tersedia. Unsur waktu yang eksplisit adalah tahun 2026 dan tanggal penyampaian pada 24 Desember 2026. Bahan juga tidak menyebut lokasi acara, jumlah peserta, atau daftar tamu. Dengan demikian, pembaca dapat memahami pesan ini sebagai seruan kebangsaan dan keagamaan, sambil menunggu informasi lanjutan bila memang ada. Yang paling konkret dari bahan adalah ajakan agar warga saling menghormati, menjaga, dan menguatkan satu sama lain. Dengan kata lain, materi yang tersedia cukup untuk memahami ajakan utamanya, tetapi belum cukup untuk menilai dampak atau tindak lanjutnya."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan sejak kapan ia menjabat presiden?",
+          "a": "Prabowo adalah Presiden Indonesia kedelapan yang menjabat sejak 2024; sebelumnya ia Menteri Pertahanan ke-26 pada 2019–2024 dan pensiunan perwira militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa kedudukan wakil presiden dalam pemerintahan?",
+          "a": "Wakil presiden berada satu tingkat di bawah presiden dan dalam urutan suksesi mengambil alih jabatan presiden bila presiden berhalangan sementara atau tetap.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Wakil_presiden"
+          }
+        },
+        {
+          "q": "Apa yang diringkas bahan latar tentang pesan Natal Prabowo 2026?",
+          "a": "Bahan latar menyebut Prabowo mengajak rakyat Indonesia merawat persaudaraan, memperkuat toleransi, dan menjaga persatuan bangsa.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8812711/prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkuat-persatuan-bangsa"
+          }
+        }
+      ],
+      "action": "Baca pesan Natal 2026 Prabowo dan cermati ajakan persatuan serta kepeduliannya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1787057/15/prabowo-ucapkan-selamat-natal-2026-ajak-perkokoh-persatuan-bangsa-1798117976",
+          "published_at": "2026-12-24T21:00:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812711/prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkuat-persatuan-bangsa",
+          "published_at": "2026-12-24T20:26:57+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh-persatuan-bangsa-28pPol9gCdx",
+          "published_at": "2026-12-24T21:40:22+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261224211610-4-797118/prabowo-ucapkan-selamat-natal-2026-beri-pesan-ini",
+          "published_at": "2026-12-24T21:25:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261224203141-20-1442759/prabowo-ucapkan-selamat-natal-2026-damai-dan-kasih-menyertai-kita",
+          "published_at": "2026-12-24T20:36:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-13",
+      "previous_edition": "2026-12-24",
+      "changes": [],
+      "dek": "Pesan Natal 2026 Prabowo menekankan persatuan dan kepedulian, tetapi bahan yang ada belum memuat keterangan soal Wakil Presiden dan langkah lanjutan.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa",
+          "url": "https://kumparan.com/kumparannews/prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh-persatuan-bangsa-28pPol9gCdx",
+          "at": "2026-12-24T21:40:22+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Prabowo Ucapkan Selamat Natal 2026, Beri Pesan Ini",
+          "url": "https://www.cnbcindonesia.com/news/20261224211610-4-797118/prabowo-ucapkan-selamat-natal-2026-beri-pesan-ini",
+          "at": "2026-12-24T21:25:00+07:00",
+          "owner": "CT Corp",
+          "media": 3
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Prabowo Ucapkan Selamat Natal 2026, Ajak Perkokoh Persatuan Bangsa",
+          "url": "https://nasional.sindonews.com/read/1787057/15/prabowo-ucapkan-selamat-natal-2026-ajak-perkokoh-persatuan-bangsa-1798117976",
+          "at": "2026-12-24T21:00:48+07:00",
+          "owner": "MNC",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_gksr_dorong_revisi_uu_pemilu_0113",
+      "angle": "GKSR mendesak percepatan revisi UU Pemilu dan pelibatan partai nonparlemen.",
+      "kicker": "Nasional",
+      "title": "Delapan Partai Nonparlemen di GKSR Desak Revisi UU Pemilu Dipercepat",
+      "status": "terkonfirmasi",
+      "truth": {
+        "claim": "Delapan partai nonparlemen yang tergabung dalam GKSR mendesak DPR dan pemerintah mempercepat revisi UU Pemilu.",
+        "status": "terkonfirmasi",
+        "confidence": 0.97,
+        "band": "hampir_pasti",
+        "basis": {
+          "strongest": "primary_confirms",
+          "primary": 1,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "Delapan partai politik nonparlemen yang tergabung dalam GKSR mendesak Dewan Perwakilan Rakyat dan pemerintah untuk mempercepat revisi Undang-Undang Pemilu. Dalam pemberitaan yang tersedia, fokus tuntutan mereka adalah kedaulatan rakyat dan hak memilih. Desakan itu disampaikan melalui pernyataan yang dikutip media, dan sejauh bahan yang ada belum tampak dokumen resmi atau keputusan lembaga negara yang menyertainya. Permintaan itu datang dari partai yang berada di luar parlemen; belum ada keterangan bahwa suara mereka masuk ke agenda resmi pembahasan undang-undang.",
+        "Selain meminta percepatan, GKSR juga meminta agar partai politik nonparlemen dilibatkan dalam proses pembahasan revisi tersebut. Permintaan pelibatan ini disebut dalam laporan kedua, sehingga tuntutan mereka dapat dibaca sebagai desakan yang tidak hanya soal kecepatan, tetapi juga soal siapa yang ikut membahas. Namun, bahan yang tersedia tidak menjelaskan apa kepanjangan GKSR, siapa saja delapan partai anggotanya, atau bagaimana bentuk pelibatan yang mereka usulkan. Bahan juga tidak memuat rincian pasal yang ingin diubah maupun alasan hukum di balik tuntutan tersebut.",
+        "Angka yang tersedia dalam bahan adalah delapan partai nonparlemen. Kedua laporan yang memuat pernyataan ini bertanggal 24 Desember 2026, dengan waktu terbit pukul 20.33 WIB dan 23.55 WIB. Pemberitaan tersebut berasal dari detik.com dan sindonews.com. Tidak ada angka lain yang disebut, seperti jumlah pasal yang akan diubah, tenggat waktu revisi, atau nomor rancangan undang-undang. Bahan dari situs resmi DPR yang tersedia hanya memuat informasi navigasi dan kontak, bukan pernyataan atau dokumen yang menjelaskan sikap lembaga tersebut.",
+        "Yang belum jelas sampai saat ini adalah apakah DPR dan pemerintah sudah menanggapi desakan tersebut, kapan revisi akan dibahas, dan apakah partai nonparlemen benar-benar akan dilibatkan. Bahan juga tidak menyebut nama delapan partai, latar belakang GKSR, atau dasar hukum tuntutan mereka. Hingga bahan ini disusun, belum ada keterangan tentang jadwal pertemuan antara GKSR dan DPR atau pemerintah. Langkah berikutnya yang dapat dipantau adalah apakah muncul pernyataan resmi dari DPR atau pemerintah, serta apakah revisi UU Pemilu masuk agenda pembahasan.",
+        "Sebagai latar, DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah, dengan anggota yang dipilih lewat pemilu dan menjabat lima tahun. Permintaan percepatan revisi UU Pemilu ini menyentuh kewenangan DPR sebagai pembuat undang-undang, sementara peran pemerintah dalam revisi tidak dijelaskan dalam bahan. Bahan juga tidak memuat penjelasan tentang aturan turunan yang mungkin menyertai revisi tersebut. Dampak akhirnya bagi warga belum dapat diuraikan dari bahan yang ada."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu DPR dan apa tugas utamanya?",
+          "a": "DPR adalah lembaga legislatif yang membuat undang-undang dan mengawasi pemerintah; anggotanya dipilih lewat pemilu dan menjabat lima tahun.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Mengapa keputusan DPR dan pemerintah bisa mengikat warga?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga mencakup undang-undang hingga peraturan menteri, dan dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Bagaimana kedudukan DPR dalam sistem ketatanegaraan?",
+          "a": "DPR terdiri atas anggota partai politik yang dipilih melalui pemilu setiap lima tahun dan bersama Dewan Perwakilan Daerah membentuk Majelis Permusyawaratan Rakyat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Pantau apakah DPR dan pemerintah menanggapi permintaan GKSR untuk mempercepat revisi UU Pemilu.",
+      "image": {
+        "url": "assets/839010d5d7.webp",
+        "credit": "detik.com",
+        "alt": "Delapan Partai Nonparlemen di GKSR Desak Revisi UU Pemilu Dipercepat"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812718/gksr-dorong-percepat-revisi-uu-pemilu-beri-saran-ini",
+          "published_at": "2026-12-24T20:33:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1787091/12/gksr-dorong-dpr-dan-pemerintah-percepat-revisi-undang-undang-pemilu-1798128742",
+          "published_at": "2026-12-24T23:55:12+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "dpr.go.id",
+          "url": "https://www.dpr.go.id/dokumen/jdih/peraturan-pemerintah",
+          "published_at": null,
+          "tier": 1,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-25",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "GKSR Dorong DPR dan Pemerintah Percepat Revisi Undang-Undang Pemilu",
+          "url": "https://nasional.sindonews.com/read/1787091/12/gksr-dorong-dpr-dan-pemerintah-percepat-revisi-undang-undang-pemilu-1798128742",
+          "at": "2026-12-24T23:55:12+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "GKSR Dorong Percepat Revisi UU Pemilu, Beri Saran Ini",
+          "url": "https://news.detik.com/berita/d-8812718/gksr-dorong-percepat-revisi-uu-pemilu-beri-saran-ini",
+          "at": "2026-12-24T20:33:54+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "dpr.go.id",
+          "title": "Peraturan pemerintah",
+          "url": "https://www.dpr.go.id/dokumen/jdih/peraturan-pemerintah",
+          "at": null,
+          "owner": null,
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_pln_teken_11_kontrak_strategis_4067",
+      "angle": "PLN menandatangani tiga PPA EBT 95 MW dan delapan kontrak transmisi dalam RUPTL 2025–2034",
+      "kicker": "Ekonomi",
+      "title": "PLN Tandatangani 11 Kontrak EBT dan Transmisi, Nilai Belum Disebut",
+      "status": "sebagian",
+      "truth": {
+        "claim": "PLN menandatangani 11 kontrak strategis yang mencakup tiga PPA EBT berkapasitas total 95 MW dan delapan kontrak transmisi serta gardu induk.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "PT PLN (Persero) menandatangani 11 kontrak strategis yang terdiri atas tiga Perjanjian Jual Beli Tenaga Listrik (PJBTL) atau power purchase agreement (PPA) pembangkit energi baru dan terbarukan (EBT) berkapasitas total 95 megawatt (MW), serta delapan kontrak pembangunan transmisi dan gardu induk. Penandatanganan melibatkan PT Pertamina (Persero), PT Pertamina Geothermal Energy, serta konsorsium pengembang dan penyedia jasa konstruksi. Proyek yang tercakup berada di wilayah Sumatra, Jawa, dan Sulawesi. Nilai total 11 kontrak tersebut belum disebutkan dalam sumber yang tersedia. Sumber berbeda menyebut penandatanganan berlangsung Rabu (23/12) dan Kamis (24/12/2026).",
+        "Tiga PPA EBT mencakup dua pembangkit panas bumi dan satu pembangkit listrik tenaga air. PLTP Ulubelu Binary berkapasitas 30 MW dan PLTP Lahendong Binary 15 MW dikembangkan melalui kolaborasi PT PLN Indonesia Power dengan PT Pertamina Geothermal Energy. PLTA Wado berkapasitas 50 MW berlokasi di Kabupaten Sumedang, Jawa Barat, dan dikembangkan bersama PT Energi Baru TBS, PT Waskita Wado Energi, serta PLN Nusantara Renewables. Menurut PLN, Ulubelu Binary akan menaikkan kapasitas panas bumi di wilayah itu dari 220 MW menjadi 250 MW, sedangkan Lahendong dari 120 MW menjadi 135 MW. PLTA Wado disebut menjadi PPA proyek IPP PLTA pertama di Pulau Jawa sejak PLTA Jatigede berkapasitas 110 MW pada 2014.",
+        "Delapan kontrak lainnya mencakup pembangunan transmisi sepanjang sekitar 120,8 kilometer sirkuit (kms) dan gardu induk berkapasitas 1.060 MVA di Sumatra, Jawa, dan Sulawesi. Lima paket berdurasi pelaksanaan 540 hari kalender, yaitu Extension Diameter GITET 275 kV Wotu, Extension IBT 275 kV Lampung I, GIS 150 kV Sukorejo, SKTT 150 kV Cikupa-New TX Cikupa, serta SUTT 150 kV Tuban-Paciran. Tiga paket lain berdurasi 720 hari kalender, salah satunya pembangunan GITET 275 kV Bungku. Waktu mulai pembangunan dan target operasi komersial belum tersedia. Informasi yang ada hanya menyebut durasi pelaksanaan kontrak, bukan tanggal mulai maupun jadwal beroperasi.",
+        "PLN menyebut penandatanganan ini sebagai bagian dari implementasi sekaligus upaya mempercepat realisasi Rencana Usaha Penyediaan Tenaga Listrik (RUPTL) 2025–2034 untuk memperkuat infrastruktur ketenagalistrikan nasional. Menurut Direktur Utama PLN Suroso Isnandar, kontrak itu mendukung target pertumbuhan ekonomi 8 persen, yang membutuhkan tambahan kapasitas pembangkit 69,5 gigawatt, jaringan transmisi 48.000 kms, dan gardu induk sekitar 140.000 MVA dalam 10 tahun ke depan. Ia menekankan transmisi penting untuk menyalurkan energi dari lokasi sumber EBT yang umumnya jauh dari pusat kebutuhan listrik. Sebelumnya, pada 11 Desember 2026, PLN juga menandatangani tujuh kontrak transmisi 2.068 kms dan gardu induk 1.300 MVA."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu RUPTL 2025–2034?",
+          "a": "RUPTL adalah Rencana Usaha Penyediaan Tenaga Listrik; bahan menyebut kontrak ini sebagai bagian dari implementasi RUPTL 2025–2034.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261224120205-625-1442612/kebut-realisasi-ruptl-pln-kembali-teken-11-kontrak-strategis"
+          }
+        },
+        {
+          "q": "Apa itu PPA EBT?",
+          "a": "PPA adalah perjanjian jual beli tenaga listrik; dalam kontrak ini cakupannya tiga pembangkit EBT berkapasitas total 95 MW.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261224120205-625-1442612/kebut-realisasi-ruptl-pln-kembali-teken-11-kontrak-strategis"
+          }
+        },
+        {
+          "q": "Mengapa pembangkit EBT perlu didukung jaringan transmisi?",
+          "a": "Transmisi disebut penting untuk menyalurkan energi dari lokasi sumber EBT yang umumnya berada jauh dari pusat kebutuhan listrik.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/ekonomi/20261224120205-625-1442612/kebut-realisasi-ruptl-pln-kembali-teken-11-kontrak-strategis"
+          }
+        }
+      ],
+      "action": "Baca rincian tiga PPA EBT dan delapan kontrak transmisi PLN, termasuk wilayah proyek dan durasi pelaksanaannya.",
+      "image": {
+        "url": "assets/8dc5eb821e.webp",
+        "credit": "detik.com",
+        "alt": "PLN Tandatangani 11 Kontrak EBT dan Transmisi, Nilai Belum Disebut"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812221/kebut-realisasi-ruptl-pln-teken-11-kontrak-pembangkit-ebt-jaringan-listrik",
+          "published_at": "2026-12-24T15:09:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261224120205-625-1442612/kebut-realisasi-ruptl-pln-kembali-teken-11-kontrak-strategis",
+          "published_at": "2026-12-24T12:35:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261224125730-4-797028/top-kebut-realisasi-ruptl-pln-teken-11-kontrak-strategis",
+          "published_at": "2026-12-24T13:04:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-25",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_pungutan_ekspor_sawit_ke_ue_di_e3a5",
+      "angle": "Komite BPDP setujui pembebasan pungutan ekspor sawit ke Uni Eropa lewat kuota.",
+      "kicker": "Ekonomi",
+      "title": "Komite Pengarah BPDP Setujui Pungutan Ekspor Sawit ke Uni Eropa Rp0",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Komite Pengarah BPDP menyetujui tarif pungutan ekspor Rp0 per metrik ton untuk kuota 2027 sebesar 1,9 juta metrik ton CPO beserta turunannya dan 140.000 metrik ",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "Komite Pengarah Badan Pengelola Dana Perkebunan (BPDP) menyetujui pembebasan pungutan ekspor (PE) produk kelapa sawit ke Uni Eropa melalui skema kuota dalam perjanjian Indonesia-European Union Comprehensive Economic Partnership Agreement (IEU-CEPA). Keputusan itu diambil dalam rapat yang dipimpin Menteri Koordinator Bidang Perekonomian Airlangga Hartarto di Jakarta, Rabu (23/12), sebagai tindak lanjut Peraturan Presiden Nomor 122 Tahun 2026 tentang pengesahan perjanjian tersebut. Pemerintah menargetkan IEU-CEPA mulai berlaku efektif pada 1 Januari 2027. Kebijakan ini diharapkan memperkuat daya saing ekspor sawit Indonesia di pasar Eropa.",
+        "Pungutan yang dibebaskan adalah tarif PE sebesar Rp0 per metrik ton untuk kuota ekspor 2027. Kuota itu mencakup 1,9 juta metrik ton Crude Palm Oil (CPO) beserta turunannya dan 140.000 metrik ton Crude Palm Kernel Oil (CPKO) beserta turunannya. Berdasarkan Pasal 2.6 IEU-CEPA, kuota tersebut naik 3% setiap tahun hingga tahun ke-10. Pembebasan tarif akan dituangkan dalam penyesuaian Peraturan Menteri Keuangan Nomor 30 Tahun 2025 tentang Tarif Layanan Badan Layanan Umum BPDP, yang ditargetkan selesai sebelum 1 Januari 2027.",
+        "Alasan pembebasan, menurut Airlangga, bersifat timbal balik. Ia mengatakan, tanpa pembebasan itu Indonesia akan kena tarif 9 sampai 18 persen yang jumlahnya sekitar Rp5 triliun. “Jadi sebetulnya ini sama-sama pembebasan. Karena kalau enggak, kita kena 9 sampai 18 persen yang jumlahnya juga sekitar Rp5 triliun. Jadi ini sama-sama mereka melepas, kita melepas, dengan kuota tertentu,” ujar Airlangga dalam keterangannya, Kamis (24/12). Pemerintah juga menilai kuota PE perlu dikelola secara terukur agar keberlanjutan program perkebunan nasional tetap terjaga.",
+        "Bagi daya saing, pembebasan ini diharapkan memperkuat posisi ekspor sawit Indonesia di pasar Eropa. Untuk mendukung ketertelusuran rantai pasok dan kepatuhan terhadap regulasi bebas deforestasi Uni Eropa (EUDR), BPDP bersama PT Sucofindo telah menyelesaikan uji penerimaan pengguna Sistem Informasi Indonesian Sustainable Palm Oil (SI-ISPO) dan siap mengoperasikannya mulai 1 Januari 2027. SI-ISPO akan menerbitkan Lembar Transaksi ISPO (LT-ISPO) sebagai syarat pengajuan kuota ekspor ke Uni Eropa. Sambil menunggu penerbitan PMK terkait tarif layanan BPDP untuk SI-ISPO, layanan tersebut dibebaskan sementara bagi pelaku usaha."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Uni Eropa?",
+          "a": "Uni Eropa adalah organisasi antarpemerintah dan supranasional yang beranggotakan negara-negara Eropa.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Uni_Eropa"
+          }
+        },
+        {
+          "q": "Berapa jumlah negara anggota Uni Eropa dan sejak kapan?",
+          "a": "Sejak 31 Januari 2020, Uni Eropa beranggotakan 27 negara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Uni_Eropa"
+          }
+        },
+        {
+          "q": "Apa itu kelapa sawit?",
+          "a": "Kelapa sawit adalah tumbuhan genus Elaeis dari ordo Arecales yang dibudidayakan secara komersial untuk memproduksi minyak sawit; Elaeis guineensis adalah spesies yang paling umum dibudidayakan di dunia, terutama di Indonesia.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kelapa_sawit"
+          }
+        }
+      ],
+      "action": "Simak rincian kuota dan syarat LT-ISPO sebelum masa berlaku IEU-CEPA pada 1 Januari 2027.",
+      "image": {
+        "url": "assets/5a227a0693.webp",
+        "credit": "detik.com",
+        "alt": "Komite Pengarah BPDP Setujui Pungutan Ekspor Sawit ke Uni Eropa Rp0"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812447/bpdp-setujui-pembebasan-tarif-pungutan-ekspor-produk-sawit-ke-uni-eropa",
+          "published_at": "2026-12-24T17:19:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261224154049-537-1442696/pemerintah-bebaskan-pungutan-ekspor-sawit-ke-uni-eropa",
+          "published_at": "2026-12-24T15:54:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-25",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_25",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah soal Banjir Aceh, Dedi Mulyadi, dan PM Singapura",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "TurnBackHoax memeriksa tiga klaim yang beredar dan menyatakan ketiganya salah. Klaim pertama, video “Banjir di Aceh Utara pada Desember 2026”, dinyatakan salah karena video tersebut merekam insiden banjir bandang di Kecamatan Baktiya, Aceh Utara, pada Jumat (28/11/2025). Klaim kedua, “PM Singapura Tertangkap Basah Danai Makar Listyo Sigit”, dinyatakan salah karena Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit. Klaim ketiga, “Video Dedi Mulyadi di Papua Naik Kendaraan Tempur”, dinyatakan salah karena video yang diunggah merupakan momen Gubernur Jawa Barat Dedi Mulyadi menaiki kendaraan tempur amfibi Korps Marinir saat peresmian Monumen Marinir 90 di Majalengka, Jawa Barat, pada Sabtu 28 November 2026.",
+        "Pola yang terlihat dari dua klaim video adalah pergeseran konteks. Video banjir bandang di Aceh Utara yang terjadi pada 28 November 2025 diberi tanggal Desember 2026, sementara video Dedi Mulyadi yang direkam di Majalengka, Jawa Barat, dikaitkan dengan Papua. Adapun klaim tentang Perdana Menteri Singapura dan dugaan makar Listyo Sigit tidak didukung pernyataan Polri, menurut TurnBackHoax.",
+        "Pembaca sebaiknya memeriksa tanggal, lokasi, dan konteks video sebelum membagikannya, serta mencocokkan klaim dengan pernyataan resmi atau hasil pemeriksaan fakta. Jangan langsung mempercayai judul atau potongan video yang beredar."
+      ],
+      "action": "Periksa tanggal, lokasi, dan konteks video serta pernyataan resmi sebelum membagikan klaim yang beredar.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-25",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video “Banjir di Aceh Utara pada Desember 2026”",
+          "verdict": "salah",
+          "reason": "Video tersebut merekam insiden banjir bandang di Kecamatan Baktiya, Aceh Utara pada Jumat (28/11/2025).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026"
+        },
+        {
+          "claim": "PM Singapura Tertangkap Basah Danai Makar Listyo Sigit",
+          "verdict": "salah",
+          "reason": "Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37786-salah-pm-singapura-tertangkap-basah-danai-makar-listyo-sigit"
+        },
+        {
+          "claim": "Video Dedi Mulyadi di Papua Naik Kendaraan Tempur",
+          "verdict": "salah",
+          "reason": "Video yang diunggah merupakan momen Gubernur Jawa Barat Dedi Mulyadi menaiki kendaraan tempur amfibi Korps Marinir saat peresmian Monumen Marinir 90 di Majalengka, Jawa Barat, pada Sabtu 28 November 2026 dan bukan merupakan kunjungan Dedi M",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37787-salah-video-dedi-mulyadi-di-papua-naik-kendaraan-tempur"
+        }
+      ],
+      "pattern": "Video peristiwa lama diberi tanggal baru, video kegiatan di Majalengka dikaitkan dengan Papua, dan klaim soal PM Singapura tidak didukung pernyataan Polri."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_misa_natal_katedral_dan_kunjun_d1dd",
+      "angle": "Misa Natal Katedral Jakarta: khotbah soal logika Allah dan kepedulian pada warga miskin.",
+      "kicker": "Satu hal baik",
+      "title": "Misa Natal Katedral: Romo Yohanes sebut pesan peduli warga miskin",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Misa Malam Natal 2026 di Gereja Katedral Jakarta diikuti ribuan jemaat dan mengangkat tema Natal PGI-KWI “Terang di Tengah Kegelapan”.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-25T05:46:10+07:00"
+      },
+      "body": [
+        "Ribuan jemaat mengikuti Misa Malam Natal 2026 di Gereja Katedral Jakarta pada Kamis, 24 Desember 2026. Ibadah itu berlangsung khidmat, dan salah satu yang berbicara kepada wartawan sesudahnya adalah Pastor Rekan Gereja Katedral Jakarta, Romo Yohanes Deodatus. Menurut laporan ANTARA, dalam ibadah tersebut disampaikan pesan agar para pemangku kekuasaan peduli kepada masyarakat miskin dan menderita. Romo Yohanes juga menjelaskan isi khotbah yang disampaikan pada misa kali itu.",
+        "Dalam keterangannya kepada wartawan di Gereja Katedral Jakarta, Romo Yohanes menyebut khotbah pada misa itu membahas apa yang ia sebut sebagai logika Allah. Khotbah tersebut, menurutnya, merangkum tema Natal 2026 yang ditetapkan PGI dan KWI, yaitu Terang di Tengah Kegelapan. Ia menjelaskan bahwa tema itu juga menyentuh urusan kemanusiaan, korupsi, hingga kerusakan lingkungan yang terjadi di tengah masyarakat. Dalam situasi yang digambarkan kelam itu, umat Kristiani diajak tetap memiliki pengharapan.",
+        "Romo Yohanes menegaskan bahwa logika Allah yang dimaksud adalah perhatian kepada manusia yang miskin dan menderita. Pesan itu, katanya, ditujukan kepada semua pihak, termasuk mereka yang memegang kuasa, agar memperhatikan orang yang secara ekonomi kurang beruntung. Pemberitaan ANTARA juga mencatat pesan serupa dari ibadah itu: pemangku kekuasaan diminta peduli pada masyarakat miskin dan menderita. Kedua laporan tersebut menempatkan ajakan kepedulian sosial sebagai bagian dari pesan Natal tahun ini.",
+        "Detail yang tersedia dari pemberitaan masih terbatas pada nama, tempat, dan tanggal. Nama yang disebut adalah Romo Yohanes Deodatus dengan jabatan Pastor Rekan Gereja Katedral Jakarta; tempatnya Gereja Katedral Jakarta; waktunya Kamis, 24 Desember 2026. Gereja Katedral Jakarta memiliki nama resmi Gereja Katedral Santa Perawan Maria Diangkat ke Surga, terletak di Jakarta Pusat, diresmikan pada 1901, dan dibangun dengan arsitektur neo-gotik dari Eropa yang lazim untuk gereja pada masanya. Jumlah jemaat secara persis tidak disebut; laporan hanya menyebut “ribuan jemaat”.",
+        "Sejumlah hal belum jelas dan belum diumumkan dalam bahan yang tersedia. Bahan tidak menyebut pejabat negara yang hadir atau apakah ada kunjungan pejabat dalam rangkaian Misa Natal di Katedral Jakarta, sehingga keterangan soal itu belum dapat dipastikan. Rangkaian ibadah berikutnya, misalnya misa pada 25 Desember, juga belum dirinci dalam laporan ini. Langkah berikutnya adalah menunggu laporan lanjutan media resmi maupun keterangan Gereja Katedral Jakarta untuk memastikan informasi tersebut."
+      ],
+      "explain": [
+        {
+          "q": "Apa nama resmi Gereja Katedral Jakarta dan apa itu?",
+          "a": "Gereja Katedral Jakarta bernama resmi Gereja Katedral Santa Perawan Maria Diangkat ke Surga, sebuah gereja katedral Katolik di Jakarta Pusat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Katedral_Jakarta"
+          }
+        },
+        {
+          "q": "Sejak kapan gedung Gereja Katedral Jakarta berdiri dan bergaya apa?",
+          "a": "Gedung itu diresmikan pada 1901 dan dibangun dengan arsitektur neo-gotik dari Eropa, gaya yang lazim dipakai untuk gedung gereja pada masa itu.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Katedral_Jakarta"
+          }
+        }
+      ],
+      "action": "Baca laporan lanjutan soal rangkaian Misa Natal Katedral Jakarta dan pesan khotbah tentang kepedulian pada warga miskin.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/video/5936597/misa-natal-katedral-jakarta-ingatkan-penguasa-peduli-masyarakat-miskin",
+          "published_at": "2026-12-24T22:18:56+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812972/misa-natal-katedral-jakarta-bawa-pesan-terang-di-tengah-kegelapan",
+          "published_at": "2026-12-25T01:52:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-25T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-25",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "detik.com",
+          "title": "Misa Natal Katedral Jakarta, Bawa Pesan Terang di Tengah Kegelapan",
+          "url": "https://news.detik.com/berita/d-8812972/misa-natal-katedral-jakarta-bawa-pesan-terang-di-tengah-kegelapan",
+          "at": "2026-12-25T01:52:05+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Misa Natal Katedral Jakarta ingatkan penguasa peduli masyarakat miskin",
+          "url": "https://www.antaranews.com/video/5936597/misa-natal-katedral-jakarta-ingatkan-penguasa-peduli-masyarakat-miskin",
+          "at": "2026-12-24T22:18:56+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
