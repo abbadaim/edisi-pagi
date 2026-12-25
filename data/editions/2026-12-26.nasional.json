@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-26",
+  "scope": "nasional",
+  "published_at": "2026-12-26T05:46:05+07:00",
+  "coverage": {
+    "from": "2026-12-25T05:46:05+07:00",
+    "to": "2026-12-26T05:46:05+07:00"
+  },
+  "generated_at": "2026-12-26T05:46:05+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 14,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_rekayasa_lalin_konser_bts_di_g_880a",
+      "angle": "Dishub DKI dan Polda Metro Jaya bersiap hadapi lonjakan penonton konser BTS di GBK.",
+      "kicker": "Budaya",
+      "title": "Polisi Sebut 149.822 Kendaraan Masuk Jakarta Jelang Konser BTS di GBK",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dishub DKI Jakarta menyiapkan rekayasa lalu lintas situasional dan Polda Metro Jaya mengerahkan 2.756 personel untuk konser BTS di GBK pada 26, 27, dan 29 Desem",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-26T05:46:05+07:00"
+      },
+      "body": [
+        "Dinas Perhubungan DKI Jakarta dan Polda Metro Jaya menyiapkan rekayasa lalu lintas serta pengamanan menjelang konser BTS World Tour 'Arirang' di Stadion Utama Gelora Bung Karno, Senayan. Konser dijadwalkan berlangsung pada 26, 27, dan 29 Desember 2026. Dishub DKI Jakarta mengimbau masyarakat memeriksa informasi rekayasa lalu lintas sebelum bepergian ke kawasan GBK, sementara Polda Metro Jaya mengerahkan 2.756 personel untuk mengamankan acara. Dishub menyebut rekayasa itu agar arus lalu lintas tetap berjalan tertib dan kondusif, sedangkan Polda Metro Jaya menyatakan pengamanan dilakukan untuk memberikan pelayanan kepada masyarakat.",
+        "Menurut Dishub DKI Jakarta, pengaturan arus lalu lintas di sekitar GBK akan diberlakukan secara situasional. Pembatasan akses kendaraan umum ke GBK juga disiapkan pada ketiga tanggal tersebut mulai pukul 05.00 hingga 22.00 WIB. Konser sendiri dimulai pukul 19.00 hingga 21.30 WIB. Sementara itu, akses parkir kendaraan pribadi di GBK disebut ditutup mulai pukul 05.00 WIB, dan polisi membuat kebijakan melarang kendaraan pribadi masuk GBK saat konser dimulai Sabtu, 26 Desember 2026. Bahan yang tersedia belum merinci apakah larangan itu berlaku sama persis pada ketiga hari konser.",
+        "Data kepolisian menunjukkan lonjakan kendaraan menjelang konser. Wakaopsus Operasi Lilin 2026 Brigjen Mokhamad Ngajib menyebut, per 24–25 Desember pukul 18.00 WIB, tercatat 196.645 unit kendaraan meninggalkan Jakarta dan 149.822 unit kendaraan masuk ke Jakarta. Ia menyampaikan angka itu kepada wartawan di KM29 Tol Jakarta-Cikampek, Jumat, 25 Desember 2026. Menurut Ngajib, kendaraan yang masuk itu dipicu konser BTS yang akan digelar di GBK, dengan penonton tercatat 65 ribu orang per hari.",
+        "Angka 149.822 kendaraan masuk dan 196.645 kendaraan keluar adalah laporan kepolisian per 24–25 Desember pukul 18.00 WIB, bukan hitungan terpisah yang diverifikasi dalam bahan ini. Bahan tidak merinci berapa banyak dari kendaraan masuk itu yang benar-benar menuju kawasan GBK, berapa lama mereka tinggal, atau apakah selisih antara kendaraan keluar dan masuk berkaitan langsung dengan acara. Yang tersedia hanyalah keterangan Ngajib bahwa kendaraan masuk dipicu konser BTS dan angka penonton 65 ribu orang per hari.",
+        "Selain rekayasa lalu lintas, Polda Metro Jaya mengerahkan 2.756 personel untuk mengamankan konser BTS World Tour 'ARIRANG' di GBK. Menurut kepolisian, pengamanan itu dilakukan dalam rangka memberikan pelayanan kepada masyarakat. Jumlah personel yang sama disebut dalam dua pemberitaan berbeda, sehingga angka 2.756 personel konsisten di bahan yang tersedia. Bahan belum menjelaskan pembagian tugas personel, pos penempatan, atau apakah jumlah itu berlaku untuk seluruh rangkaian tiga hari konser.",
+        "Untuk pengguna jalan, Dishub DKI Jakarta menyiapkan sejumlah rute alternatif. Menuju Slipi, misalnya, pengendara dapat melalui Jalan Panglima Polim, Kyai Maja, Pati Unus, Pakubuwono VI, Hang Lekir 2, Hang Lekir 1, Asia Afrika, Gerbang Pemuda, Gatot Subroto, hingga Letjen S Parman. Menuju Tanah Abang, tersedia jalur melalui Panglima Polim, Trunojoyo, Gunawarman, Senopati, Suryo, Kapten Tendean, Terusan H.R. Rasuna Said, H.R. Rasuna Said, Prof. Dr. Satrio, hingga K.H. Mas Mansyur. Bahan menyebut ada sejumlah ruas jalan yang berpotensi terdampak, tetapi daftar nama ruasnya tidak tercantum dalam teks yang tersedia.",
+        "Rute alternatif lain juga disiapkan untuk arus balik dan perjalanan lintas kawasan. Dari Tanah Abang menuju Blok M, pengendara dapat melalui Jalan K.H. Mas Mansyur, Prof. Dr. Satrio, Jenderal Sudirman, Gatot Subroto, Terusan H.R. Rasuna Said, Kapten Tendean, Wolter Monginsidi, hingga Trunojoyo. Dari Harmoni menuju Blok M, jalurnya melalui Jalan Majapahit, Medan Merdeka Barat, M.H. Thamrin, Jenderal Sudirman, Gatot Subroto, Terusan H.R. Rasuna Said, Kapten Tendean, Wolter Monginsidi, hingga Trunojoyo. Pengguna dari Slipi menuju Blok M dapat melalui Letjen S Parman, Tentara Pelajar, Teuku Nyak Arief, Kebayoran Baru, Pakubuwono VI, Bumi, Kyai Maja, hingga Panglima Polim.",
+        "Pengguna dari Pancoran atau Cawang menuju Slipi dapat melalui Jalan M.T. Haryono, Gatot Subroto, Kapten Tendean, Wolter Monginsidi, Trunojoyo, Kyai Maja, Pati Unus, Pakubuwono VI, Hang Lekir 2, Hang Lekir 1, Asia Afrika, Gerbang Pemuda, hingga Letjen S Parman. Dishub DKI Jakarta menyebut rute-rute itu sebagai alternatif agar pengguna jalan dapat menghindari kepadatan di sekitar GBK. Bahan belum merinci ruas mana yang paling padat atau apakah rute alternatif itu memiliki rambu khusus.",
+        "Transportasi umum tetap disiapkan meski rute dapat menyesuaikan. Pelayanan bus Transjakarta tetap beroperasi, tetapi rutenya dapat menyesuaikan apabila terjadi pengalihan arus lalu lintas. Ada Grab Bus dari Pintu 7 GBK yang beroperasi mengelilingi area dalam kawasan stadion, serta shuttle bus Transjakarta khusus mulai pukul 14.00 hingga 01.00 WIB dari Pintu 10 dan Pintu 4 GBK dengan rute mengelilingi kawasan GBK. Untuk MRT, penonton menuju Stasiun MRT Istora Mandiri dapat melalui Pintu 7 GBK, sedangkan yang menuju Stasiun MRT Senayan Mastercard dapat menggunakan Pintu 5.",
+        "Ada perbedaan keterangan soal bus antar bahan. Liputan6.com menyebut bus tersebut akan beroperasi mengelilingi area luar stadion, sedangkan detik.com menyebut Grab Bus dari Pintu 7 GBK mengelilingi area dalam kawasan stadion dan shuttle bus Transjakarta mengelilingi kawasan GBK. Bahan tidak menjelaskan apakah ketiganya merujuk layanan yang sama atau berbeda. Tirto.id hanya menyebut penonton disediakan titik antar jemput dan shuttle bus di titik yang ditentukan, tanpa merinci nama lokasinya.",
+        "Untuk kendaraan pribadi, Dishub DKI Jakarta menyiapkan 19 lokasi kantong parkir di sekitar kawasan GBK dan sejumlah titik lainnya. Parkir bus rombongan disediakan di kantong parkir khusus di dalam kawasan GBK. Namun, bahan tidak memuat daftar lokasi parkir beserta kapasitas kendaraan roda empat dan roda dua, meskipun teks berita menyebut daftar itu tersedia. Bahan juga tidak merinci lokasi titik khusus untuk menurunkan dan menjemput penonton yang menggunakan kendaraan daring. Penonton yang membawa kendaraan pribadi belum bisa mengetahui kapasitas parkir dari bahan ini.",
+        "Layanan rel dan bus lain di sekitar kawasan juga disiapkan. Rute Lebak Bulus–Bundaran HI pulang pergi beroperasi pukul 05.00–02.00 WIB, dan penonton dapat turun di Stasiun Istora Mandiri atau Stasiun Senayan Mastercard. Rute Kelapa Gading–Manggarai beroperasi pukul 05.00–02.00 WIB dengan pemberhentian di Stasiun LRT Manggarai. Rute Rangkasbitung–Tanah Abang beroperasi pukul 04.00–24.00 WIB, dan pengguna dapat turun di Stasiun Palmerah. Dishub menyebut layanan Transjakarta, MRT, LRT, dan Commuter Line disiapkan dengan jam operasional yang dapat dimanfaatkan penonton.",
+        "Ada perbedaan penulisan rentang tanggal antar bahan. Detik.com dan Sindonews.com menyebut konser berlangsung pada 26, 27, dan 29 Desember 2026. Liputan6.com menulis konser berlangsung 26–29 Desember 2026, rentang yang secara umum mencakup tanggal 28 Desember. Bahan tidak menjelaskan apakah ada acara atau rekayasa tambahan pada 28 Desember. Perbedaan ini perlu dicatat, terutama bagi pembaca yang ingin merencanakan perjalanan di sekitar GBK pada tanggal tersebut.",
+        "Beberapa hal masih belum jelas dari bahan yang tersedia. Bahan tidak memuat rincian ruas jalan yang berpotensi terdampak, titik khusus antar-jemput kendaraan daring, kapasitas 19 kantong parkir, maupun pembagian tugas 2.756 personel. Bahan juga belum menjelaskan apakah rekayasa berlaku di luar pukul 05.00–22.00 WIB, bagaimana skema pengalihan arus di tiap ruas, dan apakah larangan kendaraan pribadi masuk GBK berlaku untuk seluruh kawasan atau hanya akses parkir. Langkah berikutnya, masyarakat dapat memantau informasi resmi Dishub DKI Jakarta dan kepolisian, serta mempertimbangkan transportasi umum.",
+        "Ada dua rumusan berbeda soal kendaraan pribadi. Sindonews.com menyebut akses parkir kendaraan pribadi di GBK ditutup mulai pukul 05.00 WIB, sedangkan Sindonews.com dalam pemberitaan lain menyebut polisi membuat kebijakan melarang kendaraan pribadi masuk GBK saat konser dimulai. Bahan tidak menjelaskan apakah larangan masuk itu hanya berlaku bagi kendaraan yang hendak parkir atau juga bagi kendaraan yang mengantar penonton. Perbedaan rumusan ini perlu diperhatikan penonton yang berencana datang dengan mobil pribadi.",
+        "Keterangan Dishub DKI Jakarta dan Polda Metro Jaya sama-sama menekankan ketertiban dan pelayanan. Dishub meminta pengguna jalan memeriksa informasi rekayasa sebelum bepergian, sedangkan Polda Metro Jaya menurunkan personel untuk melayani masyarakat selama konser. Bahan belum memuat pernyataan dari penyelenggara konser, sehingga bentuk kerja sama penyelenggara dengan pemerintah dan kepolisian tidak dijelaskan. Bahan juga belum merinci apakah ada pos pengaduan atau kanal informasi khusus bagi penonton selama acara berlangsung.",
+        "Dengan rekayasa yang bersifat situasional, kondisi di lapangan dapat berubah mengikuti arus kendaraan. Dishub DKI Jakarta mengimbau pengguna jalan memanfaatkan rute alternatif dan menyesuaikan perjalanan, sementara penonton dapat mempertimbangkan transportasi umum untuk menghindari kepadatan di sekitar lokasi konser. Polda Metro Jaya telah menyiapkan personel pengamanan, dan Dishub telah menyiapkan rekayasa lalu lintas untuk ketiga hari konser. Pembaca yang jarang membuka media sosial sebaiknya memeriksa informasi resmi sebelum berangkat, sebab penyesuaian rute dapat terjadi pada hari pelaksanaan."
+      ],
+      "explain": [
+        {
+          "q": "Apa yang dijelaskan bahan latar tentang bus di sekitar stadion?",
+          "a": "Bahan latar menyebut bus tersebut akan beroperasi mengelilingi area luar stadion, tanpa merinci rute atau jadwalnya.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8359977/konser-bts-transjakarta-siapkan-shuttle-gratis-di-gbk"
+          }
+        },
+        {
+          "q": "Siapa yang mengoperasikan bus tersebut menurut bahan latar?",
+          "a": "Bahan latar tidak menyebut nama operator atau penyelenggara bus tersebut.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8359977/konser-bts-transjakarta-siapkan-shuttle-gratis-di-gbk"
+          }
+        },
+        {
+          "q": "Apakah bahan latar menjelaskan bentuk layanan bus lainnya?",
+          "a": "Tidak. Bahan latar hanya menyebut bus yang beroperasi mengelilingi area luar stadion.",
+          "source": {
+            "outlet": "liputan6.com",
+            "url": "https://www.liputan6.com/news/read/8359977/konser-bts-transjakarta-siapkan-shuttle-gratis-di-gbk"
+          }
+        }
+      ],
+      "action": "Periksa informasi resmi Dishub DKI Jakarta dan gunakan transportasi umum sebelum menuju kawasan GBK.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261225191908-12-1442988/polda-metro-kerahkan-2756-personel-amankan-konser-bts-di-gbk",
+          "published_at": "2026-12-25T20:04:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8359977/konser-bts-transjakarta-siapkan-shuttle-gratis-di-gbk",
+          "published_at": "2026-12-25T11:03:52+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8813397/ada-rekayasa-lalin-di-kawasan-gbk-saat-konser-bts-simak-infonya",
+          "published_at": "2026-12-25T13:58:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1787305/6/ada-konser-bts-parkir-gbk-ditutup-mulai-pukul-0500-wib-1798200770",
+          "published_at": "2026-12-25T19:17:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/konser-bts-2026-di-gbk-jakarta-titik-antar-jemput-shuttle-bus-rute-alternatif-macet-ie8N",
+          "published_at": "2026-12-25T15:40:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Rekayasa lalu lintas situasional dan larangan kendaraan pribadi masuk GBK disiapkan saat 65 ribu penonton BTS hadir per hari.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Polda Metro Kerahkan 2.756 Personel Amankan Konser BTS di GBK",
+          "url": "https://www.cnnindonesia.com/nasional/20261225191908-12-1442988/polda-metro-kerahkan-2756-personel-amankan-konser-bts-di-gbk",
+          "at": "2026-12-25T20:04:03+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Ada Konser BTS, Parkir GBK Ditutup Mulai Pukul 05.00 WIB",
+          "url": "https://daerah.sindonews.com/read/1787305/6/ada-konser-bts-parkir-gbk-ditutup-mulai-pukul-0500-wib-1798200770",
+          "at": "2026-12-25T19:17:44+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Konser BTS 2026 GBK: Titik Antar Jemput & Rute Alternatif Macet",
+          "url": "https://tirto.id/konser-bts-2026-di-gbk-jakarta-titik-antar-jemput-shuttle-bus-rute-alternatif-macet-ie8N",
+          "at": "2026-12-25T15:40:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Konser BTS, Transjakarta Siapkan Shuttle Gratis di GBK",
+          "url": "https://www.liputan6.com/news/read/8359977/konser-bts-transjakarta-siapkan-shuttle-gratis-di-gbk",
+          "at": "2026-12-25T11:03:52+07:00",
+          "owner": "Emtek",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_jepang_dan_kuba_siaga_hadapi_a_41f2",
+      "angle": "Jepang perbesar dukungan pangkalan AS; Kuba siaga hadapi kemungkinan operasi militer.",
+      "kicker": "Nasional",
+      "title": "Jepang Naikkan Dana Pangkalan AS, Kuba Siaga Hadapi Operasi Militer",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Jepang menyiapkan 1,66 triliun yen untuk biaya penempatan pasukan AS selama lima tahun fiskal 2027–2031, dan Kuba menyatakan siap mempertahankan diri dari kemun",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-26T05:46:05+07:00"
+      },
+      "body": [
+        "Jepang menjadi negara dengan konsentrasi pasukan Amerika Serikat (AS) terbesar di luar negeri. Sebagai tuan rumah, Tokyo menanggung sebagian biaya penempatan itu melalui skema yang disebut host nation support. Pemerintah Jepang menyiapkan anggaran US$10,25 miliar, atau sekitar 1,66 triliun yen dan setara Rp188,6 triliun dengan kurs Rp18.400 per dolar AS, untuk lima tahun fiskal 2027–2031. Nilai itu naik sekitar 50% dari periode lima tahun sebelumnya yang sekitar 1,05 triliun yen. Dana tersebut antara lain dipakai untuk membayar upah pekerja Jepang di pangkalan AS, utilitas, dan pemeliharaan; sebagian besar dana itu kembali mengalir ke perekonomian Jepang. Jepang memakai kehadiran itu untuk menopang kekuatan AS di Asia serta menangkal China dan Korea Utara, meski kebijakan ini dikritik pihak yang menentang besarnya kehadiran militer AS sejak kekalahan Jepang dalam Perang Dunia II.",
+        "Di sisi lain, Kuba menyatakan siap mempertahankan diri dari kemungkinan operasi militer AS di wilayahnya. Duta Besar Kuba untuk PBB, Ernesto Soberon Guzman, mengatakan dalam wawancara dengan CBS News bahwa pemerintah AS perlu memahami Kuba adalah negara merdeka dan berdaulat. Pernyataan itu muncul di tengah meningkatnya aktivitas militer AS yang terpantau di dalam dan sekitar pulau. Guzman juga meragukan pasukan AS akan menginjakkan kaki di Kuba pada 2027, dan menegaskan tidak ada pemimpin Kuba yang berpikir untuk menyerah, melarikan diri, atau meninggalkan negara. Menurutnya, Havana tetap terbuka untuk berdialog dengan Washington asalkan pembicaraan didasarkan pada kesetaraan dan penghormatan terhadap kedaulatan Kuba. Ia mempertanyakan apakah pemerintah AS siap berdialog dengan prinsip tersebut.",
+        "Peningkatan kesiagaan Kuba berlangsung setelah Presiden AS Donald Trump, Kamis (24/12), mengatakan pemerintahannya akan memutuskan dalam beberapa pekan mendatang apakah akan mengambil tindakan militer terhadap Kuba. Pernyataan Trump itu membuka kemungkinan langkah intervensi militer AS. Kuba juga sedang menghadapi pemadaman listrik berkepanjangan serta kesulitan memperoleh bahan bakar, pangan, dan obat-obatan di tengah meningkatnya sanksi dan tekanan ekonomi dari AS. Presiden Kuba Miguel Diaz-Canel Bermudez pada hari yang sama menyerukan agar Havana terus bekerja dan menyempurnakan seluruh upaya pertahanan, dengan peringatan bahwa pihak yang salah memperhitungkan situasi terkait Kuba akan menghadapi 'neraka yang sesungguhnya'.",
+        "Respons Amerika Serikat atas kedua perkembangan itu belum sepenuhnya dijelaskan dalam bahan. Terkait Jepang, pengumuman anggaran disampaikan setelah berbulan-bulan negosiasi antara Tokyo dan Washington; sejumlah media Jepang sebelumnya melaporkan pemerintahan Trump awalnya meminta Jepang membayar hingga 3 triliun yen, lebih tinggi dari angka 1,66 triliun yen yang akhirnya disiapkan. Untuk Kuba, Trump baru mengatakan keputusan mengenai tindakan militer akan diambil dalam beberapa pekan, sehingga belum ada keputusan resmi yang diumumkan. Bahan tidak memuat pernyataan tambahan dari Washington mengenai langkah pertahanan Kuba maupun rincian negosiasi terbaru dengan Tokyo.",
+        "Apakah situasi ini berpotensi memicu konflik yang lebih luas? Bahan yang tersedia tidak memuat penilaian atau pernyataan resmi yang secara eksplisit menjawab hal itu. Bahan menyajikan dua perkembangan: Jepang memperbesar dukungan bagi pasukan AS di Asia, sementara Kuba bersiaga menghadapi kemungkinan operasi militer AS dan tetap membuka pintu dialog bersyarat. Guzman bahkan meragukan operasi AS di Kuba akan terjadi pada 2027. Dari bahan ini, dampak kedua langkah tersebut terhadap stabilitas kawasan yang lebih luas belum dapat dipastikan; detail mengenai eskalasi atau keterkaitan keduanya belum tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Di mana letak Jepang dan bagaimana bentuk pemerintahannya?",
+          "a": "Jepang adalah negara kepulauan di Asia Timur, di ujung barat Samudra Pasifik dan sebelah timur Laut Jepang, bersebelahan dengan Tiongkok, Korea Selatan, dan Rusia. Sistem pemerintahannya parlementer dalam bentuk monarki konstitusional.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Jepang"
+          }
+        },
+        {
+          "q": "Apa itu Kuba secara geografis?",
+          "a": "Kuba, atau Republik Kuba, adalah negara berbentuk pulau yang terdiri dari Pulau Kuba, Isla de la Juventud, serta ribuan pulau kecil dan cay. Wilayahnya berada di pertemuan Laut Karibia utara, Teluk Meksiko, dan Samudra Atlantik, sebelah timur Semenanjung Yucatán serta selatan Florida dan Bahama.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kuba"
+          }
+        },
+        {
+          "q": "Bagaimana bentuk negara Amerika Serikat?",
+          "a": "Amerika Serikat adalah republik konstitusional federal yang terdiri dari 50 negara bagian dan satu distrik federal. Wilayah utamanya berada di Amerika Utara, dengan ibu kota Washington, D.C., di antara Samudra Pasifik dan Atlantik.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        }
+      ],
+      "action": "Pantau pernyataan resmi Washington dan Havana, lalu bedakan ancaman militer yang sudah diputuskan dari yang baru berupa kemungkinan.",
+      "image": {
+        "url": "assets/0cf0de00e8.webp",
+        "credit": "antaranews.com",
+        "alt": "Jepang Naikkan Dana Pangkalan AS, Kuba Siaga Hadapi Operasi Militer"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5937602/kuba-siap-hadapi-kemungkinan-operasi-militer-as",
+          "published_at": "2026-12-25T23:02:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261225101234-4-797158/jepang-jadi-markas-pasukan-as-siapkan-dana-rp1886-triliun",
+          "published_at": "2026-12-25T12:30:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Kuba siap hadapi kemungkinan operasi militer AS",
+          "url": "https://www.antaranews.com/berita/5937602/kuba-siap-hadapi-kemungkinan-operasi-militer-as",
+          "at": "2026-12-25T23:02:36+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Jepang Jadi Markas Pasukan AS, Siapkan Dana Rp188,6 Triliun",
+          "url": "https://www.cnbcindonesia.com/news/20261225101234-4-797158/jepang-jadi-markas-pasukan-as-siapkan-dana-rp1886-triliun",
+          "at": "2026-12-25T12:30:52+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_kpk_gadungan_tipu_empat_asn_ma_ec05",
+      "angle": "Penangkapan IS, pria yang mengaku penyidik KPK dan diduga menipu empat ASN Pemkot Madiun.",
+      "kicker": "Kriminal",
+      "title": "Pria Pengaku Penyidik KPK Ditangkap, Diduga Tipu Empat ASN",
+      "status": "sebagian",
+      "truth": {
+        "claim": "IS, yang mengaku sebagai penyidik KPK, ditangkap di Solo dan ditetapkan sebagai tersangka karena diduga menipu empat ASN Pemkot Madiun masing-masing Rp10 juta.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-26T05:46:05+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi (KPK) bersama Polres Madiun Kota menangkap seorang pria berinisial IS yang mengaku sebagai penyidik KPK. Penangkapan berlangsung di Kota Solo (Surakarta), Jawa Tengah, pada Senin, 21 Desember. IS diduga menipu empat aparatur sipil negara (ASN) di lingkungan Pemerintah Kota Madiun. Ia kemudian dibawa ke Polres Madiun Kota untuk pemeriksaan lebih lanjut dan telah ditetapkan sebagai tersangka. Juru Bicara KPK Budi Prasetyo mengatakan penyidik memperoleh informasi tentang adanya orang yang mengaku bisa mengurus perkara.",
+        "Menurut keterangan KPK, IS mengaku sebagai penyidik KPK yang dapat melakukan pengurusan perkara maupun pengkondisian pemeriksaan saksi. Perkara yang dimaksud adalah penyidikan pengembangan perkara dugaan tindak pidana korupsi gratifikasi dan tindak pidana pencucian uang (TPPU) di lingkungan Pemkot Madiun. Kepada empat ASN Pemkot Madiun, IS meminta setoran masing-masing Rp10 juta. KPK menyebut uang tunai puluhan juta rupiah yang disita dari IS diduga merupakan uang setoran para korban. Angka yang disebut bahan adalah Rp10 juta per orang; bahan tidak merinci angka kerugian total secara terpisah.",
+        "KPK mengimbau masyarakat agar berhati-hati dan waspada terhadap berbagai modus penipuan, pemerasan, serta aksi tidak bertanggung jawab yang mengatasnamakan KPK. Budi menegaskan penugasan setiap insan KPK berdasarkan surat tugas resmi dan tidak ada pungutan biaya dalam bentuk apa pun. Masyarakat yang menemukan praktik serupa diminta segera melapor melalui contact center KPK di nomor 198 atau aparat penegak hukum setempat. KPK juga menyatakan berkoordinasi dengan Polres Madiun Kota untuk mendalami informasi tersebut.",
+        "Soal kemungkinan tersangka lain, bahan tidak menyebutkan adanya pihak lain yang ikut ditetapkan sebagai tersangka. Keterangan KPK dan kepolisian yang dikutip media hanya menyebut IS sebagai orang yang diamankan dan ditetapkan sebagai tersangka. Bahan juga tidak merinci pasal atau bentuk persangkaan yang dikenakan kepada IS. Selain itu, tidak ada keterangan mengenai penasihat hukum IS, motif lain di luar uang, atau kondisi keempat ASN setelah kejadian.",
+        "Beberapa detail belum dijelaskan dalam bahan, misalnya sejak kapan IS mengaku sebagai penyidik KPK dan bagaimana ia mendekati keempat ASN. Media yang mengutip KPK juga belum memuat tanggapan dari IS atau penasihat hukumnya. Hingga Jumat, 25 Desember, keterangan resmi yang dikutip media berasal dari KPK. Bahan juga belum merinci apakah ada korban lain di luar empat ASN tersebut maupun apakah IS pernah melakukan aksi serupa sebelumnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK?",
+          "a": "Komisi Pemberantasan Korupsi adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Apa arti status tersangka?",
+          "a": "Seseorang ditetapkan sebagai tersangka oleh penyidik berdasarkan minimal dua alat bukti. Status itu belum berarti ia bersalah, dan putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Di mana Kota Madiun secara geografis?",
+          "a": "Kota Madiun berada di Jawa Timur, sekitar 150 km sebelah barat Surabaya dan 90 km sebelah timur Surakarta, Jawa Tengah.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kota_Madiun"
+          }
+        }
+      ],
+      "action": "Waspadai permintaan uang dari pihak yang mengaku petugas KPK dan laporkan ke contact center 198 atau polisi setempat.",
+      "image": {
+        "url": "assets/e9f49d12c5.webp",
+        "credit": "kumparan.com",
+        "alt": "Pria Pengaku Penyidik KPK Ditangkap, Diduga Tipu Empat ASN"
+      },
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/kpk-gadungan-tipu-4-asn-pemkot-madiun-ditangkap-di-surakarta-28ps8s5HQJa",
+          "published_at": "2026-12-26T01:01:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261225060631-12-1442785/kpk-gadungan-ditangkap-di-madiun-4-asn-jadi-korban",
+          "published_at": "2026-12-25T07:10:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8813449/ngaku-bisa-urus-perkara-kpk-gadungan-ditangkap-di-solo",
+          "published_at": "2026-12-25T14:44:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1787319/174/terjerat-petugas-kpk-gadungan-4-asn-madiun-masing-masing-setor-rp10-juta-1798204324",
+          "published_at": "2026-12-25T20:18:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "KPK Gadungan Tipu 4 ASN Pemkot Madiun, Ditangkap di Surakarta",
+          "url": "https://kumparan.com/kumparannews/kpk-gadungan-tipu-4-asn-pemkot-madiun-ditangkap-di-surakarta-28ps8s5HQJa",
+          "at": "2026-12-26T01:01:19+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Terjerat Petugas KPK Gadungan, 4 ASN Madiun Masing-masing Setor Rp10 Juta",
+          "url": "https://daerah.sindonews.com/read/1787319/174/terjerat-petugas-kpk-gadungan-4-asn-madiun-masing-masing-setor-rp10-juta-1798204324",
+          "at": "2026-12-25T20:18:19+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Ngaku Bisa Urus Perkara, KPK Gadungan Ditangkap di Solo",
+          "url": "https://news.detik.com/berita/d-8813449/ngaku-bisa-urus-perkara-kpk-gadungan-ditangkap-di-solo",
+          "at": "2026-12-25T14:44:18+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_wni_calo_hajar_aswad_ditangkap_d59f",
+      "angle": "Kemenhaj menyebut pelaku dideportasi, masuk daftar hitam, dan akan diproses hukum.",
+      "kicker": "Kriminal",
+      "title": "WNI Calo Hajar Aswad Disebut Dideportasi, Kemenhaj Akan Tindak Tegas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dahnil Anzar Simanjuntak menyatakan WNI calo jasa mencium Hajar Aswad di Masjidil Haram sudah diamankan otoritas Saudi, dideportasi, akan diambil langkah hukum,",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-26T05:46:05+07:00"
+      },
+      "body": [
+        "Seorang warga negara Indonesia yang menawarkan jasa calo untuk mencium Hajar Aswad di Masjidil Haram, Makkah, Arab Saudi, telah ditangkap otoritas keamanan Saudi. Wakil Menteri Haji dan Umrah RI Dahnil Anzar Simanjuntak mengatakan penangkapan itu berawal dari terungkapnya identitas pelaku. Pihak Kemenhaj di Makkah, kata dia, sudah berkoordinasi dengan KJRI, lalu otoritas Saudi mengamankan yang bersangkutan. Dahnil juga menyatakan pelaku dideportasi dan akan diambil langkah hukum. Identitasnya tidak dijelaskan; saat ditanya, Dahnil tidak merespons. Sebelumnya, video WNI yang menawarkan jasa tersebut viral.",
+        "Alasan rinci di balik deportasi belum tersedia dalam keterangan yang ada. Dahnil hanya menyebut pelaku dideportasi dan akan dilakukan langkah hukum. Ia memastikan pelaku akan masuk daftar hitam Kementerian Haji dan Umrah RI. Menurut Dahnil, praktik percaloan ini bukan barang baru dan sudah berlangsung menahun. Ia menilai ulah oknum tersebut merusak nama baik bangsa, merugikan jemaah haji dan umrah, serta meresahkan. Ia pun meminta praktik mafia pengejar rente umrah dan haji ditertibkan sampai ke akarnya. Dahnil juga mengimbau jemaah umrah asal Indonesia agar waspada dan melaporkan tawaran jasa ilegal kepada kantor urusan haji, askar, atau pihak keamanan.",
+        "Dalam kasus ini, peran pelaku adalah menawarkan praktik percaloan jasa mencium Hajar Aswad di Masjidil Haram, Makkah. Dahnil menegaskan praktik percaloan semacam ini bukan barang baru dan merupakan perilaku menahun yang harus dibersihkan sampai akarnya. Ia menyebut perilaku mafia pengejar rente umrah dan haji sangat meresahkan. Menurut dia, praktik itu merugikan jemaah dan merusak nama baik bangsa. Dahnil meminta jemaah umrah asal Indonesia tidak mudah tergiur tawaran jasa ilegal dan melaporkan tawaran itu kepada kantor urusan haji, askar, atau pihak keamanan.",
+        "Respons datang dari dua organisasi keagamaan. Ketua PP Muhammadiyah Anwar Abbas menyesalkan tindakan itu, terutama karena dilakukan terhadap jemaah umrah dari negara lain. Menurut dia, perbuatan tersebut mencoreng nama baik bangsa. Ia berharap pemerintah Arab Saudi menertibkan pelaku calo jasa mencium Hajar Aswad, bukan hanya dari Indonesia tetapi juga dari negara lain, agar ibadah di Masjidil Haram berjalan baik. Sementara itu, Rais Syuriyah PBNU Ahmad Fahrur Rozi mendukung pemerintah berkoordinasi dengan otoritas Saudi untuk menindak tegas pelaku sesuai hukum yang berlaku. Jika terbukti, kata dia, pelaku perlu diproses hukum dan dipulangkan setelah proses hukum selesai. Ia menilai hal itu perlu agar memberi efek jera.",
+        "Terkait sanksi atau larangan, tindakan yang disebut sejauh ini adalah deportasi, langkah hukum, dan pemasukan nama ke daftar hitam Kemenhaj. Tidak ada keterangan tentang sanksi atau larangan lain, termasuk berapa lama status daftar hitam itu berlaku, dan Dahnil belum merinci dasar hukum deportasi. Ia juga tidak menjawab ketika ditanya soal identitas pelaku. Begitu pula, belum ada informasi resmi tentang pihak lain yang ikut diperiksa. Anwar Abbas memang berharap Arab Saudi menertibkan pelaku calo dari berbagai negara, tetapi harapan itu bukan pengumuman adanya pemeriksaan terhadap pihak lain. Dahnil menegaskan pemerintah akan melakukan tindakan tegas dan meminta jemaah melaporkan praktik penipuan kepada kantor urusan haji, askar, atau pihak keamanan di sana."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Masjidil Haram?",
+          "a": "Masjid di Makkah, Arab Saudi, yang menurut bahan menjadi masjid paling suci dan terpenting dalam Islam serta masjid terbesar di dunia hingga 2026.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Masjidil_Haram"
+          }
+        },
+        {
+          "q": "Apa itu Hajar Aswad?",
+          "a": "Batu hitam yang terpasang di sudut timur Ka'bah, dihormati sebagian besar umat Muslim sebagai peninggalan Islam; tradisi menyebutnya berasal dari zaman Adam dan Hawa.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Hajar_Aswad"
+          }
+        },
+        {
+          "q": "Apa itu Ka'bah?",
+          "a": "Bangunan kuno di pusat Masjidil Haram di Makkah, Arab Saudi, tempat Hajar Aswad terpasang di sudut timurnya.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Hajar_Aswad"
+          }
+        }
+      ],
+      "action": "Jangan tergiur tawaran jasa calo untuk mencium Hajar Aswad dan segera laporkan hal itu kepada kantor urusan haji atau petugas keamanan di Masjidil Haram.",
+      "image": {
+        "url": "assets/3af49434c6.webp",
+        "credit": "detik.com",
+        "alt": "WNI Calo Hajar Aswad Disebut Dideportasi, Kemenhaj Akan Tindak Tegas"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812991/kemenhaj-bicara-mafia-pengejar-rente-umrah-usai-wni-jadi-calo-hajar-aswad",
+          "published_at": "2026-12-25T05:50:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261225161005-20-1442940/wni-calo-cium-hajar-aswad-ditangkap-bakal-masuk-blacklist-kemenhaj",
+          "published_at": "2026-12-25T16:20:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-25",
+      "previous_edition": "2026-12-25",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "title": "WNI calo Hajar Aswad ditangkap"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "WNI Calo Hajar Aswad Dideportasi"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_gempa_magnitudo_5_9_guncang_to_152e",
+      "angle": "Gempa magnitudo 5,9 guncang Toli-Toli dini hari, tidak berpotensi tsunami.",
+      "kicker": "Bencana",
+      "title": "BMKG: Gempa Magnitudo 5,9 di Toli-Toli Tidak Berpotensi Tsunami",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BMKG menyatakan gempa magnitudo 5,9 yang mengguncang Toli-Toli pada kedalaman 10 kilometer tidak berpotensi tsunami.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-26T05:46:05+07:00"
+      },
+      "body": [
+        "Gempa bumi bermagnitudo 5,9 mengguncang wilayah Kabupaten Toli-Toli, Sulawesi Tengah, pada Sabtu dini hari pukul 04.52 WIB. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) melaporkan pusat gempa berada di laut, sekitar 104 kilometer barat laut Toli-Toli. Titik koordinatnya tercatat pada 0,97 lintang utara dan 119,82 bujur timur. Laporan Antara dan Republika yang terbit Sabtu pagi, 26 Desember 2026, menyebut kejadian yang sama, dengan waktu dan data pusat gempa yang tidak berbeda.",
+        "Menurut BMKG, gempa tersebut berada pada kedalaman 10 kilometer dan tergolong gempa dangkal. Meski pusat gempa berada di laut, BMKG menyatakan aktivitas seismik itu tidak berpotensi tsunami. Pernyataan tersebut disampaikan dalam laporan Antara dan Republika yang mengutip analisis BMKG. Kedua media juga mencatat pusat gempa berada di laut, sekitar 104 kilometer barat laut Toli-Toli. Laporan Republika secara khusus menyebut kategori gempa dangkal, sedangkan Antara memuat data kedalaman yang sama.",
+        "Hingga berita diturunkan, belum ada laporan resmi mengenai dampak kerusakan atau korban jiwa akibat gempa ini, demikian menurut Republika. Bahan yang tersedia juga hanya menyebut Kabupaten Toli-Toli sebagai wilayah yang merasakan guncangan; rincian wilayah lain di sekitarnya belum disebutkan. Tidak ada angka kerusakan, jumlah pengungsi, atau korban yang dicantumkan dalam kedua laporan. Masyarakat diimbau tetap tenang dan tidak terpengaruh oleh isu yang tidak dapat dipertanggungjawabkan kebenarannya. Imbauan itu muncul dalam laporan Republika, sementara Antara belum memuat keterangan tambahan mengenai dampak.",
+        "Belum ada informasi mengenai gempa susulan dalam bahan yang tersedia. Antara maupun Republika tidak memuat pernyataan BMKG atau pihak lain soal kemungkinan gempa susulan setelah peristiwa bermagnitudo 5,9 tersebut. Sampai kini, apakah akan ada guncangan lanjutan, berapa kali, dan sejauh mana kekuatannya belum dapat dipastikan dari pemberitaan yang ada. Detail tersebut juga tidak dijelaskan dalam imbauan agar masyarakat tetap tenang. Untuk perkembangan berikutnya, pembaca perlu menunggu keterangan resmi dari BMKG.",
+        "Secara administratif, Toli-Toli berada di Sulawesi Tengah. Provinsi tersebut terletak di bagian tengah Pulau Sulawesi dan beribu kota di Kota Palu. Bahan latar tidak merinci letak Toli-Toli di dalam peta provinsi, jaraknya dari Kota Palu, atau kondisi wilayah sekitar. Gambaran tentang wilayah terdampak pun masih terbatas pada data pusat gempa yang dirilis BMKG dan dikutip kedua media. Kedua laporan belum memuat keterangan mengenai kondisi masyarakat di lokasi-lokasi yang lebih dekat dengan pusat gempa."
+      ],
+      "explain": [
+        {
+          "q": "Berapa jumlah penduduk Sulawesi Tengah menurut data yang tersedia?",
+          "a": "Tercatat 3.021.879 jiwa pada 2021 dan 3.154.499 jiwa pada akhir 2023.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sulawesi_Tengah"
+          }
+        },
+        {
+          "q": "Apa yang perlu diketahui tentang Gempa Magnitudo 5,9 Guncang Toli-Toli?",
+          "a": "Gempa bumi berkekuatan magnitudo 5,9 melanda wilayah Kabupaten Toli-Toli, Sulawesi Tengah pada Sabtu dini hari pukul 04.52 WIB. Berdasarkan data Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) dalam laman bmkg.go.id yang diakses di Jakarta, Sabtu, gempa terjadi di 104 kilometer barat laut Toli-Toli, dengan titik koordinat 0,97 lintang utara dan 119,82 bujur timur. Selain itu, BMKG mengatakan kedalaman gempa…",
+          "source": {
+            "outlet": "antaranews.com",
+            "url": "https://www.antaranews.com/berita/5937671/gempa-magnitudo-59-landa-wilayah-toli-toli-sulawesi-tengah"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan gempa Toli-Toli hanya dari keterangan resmi BMKG dan jangan menyebarkan isu yang belum terverifikasi.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5937671/gempa-magnitudo-59-landa-wilayah-toli-toli-sulawesi-tengah",
+          "published_at": "2026-12-26T05:28:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqmh698730000/gempa-magnitudo-59-guncang-tolitoli-sulawesi-tengah-dini-hari",
+          "published_at": "2026-12-26T05:30:09+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Gempa Magnitudo 5,9 Guncang Toli-Toli, Sulawesi Tengah Dini Hari",
+          "url": "https://news.republika.co.id/berita/tqmh698730000/gempa-magnitudo-59-guncang-tolitoli-sulawesi-tengah-dini-hari",
+          "at": "2026-12-26T05:30:09+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Gempa magnitudo 5,9 landa wilayah Toli-Toli Sulawesi Tengah",
+          "url": "https://www.antaranews.com/berita/5937671/gempa-magnitudo-59-landa-wilayah-toli-toli-sulawesi-tengah",
+          "at": "2026-12-26T05:28:07+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_polri_perketat_pengamanan_libu_88eb",
+      "angle": "Kapolri minta pengamanan ketat di lokasi wisata selama libur Natal dan Tahun Baru 2027.",
+      "kicker": "Nasional",
+      "title": "Kapolri Minta Pengamanan Lokasi Wisata Diperketat saat Libur Nataru",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kapolri Jenderal Pol Suyudi Ario Seto meminta pengamanan ketat di lokasi wisata seluruh Indonesia selama periode libur Natal 2026 dan Tahun Baru 2027.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-26T05:46:05+07:00"
+      },
+      "body": [
+        "Kapolri Jenderal Pol Suyudi Ario Seto meminta lokasi wisata di seluruh Indonesia mendapat pengamanan ketat selama periode libur Natal 2026 dan Tahun Baru 2027. Permintaan itu ditujukan untuk memastikan masyarakat yang berlibur tetap nyaman. Sementara itu, pemerintah bersama TNI dan Polri melakukan peninjauan pengamanan malam Natal di Jakarta. Peninjauan tersebut merupakan bagian dari upaya menjaga situasi keamanan dan ketertiban masyarakat selama perayaan Natal hingga pergantian Tahun Baru 2027.",
+        "Peninjauan di Jakarta Pusat digelar pada malam Natal, Kamis (24/12/2026), dan keterangan yang disampaikan Jumat (25/12/2026) menyebut kegiatan itu menjadi bagian dari Operasi Lilin 2026. Menteri Dalam Negeri Muhammad Tito Karnavian turut meninjau langsung pengamanan perayaan malam Natal 2026. Rangkaian peninjauan itu turut dihadiri Menteri Koordinator Bidang Politik dan Keamanan Dudung Abdurachman, Menteri Agama Nasaruddin Umar, Menko Bidang Pembangunan Manusia dan Kebudayaan Sugiono, Panglima TNI Jenderal TNI Agus Subiyanto, serta Gubernur DKI Jakarta Pramono Anung. Rute peninjauan dimulai dari Monumen Nasional, lalu GPIB Immanuel, dan Gereja Katedral Jakarta.",
+        "Dudung meminta seluruh jajaran pengamanan bekerja optimal, terutama melakukan deteksi dini, cegah dini, dan lapor cepat. Aparat juga diminta memberikan pelayanan dengan penuh kasih serta mengutamakan kenyamanan umat dalam beribadah. Ia menyebut momentum Natal sebagai pengingat pentingnya menjaga toleransi, kerukunan, dan persaudaraan di tengah keberagaman. Kapolri Suyudi Ario Seto menambahkan, pelaksanaan ibadah malam Natal terpantau aman, lancar, nyaman, dan tertib, termasuk di sejumlah gereja di berbagai wilayah Indonesia. Ia berharap kondisi kondusif bertahan hingga pergantian tahun dan mengapresiasi panitia gereja, TNI-Polri, kementerian terkait, serta seluruh elemen masyarakat.",
+        "Beberapa hal masih belum jelas dari keterangan yang tersedia. Rincian tentang jumlah personel yang dikerahkan, daftar lokasi wisata yang akan diamankan, durasi Operasi Lilin 2026, mekanisme teknis di lapangan, serta langkah lanjutan setelah peninjauan malam Natal belum diumumkan. Begitu pula dengan cakupan pengamanan di luar Jakarta dan bentuk pengawasan terhadap wisatawan. Hingga saat ini, belum ada keterangan resmi berikutnya yang menjelaskan hal-hal tersebut, dan informasi lanjutan dari pemerintah serta Polri masih ditunggu.",
+        "Sebagai konteks, Polri adalah kepolisian nasional dan lembaga penegak hukum di Indonesia. Menurut Undang-Undang Nomor 2 Tahun 2002, Polri berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat. Adapun hari libur di Indonesia terdiri atas hari libur nasional dan hari libur fakultatif. Hari libur nasional diatur pemerintah pusat, sedangkan hari libur fakultatif umumnya diatur pemerintah daerah setempat atau instansi tertentu. Presiden juga menentukan cuti bersama bagi aparatur sipil negara."
+      ],
+      "explain": [
+        {
+          "q": "Apa peran Polri menurut Undang-Undang Nomor 2 Tahun 2002?",
+          "a": "Polri adalah alat negara yang berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat dalam rangka terpeliharanya keamanan dalam negeri.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa perbedaan hari libur nasional dan hari libur fakultatif?",
+          "a": "Hari libur nasional diatur pemerintah pusat, sedangkan hari libur fakultatif umumnya diatur pemerintah daerah setempat atau instansi tertentu. Presiden juga menentukan cuti bersama bagi aparatur sipil negara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Hari_libur_di_Indonesia"
+          }
+        },
+        {
+          "q": "Apa tujuan peninjauan pemerintah, TNI, dan Polri dalam perayaan Natal 2026?",
+          "a": "Peninjauan dilakukan untuk memastikan ibadah berjalan aman hingga Tahun Baru 2027, serta menegaskan jaminan keamanan perayaan Natal 2026.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8813062/pemerintah-pastikan-keamanan-dan-kenyamanan-ibadah-natal-hingga-tahun-baru"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Polri dan pemerintah untuk mengetahui rincian pengamanan lokasi wisata selama libur Nataru.",
+      "image": {
+        "url": "assets/ccd7524c06.webp",
+        "credit": "sindonews.com",
+        "alt": "Kapolri Minta Pengamanan Lokasi Wisata Diperketat saat Libur Nataru"
+      },
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1787317/6/libur-nataru-2027-polri-perketat-pengawasan-dan-pengamanan-wisatawan-1798204334",
+          "published_at": "2026-12-25T20:11:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8813062/pemerintah-pastikan-keamanan-dan-kenyamanan-ibadah-natal-hingga-tahun-baru",
+          "published_at": "2026-12-25T08:52:33+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Libur Nataru 2027, Polri Perketat Pengawasan dan Pengamanan Wisatawan",
+          "url": "https://daerah.sindonews.com/read/1787317/6/libur-nataru-2027-polri-perketat-pengawasan-dan-pengamanan-wisatawan-1798204334",
+          "at": "2026-12-25T20:11:54+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Pemerintah Pastikan Keamanan dan Kenyamanan Ibadah Natal hingga Tahun Baru",
+          "url": "https://news.detik.com/berita/d-8813062/pemerintah-pastikan-keamanan-dan-kenyamanan-ibadah-natal-hingga-tahun-baru",
+          "at": "2026-12-25T08:52:33+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "debate",
+      "topic_id": "t_debate_t_wni_calo_hajar_aswad_ditangkap_d59f",
+      "angle": "Publik vokal, media sepi",
+      "kicker": "Yang diperdebatkan",
+      "title": "Yang diperdebatkan: WNI Calo Hajar Aswad Dideportasi",
+      "status": "belum",
+      "truth": null,
+      "body": [
+        "Ada 24 komentar di detik.com untuk topik ini. Nada bacaan: terbelah.",
+        "Komentar teratas menyoroti persoalan yang tidak selalu muncul di liputan: “Jemaah Indonesia banyak yang berusia lanjut selain fisik relatif kecil. Sangat wajar salin” “Bisa dibayangkan kekuatan kelompoknya calo itu memecah keramaian, dorong sekuat tenaga di ” “Di sini plg gabung ormas agama pe pe i”.",
+        "Komentar internet bukan sampel representatif publik Indonesia. Kartu ini mencatat apa yang diperdebatkan, bukan siapa yang benar."
+      ],
+      "action": "Baca komentar dengan sadar bahwa ini bukan sampel representatif.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812991/kemenhaj-bicara-mafia-pengejar-rente-umrah-usai-wni-jadi-calo-hajar-aswad",
+          "published_at": "2026-12-25T05:50:48+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8812999/wni-calo-hajar-aswad-di-masjidil-haram-akan-dideportasi",
+          "published_at": "2026-12-25T06:36:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "volume": {
+        "platform": "detik.com",
+        "count": 24
+      },
+      "tone": "Terbelah",
+      "quotes": [
+        {
+          "author": "Anak Alay",
+          "platform": "detik.com",
+          "text": "Jemaah Indonesia banyak yang berusia lanjut selain fisik relatif kecil. Sangat wajar saling bantu-membantu sesama umat, bos!",
+          "score": 0
+        },
+        {
+          "author": "Tiarpadan",
+          "platform": "detik.com",
+          "text": "Bisa dibayangkan kekuatan kelompoknya calo itu memecah keramaian, dorong sekuat tenaga di kepadatan umat, sikut sana sikut sini, injak kaki orang. Ada yang bawa jarum pentul buat n",
+          "score": 0
+        },
+        {
+          "author": "Jidat berdaki",
+          "platform": "detik.com",
+          "text": "Di sini plg gabung ormas agama pe pe i",
+          "score": 0
+        }
+      ],
+      "comparison": null,
+      "reading": "Publik vokal di detik.com (24); tidak ada sinyal pembanding."
+    },
+    {
+      "id": "c8",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_26",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "TurnBackHoax Periksa Tiga Klaim Video, Semuanya Salah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini, 26 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar dalam bentuk video. Klaim pertama adalah video “Banjir di Aceh Utara pada Desember 2026” yang diunggah akun Facebook “Arman Saragih” pada 12 Desember 2026 dan menampilkan warga terjebak banjir. Klaim kedua adalah “PM Singapura Tertangkap Basah Danai Makar Listyo Sigit” dari akun YouTube “KajianOnline Daily” pada 11 Desember 2026, yang menyebut Perdana Menteri Singapura membiayai makar mantan Kapolri Listyo Sigit Prabowo. Klaim ketiga adalah video “Dedi Mulyadi di Papua Naik Kendaraan Tempur” dari akun TikTok “asep_sumardi” pada 8 Desember 2026, yang memperlihatkan Gubernur Jawa Barat Dedi Mulyadi berdiri di atas kendaraan tempur, dikawal prajurit TNI, dan disambut warga. TurnBackHoax menyatakan ketiganya salah.",
+        "Pola yang terlihat dari ketiga pemeriksaan ini adalah bentuk klaimnya berupa unggahan video di media sosial, yakni Facebook, YouTube, dan TikTok. Dalam ketiga kasus, konten disebarkan melalui akun di masing-masing platform dan dinyatakan salah oleh TurnBackHoax.",
+        "Pembaca sebaiknya memeriksa sumber dan konteks video sebelum mempercayai atau menyebarkannya. Rujuklah hasil pemeriksaan faktual dari TurnBackHoax untuk mengetahui status klaim yang beredar."
+      ],
+      "action": "Periksa sumber dan konteks video sebelum mempercayai atau menyebarkannya, dan rujuklah hasil pemeriksaan TurnBackHoax.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-26T05:46:05+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-26",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video “Banjir di Aceh Utara pada Desember 2026”",
+          "verdict": "salah",
+          "reason": "Akun Facebook “Arman Saragih ” pada Sabtu (12/12/2026) mengunggah video [arsip] yang menampilkan warga terjebak banjir dengan narasi: “Bencana Aceh, Bencana lagi bencana lagi...Itulah kondisi yg sedang dialami oleh bumi rakyat Aceh” Per Kamis (24/12/2026) video itu sudah dilihat lebih dari 900",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026"
+        },
+        {
+          "claim": "PM Singapura Tertangkap Basah Danai Makar Listyo Sigit",
+          "verdict": "salah",
+          "reason": "Akun YouTube “KajianOnline Daily” pada Jumat (11/12/2026) mengunggah video [ arsip ] berisi klaim Perdana Menteri (PM) Singapura tertangkap basah biayai makar mantan Kepala Kepolisian Negara Republik Indonesia (Kapolri) Listyo Sigit Prabowo. Berikut narasi lengkapnya: “PM SINGAPURA TERTANGKAP BASAH",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37786-salah-pm-singapura-tertangkap-basah-danai-makar-listyo-sigit"
+        },
+        {
+          "claim": "Video Dedi Mulyadi di Papua Naik Kendaraan Tempur",
+          "verdict": "salah",
+          "reason": "Akun TikTok “asep_sumardi” pada Selasa (8/12/2026) mengunggah video [ arsip ] yang memperlihatkan Gubernur Jawa Barat Dedi Mulyadi (KDM) berdiri di atas kendaraan tempur, dikawal prajurit TNI dan disambut warga. Video tersebut dilengkapi narasi berikut: “Semoga dengan turunnya Bapak KDM kepapua",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37787-salah-video-dedi-mulyadi-di-papua-naik-kendaraan-tempur"
+        }
+      ],
+      "pattern": "Ketiga klaim berbentuk unggahan video di media sosial, yaitu Facebook, YouTube, dan TikTok."
+    }
+  ]
+}
