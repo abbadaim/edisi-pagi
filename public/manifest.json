@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:56:37+07:00",
+  "generated_at": "2026-12-27T06:39:02+07:00",
   "latest": "2026-12-27",
   "latest_by_scope": {
     "nasional": "2026-12-27",
     "lokal": null,
-    "mingguan": "2026-12-20"
+    "mingguan": "2026-12-27"
   },
   "retention": {
     "years": 2,
     "oldest": "2026-11-09"
   },
   "editions": [
+    {
+      "edition_id": "2026-12-27",
+      "scope": "mingguan",
+      "published_at": "2026-12-27T05:00:00+07:00",
+      "card_count": 5,
+      "reading_time_min": 29,
+      "path": "data/editions/2026-12-27.mingguan.json"
+    },
     {
       "edition_id": "2026-12-27",
       "scope": "nasional",

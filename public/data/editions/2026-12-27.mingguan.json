@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-27",
+  "scope": "mingguan",
+  "published_at": "2026-12-27T05:00:00+07:00",
+  "coverage": {
+    "from": "2026-12-20T05:00:00+07:00",
+    "to": "2026-12-27T05:00:00+07:00"
+  },
+  "generated_at": "2026-12-27T05:00:00+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 29,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "fallback",
+      "model": "none"
+    },
+    "write": {
+      "provider": "opencode+legacy",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "rules",
+      "model": "evidence-class"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 5,
+  "truncated_reason": "Korpus terbatas: 5 thread dengan >=2 media",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_rekayasa_lalin_konser_bts_di_g_880a",
+      "angle": "Rekap 3 hari",
+      "kicker": "Rekap pekan",
+      "title": "Konser BTS di GBK: 19 Lokasi Parkir dan Rekayasa Lalu Lintas",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dishub DKI Jakarta menyiapkan 19 lokasi parkir dengan kapasitas 13.709 mobil dan 10.434 motor untuk konser BTS di GBK.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:00:00+07:00"
+      },
+      "body": [
+        "Rekap sepekan pemberitaan 23–25 Desember 2026 memperlihatkan kesiapan operasional konser BTS di Gelora Bung Karno (GBK) makin terperinci. Pemberitaan 23 Desember memuat paparan Dinas Perhubungan DKI Jakarta tentang 19 lokasi parkir dan pengaturan lalu lintas. Pemberitaan 24 Desember memuat pengumuman MRT Jakarta tentang perpanjangan jam operasional, lalu pemberitaan 25 Desember memuat rincian imbauan Dishub, titik naik-turun penumpang, layanan bus, dan jadwal acara. Konser BTS World Tour Arirang disebut berlangsung 26, 27, dan 29 Desember 2026 pukul 19.00–21.30 WIB. Namun, daftar lengkap 19 lokasi parkir belum termuat utuh dalam pemberitaan, sehingga pembaca belum bisa memakainya sebagai panduan final tanpa mengecek kanal resmi.",
+        "Pengaturan lalu lintas menjadi bagian utama kesiapan pekan ini. Dishub DKI Jakarta menyebut rekayasa diterapkan secara situasional di sekitar GBK, antara lain di Jalan Jenderal Sudirman dari Patung Pemuda Membangun hingga Jalan Gatot Subroto, serta Jalan Gatot Subroto dari Jalan Gerbang Pemuda hingga Simpang Susun Semanggi. Akses kendaraan menuju kawasan GBK juga dibatasi secara situasional pada 26, 27, dan 29 Desember 2026 pukul 05.00–22.00 WIB. Pengaturan itu tidak serta-merta berarti semua ruas ditutup permanen; pemberitaan menyebut penyesuaian bergantung pada kondisi lapangan dan arahan petugas. Pengendara diminta mematuhi rambu serta mengikuti petunjuk di lokasi.",
+        "Bagi pengendara yang harus melintas, pemberitaan memuat sejumlah rute alternatif. Dari Blok M menuju Slipi, contoh rutenya melewati Jalan Panglima Polim, Kyai Maja, Pati Unus, Pakubuwono VI, Hang Lekir 2, Hang Lekir I, Asia Afrika, Gerbang Pemuda, Gatot Subroto, hingga Letjen S. Parman. Dari Harmoni menuju Blok M, rute yang disebut meliputi Majapahit, Medan Merdeka Barat, M.H. Thamrin, Jenderal Sudirman, Gatot Subroto, Terusan H.R. Rasuna Said, Kapten Tendean, Wolter Monginsidi, dan Trunojoyo. Daftar itu menunjukkan pilihan ruas, tetapi belum dilengkapi peta, perkiraan waktu tempuh, atau penanda rute mana yang paling sesuai untuk tiap asal perjalanan.",
+        "Untuk parkir, Dishub menyiapkan 19 lokasi di sekitar GBK dengan total kapasitas yang disebut 13.709 mobil dan 10.434 motor. Penonton dilarang memarkir kendaraan di badan jalan, sedangkan bus rombongan diarahkan ke kantong parkir di dalam kawasan GBK. Akses parkir kendaraan pribadi di GBK disebut ditutup mulai pukul 05.00 WIB. Bagi penonton yang tetap membawa mobil atau motor, informasi ini penting karena lokasi parkir dan layanan lanjutan mesti direncanakan sebelum berangkat. Meski demikian, pemberitaan belum memuat rincian kapasitas per lokasi, tarif, pengelola, maupun jam operasional masing-masing kantong parkir.",
+        "Transportasi umum menjadi penopang utama perjalanan penonton. MRT Jakarta memperpanjang operasional pada 26, 27, dan 29 Desember 2026, yaitu pukul 00.00–02.00 WIB lalu kembali melayani pukul 05.00–24.00 WIB. Penonton diarahkan memakai Stasiun Senayan Mastercard bila menuju arah Lebak Bulus, dan Stasiun Istora Mandiri bila menuju arah Bundaran HI. MRT Jakarta juga menyiapkan pengelolaan kerumunan serta memastikan kesiapan sarana, prasarana, dan petugas. Dekorasi bernuansa ungu disebut hadir di Stasiun Senayan Mastercard, Stasiun Istora Mandiri, dan Blok M Hub. Pemberitaan belum memuat proyeksi jumlah penumpang atau target waktu tunggu secara spesifik.",
+        "Layanan bus juga disiapkan. Dishub menyebut shuttle bus Transjakarta khusus beroperasi pukul 14.00–01.00 WIB dari Pintu 10 dan Pintu 4 GBK dengan rute mengelilingi kawasan GBK. Ada pula layanan Grab Bus dari Pintu 7 GBK yang disebut mengelilingi area dalam kawasan stadion. Rute Transjakarta reguler tetap beroperasi, tetapi dapat menyesuaikan bila terjadi pengalihan arus lalu lintas. Sementara itu, satu pemberitaan lain menyebut bus beroperasi mengelilingi area luar stadion tanpa merinci nama layanannya. Perbedaan rumusan dalam dan luar kawasan ini belum dijelaskan pemberitaan, sehingga pembaca perlu memastikan layanan mana yang dimaksud sebelum memakainya.",
+        "Titik naik-turun penumpang juga diperbanyak agar penonton tidak memarkir kendaraan sembarangan. Dishub menyebut lima lokasi khusus untuk menaikkan dan menurunkan penumpang transportasi daring, yakni Pintu 4 GBK, Wisma Serbaguna, Wisma Fajar, Gedung KONI, dan Lay-by Pintu 1 GBK. Akses menuju MRT diatur lewat pintu berbeda: Pintu 7 GBK untuk Stasiun Istora Mandiri dan Pintu 5 untuk Stasiun Senayan Mastercard. Dengan pembagian ini, penonton yang memakai taksi daring atau MRT punya titik temu yang lebih jelas. Namun, pemberitaan tidak memuat peta, kapasitas antrean, waktu tempuh antartitik, atau petunjuk jalur pejalan kaki dari pintu ke stasiun.",
+        "Besaran kerumunan menjelaskan mengapa rekayasa ini penting. Pemberitaan menyebut sekitar 65 ribu penonton per hari dan mencatat 149.822 kendaraan masuk pada rangkaian konser. Polda Metro Jaya mengerahkan 2.756 personel untuk mengamankan acara. Angka-angka itu menunjukkan tekanan tidak hanya pada jalan dan parkir, tetapi juga pada antrean transportasi umum, titik naik-turun, serta pengamanan di sekitar stadion. Karena pemberitaan tidak memerinci metode penghitungan, angka tersebut sebaiknya dibaca sebagai gambaran skala yang dikutip dari media, bukan hasil audit resmi yang sudah diverifikasi secara independen. Pembaca perlu memakainya sebagai konteks, bukan angka pasti untuk setiap hari.",
+        "Kelompok yang paling terdampak bukan hanya penonton yang membawa kendaraan pribadi. Pengendara yang melintas di Sudirman dan Gatot Subroto berpotensi menemui pengalihan arus, sementara masyarakat yang tidak berkepentingan di sekitar GBK diminta menghindari ruas terdampak. Penumpang Transjakarta, pengguna MRT, pengguna ojek daring, dan rombongan bus juga harus menyesuaikan titik naik-turun serta jadwal. Imbauan Dishub agar masyarakat mematuhi rambu dan arahan petugas menjadi bagian dari upaya menjaga arus kendaraan tetap tertib dan keselamatan bersama selama acara. Mereka yang tidak berkepentingan di sekitar GBK juga diminta menyesuaikan waktu dan rute perjalanan.",
+        "Pentingnya pengaturan ini terletak pada kombinasi antara akses dan keselamatan. MRT Jakarta menyebut perpanjangan jam operasional sebagai bentuk dukungan untuk mempermudah perjalanan para penggemar, termasuk saat menuju dan kembali dari lokasi konser. Manajemen juga menyiapkan strategi pengelolaan kerumunan serta kesiapan sarana, prasarana, dan petugas. MRT Jakarta juga mengatur distribusi penumpang ke stasiun yang berbeda untuk mengantisipasi kepadatan saat konser berakhir. Langkah itu dapat dibaca sebagai upaya mendistribusikan penumpang, tetapi pemberitaan belum memuat data hasil evaluasi atau ukuran keberhasilan yang bisa dipakai untuk menilai apakah pembagian tersebut sudah memadai.",
+        "Ada perbedaan penyebutan tanggal yang perlu dicermati. Sejumlah pemberitaan menyebut konser berlangsung pada 26, 27, dan 29 Desember 2026, sedangkan satu pemberitaan lain menulis rentang 26–29 Desember 2026. Rentang 26–29 dapat dibaca mencakup empat hari, berbeda dari tiga tanggal yang disebut berulang untuk konser dan rekayasa lalu lintas. Pemberitaan tidak menjelaskan apakah 28 Desember kosong, dipakai untuk persiapan, atau hanya penulisan rentang acara. Pembaca sebaiknya memakai tiga tanggal yang disebut Dishub dan MRT Jakarta sebagai acuan, sambil menunggu klarifikasi resmi bila berencana datang pada 28 Desember. Perbedaan ini juga perlu diwaspadai saat membaca jadwal layanan tambahan.",
+        "Yang belum jelas, pertama, adalah daftar lengkap dan sebaran 19 lokasi parkir. Pemberitaan menyebut jumlah dan total kapasitas, tetapi tidak menampilkan nama semua lokasi, kapasitas per titik, tarif, pengelola, maupun jam buka-tutup. Pemberitaan juga tidak memuat daftar lengkap ruas yang benar-benar ditutup; pengaturan disebut situasional. Selain itu, rute alternatif tersedia dalam bentuk daftar jalan, tetapi tanpa peta, durasi tempuh, atau informasi mana yang paling sesuai bagi pengendara dari arah tertentu. Rincian ini belum tersedia dalam pemberitaan dan perlu dicek ke kanal resmi Dishub DKI Jakarta. Tanpa itu, penonton belum bisa menghitung apakah suatu lokasi parkir realistis dijangkau tepat waktu.",
+        "Ketidakjelasan berikutnya menyangkut layanan operasional. Pemberitaan menyebut rute Transjakarta dapat menyesuaikan pengalihan arus, tetapi tidak merinci rute mana yang berubah, lokasi halte yang dilewati, atau jadwal terakhir. Untuk shuttle bus dan Grab Bus, tersedia titik dan jam layanan, namun belum ada informasi soal kapasitas, frekuensi, atau mekanisme antrean. Pemberitaan juga tidak menjelaskan bagaimana penonton dengan kebutuhan khusus, rombongan bus di luar ketentuan, atau pengguna kendaraan pribadi yang parkir di luar kawasan diarahkan. Selain itu, perbedaan rumusan bus yang mengelilingi area dalam dan luar stadion belum terjawab. Pertanyaan-pertanyaan itu belum dijelaskan dalam pemberitaan yang tersedia.",
+        "Langkah berikutnya adalah memantau pembaruan resmi Dishub DKI Jakarta, MRT Jakarta, Transjakarta, dan kepolisian menjelang hari acara. Penonton disarankan merencanakan perjalanan sejak awal, memperhatikan jadwal keberangkatan kereta terakhir, dan mengikuti arahan petugas. Pengendara sebaiknya menyiapkan rute alternatif serta menghindari area GBK bila tidak berkepentingan. Bagi yang memakai kendaraan daring, titik naik-turun yang disebut Dishub dapat menjadi acuan awal. Pembaruan tentang daftar 19 lokasi parkir, perubahan rute, dan kondisi lalu lintas harian akan menjadi tanda penting apakah rencana di atas berjalan sesuai kondisi lapangan. Pembaca juga perlu memeriksa apakah layanan tambahan berlaku pada semua tanggal atau hanya hari tertentu.",
+        "Secara keseluruhan, pekan ini menunjukkan pergeseran penekanan dari sekadar pengumuman acara menuju pengaturan mobilitas yang lebih rinci: parkir, rekayasa jalan, angkutan umum, titik naik-turun, dan pengamanan. Namun, kelengkapan informasi baru sebagian. Total kapasitas parkir dan jam layanan sudah disebut, sementara daftar lokasi, rincian rute, serta prosedur operasional belum utuh. Pembaca perlu memisahkan antara angka yang sudah dipublikasikan dan rincian yang masih menunggu pembaruan. Sikap itu membantu menilai kesiapan tanpa menganggap semua detail telah final. Rekap ini juga memperlihatkan bahwa kebijakan transportasi selama acara besar bergantung pada koordinasi banyak pihak.",
+        "Bagi pembaca yang jarang membuka media sosial, intinya adalah perubahan ini menyangkut rencana perjalanan, bukan hanya lokasi konser. Keputusan membawa kendaraan pribadi, memakai MRT, atau naik taksi daring sebaiknya diambil setelah memeriksa pembaruan resmi dan memperhitungkan waktu antrean. Rekayasa situasional dapat berubah cepat, sedangkan layanan tambahan hanya berlaku pada tanggal yang disebut. Karena itu, pantau informasi terbaru, siapkan cadangan waktu, dan ikuti arahan petugas. Yang belum terjawab tetap perlu ditanyakan, terutama daftar lengkap lokasi parkir, dampak rute terhadap perjalanan harian, dan kepastian jadwal layanan pada hari-hari sekitar konser."
+      ],
+      "explain": [
+        {
+          "q": "Apa daya tampung lokasi parkir yang disebut dalam pemberitaan?",
+          "a": "Pemberitaan menyebut kapasitas 13.709 mobil dan 10.434 motor.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261223165742-20-1442408/army-catat-ini-19-lokasi-parkir-konser-bts-di-gbk"
+          }
+        },
+        {
+          "q": "Apa saran mobilitas yang menyertai penyiapan lokasi parkir tersebut?",
+          "a": "Pemberitaan menyebut transportasi umum disarankan, tanpa merinci layanan atau alasannya.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261223165742-20-1442408/army-catat-ini-19-lokasi-parkir-konser-bts-di-gbk"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261223165742-20-1442408/army-catat-ini-19-lokasi-parkir-konser-bts-di-gbk",
+          "published_at": "2026-12-23T17:14:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8359977/konser-bts-transjakarta-siapkan-shuttle-gratis-di-gbk",
+          "published_at": "2026-12-25T11:03:52+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8813397/ada-rekayasa-lalin-di-kawasan-gbk-saat-konser-bts-simak-infonya",
+          "published_at": "2026-12-25T13:58:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1787305/6/ada-konser-bts-parkir-gbk-ditutup-mulai-pukul-0500-wib-1798200770",
+          "published_at": "2026-12-25T19:17:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Dishub DKI Jakarta menyiapkan 19 lokasi parkir, rekayasa lalu lintas, dan transportasi umum untuk mengantisipasi kepadatan selama konser BTS di GBK.",
+      "optional": true,
+      "read_min": 8,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "9",
+          "label": "media"
+        },
+        {
+          "value": "3 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "deep_dive",
+      "topic_id": "t_prabowo_kumpulkan_wapres_pangl_793d",
+      "angle": "Rekap 7 hari",
+      "kicker": "Rekap pekan",
+      "title": "Menakar Klaim Fahri Hamzah soal Fase Eksekusi Pemerintahan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Fahri Hamzah menilai masuknya Amran Sulaiman sebagai wapres menandai pemerintahan yang lebih fokus pada percepatan kerja dan eksekusi program.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:00:00+07:00"
+      },
+      "body": [
+        "Dalam pemberitaan Sindonews yang bertanggal 20 Desember 2026 pukul 06.23 WIB, Waketum Gelora Fahri Hamzah menilai masuknya Amran Sulaiman sebagai Wakil Presiden mendampingi Presiden Prabowo Subianto menandai babak baru pemerintahan yang lebih fokus pada percepatan kerja dan eksekusi program. Pernyataan itu menawarkan cara membaca prioritas kabinet: bukan lagi sekadar merumuskan kebijakan, melainkan menjalankannya. Namun bahan yang tersedia tidak memuat keterangan resmi, dokumen, atau kronologi yang mengonfirmasi konteks pengangkatan Amran. Dengan demikian, klaim Fahri perlu diperlakukan sebagai pandangan politik yang belum diverifikasi oleh bahan lain, bukan sebagai keputusan yang sudah pasti.",
+        "Jika ditarik dalam rentang bahan 20–22 Desember 2026, pernyataan Fahri bukan satu-satunya sinyal yang tersedia. Presiden Prabowo memimpin rapat kesiapan Natal dan Tahun Baru di Hambalang, menerima laporan capaian Satgas Penertiban Kawasan Hutan, dan memanggil menteri serta pimpinan lembaga untuk membahas subsidi energi 2027. Di luar agenda dalam negeri, komunikasi Prabowo dengan Perdana Menteri Malaysia Anwar Ibrahim disebut ikut mengubah keputusan tuan rumah SEA Games 2027. Potret sepekan ini memperlihatkan agenda eksekusi yang melebar dari keselamatan publik, penegakan aturan, diplomasi olahraga, hingga kebijakan energi. Belum semua agenda itu menghasilkan keputusan final yang dirinci.",
+        "Klaim Fahri bertumpu pada dua hal: kehadiran Amran Sulaiman di posisi Wakil Presiden dan orientasi pemerintahan yang disebut lebih mengutamakan percepatan. Bahan latar dari Sindonews memuat pernyataan yang sama tanpa tanggal, sedangkan artikel bertanggal memberi konteks waktu yang lebih jelas. Tidak ada perbedaan substansi antara keduanya, tetapi juga tidak ada uraian tentang program mana yang akan dipercepat, target waktu, atau ukuran keberhasilan. Dengan demikian, frasa “fase eksekusi” lebih tepat dipahami sebagai bingkai politik untuk menuntut kinerja nyata daripada daftar kebijakan yang sudah dirinci. Pembaca perlu menunggu penjelasan resmi atau pernyataan lanjutan untuk mengetahui apa yang dimaksud secara operasional.",
+        "Bahan latar menyebut Prabowo Subianto Djojohadikusumo sebagai politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024. Latar ini tidak menjelaskan isi klaim Fahri, tetapi memberi konteks bahwa pernyataan tentang fase eksekusi muncul di tengah masa pemerintahan Prabowo. Dengan demikian, pertanyaan yang relevan bukan lagi soal siapa yang memimpin, melainkan bagaimana agenda yang sudah ada dijalankan dan dipertanggungjawabkan. Bahan tidak menyebut apakah masuknya Amran Sulaiman sebagai Wakil Presiden berkaitan langsung dengan latar tersebut, dan hubungan keduanya belum dapat dipastikan. Pembaca juga tidak mendapat penjelasan tentang pembagian tugas antara Presiden dan Wakil Presiden dalam bahan ini.",
+        "Ujian pertama tampak pada kesiapan libur akhir tahun. Dalam rapat di Hambalang, Sabtu (19/12), Presiden Prabowo menerima laporan kesiapan pemerintah menghadapi peningkatan mobilitas sekaligus meminta antisipasi risiko cuaca ekstrem. Sekretaris Kabinet Teddy Indra Wijaya menyebut Presiden meminta koordinasi lintas sektor melibatkan Kementerian Perhubungan, PU, Kesehatan, Kemendagri, Pariwisata, BMKG, BNPB, Basarnas, TNI, Polri, pemerintah daerah, dan seluruh operator transportasi. Arahan lainnya adalah memastikan semua moda transportasi memenuhi standar kelaikan dan keselamatan, mematuhi peringatan dini BMKG, tidak memaksakan keberangkatan bila cuaca tidak memungkinkan, serta tidak menunggu musibah untuk bertindak. Rapat berlangsung dari siang hingga malam dan fokus pada keselamatan masyarakat.",
+        "Di ranah diplomasi olahraga, Ketua Umum Komite Olimpiade Indonesia Raja Sapta Oktohari menyatakan komunikasi Prabowo dengan PM Malaysia Anwar Ibrahim menjadi faktor penting yang mengubah keputusan Malaysia memasukkan kembali tiga cabang olahraga ke SEA Games 2027. Menurut Okto, pesan yang disampaikan adalah bahwa SEA Games mestinya menjadi ajang persahabatan dan peningkatan prestasi negara-negara Asia Tenggara, bukan hanya kepentingan tuan rumah. Keputusan Southeast Asian Games Federation pada 18 Desember 2026 menetapkan 46 cabang, 75 disiplin, dan 494 nomor pertandingan. Tambahan tiga cabang mencakup delapan nomor, yakni speed dan lead putra-putri panjat tebing, individual putra-putri triatlon, serta beregu putra-putri voli pantai. Okto menyebut SEA Games 2027 sebagai kesempatan mengevaluasi atlet menjelang kualifikasi Olimpiade.",
+        "Perhatian Presiden juga diarahkan ke kebijakan subsidi energi 2027. Bahan dari CNBC Indonesia menyebut Prabowo memanggil menteri dan pimpinan lembaga di Hambalang untuk membahas kebijakan tersebut. Namun bahan itu sangat ringkas: tidak ada rincian besaran subsidi, jenis energi yang dibahas, skenario anggaran, peserta rapat, maupun keputusan akhir. Dengan demikian, pertemuan tersebut baru dapat dibaca sebagai sinyal bahwa kebijakan energi masuk agenda pembahasan, bukan sebagai bukti bahwa keputusan final sudah diambil. Publik belum mendapatkan gambaran tentang arah kebijakan yang akan diambil setelah pertemuan. Dengan keterbatasan bahan ini, persoalan subsidi energi belum bisa dinilai sebagai bagian dari fase eksekusi yang sudah berjalan.",
+        "Agenda penegakan aturan muncul lewat Satuan Tugas Penertiban Kawasan Hutan. Prabowo bertemu Jaksa Agung untuk membahas laporan pelaksanaan tugas Satgas PKH, lalu menghadiri penyerahan sanksi administrasi senilai Rp23,9 triliun di Kejagung bersama sejumlah menteri. Dalam kesempatan itu, Presiden memuji pidato Jaksa Agung Sanitiar Burhanuddin mengenai capaian dan kinerja satgas. Angka tersebut menunjukkan skala tindakan administratif yang dilakukan, tetapi bahan tidak menjelaskan siapa pihak yang dikenai sanksi, bagaimana mekanisme pemulihan atau tindak lanjutnya, atau apakah masih ada tahap lanjutan. Atas dasar itu, capaian ini perlu dibaca sebagai laporan kinerja yang menunggu penjelasan rinci. Bahan juga tidak merinci apakah sanksi sudah final atau masih dapat berubah.",
+        "Pertanyaan mengapa perubahan ini penting membawa kita pada satu titik: janji eksekusi hanya bermakna jika ada hasil yang bisa diperiksa. Bahan sepekan menunjukkan tiga medan uji yang berbeda. Keselamatan Nataru menguji kesiapan koordinasi lintas kementerian dan operator. Sanksi Satgas PKH menguji kemampuan negara menindak pelanggaran kawasan hutan. SEA Games menguji diplomasi untuk kepentingan regional. Sementara itu, pembahasan subsidi energi baru berupa sinyal dan belum menghasilkan keputusan yang dirinci. Kombinasi ini memperlihatkan bahwa fase eksekusi bukan hanya soal kecepatan, tetapi juga kemampuan menjelaskan hasil dan menutup ketidakpastian. Tanpa rincian, klaim percepatan mudah berhenti sebagai slogan.",
+        "Siapa yang paling terdampak? Dalam urusan Nataru, bahan menyebut masyarakat yang akan beribadah, bepergian, berkunjung ke destinasi wisata, pulang kampung, dan berkumpul dengan keluarga. Mereka bergantung pada kesiapan semua moda transportasi serta peringatan cuaca. Di sektor olahraga, keputusan jumlah cabang dan nomor SEA Games berdampak pada kontingen dan pembinaan atlet, meskipun bahan tidak memerinci negara atau atlet tertentu. Untuk Satgas PKH, bahan hanya menyebut adanya sanksi administrasi tanpa mengidentifikasi pihak yang terkena. Adapun kelompok penerima atau pengguna subsidi energi tidak dirinci dalam bahan, dan dampak spesifiknya belum dapat dipastikan. Hal ini menunjukkan bahwa pembaca belum bisa menilai siapa yang paling diuntungkan atau paling menanggung risiko dari agenda sepekan.",
+        "Yang belum jelas juga mencakup posisi Amran Sulaiman. Pernyataan Fahri menyebutnya sebagai Wakil Presiden, tetapi bahan lain yang tersedia tidak memberi konfirmasi atau kronologi pengangkatan. Bahan juga tidak menjelaskan dasar penilaian Fahri bahwa pemerintahan akan lebih cepat mengeksekusi program. Selain itu, belum ada rincian hasil pertemuan subsidi energi 2027, rincian pihak yang dikenai sanksi administrasi Rp23,9 triliun, serta bentuk tindak lanjut setelah penyerahan sanksi. Soal SEA Games, bahan menyebut peran komunikasi Prabowo–Anwar Ibrahim, tetapi tidak memuat isi lengkap atau mekanisme komunikasinya. Kesenjangan informasi ini perlu dibedakan dari klaim yang sudah tersampaikan. Tanpa itu, penilaian atas fase eksekusi masih bertumpu pada pernyataan pejabat dan ringkasan kegiatan.",
+        "Langkah berikutnya yang perlu dipantau adalah konfirmasi resmi mengenai komposisi pemerintahan dan penjelasan tentang peran Amran Sulaiman, bila ada. Setelah itu, publik dapat melihat apakah arahan keselamatan Nataru dijalankan oleh kementerian, pemerintah daerah, dan operator, terutama ketika cuaca ekstrem terjadi. Tindak lanjut sanksi Satgas PKH juga perlu diikuti, termasuk penjelasan tentang pihak yang dikenai sanksi dan kelanjutan prosesnya. Untuk SEA Games 2027, perhatian tertuju pada persiapan kontingen dan pembinaan atlet. Sementara itu, kebijakan subsidi energi 2027 menunggu rincian resmi tentang keputusan dan bentuk pelaksanaannya. Pemantauan ini penting agar klaim eksekusi bisa dinilai dengan ukuran yang sama.",
+        "Kesimpulannya, pernyataan Fahri Hamzah menawarkan bingkai bahwa pemerintahan sedang berpindah ke fase eksekusi. Namun bahan sepekan belum memberikan bukti yang cukup untuk menilai klaim itu secara utuh. Yang tersedia adalah potret aktivitas: rapat kesiapan Nataru, diplomasi SEA Games, pembahasan subsidi energi, dan penyerahan sanksi administrasi Satgas PKH. Pembaca perlu menahan diri dari menyimpulkan bahwa semua program sudah berjalan mulus. Ukuran yang lebih adil adalah apakah keputusan, koordinasi, dan tindak lanjut benar-benar terlihat dalam keterangan resmi berikutnya. Sampai itu terjadi, fase eksekusi lebih merupakan janji politik yang menunggu pembuktian lapangan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan apa latar belakangnya?",
+          "a": "Prabowo Subianto Djojohadikusumo adalah politikus, pengusaha, dan pensiunan perwira militer yang menjabat Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Jabatan apa yang disebut untuk Fahri Hamzah dalam bahan?",
+          "a": "Bahan menyebut Fahri Hamzah sebagai Waketum Gelora.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://nasional.sindonews.com/read/1785325/12/fahri-hamzah-pemerintahan-masuk-fase-eksekusi-bukan-kompromi-1797721933"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1785325/12/fahri-hamzah-pemerintahan-masuk-fase-eksekusi-bukan-kompromi-1797721933",
+          "published_at": "2026-12-20T06:23:21+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5929421/prabowo-tekankan-keselamatan-rakyat-hadapi-cuaca-ekstrem-jelang-nataru",
+          "published_at": "2026-12-20T07:46:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261221151937-4-796040/prabowo-panggil-menteri-menteri-ke-hambalang-bahas-bbm-subsidi-2027",
+          "published_at": "2026-12-21T15:21:12+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261221193806-12-1441562/prabowo-panggil-jaksa-agung-ke-hambalang-minta-lanjut-tertibkan-hutan",
+          "published_at": "2026-12-21T19:57:26+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8809636/prabowo-puji-pidato-jaksa-agung-yang-nulis-siapa",
+          "published_at": "2026-12-22T18:11:27+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Fahri Hamzah menyebut pemerintahan masuk fase eksekusi; bahan sepekan menunjukkan ujiannya pada koordinasi lapangan dan penegakan aturan.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "7",
+          "label": "media"
+        },
+        {
+          "value": "7 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "deep_dive",
+      "topic_id": "t_dkpp_pecat_ketua_dan_anggota_k_9ba9",
+      "angle": "Rekap 7 hari",
+      "kicker": "Rekap pekan",
+      "title": "Wapres Amran: Bekerja Sejak Subuh Bukan Kewajiban Pegawai",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Wapres Amran menyatakan tidak mewajibkan pegawai Setwapres mengikuti kebiasaannya bekerja sejak subuh.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:00:00+07:00"
+      },
+      "body": [
+        "Pada 20 Desember 2026, Wakil Presiden Andi Amran Sulaiman menegaskan tidak mewajibkan pegawai Sekretariat Wakil Presiden (Setwapres) mengikuti kebiasaannya bekerja sejak subuh. Pernyataan itu juga menyebut aktivitas kerja pada akhir pekan bukan kewajiban bagi pegawai. Penegasan ini memisahkan kebiasaan pribadi Wapres dari aturan kepegawaian di lingkungan Setwapres.",
+        "Enam hari kemudian, pada 26 Desember 2026, Wapres memilih tetap bekerja saat hari libur dengan mengikuti rapat bersama Presiden pada sore hingga malam hari. Langkah itu memperlihatkan kebiasaan kerja yang ia tegaskan tetap ia jalankan sendiri, tanpa menjadikannya beban bagi pegawai.",
+        "Pembedaan antara kebiasaan pribadi dan kewajiban lembaga penting karena kebijakan publik adalah keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri, dan dampaknya biasanya terasa setelah aturan turunan terbit. Tanpa aturan turunan, ajakan bekerja sejak subuh tetap bersifat personal.",
+        "Bagi pegawai, garis pemisah itu menentukan apakah jam kerja mengikuti keteladanan atasan atau aturan formal. Bagi publik, pernyataan Wapres menegaskan bahwa kebiasaan kerja pejabat tidak otomatis menjadi norma yang mengikat."
+      ],
+      "explain": [
+        {
+          "q": "Mengapa kebiasaan kerja pejabat perlu dibedakan dari kebijakan publik?",
+          "a": "Kebijakan publik adalah keputusan pemerintah atau DPR yang mengikat warga dan dampaknya biasanya terasa setelah aturan turunan terbit, sedangkan kebiasaan pribadi tidak mengikat tanpa aturan.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        },
+        {
+          "q": "Apa konteks pernyataan Wapres soal jam kerja Setwapres?",
+          "a": "Wapres Andi Amran Sulaiman menegaskan tidak mewajibkan pegawai Setwapres mengikuti kebiasaannya bekerja sejak subuh, begitu pula aktivitas kerja pada akhir pekan.",
+          "source": {
+            "outlet": "republika.co.id",
+            "url": "https://ekonomi.republika.co.id/berita/tqbjjk370/wapres-amran-tegaskan-tak-wajibkan-pegawai-setwapres-ikuti-kebiasaan-kerja-sejak-subuh"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://ekonomi.republika.co.id/berita/tqbjjk370/wapres-amran-tegaskan-tak-wajibkan-pegawai-setwapres-ikuti-kebiasaan-kerja-sejak-subuh",
+          "published_at": "2026-12-20T07:47:44+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261221084334-32-1441230/dkpp-bakal-bacakan-putusan-kasus-etik-anggota-kpu-soal-pasal-gibran",
+          "published_at": "2026-12-21T08:50:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8357848/dkpp-pecat-anggota-kpu-idham-holik-terkait-pencalonan-gibran",
+          "published_at": "2026-12-21T14:31:50+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261221144408-4-796011/dkpp-berhentikan-ketua-kpu-mochammad-afifuddin-kasus-ijazah-gibran",
+          "published_at": "2026-12-21T14:47:35+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/dkpp-pecat-idham-holik-afifuddin-dicopot-dari-ketua-kpu-ie3f",
+          "published_at": "2026-12-21T16:08:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-20",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Kebiasaan bekerja sejak subuh tetap menjadi pilihan pribadi Wapres Amran, bukan aturan yang mengikat pegawai Setwapres.",
+      "optional": true,
+      "read_min": 4,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "7",
+          "label": "media"
+        },
+        {
+          "value": "7 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "deep_dive",
+      "topic_id": "t_kasus_tewas_bos_showroom_9dd5",
+      "angle": "Rekap 7 hari",
+      "kicker": "Rekap pekan",
+      "title": "Kematian Steven Stefanus: Dugaan Bunuh Diri Diuji Ulang, Enji Ditahan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polda Metro Jaya menahan Enji sebagai tersangka kepemilikan senjata api ilegal, sementara penyebab kematian Steven Stefanus masih didalami.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:00:00+07:00"
+      },
+      "body": [
+        "Kasus kematian Steven Stefanus (26) bermula dari peristiwa pada Kamis, 17 Desember 2026 di sebuah rumah di Perumahan Pesona Khayangan Mungil 1, Blok AB 19, Kecamatan Sukmajaya, Kota Depok. Menurut cnnindonesia.com, rumah itu adalah kediaman Henry Baskoro Hendarso (HBH) alias Enji, anak eks Kapolri Jenderal Pol (Purn) Bambang Hendarso Danuri. Steven disebut sebagai bos showroom mobil mewah. Semula Polres Depok menyatakan kematiannya sebagai kasus mengakhiri hidup dengan cara menembak diri sendiri. Namun penanganan perkara itu kemudian dilimpahkan ke Polda Metro Jaya, dan penyidik menyatakan masih mendalami penyebab kematian. Perubahan dari kesimpulan awal menjadi proses pendalaman itu menjadi titik masuk seluruh perkembangan berikutnya.",
+        "Polda Metro Jaya menangani dua laporan berbeda. Laporan pertama, LP/A/21/XII/2026/SPKT.Satreskrim/Polrestro Depok/Polda Metro Jaya, menyangkut dugaan tindak pidana kelalaian yang mengakibatkan orang lain meninggal dunia sebagaimana Pasal 474 Undang-Undang Nomor 1 Tahun 2023 tentang KUHP. Laporan kedua, LP/A/22/XII/2026/SPKT.Satreskrim/Polrestro Depok/Polda Metro Jaya, menyangkut dugaan perbuatan tanpa hak menguasai, membawa, mempunyai persediaan, memiliki, menyimpan, menyembunyikan, atau menggunakan senjata api dan amunisi sebagaimana Pasal 306 KUHP. Pemisahan dua laporan itu penting untuk membaca bahan: status tersangka yang disebut media terkait perkara senjata api, sedangkan perkara kematian masih diusut.",
+        "Enji ditetapkan sebagai tersangka terkait dugaan kepemilikan senjata api ilegal dan ditahan. Direktur Reserse Kriminal Umum Polda Metro Jaya Kombes Imron Ermawan, dalam keterangan Minggu (20/12), mengatakan HBH sudah ditahan di sel tahanan Direktorat Tahanan dan Barang Bukti Polda Metro Jaya 'sejak kemarin malam'. Dengan mengacu pada waktu pernyataan itu, penahanan berlangsung sejak Sabtu malam, 19 Desember, bukan Minggu malam. Media menyebut Enji terancam hukuman 15 tahun penjara atas kepemilikan senjata api tersebut. Penahanan ini berada dalam perkara senjata api; bahan belum menyebut Enji ditetapkan sebagai tersangka dalam perkara kematian Steven.",
+        "Pada Senin, 21 Desember 2026, Kapolda Metro Jaya Komjen Pol Dadang Hartanto memimpin langsung prarekonstruksi kasus tewasnya Steven di lokasi kejadian. Kegiatan Ditreskrimum Polda Metro Jaya dan Polres Depok itu dihadiri pihak eksternal, yakni Kompolnas. Dadang mengatakan kehadiran Kompolnas untuk memastikan proses hukum berjalan sebagaimana mestinya. Ia juga menyatakan akan menampung berbagai masukan dengan wawasan berbeda sebagai bentuk pengawasan eksternal, untuk dilihat berdasarkan fakta di lapangan. Bahan belum memuat rincian adegan yang direkonstruksikan, siapa saja yang hadir selain pejabat yang disebut, atau kesimpulan yang diambil dari kegiatan tersebut.",
+        "Pada hari yang sama, dalam konferensi pers Rilis Akhir Tahun di Mabes Polri, Suyudi, dikutip dari cnnindonesia.com, memastikan penyidik akan membuktikan kasus itu secara scientific crime investigation dan tidak berfokus pada opini semata. Ia menyebut masyarakat beropini sangat kencang, tetapi penyidik akan membuktikan berdasarkan alat bukti, dan menambahkan bahwa Polda Metro Jaya akan menjawab langsung. Pernyataan itu menegaskan arah pembuktian, tetapi bahan belum merinci metode scientific crime investigation yang dimaksud, siapa ahli yang dilibatkan, atau kapan hasilnya akan disampaikan. Penilaian atas janji pembuktian ilmiah itu baru dapat dilakukan setelah ada hasil pemeriksaan yang dipublikasikan.",
+        "Komisioner Kompolnas Choirul Anam menegaskan bahwa penyidik Polda Metro Jaya menguji setiap keterangan dalam kasus kematian Steven. Menurut sindonews.com, pernyataan itu menempatkan pengujian keterangan sebagai bagian dari kerja penyidik. Bagi pembaca yang jarang mengikuti berita hukum, kehadiran Kompolnas pada prarekonstruksi dan penegasan tentang pengujian keterangan menunjukkan adanya lapisan pengawasan di luar penyidik. Meski demikian, bahan belum menjelaskan bagaimana pengujian keterangan dilakukan, keterangan siapa saja yang sudah diuji, atau apa temuan Kompolnas sejauh ini. Yang tercatat baru penegasan bahwa setiap keterangan diuji dan bahwa masukan pengawas akan ditampung.",
+        "Keluarga korban menolak kesimpulan bunuh diri. Ayah Steven, Tony Hartanto, mengatakan ia melihat luka pada tubuh anaknya setelah diautopsi. Ia menyebut ada memar di wajah, bagian yang bengkak, serta gigi dan bibir yang terbuka dan berdarah. Kepada cnnindonesia.com, Tony menduga ada penganiayaan berat sebelum korban ditemukan tewas dan mempertanyakan mengapa anaknya harus pergi ke rumah temannya jika hendak mengakhiri hidup. Ia juga menyebut banyak kejanggalan di lokasi. Perlu ditegaskan, pernyataan itu adalah klaim keluarga yang belum diverifikasi penyidik. Bahan yang ada belum memuat hasil autopsi resmi atau penjelasan medis yang membenarkan atau membantah dugaan tersebut.",
+        "Polisi membenarkan Steven sempat berinteraksi dengan Enji sebelum ditemukan tewas. Menurut Imron, keduanya bertemu dan berbincang di depan rumah, di teras. Namun ia menegaskan penyidik masih mendalami dugaan kematian Steven, termasuk memastikan apakah korban benar meninggal karena bunuh diri. Keterangan itu belum menjelaskan isi pembicaraan, suasana pertemuan, atau apa yang terjadi setelahnya. Bahan juga belum memuat keterangan saksi mata lain mengenai peristiwa di dalam rumah. Dengan demikian, versi keluarga soal luka dan keterangan polisi yang masih mendalami belum bertemu pada satu kesimpulan.",
+        "Pada 22 Desember, pihak Enji angkat bicara soal kematian Steven dan status tersangkanya, tetapi isi pernyataan itu belum diuraikan dalam bahan. cnnindonesia.com juga menulis Enji terlibat dalam kasus kematian Steven tanpa merinci perannya. Sehari kemudian, detikcom melaporkan Polda Metro Jaya menyita sejumlah barang bukti terkait kasus tewasnya Steven, namun jenis dan jumlahnya belum dirinci. Pada hari yang sama, polisi disebut telah memeriksa 25 saksi dan berkoordinasi dengan ahli. Sampai bahan ini disusun, belum ada rincian hasil pemeriksaan saksi maupun ahli, dan belum ada penjelasan tentang pembelaan atau bantahan pihak Enji.",
+        "Selama sepekan, perubahan paling terlihat adalah pergeseran kerangka kasus. Peristiwa yang semula dinyatakan Polrestro Depok sebagai aksi mengakhiri hidup sendiri kini menjadi perkara yang masih didalami Polda Metro Jaya. Kasus itu juga berkembang menjadi dua laporan berbeda: dugaan kelalaian yang mengakibatkan kematian dan dugaan kepemilikan senjata api ilegal. Enji ditetapkan sebagai tersangka dan ditahan dalam perkara senjata api. Penyidik menggelar prarekonstruksi yang disaksikan Kompolnas, lalu menyita barang bukti serta memeriksa 25 saksi dan berkoordinasi dengan ahli. Perubahan itu belum menghasilkan kesimpulan resmi tentang penyebab kematian Steven.",
+        "Perubahan itu dapat dibaca sebagai upaya menentukan penyebab kematian dan pertanggungjawaban hukum. Dengan menyatakan masih mendalami penyebab kematian, penyidik menempatkan alat bukti sebagai penentu, bukan opini. Bagi keluarga, pergeseran itu membuka ruang agar dugaan penganiayaan yang mereka sampaikan dapat diuji. Bagi Enji, status tersangka senjata api membuatnya ditahan dan terancam 15 tahun penjara, meski bahan belum menyebut statusnya dalam perkara kematian. Bagi publik, kehadiran Kompolnas dan janji scientific crime investigation menjadi penanda apakah proses hukum berjalan transparan dan berbasis bukti. Namun semua itu baru berupa proses; bahan belum memuat hasil yang bisa dinilai.",
+        "Pihak yang paling terdampak dapat dibaca dari posisi mereka dalam bahan. Keluarga Steven menuntut kepastian tentang penyebab kematian dan mempersoalkan temuan luka. Enji menghadapi status tersangka dan penahanan dalam perkara senjata api, dengan ancaman 15 tahun penjara. Publik yang mengikuti kasus ini juga menghadapi pertanyaan tentang sejauh mana kesimpulan penyidik dapat dipercaya, terutama setelah muncul janji pembuktian ilmiah dan pengawasan eksternal. Namun bahan belum memuat keterangan dari pihak lain yang mungkin terkait, belum menjelaskan peran Enji dalam perkara kematian, dan belum merinci siapa saja yang diperiksa sebagai saksi. Dengan demikian, peta pihak yang terdampak masih terbatas pada mereka yang disebut media.",
+        "Yang belum jelas masih banyak. Penyebab pasti kematian Steven masih didalami. Keluarga mempersoalkan temuan luka dan menduga penganiayaan, tetapi belum ada penjelasan resmi yang dikutip media mengenai hasil autopsi. Rincian barang bukti yang disita dan hasil pemeriksaan ahli belum diumumkan. Bahan juga belum menjawab apakah akan ada tersangka lain dalam perkara kematian, apa isi pembicaraan Steven dan Enji di teras, serta kapan hasil scientific crime investigation disampaikan. Belum ada keterangan tentang apa masukan Kompolnas setelah menyaksikan prarekonstruksi. Selain itu, isi pernyataan pihak Enji dan peran yang disebut media belum diuraikan. Semua pertanyaan itu belum terjawab dari bahan yang ada.",
+        "Langkah berikutnya yang perlu dipantau adalah kelanjutan penyidikan di Polda Metro Jaya. Publik dapat menunggu hasil scientific crime investigation yang dijanjikan, hasil pemeriksaan 25 saksi dan ahli, serta rincian barang bukti yang disita. Perkembangan status hukum Enji juga layak diikuti: ia sudah ditahan dan terancam 15 tahun penjara dalam perkara senjata api, sementara perkara dugaan kelalaian yang mengakibatkan kematian masih diusut. Selain itu, tindak lanjut masukan Kompolnas setelah prarekonstruksi menjadi penanda apakah pengawasan eksternal berjalan nyata. Hal lain yang belum terjawab adalah apakah penyidik akan menetapkan tersangka lain dan kapan kesimpulan resmi disampaikan. Jawaban atas hal-hal itu menjadi ukuran apakah perubahan kerangka kasus selama sepekan berujung pada kepastian hukum."
+      ],
+      "explain": [
+        {
+          "q": "Siapa yang disebut sebagai Komisioner Kompolnas dalam bahan latar?",
+          "a": "Choirul Anam, yang dalam bahan latar disebut sebagai Komisioner Kompolnas.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://daerah.sindonews.com/read/1785357/6/kompolnas-jejak-digital-dan-cctv-jadi-kunci-pengungkapan-kematian-steven-stefanus-di-rumah-enji-1797729149"
+          }
+        },
+        {
+          "q": "Apa yang ditegaskan Choirul Anam tentang penyidik Polda Metro Jaya?",
+          "a": "Ia menegaskan bahwa penyidik Polda Metro Jaya menguji setiap keterangan dalam kasus kematian Steven Stefanus.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://daerah.sindonews.com/read/1785357/6/kompolnas-jejak-digital-dan-cctv-jadi-kunci-pengungkapan-kematian-steven-stefanus-di-rumah-enji-1797729149"
+          }
+        },
+        {
+          "q": "Siapa nama lengkap dan usia korban yang disebut dalam bahan latar?",
+          "a": "Bahan latar menyebut Steven Stefanus (26), yang meninggal di rumah Henry Baskoro Hendarso alias Enji Baskoro.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://daerah.sindonews.com/read/1785357/6/kompolnas-jejak-digital-dan-cctv-jadi-kunci-pengungkapan-kematian-steven-stefanus-di-rumah-enji-1797729149"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://daerah.sindonews.com/read/1785357/6/kompolnas-jejak-digital-dan-cctv-jadi-kunci-pengungkapan-kematian-steven-stefanus-di-rumah-enji-1797729149",
+          "published_at": "2026-12-20T08:11:52+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/enji-ditahan-di-polda-metro-jaya-terkait-kasus-senpi-ilegal-ie2h",
+          "published_at": "2026-12-20T14:26:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261221064655-12-1441209/deret-perkembangan-fakta-bos-showroom-tewas-di-rumah-enji-baskoro",
+          "published_at": "2026-12-21T07:11:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8811008/deret-alat-bukti-kasus-kematian-steven-bos-showroom-ada-pistol-milik-enji",
+          "published_at": "2026-12-23T16:04:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Polda Metro Jaya mendalami kematian Steven Stefanus sementara Enji ditahan atas dugaan kepemilikan senjata api ilegal.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "25",
+          "label": "artikel"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        },
+        {
+          "value": "7 hari",
+          "label": "berjalan"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "deep_dive",
+      "topic_id": "t_info_prakiraan_cuaca_diy_mingg_35d8",
+      "angle": "Rekap 7 hari",
+      "kicker": "Rekap pekan",
+      "title": "Prakiraan Hujan DIY Sepekan: Sleman dan Kota Jogja",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BMKG memperkirakan hujan ringan hingga sedang di seluruh Kota Jogja dan Sleman mulai siang hari pada 20 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:00:00+07:00"
+      },
+      "body": [
+        "Pada Minggu, 20 Desember 2026, Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memperkirakan sebagian besar wilayah Daerah Istimewa Yogyakarta (DIY) diguyur hujan. Tribunnews yang mengutip BMKG menyebut prakiraan itu berlaku untuk sebagian besar DIY. Detikcom, dengan mengutip akun Instagram resmi BMKG DIY, @infobmkgyia, memberi rincian lebih sempit: hujan dengan intensitas ringan hingga sedang berpotensi merata di seluruh wilayah Kota Jogja dan Sleman mulai siang hari. Dua laporan itu sama-sama menyebut hujan, tetapi tingkat rinciannya berbeda: laporan pertama memberi gambaran luas, laporan kedua memecah wilayah dan intensitas.",
+        "Untuk Kota Jogja, laporan Detikcom menyebut hujan ringan hingga sedang berpotensi mengguyur seluruh wilayah mulai siang hari, termasuk kawasan Malioboro. Artinya, prakiraan tidak hanya menyasar pinggiran kota, melainkan juga kawasan pusat kota. Namun bahan yang tersedia tidak memuat jam per jam, jumlah curah hujan, atau perkiraan kapan hujan berhenti. Informasi yang ada juga belum menyebut potensi genangan di lokasi tertentu. Karena itu, yang bisa disimpulkan dari bahan hanyalah potensi hujan pada siang hari dengan intensitas ringan hingga sedang, bukan kepastian bahwa seluruh kawasan akan basah sepanjang hari. Pembaca juga tidak menemukan rincian apakah hujan turun serentak di semua kelurahan.",
+        "Di Sleman, prakiraan serupa berlaku untuk seluruh wilayah, termasuk kawasan Candi Prambanan dan sekitarnya, dengan hujan ringan hingga sedang mulai siang hari. Ada pengecualian intensitas di dataran tinggi: kawasan Kaliurang hingga lereng Gunung Merapi, yakni Kapanewon Pakem, Kapanewon Turi, dan Kapanewon Cangkringan, diperkirakan hanya diguyur hujan ringan. Perbedaan ini penting dibaca sebagai variasi wilayah, bukan dua prakiraan yang saling bertentangan. Bahan juga tidak menjelaskan mengapa intensitas di lereng lebih rendah. Pembaca yang berada di Sleman perlu melihat lokasinya masing-masing, karena prakiraan menyebut hujan merata di Sleman tetapi memberi catatan khusus untuk kawasan lereng, sementara kawasan lain tidak disebut satu per satu.",
+        "Wilayah DIY lain juga mendapat catatan berbeda. Bantul diperkirakan diguyur hujan ringan hingga sedang di sebagian besar wilayah mulai siang, kecuali kawasan wisata pantai seperti Pantai Parangtritis yang diprediksi tanpa hujan dan berawan tebal. Kulon Progo diperkirakan hujan ringan di sebagian wilayah, kecuali pantai Glagah hingga Yogyakarta International Airport (YIA) yang diprediksi tanpa hujan; sementara kawasan Perbukitan Menoreh seperti Samigaluh dan Girimulyo berpotensi hujan sedang hingga lebat mulai siang, disusul hujan ringan. Gunungkidul diperkirakan hujan ringan hingga sedang di sebagian besar wilayah, kecuali pantai seperti Pantai Indrayanti yang diprediksi tanpa hujan dan berawan tebal.",
+        "Jika dibaca cepat, frasa sebagian besar DIY diguyur hujan bisa disalahartikan sebagai hujan yang merata di semua titik. Rincian per wilayah menunjukkan gambaran yang lebih beragam: pantai-pantai di Bantul, Kulon Progo, dan Gunungkidul diprediksi tanpa hujan dan berawan tebal, kawasan lereng Merapi diperkirakan hanya hujan ringan, sedangkan Perbukitan Menoreh berpotensi hujan sedang hingga lebat. Karena itu, prakiraan ini lebih tepat dibaca sebagai peta peluang menurut kawasan, bukan satu kesimpulan untuk seluruh DIY. Bahan tidak menjelaskan penyebab perbedaan itu, sehingga pembaca hanya bisa berpegang pada rincian lokasi yang disebutkan.",
+        "Apa yang berubah selama sepekan? Dalam bahan yang tersedia, perubahan yang tampak adalah cakupan peringatan. Pada 20 Desember, pemberitaan berfokus pada prakiraan harian DIY, dengan rincian Kota Jogja, Sleman, dan kabupaten lain. Pada 22 Desember, BMKG mengeluarkan siaran pers yang mencatat periode 21–24 Desember 2026 dan menyebut sejumlah fenomena atmosfer yang diprakirakan dapat memicu hujan sedang hingga lebat. DIY termasuk dalam daftar wilayah yang disebut berpotensi mengalami hujan lebat hingga ekstrem dengan kategori siaga hingga awas. Bahan tidak menjelaskan fenomena atmosfer apa yang dimaksud, sehingga perubahan itu belum bisa diuraikan lebih jauh.",
+        "Peringatan 21–24 Desember itu menjelaskan mengapa perkembangan cuaca penting diikuti. BMKG mengingatkan masyarakat waspada, terutama saat bepergian, terhadap risiko genangan dan pohon tumbang di jalur darat, gelombang tinggi di perairan, serta gangguan jarak pandang dan turbulensi penerbangan. Kepala BMKG, Teuku Faisal Fathani, dalam siaran pers 22 Desember, meminta masyarakat bijak menyesuaikan waktu dan rute perjalanan dengan kondisi cuaca terkini agar momen kebersamaan bersama keluarga tetap nyaman. Imbauan itu tidak menyebut DIY secara khusus untuk setiap risiko, tetapi peringatan nasional itu memasukkan DIY dalam daftar wilayah yang perlu diwaspadai.",
+        "Siapa yang paling terdampak? Bahan tidak memberi peringkat atau jumlah orang yang terdampak. Yang disebut secara eksplisit adalah kelompok yang perlu menyesuaikan diri, terutama orang yang melakukan perjalanan darat, penumpang dan operator penerbangan, serta wisatawan pesisir dan bahari. Untuk DIY, bahan menyebut pesisir selatan Yogyakarta sebagai salah satu kawasan pesisir yang diimbau memperhatikan hujan, angin, tinggi gelombang, dan pasang surut. Selain itu, warga di wilayah dengan prakiraan hujan lebih kuat, seperti Perbukitan Menoreh, masuk dalam gambaran risiko yang disebut bahan. Namun bahan tidak merinci berapa banyak warga atau lokasi yang dimaksud, sehingga tidak ada dasar untuk menyebut satu kelompok sebagai yang paling menderita.",
+        "Ada beberapa perbedaan yang perlu dibaca terbuka. Laporan 20 Desember menyebut hujan ringan hingga sedang di sebagian besar DIY, tetapi juga menyebut pantai-pantai tertentu diprediksi tanpa hujan serta Perbukitan Menoreh berpotensi hujan sedang hingga lebat. Peringatan 22 Desember untuk 21–24 Desember memakai bahasa lebih kuat, yakni potensi hujan lebat hingga ekstrem dengan kategori siaga hingga awas di DIY. Perbedaan ini tidak serta-merta saling membantah karena tanggal dan cakupannya berbeda: yang pertama prakiraan harian 20 Desember, yang kedua peringatan beberapa hari. Pembaca sebaiknya tidak memilih satu versi diam-diam, melainkan melihat tanggal dan wilayah masing-masing.",
+        "Bahan lain yang tersedia justru memperlihatkan keterbatasan informasi. Sebuah artikel Antara dan Republika pada 23 Desember membahas prakiraan hujan di Jakarta, bukan DIY, dan teksnya terpotong. Artikel Antara lain pada 23 Desember juga terpotong sebelum merinci wilayah yang dimaksud. Artikel Antara 24 Desember menyebut sebagian wilayah Jakarta berpotensi hujan, lagi-lagi dengan teks yang belum lengkap. Artikel Antara 20 Desember yang tersedia juga membahas Jakarta, bukan DIY. Karena itu, artikel-artikel tersebut tidak bisa dipakai untuk memastikan kondisi Sleman atau Kota Jogja setelah 20 Desember. Yang bisa dikatakan, bahan yang ada belum memuat pembaruan rinci untuk dua wilayah itu.",
+        "Hal yang belum jelas juga mencakup rincian teknis. Bahan tidak menyebut jam berapa hujan mulai dan berhenti di Sleman atau Kota Jogja, berapa besar curah hujan, atau apakah hujan akan terjadi setiap hari pada 21–24 Desember. Bahan juga tidak merinci fenomena atmosfer yang disebut BMKG sebagai pemicu. Selain itu, kategori siaga hingga awas disebut untuk DIY secara umum, tanpa pembagian per kabupaten atau kota. Pembaca belum mendapat jawaban apakah Sleman dan Kota Jogja termasuk kategori yang sama atau berbeda. Bahan juga belum menyebut apakah prakiraan akan diperbarui pada hari yang sama. Detail-detail itu belum tersedia atau belum diumumkan dalam bahan yang diberikan.",
+        "Bahan juga tidak menjelaskan istilah kategori siaga hingga awas, sehingga pembaca tidak memperoleh definisi resmi tentang apa yang dimaksud masing-masing tingkat. Begitu pula, frasa sejumlah fenomena atmosfer disebut tanpa rincian jenis, waktu, atau wilayah terdampaknya. Ketiadaan penjelasan ini membuat peringatan 21–24 Desember lebih mudah dipahami sebagai sinyal kewaspadaan umum ketimbang panduan operasional untuk satu kota. Untuk mengetahui apakah Sleman atau Kota Jogja masuk tingkat tertentu, pembaca memerlukan pembaruan resmi yang lebih terperinci. Bahan yang tersedia belum memuat keterangan itu.",
+        "Langkah berikutnya yang perlu dipantau adalah pembaruan prakiraan BMKG DIY dan peringatan cuaca periode 21–24 Desember. Bahan menyebut akun Instagram resmi BMKG DIY, @infobmkgyia, sebagai sumber yang dikutip media. Bagi yang bepergian, imbauan BMKG adalah menyesuaikan waktu dan rute dengan kondisi terkini. Bagi wisatawan pesisir, perhatian khusus diberikan pada 24 Desember karena bertepatan dengan supermoon atau purnama perige yang disebut berpotensi memicu gelombang tinggi. Yang perlu diikuti bukan hanya apakah hujan turun, tetapi juga apakah peringatan berubah menjadi lebih spesifik untuk Sleman, Kota Jogja, atau wilayah lain di DIY."
+      ],
+      "explain": [
+        {
+          "q": "Apa kepanjangan BMKG?",
+          "a": "Badan Meteorologi, Klimatologi, dan Geofisika.",
+          "source": {
+            "outlet": "tribunnews.com",
+            "url": "https://jogja.tribunnews.com/diy/1230966/info-prakiraan-cuaca-diy-minggu-20-desember-2026-potensi-hujan-di-sleman-dan-kota-jogja"
+          }
+        },
+        {
+          "q": "Wilayah apa yang dicakup prakiraan dalam bahan latar?",
+          "a": "Sebagian besar wilayah DIY, dengan prakiraan diguyur hujan pada 20 Desember 2026.",
+          "source": {
+            "outlet": "tribunnews.com",
+            "url": "https://jogja.tribunnews.com/diy/1230966/info-prakiraan-cuaca-diy-minggu-20-desember-2026-potensi-hujan-di-sleman-dan-kota-jogja"
+          }
+        }
+      ],
+      "action": "Ini rekap, bukan berita baru. Buka edisi harian untuk detailnya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "tribunnews.com",
+          "url": "https://jogja.tribunnews.com/diy/1230966/info-prakiraan-cuaca-diy-minggu-20-desember-2026-potensi-hujan-di-sleman-dan-kota-jogja",
+          "published_at": "2026-12-20T06:26:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5929385/bmkg-prakirakan-seluruh-wilayah-jakarta-diguyur-hujan-minggu-sore",
+          "published_at": "2026-12-20T06:36:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://www.detik.com/jogja/berita/d-8805765/prakiraan-cuaca-diy-hari-ini-parangtritis-indrayanti-berawan-tebal",
+          "published_at": "2026-12-20T08:28:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqgv3a9130000/prakiraan-cuaca-bmkg-jakarta-diguyur-hujan-petir-dan-hujan-ringan-hari-ini",
+          "published_at": "2026-12-23T04:45:10+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:00:00+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Hujan di Sleman dan Kota Jogja pada 20 Desember diikuti peringatan BMKG 21–24 Desember, meski rincian DIY sesudahnya belum jelas.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "16",
+          "label": "artikel"
+        },
+        {
+          "value": "5",
+          "label": "media"
+        },
+        {
+          "value": "7 hari",
+          "label": "berjalan"
+        }
+      ]
+    }
+  ]
+}
