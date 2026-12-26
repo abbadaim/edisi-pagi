@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-27",
+  "scope": "nasional",
+  "published_at": "2026-12-27T05:46:10+07:00",
+  "coverage": {
+    "from": "2026-12-26T05:46:10+07:00",
+    "to": "2026-12-27T05:46:10+07:00"
+  },
+  "generated_at": "2026-12-27T05:46:10+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 19,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_rekayasa_lalin_konser_bts_di_g_880a",
+      "angle": "Rekayasa lalu lintas dan parkir di sekitar GBK selama konser BTS.",
+      "kicker": "Budaya",
+      "title": "Rekayasa Lalu Lintas dan Shuttle Konser BTS di GBK",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Dishub DKI Jakarta menyiapkan rekayasa lalu lintas di sekitar GBK untuk konser BTS pada 26, 27, dan 29 Desember 2026.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Dinas Perhubungan DKI Jakarta menyiapkan rekayasa lalu lintas di kawasan Gelora Bung Karno (GBK) untuk konser BTS yang dijadwalkan pada 26, 27, dan 29 Desember 2026. Informasi itu disampaikan melalui akun Instagram resmi Dishub DKI Jakarta dan dikutip media pada Sabtu (26/12/2026). Kepolisian juga menyiapkan rekayasa lalu lintas bersifat situasional di sejumlah ruas sekitar GBK, sementara Polda Metro Jaya menurunkan 2.779 personel untuk mengamankan acara. Perlu dicatat, tiga tanggal konser itu adalah 26, 27, dan 29 Desember; tanggal 28 tidak disebut sebagai hari pertunjukan. Keterangan Dishub dan kepolisian sama-sama menyebut pengaturan bersifat situasional, bukan penutupan permanen. Pengumuman itu menjadi acuan awal bagi warga yang hendak melintas atau menggunakan angkutan umum di sekitar Senayan, meskipun rincian teknis di lapangan masih dapat berubah.",
+        "Menurut imbauan Dishub DKI Jakarta, pengaturan arus lalu lintas di sekitar GBK diberlakukan secara situasional. Pembatasan akses kendaraan umum ke GBK disiapkan selama tiga hari konser, mulai pukul 05.00 hingga 22.00 WIB. Sejumlah ruas yang berpotensi terdampak adalah Jalan Gerbang Pemuda, Jalan Asia Afrika, Jalan Pintu Satu Senayan, Jalan Jenderal Sudirman pada segmen Patung Pemuda Membangun hingga Jalan Gatot Subroto, serta Jalan Gatot Subroto pada segmen Jalan Gerbang Pemuda hingga Simpang Susun Semanggi. Pengguna jalan diminta memperhatikan informasi rekayasa lalu lintas sebelum bepergian ke kawasan tersebut. Dishub menyatakan rekayasa itu disiapkan agar arus lalu lintas tetap berjalan tertib dan kondusif. Dengan sifat yang situasional, daftar ruas tersebut dapat dibaca sebagai wilayah yang perlu diwaspadai, bukan daftar jalan yang otomatis ditutup sepanjang hari.",
+        "Layanan bus Transjakarta tetap beroperasi, meskipun rutenya dapat menyesuaikan bila terjadi pengalihan arus lalu lintas. Dishub juga menyiapkan shuttle bus Transjakarta khusus yang beroperasi pukul 14.00 hingga 01.00 WIB dari Pintu 10 dan Pintu 4 GBK dengan rute mengelilingi kawasan GBK. Informasi lain menyebut PT Transjakarta memperpanjang sejumlah rute untuk memudahkan mobilitas penonton, tetapi daftar rute yang diperpanjang belum tersedia dalam keterangan yang dikutip. Perbedaan cakupan informasi ini perlu dicatat: jadwal 14.00–01.00 WIB berasal dari imbauan Dishub, sedangkan keterangan Transjakarta hanya menyebut adanya layanan shuttle tanpa merinci waktu operasionalnya. Bagi penumpang, artinya layanan tetap tersedia, tetapi rute dan waktu tempuh dapat berbeda dari biasanya. Jadwal shuttle hingga 01.00 WIB juga berada di luar rentang pembatasan kendaraan umum pukul 05.00–22.00 WIB.",
+        "Untuk menghindari kepadatan, Dishub DKI Jakarta mencantumkan sejumlah rute alternatif. Pengguna yang menuju Slipi dapat melalui Jalan Panglima Polim, Kyai Maja, Pati Unus, Pakubuwono VI, Hang Lekir 2, Hang Lekir 1, Asia Afrika, Gerbang Pemuda, Gatot Subroto, hingga Letjen S Parman. Rute menuju Tanah Abang melewati Panglima Polim, Trunojoyo, Gunawarman, Senopati, Suryo, Kapten Tendean, Terusan H.R. Rasuna Said, H.R. Rasuna Said, Prof. Dr. Satrio, hingga K.H. Mas Mansyur. Sementara itu, pengguna menuju Kampung Melayu diarahkan melalui Panglima Polim, Trunojoyo, Wolter Monginsidi, Gunawarman, Senopati, Suryo, Kapten Tendean, Terusan H.R. Rasuna Said, Prof. Dr. Satrio, dan Raya Casablanca.",
+        "Dishub juga mencantumkan rute dari Tanah Abang menuju Blok M melalui Jalan K.H. Mas Mansyur, Prof. Dr. Satrio, Jenderal Sudirman, Gatot Subroto, Terusan H.R. Rasuna Said, Kapten Tendean, Wolter Monginsidi, hingga Trunojoyo. Dari Harmoni menuju Blok M, pengguna dapat melewati Jalan Majapahit, Medan Merdeka Barat, M.H. Thamrin, Jenderal Sudirman, Gatot Subroto, Terusan H.R. Rasuna Said, Kapten Tendean, Wolter Monginsidi, hingga Trunojoyo. Pengguna dari Slipi menuju Blok M dapat melalui Letjen S Parman, Tentara Pelajar, Teuku Nyak Arief, Kebayoran Baru, Pakubuwono VI, Bumi, Kyai Maja, hingga Panglima Polim. Dari Pancoran atau Cawang menuju Slipi, rutenya melewati M.T. Haryono, Gatot Subroto, Kapten Tendean, Wolter Monginsidi, Trunojoyo, Kyai Maja, Pati Unus, Pakubuwono VI, Hang Lekir 2, Hang Lekir 1, Asia Afrika, Gerbang Pemuda, hingga Letjen S Parman.",
+        "Bagi penonton yang menggunakan kendaraan daring, Dishub menyiapkan sejumlah titik khusus untuk menurunkan dan menjemput. Lokasi tersebut berada di Pintu 4 GBK, Wisma Serbaguna, Wisma Fajar, Gedung KONI, dan Lay-by Pintu 1 GBK. Selain itu, tersedia layanan Grab Bus dari Pintu 7 GBK yang akan mengelilingi area dalam kawasan stadion. Untuk penonton yang ingin menggunakan MRT, akses menuju Stasiun MRT Istora Mandiri dapat melalui Pintu 7 GBK, sedangkan penonton yang menuju Stasiun MRT Senayan Mastercard dapat menggunakan Pintu 5. Rincian mengenai lokasi parkir kendaraan pribadi tidak disebutkan dalam keterangan yang tersedia. Keterangan Dishub hanya menyebut titik antar-jemput untuk kendaraan daring, bukan lokasi parkir kendaraan pribadi. Informasi mengenai kapasitas, tarif, atau lokasi parkir kendaraan pribadi belum tersedia; penonton yang membawa mobil perlu mencari keterangan resmi lanjutan.",
+        "Kepolisian menyiapkan rekayasa lalu lintas yang bersifat situasional di sejumlah ruas jalan sekitar GBK, sejalan dengan pengaturan yang diumumkan Dishub. Polda Metro Jaya menyiagakan 2.779 personel untuk mengamankan konser BTS di GBK dan menyatakan mengedepankan pelayanan humanis demi kenyamanan penonton. Sementara itu, penggemar BTS atau ARMY mulai memadati kawasan GBK pada Sabtu siang, 26 Desember 2026. Kondisi itu terjadi pada hari pertama rangkaian konser. Dishub mengimbau masyarakat memperhatikan informasi rekayasa lalu lintas sebelum bepergian ke kawasan GBK. Jumlah penonton yang diperkirakan hadir maupun yang sudah tiba pada Sabtu siang belum disebutkan dalam keterangan tersebut. Imbauan Dishub ditujukan kepada masyarakat luas dan tidak hanya relevan bagi penonton konser.",
+        "Sejumlah pihak lain disebut memiliki peran dalam penyelenggaraan. Menteri Sekretaris Negara Prasetyo Hadi menyatakan Presiden Prabowo belum memiliki agenda untuk hadir di konser BTS, tetapi tetap memantau penyelenggaraan acara. Pertamina juga memastikan kesiapan pasokan dan layanan energi untuk mendukung kelancaran para ARMY menyambut BTS. Namun, keterangan yang tersedia belum merinci bentuk dukungan energi tersebut, lokasinya, maupun kaitannya dengan pengaturan lalu lintas. Yang jelas, pernyataan Pertamina dan Menteri Sekretaris Negara dimuat terpisah dari imbauan teknis Dishub mengenai rekayasa jalan dan shuttle. Pernyataan Presiden dalam keterangan itu terbatas pada soal kehadiran dan pemantauan, bukan pada teknis rekayasa lalu lintas. Informasi-informasi tersebut melengkapi gambaran penyelenggaraan, tetapi tidak menggantikan imbauan teknis Dishub mengenai rute, shuttle, dan akses menuju GBK.",
+        "Ada sejumlah informasi yang belum jelas dari keterangan yang tersedia. Pertama, jadwal dan titik penutupan jalan secara rinci tidak diuraikan; Dishub hanya menyebut pengaturan dilakukan secara situasional dan pembatasan akses berlaku pukul 05.00–22.00 WIB. Kedua, daftar rute Transjakarta yang diperpanjang belum tersedia, meskipun layanan shuttle dari Pintu 10 dan Pintu 4 disebut beroperasi pukul 14.00–01.00 WIB. Ketiga, lokasi parkir penonton tidak disebutkan. Keempat, keterangan belum memuat angka perkiraan jumlah penonton maupun rincian rekayasa yang diterapkan polisi di tiap ruas.",
+        "Perbedaan angka dan rentang waktu perlu dibaca cermat. Konser disebut berlangsung pada 26, 27, dan 29 Desember 2026, bukan tiga hari berurutan; tanggal 28 Desember tidak masuk daftar. Pembatasan akses kendaraan umum disebut berlaku pukul 05.00–22.00 WIB selama tiga hari konser, sedangkan shuttle bus Transjakarta khusus beroperasi pukul 14.00–01.00 WIB. Sementara itu, layanan bus Transjakarta reguler tetap beroperasi dengan kemungkinan penyesuaian rute. Dengan demikian, rentang waktu pembatasan kendaraan, operasional shuttle, dan layanan bus reguler tidak dapat disamakan.",
+        "Langkah berikutnya, pengguna jalan dan penonton dapat mengikuti pembaruan resmi dari Dishub DKI Jakarta, Transjakarta, dan kepolisian. Dishub mengimbau masyarakat memperhatikan informasi rekayasa lalu lintas sebelum bepergian ke kawasan GBK dan memanfaatkan rute alternatif yang telah disiapkan. Pengaturan yang bersifat situasional berarti penerapan di lapangan dapat menyesuaikan kondisi arus kendaraan dan keramaian. Penonton yang memilih angkutan umum sebaiknya memeriksa kembali jadwal shuttle, akses pintu menuju MRT, serta kemungkinan penyesuaian rute Transjakarta sebelum berangkat. Kepastian mengenai titik parkir dan rincian penutupan jalan belum tersedia dalam keterangan resmi yang dikutip. Bagi warga yang hanya melintas di sekitar Senayan, rute alternatif yang dicantumkan Dishub dapat menjadi pegangan awal. Pembaruan tetap diperlukan seiring kemungkinan perubahan pengaturan di lapangan mengikuti kondisi arus kendaraan dan keramaian.",
+        "Secara ringkas, rekayasa lalu lintas konser BTS di GBK melibatkan Dishub DKI Jakarta, kepolisian, Transjakarta, dan sejumlah pihak lain seperti Polda Metro Jaya serta Pertamina. Titik berat pengaturan ada pada kawasan Senayan dan ruas di sekitarnya, dengan dukungan rute alternatif, titik antar-jemput kendaraan daring, layanan Grab Bus, shuttle Transjakarta, serta akses menuju dua stasiun MRT. Bagi pembaca yang tidak mengikuti media sosial, inti informasi ini adalah perjalanan ke GBK pada 26, 27, dan 29 Desember 2026 berpotensi terdampak, dan pembaruan resmi tetap diperlukan; detail parkir serta daftar rute Transjakarta yang diperpanjang belum lengkap. Keterangan yang tersedia belum menjawab pertanyaan tentang lokasi parkir dan daftar rute Transjakarta yang diperpanjang, dua hal yang perlu ditanyakan langsung kepada kanal resmi penyelenggara."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu GBK dalam keterangan ini?",
+          "a": "Gelora Bung Karno, kawasan yang dikelilingi rekayasa lalu lintas menurut keterangan Dishub DKI Jakarta.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8814105/rekayasa-lalu-lintas-dan-rute-alternatif-di-sekitar-gbk-selama-konser-bts"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud rute alternatif dalam imbauan Dishub?",
+          "a": "Rute lain yang dapat dipakai pengguna jalan saat rekayasa lalu lintas diterapkan; Dishub DKI Jakarta menyebutnya sebagai rute alternatif.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8814105/rekayasa-lalu-lintas-dan-rute-alternatif-di-sekitar-gbk-selama-konser-bts"
+          }
+        }
+      ],
+      "action": "Periksa jadwal shuttle dan rute alternatif sebelum berangkat ke GBK pada 26, 27, dan 29 Desember 2026.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8814105/rekayasa-lalu-lintas-dan-rute-alternatif-di-sekitar-gbk-selama-konser-bts",
+          "published_at": "2026-12-26T06:56:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/konser-bts-di-gbk-ini-aturan-akses-kendaraan-dan-parkir-ie8V",
+          "published_at": "2026-12-26T08:59:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8360267/konser-bts-di-gbk-ini-5-titik-antar-jemput-dan-19-kantong-parkir",
+          "published_at": "2026-12-26T10:57:46+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261226135739-4-797323/pertamina-dukung-energi-untuk-mobilitas-army-sambut-konser-bts",
+          "published_at": "2026-12-26T14:00:18+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-26",
+      "previous_edition": "2026-12-26",
+      "changes": [],
+      "dek": "Dishub DKI Jakarta menyiapkan rekayasa lalu lintas situasional di sekitar GBK selama konser BTS pada 26, 27, dan 29 Desember 2026.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "4",
+          "label": "media"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "title": "Rekayasa Lalin Konser BTS di GBK"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Rekayasa Lalu Lintas Konser BTS"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Pertamina Dukung Energi untuk Mobilitas ARMY Sambut Konser BTS",
+          "url": "https://www.cnbcindonesia.com/news/20261226135739-4-797323/pertamina-dukung-energi-untuk-mobilitas-army-sambut-konser-bts",
+          "at": "2026-12-26T14:00:18+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "liputan6.com",
+          "title": "Konser BTS di GBK, Ini 5 Titik Antar Jemput dan 19 Kantong Parkir",
+          "url": "https://www.liputan6.com/news/read/8360267/konser-bts-di-gbk-ini-5-titik-antar-jemput-dan-19-kantong-parkir",
+          "at": "2026-12-26T10:57:46+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Konser BTS di GBK, Ini Aturan Akses Kendaraan dan Parkir",
+          "url": "https://tirto.id/konser-bts-di-gbk-ini-aturan-akses-kendaraan-dan-parkir-ie8V",
+          "at": "2026-12-26T08:59:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_polri_amankan_nataru_papua_bar_ad97",
+      "angle": "Peringatan SBY soal demokrasi semu, partai cokelat-hijau, dan netralitas TNI-Polri.",
+      "kicker": "Nasional",
+      "title": "SBY Peringatkan Demokrasi Semu, Minta TNI-Polri Tak Ditarik ke Partai",
+      "status": "sebagian",
+      "truth": {
+        "claim": "SBY menyebut demokrasi semu dapat membuat orang beralih ke otoritarianisme dan menyerukan TNI-Polri tidak ditarik ke partai mana pun.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Mantan Presiden Susilo Bambang Yudhoyono (SBY) memperingatkan bahaya demokrasi semu. Dalam pernyataannya di Senayan, Jakarta, Sabtu (26/12), ia menggambarkan demokrasi semu sebagai sistem demokrasi yang di dalamnya masih bercokol ide otoritarianisme dan unsur totalitarian. Menurut SBY, demokrasi semacam itu justru mengancam demokrasi dan dapat membuat orang meninggalkannya lalu beralih ke otoritarianisme. Ia menegaskan demokrasi harus dipertahankan dan membawa kemaslahatan bagi semua pihak, meski mengakui sistem ini tidak sempurna.",
+        "SBY juga menyoroti tantangan demokrasi di berbagai belahan dunia. Ia menyebut sistem otoritarian sebagai pilihan lain yang menantang, terutama bila mampu menunjukkan rakyatnya lebih bahagia, lebih sejahtera, dan negaranya lebih baik. Menurutnya, hampir tidak ada pelajaran di belahan dunia mana pun yang menunjukkan otoritarianisme melahirkan pemimpin adil. Ia lalu mengajak semua pihak merawat demokrasi dengan segala kekurangannya, tanpa menelan mentah-mentah model demokrasi negara lain. Bahan yang tersedia tidak merinci negara atau model yang dimaksud.",
+        "Dalam forum Refleksi Akhir Tahun dalam Perayaan Natal 2026 yang digelar Jarimasria di Senayan, Jakarta, SBY menyerukan agar prajurit TNI tidak tergoda kekuasaan dan tidak ditarik ke partai cokelat, partai hijau, atau partai apa pun. Ia menekankan TNI dan Polri adalah milik negara dan sepatutnya mengabdi sepenuhnya kepada rakyat. Menurut SBY, keduanya harus menempatkan diri secara tepat dalam kehidupan berdemokrasi. Namun, bahan yang tersedia tidak menjelaskan secara eksplisit apa yang dimaksud dengan partai cokelat dan hijau, termasuk partai mana yang dirujuk.",
+        "SBY menggambarkan idealnya proses demokrasi berjalan tanpa campur tangan pihak mana pun, termasuk TNI, Polri, dan intelijen, setelah rakyat menjatuhkan pilihannya. Ia juga menyinggung pembagian kewenangan antara pemimpin sipil dan militer. Jenderal, ujarnya, tidak boleh menekan atau memaksa pemimpin sipil melakukan hal di luar kewenangannya, sedangkan pemimpin sipil tidak boleh memaksa TNI menjalankan tugas di luar tugas pokoknya sesuai amanah konstitusi. Ia mengingatkan kedua pihak untuk saling menghormati kewenangan agar institusi negara tetap netral dari campur tangan politik. Bahan tidak memuat penilaian SBY tentang kondisi netralitas TNI-Polri saat ini secara khusus.",
+        "Pemberitaan lain mencatat SBY mengingatkan calon pemimpin agar memiliki niat baik sebelum menduduki kekuasaan dan tidak mengakali konstitusi. Namun, bahan yang tersedia tidak menjelaskan siapa yang dimaksud SBY sebagai calon pemimpin atau bagaimana kaitannya dengan pernyataan tentang partai cokelat dan hijau. Tanggapan partai politik maupun pemerintah atas pernyataan SBY belum tersedia dalam bahan ini."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Susilo Bambang Yudhoyono (SBY)?",
+          "a": "SBY adalah politikus, pensiunan perwira militer TNI, dan seniman yang menjabat Presiden Indonesia keenam pada 2004–2014. Ia presiden kedua berlatar belakang militer setelah Soeharto dan presiden pertama era Reformasi yang dipilih langsung.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Susilo_Bambang_Yudhoyono"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut undang-undang?",
+          "a": "Polri adalah kepolisian nasional dan lembaga penegak hukum. Menurut Undang-Undang Nomor 2 Tahun 2002, Polri merupakan alat negara yang memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Cermati peringatan SBY soal demokrasi semu dan seruan agar TNI-Polri tak ditarik ke partai mana pun.",
+      "image": {
+        "url": "assets/10ed78e82e.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "SBY Peringatkan Demokrasi Semu, Minta TNI-Polri Tak Ditarik ke Partai"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261226190517-20-1443201/sby-ingatkan-bahaya-praktik-demokrasi-semu",
+          "published_at": "2026-12-26T19:30:40+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8360486/pesan-sby-untuk-tni-polri-dan-intelijen-di-akhir-tahun",
+          "published_at": "2026-12-26T21:15:12+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1787523/14/sby-singgung-partai-cokelat-dan-partai-hijau-tegaskan-tni-milik-konstitusi-1798287124",
+          "published_at": "2026-12-26T19:35:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-24",
+      "previous_edition": "2026-12-26",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Pesan SBY untuk TNI, Polri, dan Intelijen di Akhir Tahun",
+          "url": "https://www.liputan6.com/news/read/8360486/pesan-sby-untuk-tni-polri-dan-intelijen-di-akhir-tahun",
+          "at": "2026-12-26T21:15:12+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "SBY Singgung Partai Cokelat dan Partai Hijau, Tegaskan TNI Milik Konstitusi",
+          "url": "https://nasional.sindonews.com/read/1787523/14/sby-singgung-partai-cokelat-dan-partai-hijau-tegaskan-tni-milik-konstitusi-1798287124",
+          "at": "2026-12-26T19:35:11+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "SBY Ingatkan Bahaya Praktik Demokrasi Semu",
+          "url": "https://www.cnnindonesia.com/nasional/20261226190517-20-1443201/sby-ingatkan-bahaya-praktik-demokrasi-semu",
+          "at": "2026-12-26T19:30:40+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_longsor_pandan_view_mandeh_225e",
+      "angle": "Longsor di Pandan View menimbun 25 kendaraan; 17 pengunjung selamat, evakuasi berlanjut.",
+      "kicker": "Bencana",
+      "title": "Longsor Pandan View: 25 Kendaraan Tertimbun, 17 Pengunjung Selamat",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BPBD Kabupaten Pesisir Selatan mencatat 25 kendaraan tertimbun longsor di Pandan View, dengan 17 pengunjung dievakuasi selamat dan tanpa korban jiwa.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Longsor menerjang kawasan wisata Pandan View di Mandeh, Kecamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatera Barat, pada Jumat, 25 Desember 2026, sore. Kalaksa BPBD Kabupaten Pesisir Selatan, Armen, menyebut material longsoran menimpa sejumlah ruang penginapan dan kendaraan, serta menutup jalur menuju Kota Padang di beberapa titik. Hingga malam kejadian, catatan BPBD mencatat 25 kendaraan terseret dan tertimbun, terdiri dari 10 mobil dan 15 sepeda motor. Selain itu, longsor merusak sejumlah fasilitas dan membuat jaringan listrik di kawasan wisata terputus. Sementara itu, data BPBD menyebut 17 pengunjung berhasil dievakuasi dalam keadaan selamat dan tidak ada korban jiwa.",
+        "Pandan View berada di kawasan Mandeh, sebuah kawasan wisata di Kabupaten Pesisir Selatan. Lokasi persisnya tercatat di Kampung Mandeh, Nagari Mandeh, Kecamatan Koto XI Tarusan. Kawasan ini disebut sebagai kawasan wisata, tetapi bahan yang tersedia tidak memuat rincian tentang bentuk medan, kondisi tebing, atau luas kawasan wisata tersebut. Laporan juga tidak menyebut luas area yang terdampak longsor, batas wilayah terdampak, atau jumlah bangunan yang rusak. Yang disebut dalam laporan adalah dampak longsor pada ruang penginapan, area parkir, lapangan futsal, pos satpam, kamar mandi, dan jaringan listrik. Pemahaman tentang lokasi sebaiknya dibatasi pada keterangan administratif dan dampak yang dilaporkan, bukan pada dugaan tentang penyebab atau bentuk medan yang tidak dijelaskan.",
+        "Angka kendaraan yang paling banyak dikutip adalah 25 unit. Armen merinci 10 mobil dan 15 sepeda motor yang terseret serta tertimbun material longsor. Laporan lain menyebut kerugian materiil mencakup sekitar 10 mobil dan 15 sepeda motor yang terdampak. Kata \"sekitar\" pada laporan kedua perlu dicatat: kata itu menunjukkan angka tersebut tidak disajikan sebagai hitungan pasti, meskipun komposisinya tetap 10 mobil dan 15 motor. Bahan tidak menjelaskan apakah kendaraan tersebut milik pengunjung, pengelola, atau warga sekitar, dan juga tidak merinci berapa kendaraan yang masih bisa diselamatkan. Hingga laporan Sabtu pagi, belum ada angka baru yang menggantikan catatan 25 kendaraan tersebut. Angka 25 sebaiknya dibaca sebagai catatan BPBD hingga malam kejadian, bukan sebagai angka final setelah proses evakuasi selesai.",
+        "Pada sisi korban, laporan BPBD menyatakan 17 pengunjung berhasil dievakuasi dalam keadaan selamat. Sebanyak 15 orang dibawa menuju Kota Padang, sedangkan dua orang lainnya dibawa ke penginapan terdekat. Laporan yang sama menyebut tidak ada korban jiwa. Namun, bahan tidak merinci apakah ada korban luka, baik di antara 17 pengunjung itu maupun di pihak lain. Armen sebelumnya mengatakan seluruh pengunjung dan wisatawan telah dievakuasi dari lokasi Pandan View sambil menunggu proses evakuasi kendaraan yang terjebak. Pernyataan itu belum memuat jumlah orang secara terperinci; angka 17 merupakan data pendataan BPBD yang dilaporkan kemudian. Data itu tidak menjelaskan apakah ke-17 orang tersebut adalah seluruh pengunjung atau hanya yang terdampak langsung. Pembaca perlu membedakan antara kepastian bahwa tidak ada korban jiwa dan ketiadaan rincian tentang korban luka dalam bahan.",
+        "Proses evakuasi berlangsung bertahap. Pada Jumat sore, setelah longsor, pengunjung dan wisatawan dikeluarkan dari lokasi. Keesokan paginya, Sabtu, 26 Desember 2026, Armen mengatakan tim sedang bersiap melakukan evakuasi di lapangan. Persiapan itu dilakukan setelah pemerintah daerah menggelar rapat koordinasi pagi hari. Rapat dipimpin Sekretaris Daerah Pesisir Selatan, Zainal Arifin, dan melibatkan BPBD, asisten, Dinas Pekerjaan Umum, Dinas Kesehatan, serta Dinas Sosial. Dalam rapat itu dibahas penanganan longsor dan proses evakuasi kendaraan. Menurut Armen, rapat itu dilakukan bersama semua OPD terkait untuk membantu evakuasi dan penanggulangan bencana di kawasan Pandan View. Sampai laporan pagi tersebut, bahan belum menyebutkan apakah evakuasi kendaraan sudah dimulai atau masih menunggu peralatan dan kondisi lapangan yang aman. Bahan juga tidak menyebut operasi pencarian korban terpisah; laporan lebih banyak membahas evakuasi pengunjung dan kendaraan.",
+        "Unsur yang terlibat dalam penanganan tidak hanya BPBD. Laporan menyebut petugas gabungan dari BPBD, TNI, dan Polri melakukan pengamanan, pendataan kendaraan terdampak, serta berkoordinasi dengan Dinas Pekerjaan Umum untuk mendatangkan alat berat guna membersihkan material longsor. Dinas Kesehatan dan Dinas Sosial juga masuk dalam rapat koordinasi, meski bahan tidak merinci tugas khusus kedua dinas itu di lapangan. Pemerintah daerah menyatakan akan berkoordinasi dengan Pemerintah Provinsi Sumatera Barat soal tahapan pemulihan kawasan setelah evakuasi, termasuk kemungkinan penanganan dan penguatan tebing yang terdampak longsor. Bahan tidak menyebut kapan alat berat tiba, berapa jumlahnya, atau apakah penguatan tebing sudah dijadwalkan. Informasi yang ada baru menunjukkan rencana dan koordinasi, bukan hasil akhir penanganan.",
+        "Status jalur akses menjadi pertanyaan penting. Armen mengatakan jalur menuju Kota Padang tertutup longsoran di sejumlah titik, sementara jalan raya masih dapat diakses untuk menuju pusat kecamatan. Laporan BPBD menyebut pada Jumat, akses jalan menuju Pandan View masih tertutup material longsoran dan belum dapat dilalui kendaraan roda empat. Pernyataan itu menunjukkan bahwa rombongan yang hendak ke Pandan View belum tentu bisa langsung masuk dengan mobil. Namun, laporan Sabtu pagi tidak memastikan apakah jalur menuju lokasi sudah dibuka kembali. Bagi pengunjung, perbedaan itu penting: jalur ke pusat kecamatan tidak sama dengan akses masuk ke kawasan wisata. Jadi, jawaban yang bisa diberikan adalah: pada Jumat akses ke Pandan View belum dapat dilalui kendaraan roda empat, jalur ke pusat kecamatan masih bisa diakses, dan status pembukaan jalur pada Sabtu belum jelas dalam bahan.",
+        "Selain kendaraan, longsor merusak sejumlah fasilitas di kawasan wisata. Menurut laporan yang mengutip BPBD, kerusakan mencakup lapangan futsal, pos satpam, kamar mandi, area parkir, dan jaringan listrik yang terputus. Laporan yang sama menyebut jaringan listrik di kawasan tersebut mengalami kerusakan total. Bahan tidak menjelaskan rincian kerusakan masing-masing fasilitas, dan tidak menyebut berapa lama perbaikan listrik akan memakan waktu. Bahan juga tidak menjelaskan apakah fasilitas tersebut masih dapat digunakan setelah peristiwa. Yang jelas, dampak peristiwa tidak berhenti pada 25 kendaraan, tetapi juga menyentuh bangunan dan layanan dasar di kawasan wisata. Dengan demikian, evakuasi kendaraan bukan satu-satunya dampak yang harus ditangani: pemulihan kawasan juga mencakup fasilitas dan jaringan listrik.",
+        "Bahan menyebut peristiwa ini dipicu hujan berintensitas tinggi. Pernyataan itu muncul dalam laporan yang mengutip BPBD, dan sejalan dengan imbauan Armen agar masyarakat serta wisatawan meningkatkan kewaspadaan selama musim hujan. Armen menekankan keselamatan sebagai perhatian utama. Ia menyebut intensitas hujan masih tinggi dan potensi longsor dapat terjadi sewaktu-waktu. Dalam laporan lain, potensi longsor susulan disebut masih mengancam kawasan. Dengan demikian, risiko tidak berhenti setelah longsor pertama. Laporan menyebut hujan berintensitas tinggi sebagai pemicu, tetapi bahan tidak memuat data curah hujan, kondisi tanah, atau hasil kajian geologi yang lebih rinci. Pembaca perlu memahami bahwa peringatan akan longsor susulan adalah bagian dari informasi yang disampaikan BPBD, bukan sekadar tambahan informasi.",
+        "Setelah evakuasi kendaraan, pemerintah daerah merencanakan tahap pemulihan kawasan. Menurut Armen, Pemerintah Kabupaten Pesisir Selatan akan berkoordinasi dengan Pemerintah Provinsi Sumatera Barat. Salah satu hal yang dibahas adalah kemungkinan penanganan dan penguatan tebing yang terdampak longsor. Bahan belum memuat rincian bentuk penguatan, anggaran, pelaksana, atau tenggat waktunya. Rencana itu dinyatakan sebagai langkah setelah proses evakuasi; pelaksanaannya belum bisa dipastikan dari laporan yang ada. Koordinasi itu disebut sebagai tahapan lanjutan, bukan bagian dari evakuasi darurat. Bagi kawasan wisata, pemulihan tidak hanya berarti membersihkan material, tetapi juga memastikan akses dan keselamatan pengunjung. Namun, bahan tidak menjelaskan apakah kawasan akan ditutup sementara atau kapan pengunjung boleh kembali.",
+        "Beberapa detail penting belum tersedia dalam bahan. Pertama, luas area yang terdampak longsor tidak disebutkan. Kedua, jumlah total pengunjung di kawasan saat kejadian tidak dirinci; yang dicatat adalah 17 pengunjung yang dievakuasi selamat. Ketiga, bahan tidak memuat rincian korban luka. Keempat, belum ada kepastian apakah jalur menuju Pandan View sudah terbuka untuk kendaraan roda empat pada Sabtu. Kelima, bahan belum menyebutkan kapan alat berat tiba dan kapan evakuasi 25 kendaraan selesai. Ketiadaan rincian itu bukan berarti tidak ada dampak tambahan, melainkan menunjukkan bahwa laporan masih berkembang. Pembaca sebaiknya menyimpan pertanyaan-pertanyaan ini sampai ada keterangan lanjutan, terutama soal akses jalan dan jumlah kendaraan yang berhasil dievakuasi.",
+        "Armen juga meminta masyarakat dan pelancong memperhatikan keselamatan saat berada di kawasan wisata. Ia menekankan bahwa siapa pun perlu memikirkan keselamatan pengunjung dan wisatawan dalam membangun tempat wisata atau penginapan. Imbauan itu relevan dengan kondisi Pandan View yang memiliki ruang penginapan dan area parkir di kawasan tersebut. Armen meminta agar masyarakat dan pelancong senantiasa memperhatikan keamanan dan keselamatan. Namun, bahan tidak merinci apakah ada aturan khusus, kajian risiko, atau evaluasi bangunan yang pernah dilakukan di kawasan tersebut. Pernyataan Armen lebih tepat dibaca sebagai seruan kewaspadaan, bukan sebagai kesimpulan tentang penyebab longsor. Pernyataan itu menjadi penanda bahwa kawasan wisata di dekat tebing tidak otomatis aman setelah bencana pertama.",
+        "Meski laporan masih berkembang, beberapa hal sudah cukup jelas. Longsor terjadi di kawasan wisata Pandan View, menimbun 25 kendaraan, dan seluruh pengunjung yang tercatat telah dievakuasi. Tidak ada korban jiwa menurut BPBD, sementara 17 pengunjung dievakuasi selamat. Pemerintah daerah sudah menggelar rapat koordinasi dan menyiapkan evakuasi kendaraan, tetapi status jalur serta waktu selesainya belum bisa dipastikan. Perkembangan berikutnya yang perlu dicermati adalah apakah akses menuju lokasi dibuka, apakah alat berat sudah bekerja, dan apakah hujan tinggi memicu longsor susulan. Inti peristiwanya adalah longsor yang menimbun kendaraan, sementara keselamatan pengunjung menjadi fokus awal penanganan. Tanpa keterangan baru, kesimpulan yang aman adalah peristiwa ini masih dalam tahap penanganan, bukan sudah selesai."
+      ],
+      "explain": [
+        {
+          "q": "Apa ibu kota Provinsi Sumatera Barat dan di pulau mana provinsi itu berada?",
+          "a": "Sumatera Barat berada di Pulau Sumatra dengan ibu kota Padang.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sumatera_Barat"
+          }
+        },
+        {
+          "q": "Bagaimana letak dan bentang alam Provinsi Sumatera Barat?",
+          "a": "Provinsi ini terletak sepanjang pesisir barat Sumatra bagian tengah, dengan dataran tinggi Bukit Barisan di sebelah timur dan sejumlah pulau di lepas pantainya seperti Kepulauan Mentawai. Luas wilayahnya 42.120,00 km².",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sumatera_Barat"
+          }
+        }
+      ],
+      "action": "Ikuti perkembangan evakuasi kendaraan dan status akses jalan menuju Pandan View sebelum merencanakan perjalanan ke kawasan Mandeh.",
+      "image": {
+        "url": "assets/4169dcdd86.webp",
+        "credit": "detik.com",
+        "alt": "Longsor Pandan View: 25 Kendaraan Tertimbun, 17 Pengunjung Selamat"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8814253/puluhan-kendaraan-tertimbun-longsor-di-pandan-view-mulai-dievakuasi",
+          "published_at": "2026-12-26T10:50:43+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261226070559-20-1443026/pandan-view-mandeh-sumbar-longsor-25-kendaraan-tertimbun",
+          "published_at": "2026-12-26T07:10:47+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261226141042-7-797325/penampakan-mobil-tertimbun-longsor-di-kawasan-pandan-view-sumbar",
+          "published_at": "2026-12-26T14:34:25+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer."
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_kapal_perang_as_dekati_kuba_7e1b",
+      "angle": "Kapal perang AS terlihat 12 km dari pantai Kuba; Havana waspada, tujuan belum jelas.",
+      "kicker": "Nasional",
+      "title": "Kapal Perang AS Terpantau 12 Kilometer dari Pantai Kuba",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kapal perang AS USS Hershel \"Woody\" Williams terpantau sekitar 12 kilometer dari pantai Kuba pada 24 Desember 2026, dan tujuan keberadaannya belum dijelaskan Ko",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Kapal perang Angkatan Laut Amerika Serikat, USS Hershel \"Woody\" Williams, terpantau berada sekitar 12 kilometer dari Playa Covarrubias di pantai Kuba pada Kamis, 24 Desember 2026, atau sekitar 10 jam perjalanan darat dari Havana. Keberadaannya terekam dalam video yang diambil penumpang kapal pesiar MS Volendam dan beredar di media sosial. Menurut laporan yang dikutip CNBC Indonesia dan Republika, Reuters memverifikasi rekaman itu dengan mencocokkan data pelacakan maritim serta dokumentasi visual kapal. Penumpang juga melihat sejumlah helikopter di atas kapal tersebut. Scott Sanfilippo, penumpang yang membagikan video kepada Reuters, menggambarkan para penumpang terkejut ketika kapten kapal pesiar mengarahkan perhatian mereka ke kapal perang di sisi kanan.",
+        "Menurut Republika, USS Hershel \"Woody\" Williams adalah kapal pangkalan laut ekspedisi yang dirancang sebagai fasilitas operasi terapung, pendukung pengerahan helikopter, operasi pasukan khusus, penanggulangan ranjau laut, serta komando dan pengendalian militer. Kemunculannya berlangsung saat militer AS meningkatkan latihan maritim dan amfibi di Karibia, termasuk di sekitar Pangkalan Angkatan Laut Guantanamo Bay. Pemerintah Kuba disebut telah memperbarui rencana pertahanan dan meningkatkan kesiapan militer. Komando Selatan AS belum menjelaskan tujuan spesifik kapal, sementara seorang pejabat pertahanan AS menyebut pergerakan itu bagian dari kegiatan rutin untuk menjaga kesiapan militer.",
+        "Ketegangan Washington dan Havana dilaporkan memanas setelah pemerintahan Presiden Donald Trump mempertimbangkan berbagai opsi untuk memaksakan perubahan politik di Kuba. Menurut laporan The Wall Street Journal yang dikutip Republika, opsi yang dibahas mencakup penangkapan atau pembunuhan sejumlah pejabat tinggi Kuba serta serangan terhadap fasilitas pertahanan militer, berdasarkan sumber yang mengetahui pembahasan itu. Pada 24 Desember, Trump menjawab pertanyaan wartawan soal apakah ia menginginkan pemimpin Kuba dilengserkan dengan, \"Kita lihat saja apa yang akan terjadi dengan Kuba.\" Ia juga menyebut Menteri Luar Negeri Marco Rubio banyak berkomunikasi dengan pemerintah Kuba dan memperingatkan Havana agar tidak memiliki senjata yang mengancam keamanan AS.",
+        "Sejumlah detail masih belum jelas. Komando Selatan AS belum memberikan tanggapan atas permintaan komentar soal tujuan keberadaan kapal, dan Kedutaan Besar Kuba di AS belum merespons pertanyaan Reuters, demikian dilaporkan CNBC Indonesia. Republika juga menyebut Komando Selatan AS belum menjelaskan tujuan spesifik kapal tersebut. Pemerintahan Trump belum membeberkan rencana untuk memerintah Kuba bila invasi terjadi, dan sejumlah anggota Kongres AS mulai menyuarakan penolakan terhadap opsi penggunaan kekuatan militer. Langkah berikutnya belum diumumkan; kedua laporan tidak menyebut jadwal keputusan atau pernyataan resmi baru dari Washington maupun Havana."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Amerika Serikat?",
+          "a": "Amerika Serikat adalah negara republik konstitusional federal yang terdiri dari lima puluh negara bagian dan sebuah distrik federal, terletak di Amerika Utara serta diapit Samudra Pasifik dan Atlantik.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Di mana letak Kuba?",
+          "a": "Kuba adalah negara berbentuk pulau, dengan nama resmi Republik Kuba, yang berada di pertemuan Laut Karibia utara, Teluk Meksiko, dan Samudra Atlantik, di selatan Florida, Amerika Serikat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kuba"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dengan kapal perang?",
+          "a": "Kapal perang adalah kapal yang digunakan untuk kepentingan militer atau angkatan bersenjata, umumnya terbagi atas kapal induk, kapal kombatan, kapal patroli, kapal angkut, kapal selam, dan kapal pendukung.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kapal_perang"
+          }
+        }
+      ],
+      "action": "Pantau pernyataan resmi Komando Selatan AS dan pemerintah Kuba untuk memastikan tujuan kapal serta perkembangan ketegangan.",
+      "image": {
+        "url": "assets/78f0706cc2.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Kapal Perang AS Terpantau 12 Kilometer dari Pantai Kuba"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261226103742-4-797296/makin-panas-kapal-perang-as-diam-diam-mendekati-pantai-kuba",
+          "published_at": "2026-12-26T14:15:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqobef393/kapal-perang-as-dekati-kuba-kekhawatiran-serangan-militer-meningkat",
+          "published_at": "2026-12-27T05:20:39+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Kapal Perang AS Dekati Kuba, Kekhawatiran Serangan Militer Meningkat",
+          "url": "https://news.republika.co.id/berita/tqobef393/kapal-perang-as-dekati-kuba-kekhawatiran-serangan-militer-meningkat",
+          "at": "2026-12-27T05:20:39+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Makin Panas, Kapal Perang AS Diam-Diam Mendekati Pantai Kuba",
+          "url": "https://www.cnbcindonesia.com/news/20261226103742-4-797296/makin-panas-kapal-perang-as-diam-diam-mendekati-pantai-kuba",
+          "at": "2026-12-26T14:15:01+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_prabowo_bertemu_20_akademisi_e_ccb9",
+      "angle": "Prabowo kumpulkan akademisi ekonomi di Hambalang bahas target pertumbuhan 6 persen.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Kumpulkan 20 Akademisi Ekonomi Bahas Target 6 Persen",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo bertemu sekitar 20 akademisi ekonomi dari sejumlah kampus di Hambalang pada 26 Desember 2026 untuk membahas target pertumbuhan 6 persen.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto bertemu sebanyak 20 akademisi bidang ekonomi di kediaman pribadinya di Hambalang, Bogor, Jawa Barat, pada Sabtu (26/12/2026). Laporan Republika menyebut jumlahnya sekitar 20 orang. Pertemuan di akhir pekan libur Natal itu digelar untuk membahas dan bertukar pandangan mengenai dinamika perekonomian nasional. Sekretariat Kabinet melalui akun Instagram resminya, @sekretariat.kabinet, menyampaikan bahwa Prabowo menerima para akademisi tersebut untuk berdiskusi secara mendalam.",
+        "Para akademisi yang hadir berasal dari sejumlah institusi pendidikan tinggi ternama, antara lain Institut Teknologi Bandung (ITB), Universitas Indonesia (UI), Universitas Sebelas Maret (UNS), dan Universitas Islam Negeri (UIN). Namun, nama-nama individu akademisi tersebut belum tersedia dalam pemberitaan yang ada. Selain Prabowo, sejumlah pejabat tinggi negara terlihat mendampingi jalannya diskusi: Wakil Presiden Andi Amran Sulaiman, Menteri Koordinator Bidang Pangan Zulkifli Hasan, serta Menteri Koordinator Bidang Hilirisasi dan Transisi Energi Bahlil Lahadalia. Republika menyebut latar belakang kampus yang beragam dinilai penting untuk memberikan masukan yang komprehensif bagi pemerintah.",
+        "Dalam pertemuan itu, pemerintah menargetkan pertumbuhan ekonomi sebesar 6 persen pada 2027. Angka tersebut lebih tinggi dibandingkan target pertumbuhan ekonomi yang dipatok dalam Anggaran Pendapatan dan Belanja Negara (APBN) 2026, yaitu 5,4 persen. Republika mencatat pertemuan strategis ini berlangsung di tengah upaya pemerintah mengejar target ekonomi yang ambisius di tengah ketidakpastian global. Namun, pandangan para ekonom mengenai target 6 persen tersebut belum tersedia dalam pemberitaan yang ada. Pemberitaan yang tersedia juga tidak menjelaskan apakah para akademisi menilai target itu realistis, terlalu tinggi, atau memiliki catatan tersendiri.",
+        "Belum ada keterangan dalam pemberitaan yang tersedia tentang apakah pertemuan tersebut menghasilkan rekomendasi atau kebijakan konkret. Sekretariat Kabinet hanya menyampaikan bahwa kehadiran para pakar diharapkan dapat memperkaya perspektif pemerintah dalam memahami tantangan serta peluang ekonomi Indonesia ke depan. Hasil akhir pertemuan dan tindak lanjut kebijakannya belum dapat dipastikan dari informasi yang tersedia. Pemberitaan yang ada juga tidak memuat rincian agenda, durasi, atau pernyataan para akademisi usai pertemuan. Selain itu, belum ada daftar hadir resmi maupun dokumen kesepakatan yang disebutkan dalam pemberitaan."
+      ],
+      "explain": [
+        {
+          "q": "Sejak kapan Prabowo menjabat sebagai Presiden Indonesia?",
+          "a": "Sejak tahun 2024. Ia menjadi Presiden Indonesia kedelapan.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa latar belakang Prabowo sebelum menjadi presiden?",
+          "a": "Ia dikenal sebagai politikus, pengusaha, dan pensiunan perwira militer. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Simak penjelasan lengkap soal target pertumbuhan 6 persen dan siapa saja yang hadir dalam pertemuan di Hambalang.",
+      "image": {
+        "url": "assets/3aa36930cf.webp",
+        "credit": "sindonews.com",
+        "alt": "Prabowo Kumpulkan 20 Akademisi Ekonomi Bahas Target 6 Persen"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqo6fj1430000/prabowo-kumpulkan-ekonom-kampus-di-hambalang-bahas-target-pertumbuhan-6-persen",
+          "published_at": "2026-12-27T03:33:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1787529/12/prabowo-bertemu-20-akademisi-ui-hingga-itb-di-hambalang-bahas-apa-1798290764",
+          "published_at": "2026-12-26T20:49:34+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "Prabowo Kumpulkan Ekonom Kampus di Hambalang Bahas Target Pertumbuhan 6 Persen",
+          "url": "https://news.republika.co.id/berita/tqo6fj1430000/prabowo-kumpulkan-ekonom-kampus-di-hambalang-bahas-target-pertumbuhan-6-persen",
+          "at": "2026-12-27T03:33:19+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Prabowo Bertemu 20 Akademisi UI hingga ITB di Hambalang, Bahas Apa?",
+          "url": "https://nasional.sindonews.com/read/1787529/12/prabowo-bertemu-20-akademisi-ui-hingga-itb-di-hambalang-bahas-apa-1798290764",
+          "at": "2026-12-26T20:49:34+07:00",
+          "owner": "MNC",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_bgn_tutup_permanen_dapur_sppg_ca64",
+      "angle": "Kepala BGN tutup permanen dapur SPPG tanpa sertifikat higienis, lokasi belum disebut",
+      "kicker": "Kesehatan",
+      "title": "Kepala BGN Sebut Dapur SPPG Tanpa Sertifikat Higienis Ditutup Permanen",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kepala BGN Sudaryono menegaskan dapur SPPG tanpa sertifikat higienis akan ditutup permanen, tetapi lokasi dan pengelolanya belum disebut dalam bahan.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Kepala Badan Gizi Nasional (BGN) Sudaryono menegaskan dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) yang tidak memiliki sertifikat higienis ditutup permanen. Namun, bahan yang tersedia belum menyebut dapur mana yang dimaksud, berapa jumlahnya, sejak kapan beroperasi, maupun siapa pengelolanya. Detik.com menulis pernyataan itu sebagai keterangan tertulis Sabtu (26/12/2026), sedangkan CNN Indonesia menyebut keterangan tertulis Jumat (25/12). Detik.com menambahkan, Sudaryono menyampaikannya saat menghadiri acara di Pondok Pesantren Bahrul Hidayah, Banyuwangi.",
+        "Dapur tanpa sertifikat higienis menjadi sasaran penutupan. Sudaryono juga menyoroti kondisi lingkungan yang dapat mencemari area pengolahan makanan. Ia mencontohkan dapur yang di bawahnya dipakai memasak, tetapi di atasnya ada burung walet, atau dapur yang bersebelahan dengan kandang ayam dan toko rongsokan. Menurutnya, aktivitas atau lingkungan seperti itu harus menjadi perhatian serius, dan dapur dengan kondisi tersebut akan ditutup. Ia menegaskan kesehatan serta nyawa seseorang lebih penting daripada urusan lain.",
+        "Dalam keterangan yang dikutip CNN Indonesia, Sudaryono menekankan pemenuhan standar higiene tidak dapat ditawar dalam program MBG. Meski begitu, belum ada rincian hasil pemeriksaan atau daftar dapur yang dinyatakan tidak memenuhi standar. Ia hanya menyebut contoh kondisi yang perlu diwaspadai, seperti dapur kotor, berbau, atau berada di dekat kandang ayam dan toko rongsokan. Menurutnya, standar kebersihan dan higiene dapur harus diperhatikan agar orang tua tidak khawatir ketika anak-anak mereka menerima makanan di sekolah.",
+        "Langkah yang ditegaskan Sudaryono adalah meminta masyarakat ikut mengawasi dapur SPPG. Warga diminta melapor bila menemukan dapur kotor, berbau, atau berada di lingkungan yang berpotensi mengganggu kebersihan dan keamanan pangan. Dalam keterangan di CNN Indonesia, ia mempersilakan laporan diunggah ke media sosial, termasuk bila pelayanan MBG dinilai baik agar mendapat apresiasi. Ia menyatakan BGN berkomitmen memperbaiki pelaksanaan program, meski belum tentu semua persoalan dapat diselesaikan langsung.",
+        "Sudaryono menyebut program MBG menyalurkan sekitar 60 juta porsi makanan setiap hari ke berbagai wilayah Indonesia. Dengan cakupan itu, ia meminta dukungan dan keterlibatan publik yang luas. Namun, identitas dapur yang ditutup, lokasi, pengelola, serta jumlah pastinya masih belum ada dalam bahan yang tersedia. Bahan yang ada juga tidak memuat tenggat atau mekanisme lanjutan penutupan. Yang jelas, menurut Sudaryono, program pemenuhan gizi tidak boleh menimbulkan risiko kesehatan bagi penerima manfaat."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Sudaryono?",
+          "a": "Sudaryono adalah Kepala BGN yang dikutip dalam bahan; pemberitaan CNN Indonesia juga menyebutnya politikus Partai Gerindra dan mantan wakil menteri pertanian.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8814541/kepala-bgn-dapur-sppg-tak-punya-sertifikat-higienis-saya-tutup-permanen"
+          }
+        },
+        {
+          "q": "Apa itu SPPG?",
+          "a": "SPPG adalah Satuan Pelayanan Pemenuhan Gizi, unit yang dapurnya menjadi objek pengawasan BGN. Bahan tidak merinci struktur pengelola atau prosedur sertifikasinya.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8814541/kepala-bgn-dapur-sppg-tak-punya-sertifikat-higienis-saya-tutup-permanen"
+          }
+        }
+      ],
+      "action": "Laporkan dapur SPPG yang kotor, berbau, atau dekat kandang ayam, termasuk lewat media sosial.",
+      "image": {
+        "url": "assets/b7640a7db3.webp",
+        "credit": "detik.com",
+        "alt": "Kepala BGN Sebut Dapur SPPG Tanpa Sertifikat Higienis Ditutup Permanen"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8814541/kepala-bgn-dapur-sppg-tak-punya-sertifikat-higienis-saya-tutup-permanen",
+          "published_at": "2026-12-26T15:15:09+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261226144618-20-1443115/kepala-bgn-dapur-sppg-tak-punya-sertifikat-higiene-ditutup-permanen",
+          "published_at": "2026-12-26T17:20:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_27",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Video Banjir Aceh Utara hingga Dedi Mulyadi: Tiga Klaim Salah",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 27 Desember 2026, tiga klaim yang beredar diperiksa oleh TurnBackHoax. Ketiganya berstatus salah: video yang diklaim menampilkan banjir di Aceh Utara pada Desember 2026, narasi bahwa Perdana Menteri Singapura tertangkap basah mendanai makar Listyo Sigit, serta video Dedi Mulyadi yang diklaim naik kendaraan tempur di Papua.",
+        "Dua dari tiga klaim itu memakai rekaman peristiwa nyata yang diberi tanggal atau lokasi lain. Video banjir tersebut sebenarnya merekam insiden banjir bandang di Kecamatan Baktiya, Aceh Utara, pada Jumat 28 November 2025. Sementara video Dedi Mulyadi berasal dari momen Gubernur Jawa Barat itu menaiki kendaraan tempur amfibi Korps Marinir saat peresmian Monumen Marinir 90 di Majalengka, Jawa Barat, pada Sabtu 28 November 2026, bukan kunjungan ke Papua. Adapun klaim soal Perdana Menteri Singapura tidak didukung pernyataan Polri, yang tidak pernah menyebut adanya pembiayaan dugaan makar Listyo Sigit.",
+        "Pembaca sebaiknya memeriksa tanggal, lokasi, dan sumber asli sebelum membagikan video atau narasi semacam ini. Rujuk hasil pemeriksaan TurnBackHoax untuk setiap klaim agar tidak menyebarkan informasi yang telah dinilai salah."
+      ],
+      "action": "Periksa tanggal, lokasi, dan sumber asli sebelum membagikan video atau klaim viral.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Video “Banjir di Aceh Utara pada Desember 2026”",
+          "verdict": "salah",
+          "reason": "Video tersebut merekam insiden banjir bandang di Kecamatan Baktiya, Aceh Utara pada Jumat (28/11/2025).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026"
+        },
+        {
+          "claim": "PM Singapura Tertangkap Basah Danai Makar Listyo Sigit",
+          "verdict": "salah",
+          "reason": "Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37786-salah-pm-singapura-tertangkap-basah-danai-makar-listyo-sigit"
+        },
+        {
+          "claim": "Video Dedi Mulyadi di Papua Naik Kendaraan Tempur",
+          "verdict": "salah",
+          "reason": "Video yang diunggah merupakan momen Gubernur Jawa Barat Dedi Mulyadi menaiki kendaraan tempur amfibi Korps Marinir saat peresmian Monumen Marinir 90 di Majalengka, Jawa Barat, pada Sabtu 28 November 2026 dan bukan merupakan kunjungan Dedi M",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37787-salah-video-dedi-mulyadi-di-papua-naik-kendaraan-tempur"
+        }
+      ],
+      "pattern": "Dua video peristiwa nyata diberi tanggal atau lokasi berbeda, sementara satu klaim politik tidak didukung pernyataan Polri."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_covid_19_dan_rsv_landa_as_2e3f",
+      "angle": "Flu, Covid-19, dan RSV menyebar bersamaan di AS saat libur Nataru.",
+      "kicker": "Satu hal baik",
+      "title": "Flu, Covid-19, dan RSV Menyebar Bersamaan di AS Saat Nataru",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Laporan menyebut flu, Covid-19, dan RSV menyebar bersamaan di AS menjelang akhir 2026, dengan 7.800 kematian akibat flu sepanjang tahun itu.",
+        "status": "sebagian",
+        "confidence": 0.52,
+        "band": "diragukan",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-27T05:46:10+07:00"
+      },
+      "body": [
+        "Menjelang akhir 2026, Amerika Serikat menghadapi penyebaran bersamaan tiga penyakit pernapasan: influenza, Covid-19, dan respiratory syncytial virus (RSV). Menurut laporan The New York Times yang dikutip The Independent, Sabtu (26/12/2026), ketiganya tahun ini beredar pada waktu yang sama, berbeda dari pola biasanya. Influenza lazimnya menyebar Oktober hingga Mei dan memuncak pada Februari, sedangkan Covid-19 serta RSV cenderung naik pada akhir musim panas dan Desember. Kondisi ini disebut meningkatkan risiko penularan, terutama saat masyarakat bepergian dan menghadiri acara selama libur Natal dan Tahun Baru.",
+        "Data Pusat Pengendalian dan Pencegahan Penyakit AS (CDC) menunjukkan flu menjadi sorotan. Sepanjang 2026, tercatat 7.800 orang meninggal akibat flu, melonjak dari 1.900 orang pada periode yang sama tahun 2025. CDC memperkirakan flu telah menginfeksi sekitar 10 juta orang dan tingkat penyebarannya masih tinggi secara nasional. Angka rawat inap akibat flu juga tinggi di sejumlah negara bagian, yaitu Pennsylvania, Delaware, Indiana, Kentucky, Mississippi, dan New Mexico.",
+        "Untuk Covid-19, perkiraan awal mencatat 4.300 hingga 10.000 kematian sejak Oktober. Tingkat rawat inapnya tergolong sedang di Rhode Island, West Virginia, Carolina Utara, Carolina Selatan, Kentucky, Tennessee, Mississippi, dan Colorado. Adapun RSV belum menunjukkan lonjakan kematian sejak Maret, tetapi penyebarannya mulai meningkat di Delaware dan Florida. Selain tiga virus itu, bahan yang sama menyebut penyebaran human metapneumovirus (HMPV), parainfluenza, rhinovirus, dan norovirus; kasus norovirus naik di Kansas dan Carolina Utara sehingga sejumlah sekolah ditutup sementara.",
+        "Bahan itu juga menyoroti sikap pemerintah AS yang enggan mendorong vaksinasi musiman sejak Robert F. Kennedy Jr. menjabat sebagai Menteri Kesehatan dan Layanan Kemanusiaan pada 2025. Menurut catatan The New York Times, Kennedy memerintahkan pembatalan kampanye vaksinasi flu musim dingin CDC sehari setelah dikukuhkan sebagai menteri. Direktur CDC Dr. Erica Schwartz juga belum secara terbuka menyatakan telah menerima vaksin flu, padahal para pendahulunya biasa melakukannya. Mantan Kepala Petugas Medis CDC, Dr. Debra Houry, menilai tidak bertanggung jawab bila lembaga pemerintah federal tidak menyampaikan informasi vaksinasi flu dan Covid seperti pada tahun-tahun sebelumnya. Meski begitu, CDC masih mencantumkan rekomendasi vaksin flu musiman di situsnya bagi masyarakat usia enam bulan ke atas.",
+        "Yang belum jelas, bahan ini tidak menjelaskan mengapa pola penyebaran ketiga virus berubah tahun ini, dan belum merinci langkah lanjutan pemerintah menghadapi lonjakan tersebut. Untuk Covid-19, angka kematian masih berupa perkiraan awal, sedangkan untuk RSV bahan hanya menyebut belum ada lonjakan kematian sejak Maret tanpa data angka. Langkah yang bisa dirujuk dari bahan adalah rekomendasi CDC agar orang yang termasuk kelompok penerima vaksin flu dan belum divaksinasi musim ini segera melakukannya."
+      ],
+      "explain": [
+        {
+          "q": "Apa arti singkatan AS dan bagaimana bentuk negaranya?",
+          "a": "AS adalah Amerika Serikat, negara republik konstitusional federal yang terdiri dari lima puluh negara bagian dan satu distrik federal, terletak di Amerika Utara serta diapit Samudra Pasifik dan Atlantik.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        },
+        {
+          "q": "Apa yang diberitakan bahan latar CNBC Indonesia terkait topik ini?",
+          "a": "Bahan latar itu menyebut Amerika Serikat dilanda tiga penyakit pernapasan sekaligus.",
+          "source": {
+            "outlet": "cnbcindonesia.com",
+            "url": "https://www.cnbcindonesia.com/news/20261226061546-4-797271/as-mendadak-dilanda-covid-19-rsv-selama-libur-nataru-ada-apa"
+          }
+        }
+      ],
+      "action": "Cek rekomendasi vaksin flu musiman CDC sebelum bepergian atau menghadiri acara selama libur akhir tahun.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261226061546-4-797271/as-mendadak-dilanda-covid-19-rsv-selama-libur-nataru-ada-apa",
+          "published_at": "2026-12-26T06:45:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-27T05:46:10+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-27",
+      "previous_edition": null,
+      "changes": []
+    }
+  ]
+}
