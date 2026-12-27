@@ -1,0 +1,742 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-28",
+  "scope": "nasional",
+  "published_at": "2026-12-28T05:45:59+07:00",
+  "coverage": {
+    "from": "2026-12-27T05:45:59+07:00",
+    "to": "2026-12-28T05:45:59+07:00"
+  },
+  "generated_at": "2026-12-28T05:45:59+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 17,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_bran_dibentuk_kewenangan_agrar_1527",
+      "angle": "Kewenangan konflik agraria pindah dari ATR/BPN ke BRAN, mengubah siapa yang menanganinya.",
+      "kicker": "Nasional",
+      "title": "Perpres 101 dan 102/2026 Alihkan Konflik Agraria dari ATR/BPN ke BRAN",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Perpres Nomor 101 dan 102 Tahun 2026 mengalihkan kewenangan penanganan konflik agraria dari ATR/BPN kepada BRAN.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN) kini tidak lagi memiliki kewenangan menangani konflik agraria. Berdasarkan Perpres Nomor 101 dan 102 Tahun 2026, kewenangan itu dialihkan kepada Badan Reforma Agraria Nasional (BRAN). Juru bicara ATR/BPN, Andi Tenri Abeng, menyatakan bahwa kedua peraturan presiden itu mengatur kembali kewenangan kementerian setelah keberadaan BRAN, khususnya yang menyangkut penyelenggaraan reforma agraria, termasuk penanganan konflik agraria. Pemerintah menyebut langkah ini sebagai penegasan pembagian tugas antarlembaga, bukan penghentian seluruh urusan pertanahan. Bagi pembaca yang jarang mengikuti perubahan organisasi pemerintah, inti kabar ini adalah perpindahan lembaga yang berwenang menangani sengketa lahan tertentu, terutama yang masuk kategori konflik agraria.",
+        "BRAN adalah singkatan dari Badan Reforma Agraria Nasional. Dalam pemberitaan yang tersedia, lembaga ini disebut sebagai pihak yang menerima sebagian urusan reforma agraria yang sebelumnya ditangani ATR/BPN. Namun, dasar hukum pembentukan BRAN itu sendiri belum diuraikan secara rinci. Yang disebut adalah dua peraturan presiden yang mengubah aturan lama: Perpres Nomor 101 Tahun 2026 mengubah Perpres Nomor 176 Tahun 2024 tentang Kementerian Agraria dan Tata Ruang, sedangkan Perpres Nomor 102 Tahun 2026 mengubah Perpres Nomor 177 Tahun 2024 tentang Badan Pertanahan Nasional. Kedua peraturan itu terbit setelah BRAN hadir dan mengatur ulang kewenangan ATR/BPN. Pembaca tidak menemukan penjelasan lengkap mengenai kapan dan melalui aturan apa BRAN pertama kali dibentuk dalam bahan ini; yang tersedia hanyalah keterangan bahwa BRAN sudah ada sebelum kedua Perpres perubahan itu diterbitkan.",
+        "Menurut keterangan Andi Tenri Abeng, Staf Ahli Bidang Partisipasi Masyarakat dan Pemerintah Daerah sekaligus Juru Bicara ATR/BPN, perubahan itu tertuang dalam Perpres Nomor 101 dan 102 Tahun 2026. Ia menyampaikan keterangan tersebut di Jakarta pada hari Minggu. Peraturan ini mengatur kembali kewenangan ATR/BPN setelah ada BRAN, terutama urusan penyelenggaraan reforma agraria yang di dalamnya mencakup penanganan konflik agraria. Dengan begitu, persoalan yang sebelumnya ditangani kementerian itu kini menjadi bagian dari kewenangan lembaga baru. Keterangan juru bicara tersebut menjadi rujukan pemberitaan Antara dan Republika, yang keduanya menekankan bahwa ATR/BPN resmi tidak lagi menangani konflik agraria. Tirto.id juga memberitakan hal serupa dengan penekanan pada penghapusan satu direktorat jenderal dan pengalihan sebagian urusan reforma agraria.",
+        "Ada sejumlah kewenangan yang beralih. Pertama, fungsi redistribusi tanah dan pemberdayaan tanah masyarakat yang sebelumnya berada di bawah Direktorat Jenderal Penataan Agraria ATR/BPN dialihkan kepada BRAN. Kedua, urusan penyelenggaraan reforma agraria, termasuk penanganan konflik agraria, juga menjadi kewenangan BRAN. Tirto.id menyebut pemerintah menghapus satu direktorat jenderal di ATR/BPN dan mengalihkan sebagian urusan reforma agraria kepada BRAN. Sementara Antara dan Republika menyebut penataan organisasi itu mencakup penggabungan fungsi penatagunaan tanah dengan pengendalian dan penertiban pemanfaatan tanah dan ruang ke dalam satu direktorat jenderal. Perbedaan penekanan ini tidak mengubah inti kabar soal peralihan, tetapi menunjukkan bahwa perubahan organisasi di ATR/BPN mencakup dua hal sekaligus: pemindahan sebagian fungsi ke BRAN dan penataan direktorat jenderal yang tersisa.",
+        "ATR/BPN tidak kehilangan seluruh tugas. Kementerian ini tetap menjalankan urusan pemerintahan di bidang pertanahan dan tata ruang, meliputi penataan ruang, survei dan pemetaan, penetapan hak dan pendaftaran tanah, pengadaan dan pengembangan tanah, serta penatagunaan tanah. Selain itu, ATR/BPN masih memiliki kewenangan dalam pengendalian dan penertiban pemanfaatan tanah dan ruang. Andi menegaskan bahwa perubahan ini merupakan penegasan pembagian tugas dan kewenangan antarlembaga, bukan berarti ATR/BPN berhenti menjalankan seluruh fungsi di bidang pertanahan. Daftar tugas yang tetap melekat pada kementerian itu penting dicatat agar pembaca tidak menyimpulkan bahwa seluruh urusan pertanahan berpindah ke BRAN.",
+        "Yang berubah adalah cakupan penanganan sengketa dan konflik. Kini kewenangan ATR/BPN dibatasi pada pencegahan dan penanganan sengketa serta konflik administrasi pertanahan di luar konflik agraria, ditambah penanganan perkara pertanahan sesuai ketentuan peraturan perundang-undangan. Artinya, tidak semua persoalan tanah otomatis lepas dari kementerian. Pembedaan antara konflik agraria dan konflik administrasi pertanahan menjadi kunci untuk memahami lembaga mana yang menangani suatu kasus. Namun, bahan tidak merinci contoh kasus atau batas operasional dari pembedaan tersebut. Pembaca yang ingin mengetahui apakah persoalannya termasuk konflik agraria atau sekadar sengketa administrasi pertanahan kemungkinan perlu menanyakan langsung kepada instansi terkait.",
+        "Alasan pemindahan kewenangan tidak dijelaskan secara eksplisit dalam bahan. Pemerintah menyatakan penataan kelembagaan ini diharapkan memperkuat koordinasi, meningkatkan efektivitas pelaksanaan tugas, serta memberikan kepastian hukum dan pelayanan kepada masyarakat. Harapan lain, tata kelola pertanahan dan tata ruang menjadi lebih efektif, terkoordinasi, profesional, dan akuntabel. Pernyataan itu disampaikan sebagai tujuan umum penataan organisasi, bukan sebagai penjelasan rinci mengapa khusus konflik agraria dipindahkan ke BRAN. Pembaca perlu membedakan antara tujuan yang disebut pemerintah dan alasan kebijakan yang belum diuraikan. Bahan juga tidak memuat penjelasan dari pihak lain atau penilaian apakah tujuan tersebut sudah terpenuhi.",
+        "Waktu mulai berlakunya peralihan kewenangan ini belum disebut secara tegas dalam bahan. Tirto.id memberitakan kabar ini pada 27 Desember 2026, sedangkan Antara dan Republika memberitakannya pada 28 Desember 2026. Antara dan Republika menyebut ATR/BPN resmi tidak lagi memiliki kewenangan menangani konflik agraria menyusul terbitnya aturan baru. Keterangan Andi disampaikan di Jakarta pada hari Minggu, yaitu sehari sebelum pemberitaan bertanggal 28 Desember itu. Bahan tidak mencantumkan tanggal mulai berlaku Perpres Nomor 101 dan 102 Tahun 2026 secara terpisah. Perbedaan tanggal pemberitaan itu tidak dengan sendirinya menunjukkan perbedaan isi aturan; keduanya merujuk pada dua peraturan presiden yang sama, tetapi bahan tidak memuat teks lengkap aturan tersebut untuk memastikan kapan ketentuan mulai berlaku.",
+        "Secara teknis, perubahan ini dituangkan melalui dua peraturan presiden yang masing-masing mengubah aturan sebelumnya yang berbeda. Perpres Nomor 101 Tahun 2026 mengubah Perpres Nomor 176 Tahun 2024 tentang Kementerian Agraria dan Tata Ruang, sementara Perpres Nomor 102 Tahun 2026 mengubah Perpres Nomor 177 Tahun 2024 tentang Badan Pertanahan Nasional. Keduanya disebut sebagai dasar pengalihan fungsi dan penataan kewenangan setelah BRAN ada. Bahan tidak menjelaskan lebih jauh mengapa perubahan harus dilakukan melalui dua peraturan terpisah atau apakah ada perbedaan pokok isi di antara keduanya. Yang ditekankan dalam pemberitaan adalah hasil akhirnya: ATR/BPN tidak lagi menangani konflik agraria, sedangkan BRAN menerima urusan reforma agraria termasuk penanganan konflik.",
+        "Dampak bagi konflik agraria yang belum selesai belum dapat dijelaskan dari bahan yang ada. Bahan hanya menyebut bahwa kewenangan penanganan konflik agraria kini beralih kepada BRAN dan ATR/BPN dibatasi pada sengketa administrasi pertanahan di luar konflik agraria. Tidak ada penjelasan tentang bagaimana sengketa yang sudah berjalan dipindahkan, berapa lama prosesnya, atau lembaga mana yang lebih dulu menangani laporan yang masih tertunda. Ungkapan termasuk penanganan konflik agraria dalam keterangan pemerintah dapat dibaca sebagai tanda bahwa BRAN mengambil peran itu, tetapi mekanisme peralihan bagi kasus yang belum selesai belum diumumkan. Selain itu, bahan tidak menyebut apakah ada masa transisi, koordinasi khusus antara kedua lembaga, atau cara warga memantau status laporannya setelah peralihan.",
+        "Selain soal mekanisme peralihan, bahan juga tidak memuat tanggapan organisasi masyarakat sipil, akademisi, atau pemerintah daerah. Pemberitaan yang tersedia berfokus pada keterangan resmi ATR/BPN dan penjelasan tentang perubahan kewenangan. Tidak ada data jumlah konflik agraria yang belum selesai, sebaran wilayahnya, atau perkiraan waktu penyelesaian setelah peralihan. Dengan demikian, pembaca belum bisa menilai dari bahan ini apakah perubahan kelembagaan tersebut akan mempercepat, memperlambat, atau mengubah cara penyelesaian sengketa di lapangan; penilaian semacam itu membutuhkan aturan turunan dan data pelaksanaan yang belum disajikan.",
+        "Meski demikian, perubahan ini dapat dibaca sebagai pergeseran cara pemerintah menempatkan penanganan konflik agraria. Sebelumnya, urusan itu berada di kementerian yang juga mengurus administrasi pertanahan dan tata ruang. Setelah peralihan, penanganan konflik agraria berada di lembaga yang juga menerima urusan redistribusi tanah dan pemberdayaan tanah masyarakat. Pemerintah sendiri menyebut langkah ini sebagai penegasan pembagian tugas, bukan penghentian fungsi pertanahan. Kemungkinan dampaknya terhadap cara penyelesaian sengketa perlu dinilai dari aturan turunan dan pelaksanaan di lapangan, yang belum diuraikan dalam bahan. Penilaian bahwa peralihan ini akan mempercepat atau memperlambat penyelesaian konflik belum bisa dipastikan hanya dari pemberitaan yang tersedia.",
+        "Bagi pembaca yang jarang mengikuti perubahan organisasi pemerintah, hal yang perlu dicatat adalah siapa yang kini berwenang menerima pengaduan atau menangani sengketa. Bahan menyebut BRAN menangani penanganan konflik agraria serta fungsi redistribusi dan pemberdayaan tanah masyarakat. ATR/BPN tetap menangani urusan administrasi pertanahan, penataan ruang, pendaftaran tanah, dan penertiban pemanfaatan ruang. Namun, rincian prosedur peralihan belum tersedia dalam pemberitaan. Warga yang sedang berhadapan dengan sengketa lahan disarankan memastikan lebih dulu apakah persoalannya termasuk konflik agraria atau sengketa administrasi pertanahan sebelum mendatangi instansi, sambil menanyakan mekanisme pengaduan yang berlaku setelah perubahan ini.",
+        "Secara ringkas, BRAN adalah Badan Reforma Agraria Nasional yang menerima sebagian urusan reforma agraria, termasuk penanganan konflik agraria, dari ATR/BPN melalui Perpres Nomor 101 dan 102 Tahun 2026. Kewenangan yang beralih mencakup redistribusi tanah, pemberdayaan tanah masyarakat, dan penyelenggaraan reforma agraria. Alasan kebijakannya tidak dijelaskan rinci; pemerintah hanya menyebut tujuan koordinasi, efektivitas, kepastian hukum, dan pelayanan. Tanggal mulai berlaku serta nasib konflik agraria yang belum selesai juga belum diuraikan dalam bahan; keduanya masih menunggu penjelasan resmi lebih lanjut. Sementara itu, ATR/BPN tetap mengurus administrasi pertanahan, penataan ruang, dan penertiban pemanfaatan ruang; tidak seluruh urusan pertanahan berpindah ke lembaga baru."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu BRAN?",
+          "a": "BRAN adalah Badan Reforma Agraria Nasional, lembaga yang menerima sebagian urusan reforma agraria dari Kementerian ATR/BPN.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/bran-dibentuk-satu-ditjen-di-kementerian-atrbpn-dihapus-ie9s"
+          }
+        },
+        {
+          "q": "Apa yang berubah pada struktur Kementerian ATR/BPN?",
+          "a": "Pemerintah menghapus satu direktorat jenderal di kementerian itu dan mengalihkan sebagian urusan reforma agraria kepada BRAN.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/bran-dibentuk-satu-ditjen-di-kementerian-atrbpn-dihapus-ie9s"
+          }
+        }
+      ],
+      "action": "Tanyakan kepada ATR/BPN atau BRAN apakah sengketa tanah Anda termasuk konflik agraria yang dialihkan, dan minta kepastian prosedur lanjutannya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5939129/atr-bpn-tak-lagi-tangani-konflik-agraria-beralih-ke-bran",
+          "published_at": "2026-12-28T03:08:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqq09e4930000/atrbpn-resmi-tak-lagi-tangani-konflik-agraria-kewenangan-beralih-ke-bran",
+          "published_at": "2026-12-28T03:15:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/bran-dibentuk-satu-ditjen-di-kementerian-atrbpn-dihapus-ie9s",
+          "published_at": "2026-12-27T10:15:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-28",
+      "previous_edition": null,
+      "changes": [],
+      "dek": "Dua peraturan presiden memindahkan penanganan konflik agraria dari ATR/BPN ke BRAN, tetapi nasib sengketa yang belum selesai belum jelas.",
+      "optional": true,
+      "read_min": 8,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "3",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "ATR/BPN Resmi Tak Lagi Tangani Konflik Agraria, Kewenangan Beralih ke BRAN",
+          "url": "https://news.republika.co.id/berita/tqq09e4930000/atrbpn-resmi-tak-lagi-tangani-konflik-agraria-kewenangan-beralih-ke-bran",
+          "at": "2026-12-28T03:15:14+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "ATR/BPN tak lagi tangani konflik agraria, beralih ke BRAN",
+          "url": "https://www.antaranews.com/berita/5939129/atr-bpn-tak-lagi-tangani-konflik-agraria-beralih-ke-bran",
+          "at": "2026-12-28T03:08:49+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "BRAN Dibentuk, Satu Ditjen di Kementerian ATR/BPN Dihapus",
+          "url": "https://tirto.id/bran-dibentuk-satu-ditjen-di-kementerian-atrbpn-dihapus-ie9s",
+          "at": "2026-12-27T10:15:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_rekayasa_lalin_konser_bts_di_g_880a",
+      "angle": "Ribuan ARMY tanpa tiket tetap berkumpul menonton konser BTS dari luar GBK.",
+      "kicker": "Budaya",
+      "title": "Ribuan ARMY Tanpa Tiket Berkumpul di Luar GBK Saat Konser BTS",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Laporan Sindonews 27 Desember 2026 menyebut ribuan ARMY tanpa tiket berkumpul dan menonton konser BTS di luar Stadion Utama Gelora Bung Karno, Jakarta.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Laporan Sindonews edisi 27 Desember 2026 menyebut bahwa ribuan ARMY rela berkumpul dan menonton konser BTS di luar Stadion Utama Gelora Bung Karno (GBK), Jakarta, meskipun mereka tidak memiliki tiket. Inilah inti peristiwa yang tersedia dalam bahan: ada kerumunan penggemar di luar venue, ada konser BTS yang mereka tonton dari luar, dan status mereka disebut tanpa tiket. Selebihnya, bahan hanya memberi satu kalimat; brief ini perlu memisahkan dengan tegas antara apa yang benar-benar diberitakan dan apa yang belum dijelaskan.",
+        "Pihak yang terlibat dalam laporan itu adalah ARMY, yakni penggemar BTS, dan BTS sebagai pihak yang konsernya ditonton. Lokasi peristiwanya adalah kawasan di luar GBK, Jakarta. Bahan tidak menyebut nama individu, pejabat, penyelenggara konser, pengelola stadion, maupun aparat yang bertugas. Dengan begitu, pertanyaan 'siapa yang terlibat' hanya bisa dijawab pada tingkat kelompok: ARMY sebagai kerumunan dan BTS sebagai objek tontonan. Tidak ada dasar untuk menyebut pihak lain sebagai penyelenggara atau penanggung jawab.",
+        "Aktivitas yang diberitakan adalah berkumpul dan menonton konser dari luar stadion. Bahan tidak merinci bagaimana mereka menonton: apakah melalui layar besar, suara yang terdengar dari dalam, atau sekadar hadir di sekitar lokasi. Bahan juga tidak menjelaskan apakah kerumunan itu tersebar di beberapa titik atau terkonsentrasi di satu tempat. Kata 'nonton' dalam laporan ini tidak boleh diperluas menjadi gambaran teknis yang tidak disebutkan. Yang pasti, laporan menempatkan mereka di luar GBK, bukan di dalam area konser.",
+        "Angka yang tersedia bersifat kualitatif: 'ribuan' ARMY. Tidak ada jumlah pasti, misalnya berapa ribu, berapa orang, atau berapa persen dari kapasitas stadion. Tanggal yang tersedia adalah tanggal laporan, yaitu 27 Desember 2026 pukul 06.55 WIB; bahan tidak menyebut tanggal dan jam konser BTS itu sendiri. Nama spesifik yang muncul hanya ARMY, BTS, GBK, Jakarta, dan media yang memberitakan. Tidak ada nama pengisi acara lain, nama penyelenggara, atau nomor tiket yang disebut.",
+        "Frasa 'tanpa tiket' adalah bagian penting dari laporan, tetapi bahan tidak menjelaskan mengapa mereka tidak memiliki tiket. Tidak ada keterangan apakah tiket habis, tidak tersedia, harga di luar jangkauan, atau mereka memang memilih menonton dari luar. Bahan juga tidak menyebut apakah ada aturan yang melarang orang tanpa tiket berada di sekitar GBK. Oleh sebab itu, pembaca sebaiknya tidak mengisi sendiri alasan di balik kerumunan ini. Yang bisa dipegang adalah laporan bahwa mereka hadir di luar stadion tanpa tiket dan tetap menonton konser.",
+        "Soal antusiasme, laporan memakai kata 'rela berkumpul', yang menunjukkan kemauan hadir di luar stadion. Namun bahan tidak memuat wawancara, kutipan langsung, atau pernyataan dari ARMY yang menjelaskan alasan atau perasaan mereka. Tidak ada juga data tentang berapa lama mereka menunggu, apakah mereka datang berkelompok, atau apakah mereka membawa atribut tertentu. Tanpa kutipan itu, brief ini tidak bisa memberi suara langsung kepada kerumunan. Antusiasme hanya bisa disimpulkan secara terbatas dari fakta bahwa mereka berkumpul dan menonton.",
+        "Laporan yang tersedia memakai frasa 'rela berkumpul', bukan kutipan yang secara langsung menyebut antusiasme. Perbedaan ini kecil, namun perlu dicatat: antusiasme adalah kesan yang bisa dibaca dari kemauan hadir, bukan pernyataan yang dikutip dari ARMY. Pembaca dapat memahami mengapa mereka disebut antusias, asalkan tidak menganggapnya sebagai hasil wawancara. Bahan juga tidak menyebut apakah ada ARMY yang gagal masuk, apakah ada yang hanya sebentar, atau bagaimana reaksi mereka saat konser berlangsung.",
+        "Lokasi 'di luar GBK' juga belum dirinci. Bahan tidak menyebut apakah kerumunan berada di depan pintu, di trotoar, di area parkir, atau di tempat lain di sekitar stadion. Tidak ada keterangan tentang pengaturan lalu lintas, keamanan, izin keramaian, atau apakah kerumunan itu terpisah dari penonton bertiket. Ketidakjelasan ini membuat kita tidak bisa menilai apakah peristiwa berlangsung tertib, apakah ada dampak pada jalan sekitar, atau apakah ada pihak yang mengawasi. Semua itu belum tersedia dalam bahan.",
+        "Pertanyaan tentang langkah berikutnya juga belum terjawab. Bahan tidak menyebut rencana apa pun dari penyelenggara, pengelola GBK, aparat, atau kelompok ARMY sendiri. Tidak ada informasi apakah akan ada penertiban, imbauan, penambahan pengamanan, atau pengaturan baru untuk kerumunan di luar venue. Tidak ada pula pernyataan apakah konser akan berlanjut dengan format yang sama atau berbeda. Dengan kata lain, bagian 'apa yang terjadi selanjutnya' belum bisa ditulis berdasarkan bahan; yang ada hanya laporan tentang peristiwa yang sudah berlangsung.",
+        "Bahan juga tidak memberi konteks tentang penonton di dalam stadion. Tidak disebut berapa orang yang memegang tiket, apakah konser berlangsung satu hari atau lebih, dan apakah acara itu memang diprogramkan untuk diikuti dari luar. Tidak ada informasi tentang kapasitas GBK, harga tiket, atau aturan masuk. Dengan begitu, kerumunan di luar tidak bisa dibandingkan dengan jumlah penonton resmi, dan tidak bisa dipastikan apakah mereka yang tanpa tiket merupakan bagian besar atau kecil dari perhatian publik terhadap konser tersebut. Semua perbandingan semacam itu belum tersedia.",
+        "Laporan satu kalimat juga tidak menjelaskan apakah peristiwa berlangsung pada pagi, siang, atau malam. Tanggal laporan, 27 Desember 2026 pukul 06.55 WIB, adalah waktu artikel dipublikasikan, bukan jadwal konser. Perbedaan ini penting agar pembaca tidak mengira laporan terbit bersamaan dengan acara. Bahan juga tidak menyebut apakah konser BTS tersebut masih berlangsung saat laporan dibuat atau sudah selesai. Detail semacam ini belum diumumkan dalam bahan; tidak ada dasar untuk menyusun kronologi yang lebih rinci daripada satu momen yang diberitakan.",
+        "Keterbatasan lain adalah cakupan sumber. Dalam bahan ini, peristiwa tersebut hanya diberitakan oleh Sindonews, dan satu bahan latar memuat kalimat yang sama. Tidak ada laporan pembanding dari media lain yang bisa dipakai untuk memeriksa apakah angka 'ribuan' memiliki dasar yang sama atau berbeda. Tidak ada pula dokumen resmi, pernyataan polisi, atau keterangan penyelenggara yang dikutip. Hal ini penting disebut agar pembaca tidak menganggap angka dan detail dalam brief ini sebagai hasil verifikasi berlapis. Status informasinya adalah laporan media tunggal sebagaimana tersedia.",
+        "Meski terbatas, laporan ini memperlihatkan satu hal: konser BTS menjadi fokus perhatian di luar batas penonton bertiket. Dapat dibaca sebagai tanda bahwa kerumunan di sekitar venue bisa terbentuk bahkan ketika orang tidak masuk ke dalam stadion. Namun kalimat itu adalah tafsir, bukan klaim bahan. Bahan tidak mengukur daya tarik konser, tidak membandingkan dengan acara lain, dan tidak menjelaskan dampak ekonomi atau sosial. Pembaca perlu membedakan antara fakta bahwa orang berkumpul dan penilaian bahwa hal itu penting atau luar biasa.",
+        "Apa yang bisa disimpulkan secara aman: pada 27 Desember 2026, Sindonews memberitakan ribuan ARMY tanpa tiket berkumpul dan menonton konser BTS dari luar GBK, Jakarta. Apa yang belum bisa disimpulkan: jumlah pasti, waktu konser, titik kerumunan, alasan mereka tanpa tiket, suasana, ada tidaknya insiden, serta rencana lanjutan. Dua daftar ini sebaiknya dipegang berdampingan. Brief yang mengaku 'mengerti' tanpa mengisi celah-celah itu justru akan melampaui bahan. Sebaliknya, brief yang jujur menyebut batasnya tetap bisa membantu pembaca memahami inti berita.",
+        "Pembaca yang ingin memahami peristiwa ini perlu membedakan tiga hal: fakta bahwa kerumunan berkumpul, laporan bahwa mereka menonton konser dari luar, dan penilaian bahwa mereka antusias. Ketiganya dekat, tetapi tidak sama. Laporan menyebut kerumunan dan aktivitas menonton dalam satu kalimat pendek, tanpa memerinci sumber informasi di balik pengamatan itu. Tidak disebut apakah wartawan menyaksikan langsung, mewawancarai ARMY, atau memperoleh keterangan dari pihak lain. Keterbatasan ini membuat brief hanya bisa mereproduksi inti laporan, bukan memastikan setiap detail di lapangan.",
+        "Pertanyaan wajib tentang 'apa yang terjadi dan siapa yang terlibat' sudah dijawab pada bagian awal: ribuan ARMY berkumpul di luar GBK untuk menonton konser BTS tanpa tiket. Pertanyaan tentang 'angka, tanggal, atau nama spesifik' dijawab dengan mencatat 'ribuan', tanggal laporan 27 Desember 2026, serta nama ARMY, BTS, dan GBK. Pertanyaan tentang 'apa yang belum jelas dan langkah berikutnya' dijawab dengan menyebut bahwa jumlah pasti, rincian acara, kondisi di lapangan, dan rencana lanjutan tidak ada dalam bahan. Tidak ada langkah berikutnya yang diumumkan atau diberitakan dalam materi ini.",
+        "Cara membaca laporan ini: pegang kalimat intinya, lalu tanyakan detail yang belum ada. Jika kelak muncul laporan lain yang menyebut angka pasti, jadwal konser, atau pernyataan penyelenggara, barulah gambaran bisa dilengkapi. Untuk sekarang, yang tersedia hanyalah bahwa kerumunan ARMY di luar GBK dilaporkan menonton konser BTS tanpa tiket. Itu fakta yang cukup untuk memahami peristiwa pokok, tetapi belum cukup untuk menilai sebab, dampak, atau kelanjutannya. Kesadaran akan batas ini adalah bagian dari memahami berita, bukan sekadar mengetahui judulnya."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu ARMY?",
+          "a": "Sebutan bagi penggemar BTS yang diberitakan berkumpul di luar GBK; bahan tidak menjelaskan struktur atau keanggotaan organisasinya.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://lifestyle.sindonews.com/read/1787563/600/tak-punya-tiket-ribuan-army-tetap-antusias-nikmati-konser-bts-dari-luar-gbk-1798326772"
+          }
+        },
+        {
+          "q": "Apa itu GBK?",
+          "a": "Stadion Utama Gelora Bung Karno di Jakarta, lokasi kerumunan berada di luarnya; bahan tidak memuat kapasitas atau detail venue.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://lifestyle.sindonews.com/read/1787563/600/tak-punya-tiket-ribuan-army-tetap-antusias-nikmati-konser-bts-dari-luar-gbk-1798326772"
+          }
+        },
+        {
+          "q": "Apa arti 'tanpa tiket' dalam laporan ini?",
+          "a": "Bahan hanya menyebut mereka tak punya tiket, tanpa menjelaskan apakah tiket habis, tidak tersedia, atau sebab lain.",
+          "source": {
+            "outlet": "sindonews.com",
+            "url": "https://lifestyle.sindonews.com/read/1787563/600/tak-punya-tiket-ribuan-army-tetap-antusias-nikmati-konser-bts-dari-luar-gbk-1798326772"
+          }
+        }
+      ],
+      "action": "Simak laporan ini untuk memisahkan fakta yang sudah diberitakan dari detail konser BTS di luar GBK yang masih belum jelas.",
+      "image": {
+        "url": "assets/3147ef27ae.webp",
+        "credit": "sindonews.com",
+        "alt": "Ribuan ARMY Tanpa Tiket Berkumpul di Luar GBK Saat Konser BTS"
+      },
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://lifestyle.sindonews.com/read/1787563/600/tak-punya-tiket-ribuan-army-tetap-antusias-nikmati-konser-bts-dari-luar-gbk-1798326772",
+          "published_at": "2026-12-27T06:55:45+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 4,
+      "first_seen": "2026-12-26",
+      "previous_edition": "2026-12-27",
+      "changes": []
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_bgn_tutup_permanen_dapur_sppg_ca64",
+      "angle": "BGN mengubah aturan kemitraan MBG dan menyiapkan rating dapur dari kepala sekolah.",
+      "kicker": "Kesehatan",
+      "title": "BGN Ubah Aturan Kemitraan MBG, Siapkan Rating Dapur oleh Sekolah",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BGN membuka pendaftaran mitra secara perseorangan dan direncanakan memberi kepala sekolah ruang menilai dapur lewat rating pada pertengahan Januari.",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Kepala BGN Sudaryono mengubah aturan kemitraan dapur SPPG dengan membuka jalur pendaftaran perseorangan; pengelola tidak harus bergantung pada yayasan. Menurutnya, pendaftaran Polri yang dulu lewat Yayasan Polri kini langsung ke pribadi-pribadi. Yayasan maupun perseorangan tetap dapat mendaftar lewat Portal Mitra BGN. Bila dua pihak mengajukan dapur yang sama, BGN menilai siapa yang benar-benar membangun dan mengelola dapur. Dalam perselisihan dengan yayasan, BGN menyatakan membela pengelola dapur, bukan yayasan. Ia menyebut banyak pengelola berkonflik dengan yayasan, bahkan ada yang diancam. Namun, kapan aturan kemitraan baru ini mulai berlaku belum disebutkan.",
+        "Untuk pengawasan, Sudaryono meminta sekolah, guru, dan kepala sekolah terhubung langsung dengan BGN Pusat. BGN Pusat berwenang menegur dapur SPPG yang bermasalah. BGN sedang menyiapkan sistem agar, insyaallah, pada pertengahan Januari mendatang kepala sekolah dapat memberi bintang dan catatan atas layanan dapur; masukan itu akan menjadi bahan penelusuran dan investigasi. Skala bintang dan rincian penilaiannya belum dijelaskan. Selain itu, Sudaryono mengajak masyarakat ikut mengawasi MBG demi kualitas dan kebersihan makanan, tetapi saluran atau tata cara pengawasan publik belum dirinci."
+      ],
+      "explain": [
+        {
+          "q": "Mengapa partisipasi publik disebut penting dalam pengawasan MBG?",
+          "a": "Untuk memastikan kualitas dan kebersihan makanan.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8815990/kepala-bgn-ajak-publik-awasi-mbg-menunya-jelek-bagus-up-di-medsos"
+          }
+        },
+        {
+          "q": "Apa yang perlu diketahui tentang BGN Ubah Aturan Kemitraan MBG?",
+          "a": "Kepala BGN Sudaryono mengajak masyarakat awasi Program Makan Bergizi Gratis (MBG). Partisipasi publik penting untuk memastikan kualitas dan kebersihan makanan.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8815990/kepala-bgn-ajak-publik-awasi-mbg-menunya-jelek-bagus-up-di-medsos"
+          }
+        }
+      ],
+      "action": "Simak informasi resmi BGN tentang aturan kemitraan dan cara masyarakat ikut mengawasi MBG.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8815990/kepala-bgn-ajak-publik-awasi-mbg-menunya-jelek-bagus-up-di-medsos",
+          "published_at": "2026-12-27T20:51:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-27",
+      "previous_edition": "2026-12-27",
+      "changes": []
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_gunung_karangetang_erupsi_lagi_8b02",
+      "angle": "Karangetang erupsi lagi: kolom abu 800 meter, lava pijar 300–400 meter.",
+      "kicker": "Bencana",
+      "title": "Gunung Karangetang Erupsi, Abu 800 Meter dan Lava Pijar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Gunung Karangetang erupsi pada 27 Desember 2026 pukul 18.14 WITA dengan kolom abu sekitar 800 meter dan status Waspada.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Gunung Karangetang di Kabupaten Kepulauan Sitaro, Sulawesi Utara, kembali erupsi pada Minggu sore, 27 Desember 2026. Humas Balai Pemantauan Gunung Api dan Mitigasi Bencana Gerakan Tanah Sulawesi dan Maluku, Refly Aror, menyebut erupsi terjadi pukul 18.14 WITA. Kolom abu teramati mencapai sekitar 800 meter di atas puncak kawah, berwarna putih hingga kelabu dengan intensitas tebal dan condong ke arah barat daya. Erupsi terekam di seismogram dengan amplitudo maksimum 50 milimeter dan durasi sementara sekitar 1 menit 51 detik.",
+        "Selain kolom abu, erupsi melontarkan lava pijar setinggi sekitar 300–400 meter di sekitar puncak Kawah Utara. Refly menjelaskan, lontaran itu kemudian diikuti guguran lava pijar dari puncak kawah. Guguran lava mengalir ke arah barat hingga barat-barat daya sejauh sekitar 1.000 meter dan berpotensi mengarah ke Kali Hiung, Kali Sumpihi, Kali Kinali, Kali Pangi, serta Kali Kiawang. Laporan yang tersedia tidak merinci jumlah material yang berpindah maupun dampak langsung di sekitar aliran tersebut. Perlu dicatat, angka 800 meter merujuk pada tinggi kolom abu, sedangkan 300–400 meter adalah tinggi lontaran lava pijar, sehingga keduanya menggambarkan jenis material yang berbeda.",
+        "Pada saat laporan disampaikan, Gunung Karangetang berada pada status Level II atau Waspada. Otoritas menetapkan zona prakiraan bahaya dalam radius 1,5 kilometer dari puncak Kawah Dua atau Kawah Utara dan Kawah Utama atau Kawah Selatan. Ada pula perluasan sektoral sejauh 2,5 kilometer ke arah selatan dan barat daya. Masyarakat dan pengunjung maupun wisatawan diminta tidak mendekati kawasan gunung, tidak melakukan pendakian, dan tidak beraktivitas di dalam zona tersebut. Warga di sekitar bantaran sungai yang berhulu dari puncak gunung juga diminta meningkatkan kesiapsiagaan terhadap potensi lahar hujan dan banjir bandang yang dapat mengalir hingga pantai.",
+        "Mengenai wilayah terdampak abu, laporan menyebut kolom abu condong ke arah barat daya. Laporan tidak menyebut nama permukiman atau desa yang terdampak abu. Lontaran dan guguran lava juga mengarah ke barat, barat-barat daya, serta berpotensi menuju beberapa kali di sisi barat dan barat daya gunung. Sementara itu, tidak ada keterangan dalam laporan yang tersedia tentang warga yang mengungsi akibat erupsi ini. Apakah erupsi memaksa warga mengungsi belum dapat dipastikan dari bahan yang ada. Otoritas juga mengingatkan potensi guguran lava dan awan panas guguran sewaktu-waktu karena tumpukan material lava sebelumnya belum stabil dan mudah runtuh, terutama ke sektor selatan, tenggara, barat, dan barat daya."
+      ],
+      "explain": [
+        {
+          "q": "Apa nama lain Gunung Karangetang?",
+          "a": "Gunung Karangetang juga disebut Api Siau.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Gunung_Karangetang"
+          }
+        },
+        {
+          "q": "Di mana Gunung Karangetang terletak?",
+          "a": "Gunung ini berada di Pulau Siau, Kabupaten Kepulauan Siau Tagulandang Biaro, Sulawesi Utara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Gunung_Karangetang"
+          }
+        },
+        {
+          "q": "Apa ibu kota Sulawesi Utara?",
+          "a": "Ibu kota Sulawesi Utara adalah Kota Manado.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sulawesi_Utara"
+          }
+        }
+      ],
+      "action": "Jauhi zona bahaya Karangetang dan waspadai aliran lahar di sungai yang berhulu dari puncak gunung.",
+      "image": {
+        "url": "assets/f7194c58da.webp",
+        "credit": "kumparan.com",
+        "alt": "Gunung Karangetang Erupsi, Abu 800 Meter dan Lava Pijar"
+      },
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/gunung-karangetang-erupsi-lontarkan-lava-pijar-hingga-400-meter-28qhyw9Li0G",
+          "published_at": "2026-12-28T04:00:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
+          "published_at": "2026-12-27T23:00:36+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5939051/karangetang-kembali-erupsi-lontarkan-lava-pijar-ratusan-meter",
+          "published_at": "2026-12-27T22:13:51+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-28",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "Gunung Karangetang Erupsi, Lontarkan Lava Pijar hingga 400 Meter",
+          "url": "https://kumparan.com/kumparannews/gunung-karangetang-erupsi-lontarkan-lava-pijar-hingga-400-meter-28qhyw9Li0G",
+          "at": "2026-12-28T04:00:05+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
+          "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
+          "at": "2026-12-27T23:00:36+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Karangetang kembali erupsi lontarkan lava pijar ratusan meter",
+          "url": "https://www.antaranews.com/berita/5939051/karangetang-kembali-erupsi-lontarkan-lava-pijar-ratusan-meter",
+          "at": "2026-12-27T22:13:51+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_prabowo_puji_satgas_pkh_738e",
+      "angle": "Prabowo memuji Satgas PKH yang disebut menyelamatkan Rp 80,2 triliun uang negara.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Sebut Satgas PKH Selamatkan Rp 80,2 Triliun Uang Negara",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Presiden Prabowo Subianto menyatakan bangga atas capaian Satgas PKH yang diberitakan menyelamatkan Rp 80,2 triliun uang negara dan menguasai kembali 7,06 juta h",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto menyatakan bangga atas capaian Satgas PKH. Menurut pemberitaan detik.com, satuan tugas tersebut telah menyelamatkan Rp 80,2 triliun uang negara. Laporan yang sama menyebutkan bahwa Satgas PKH juga menguasai kembali 7,06 juta hektare kawasan hutan. Kedua angka itu dipaparkan sebagai capaian, tetapi bahan yang tersedia tidak memuat rincian kasus, lokasi, maupun nama pihak yang terlibat. Tidak dijelaskan pula kapan capaian itu disampaikan atau di hadapan siapa pengumuman dilakukan. Hingga kini belum ada keterangan tambahan yang menjelaskan bagaimana kedua angka tersebut dihitung.",
+        "Pertanyaan penting berikutnya adalah bagaimana Satgas PKH menemukan dan menyelamatkan dana tersebut. Bahan yang tersedia belum memuat penjelasan mengenai langkah penelusuran, penyelidikan, atau dasar hukum yang digunakan satuan tugas ini. Tidak ada pula keterangan tentang siapa yang memerintahkan pembentukan Satgas PKH atau kapan tugas itu dimulai. Pembaca yang ingin memahami cara kerjanya perlu menunggu keterangan resmi atau laporan lanjutan. Sampai informasi itu muncul, proses penyelamatan dana tersebut belum dapat diuraikan secara rinci. Bahan juga tidak menjelaskan apakah dana itu berasal dari satu perkara atau lebih, maupun lembaga mana yang terlibat dalam penanganannya.",
+        "Bahan yang sama juga belum merinci kasus apa saja yang ditangani Satgas PKH. Yang disebut hanya dua hasil akhir: penyelamatan Rp 80,2 triliun dan penguasaan kembali 7,06 juta hektare kawasan hutan. Tidak ada penjelasan tentang jenis perkara, sebaran wilayah, ataupun kronologi penanganannya. Mengenai tindak lanjut terhadap pihak yang terlibat, bahan belum menyebut adanya penetapan tersangka, sanksi, atau proses hukum lain. Bahan juga tidak memuat keterangan tentang pengembalian dana kepada negara atau penyerahan kembali kawasan hutan kepada pengelola yang berwenang. Dengan demikian, kedua hal itu masih menjadi informasi yang belum tersedia.",
+        "Sementara itu, dalam pemberitaan terpisah, Antara melaporkan bahwa Presiden Prabowo Subianto berdialog dengan sekitar 20 akademisi bidang ekonomi dari sejumlah perguruan tinggi. Pertemuan itu berlangsung di kediaman pribadi Presiden, Padepokan Garuda Yaksa, Hambalang, Kabupaten Bogor, Jawa Barat, pada Sabtu (26/12/2026). Wakil Presiden Andi Amran Sulaiman turut mendampingi Prabowo. Menurut Antara, dialog tersebut membahas kondisi dan tantangan perekonomian nasional. Pengamat politik Bawono Kumoro menilai langkah itu menunjukkan keterbukaan pemerintah dalam menerima saran dan masukan dari akademisi. Namun, bahan yang tersedia tidak menjelaskan apakah pertemuan itu berkaitan dengan capaian Satgas PKH."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Prabowo adalah politikus, pengusaha, dan pensiunan perwira militer Indonesia yang menjabat sebagai Presiden Indonesia kedelapan sejak tahun 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Prabowo sebelum menjadi presiden?",
+          "a": "Ia menjabat sebagai Menteri Pertahanan ke-26 pada 2019 hingga 2024 di bawah Presiden Joko Widodo.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Ikuti keterangan resmi soal rincian dan tindak lanjut Satgas PKH sebelum menilai dampaknya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8814527/pencapaian-satgas-pkh-selamatkan-duit-negara-rp-80-2-t-hingga-bikin-prabowo-bangga",
+          "published_at": "2026-12-27T10:00:54+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5939012/pengamat-apresiasi-presiden-prabowo-libatkan-akademisi-bahas-ekonomi",
+          "published_at": "2026-12-27T21:24:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-28",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "antaranews.com",
+          "title": "Pengamat apresiasi Presiden Prabowo libatkan akademisi bahas ekonomi",
+          "url": "https://www.antaranews.com/berita/5939012/pengamat-apresiasi-presiden-prabowo-libatkan-akademisi-bahas-ekonomi",
+          "at": "2026-12-27T21:24:32+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Pencapaian Satgas PKH Selamatkan Duit Negara Rp 80,2 T hingga Bikin Prabowo Bangga",
+          "url": "https://news.detik.com/berita/d-8814527/pencapaian-satgas-pkh-selamatkan-duit-negara-rp-80-2-t-hingga-bikin-prabowo-bangga",
+          "at": "2026-12-27T10:00:54+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_usulan_koruptor_cukup_didenda_9534",
+      "angle": "Klarifikasi Waka KPK Johanis Tanak soal usulan koruptor cukup didenda berlipat.",
+      "kicker": "Nasional",
+      "title": "Waka KPK Klarifikasi Usulan Koruptor Cukup Denda Berlipat",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Wakil Ketua KPK Johanis Tanak mengklarifikasi bahwa usulannya mewajibkan koruptor mengembalikan uang negara dua hingga tiga kali lipat tanpa hukuman penjara bil",
+        "status": "sebagian",
+        "confidence": 0.55,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "one_tier2",
+          "primary": 0,
+          "tier2": 1,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Wakil Ketua KPK Johanis Tanak mengklarifikasi usulannya agar koruptor cukup membayar denda berlipat tanpa hukuman penjara. Menurut Tanak, maksudnya pelaku korupsi wajib mengembalikan uang negara dua hingga tiga kali lipat: jika mengambil Rp 10 miliar, ia harus mengembalikan Rp 20 miliar atau Rp 30 miliar. Ia menyebut pendekatan itu bagian dari restorative justice yang fokus pada pemulihan kerugian, merujuk Pasal 603 dan 604 KUHP baru, serta mencontohkan bank yang menagih pokok, bunga, dan denda. Jika pelaku menolak membayar, Tanak mengatakan ia tetap harus dipenjara dan mengganti kerugian negara. Ia menegaskan pernyataan itu disampaikan dalam konteks wacana memperbaiki UU Tipikor.",
+        "Usulan itu menuai penolakan. Koordinator Divisi Hukum dan Investigasi ICW Wana Alamsyah menilai usulan Tanak berbahaya karena mereduksi korupsi menjadi persoalan kerugian negara dan diskriminatif terhadap pelaku yang tidak mampu membayar. ICW menilai denda berlipat layak dipertimbangkan, tetapi bukan pengganti pidana penjara. Ketua Pimpinan Pusat Muhammadiyah Anwar Abbas mengecam usulan itu dan menilai denda berlipat tidak memberi efek jera karena koruptor bisa memakai uangnya untuk menghindari penjara. Sementara itu, satu tanggapan yang dikutip detik.com menyebut gagasan tersebut 'sesat' dan mengubah peran KPK dari penegak hukum menjadi penagih utang."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK?",
+          "a": "Komisi Pemberantasan Korupsi, lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Siapa yang berwenang membuat aturan seperti UU Tipikor?",
+          "a": "Keputusan pemerintah atau DPR yang mengikat warga, dari undang-undang sampai peraturan menteri; dampaknya biasanya terasa setelah aturan turunan terbit.",
+          "source": {
+            "outlet": "DPR RI",
+            "url": "https://www.dpr.go.id/"
+          }
+        }
+      ],
+      "action": "Baca klarifikasi Waka KPK dan tanggapan ICW sebelum menilai usulan denda berlipat.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8815129/johanis-tanak-klarifikasi-soal-usulan-koruptor-cukup-didenda-berlipat",
+          "published_at": "2026-12-27T06:05:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-28",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_28",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah: Audio AI Komnas HAM, Video Banjir Aceh, Makar",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Pada 28 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar dan menyatakan ketiganya salah. Klaim pertama, potongan audio yang disajikan sebagai pernyataan Ketua Komnas HAM dengan judul 'Ikhlaskan Saja Kalau Kena Begal', dinyatakan salah karena audio dalam konten tersebut merupakan hasil rekayasa AI dengan tingkat probabilitas mencapai 97,3%. Klaim kedua, video yang disebut sebagai 'Banjir di Aceh Utara pada Desember 2026', juga salah karena video itu merekam insiden banjir bandang di Kecamatan Baktiya, Aceh Utara, pada Jumat (28/11/2025). Klaim ketiga, 'PM Singapura Tertangkap Basah Danai Makar Listyo Sigit', dinyatakan salah sebab Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit.",
+        "Dari tiga klaim tersebut, terlihat dua bahan yang tidak sesuai dengan cara penyajiannya. Audio yang diklaim sebagai pernyataan Ketua Komnas HAM merupakan hasil rekayasa AI, sedangkan video banjir yang diberi tanggal Desember 2026 sebenarnya merekam peristiwa pada November 2025. Sementara itu, klaim mengenai PM Singapura tidak memiliki dasar pada keterangan Polri, yang tidak pernah menyebut adanya pembiayaan dugaan makar Listyo Sigit.",
+        "Pembaca sebaiknya tidak langsung mempercayai atau menyebarkan konten semacam ini. Periksa terlebih dahulu sumber resmi dan keterangan lembaga terkait, serta lihat hasil pemeriksaan TurnBackHoax sebelum mengambil kesimpulan."
+      ],
+      "action": "Periksa sumber resmi dan jangan sebarkan ketiga konten tersebut sebelum memastikan kebenarannya.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-28",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Ketua Komnas HAM: \"Ikhlaskan Saja Kalau Kena Begal\"",
+          "verdict": "salah",
+          "reason": "Audio dalam konten yang beredar adalah hasil rekayasa AI dengan tingkat probabilitas mencapai 97,3%.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37822-salah-ketua-komnas-ham-ikhlaskan-saja-kalau-kena-begal"
+        },
+        {
+          "claim": "Video “Banjir di Aceh Utara pada Desember 2026”",
+          "verdict": "salah",
+          "reason": "Video tersebut merekam insiden banjir bandang di Kecamatan Baktiya, Aceh Utara pada Jumat (28/11/2025).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37806-salah-video-banjir-di-aceh-utara-pada-desember-2026"
+        },
+        {
+          "claim": "PM Singapura Tertangkap Basah Danai Makar Listyo Sigit",
+          "verdict": "salah",
+          "reason": "Polri tidak pernah menyebut Perdana Menteri Singapura membiayai dugaan makar Listyo Sigit.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37786-salah-pm-singapura-tertangkap-basah-danai-makar-listyo-sigit"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim memakai bahan yang tidak sesuai penyajiannya: audio hasil rekayasa AI dan video peristiwa November 2025 yang diberi tanggal Desember 2026."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_mui_nyatakan_ldii_sesat_d669",
+      "angle": "MUI menyatakan ajaran LDII sesat dan memicu perdebatan sejarah serta legitimasinya.",
+      "kicker": "Satu hal baik",
+      "title": "MUI Sebut Ajaran LDII Menyesatkan, Berlakukan Fatwa 1978",
+      "status": "sebagian",
+      "truth": {
+        "claim": "MUI menyatakan ajaran dan praktik keagamaan LDII sesat serta memberlakukan Fatwa MUI 1978 tentang Islam Jamaah.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-28T05:45:59+07:00"
+      },
+      "body": [
+        "Majelis Ulama Indonesia (MUI) menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) menyesatkan serta menyimpang dari ajaran dasar Islam. Penetapan itu tertuang dalam Surat Keputusan Dewan Pimpinan MUI Nomor Kep-127/DP-MUI/XI/2026 yang ditetapkan di Jakarta pada 17 November 2026, lalu diumumkan pada 26 Desember. MUI juga memberlakukan Fatwa MUI Tahun 1978 tentang Islam Jamaah kepada LDII karena menilai arah gerakan organisasi itu tidak beranjak dari akarnya. LDII sendiri menyebut dirinya organisasi kemasyarakatan yang resmi dan legal.",
+        "Keputusan itu menutup proses panjang sejak 2006. Saat itu Komisi Fatwa MUI menerima klarifikasi penerapan paradigma baru dari pimpinan pusat LDII melalui Keputusan Nomor 03/Kep/KF-MUI/IX/2006: LDII menyatakan telah meninggalkan sistem keamiran, tidak menganggap umat di luar kelompoknya kafir atau najis, dan bersedia mengikuti landasan pemikiran keagamaan MUI. Namun laporan daerah pada Rakornas II 2016 serta kajian 2017 dan 2019 menilai komitmen itu belum berjalan sesuai janji. Tim penelitian MUI pada 2019 mencatat masih ada pandangan yang menganggap kelompok di luar LDII kafir dan upaya menghindari imam shalat dari luar kelompok.",
+        "Upaya tabayun ditempuh lewat Tim Ruju' ila al-Haq berdasarkan SK Kep-591/DP-MUI/III/2021. Dalam proses itu pimpinan DPP LDII sempat meneken empat komitmen, termasuk tidak mengakui Abdul Azis sebagai Amir atau Imam Jamaah dan siap menerima konsekuensi bila paradigma baru tidak dijalankan dengan jujur. Kendati demikian, laporan pembinaan tetap mencatat penolakan imam dan khatib Jumat dari luar LDII, penolakan pertemuan dengan pihak yang disebut amir LDII, hingga temuan pembaiatan jamaah. Evaluasi berlanjut melalui Tim Tindak Lanjut berdasarkan SK Kep-51/DP-MUI/V/2026, yang membahas laporan eksekutif September dan Oktober 2026 sebelum dibawa ke rapat pimpinan 17 November 2026.",
+        "SK itu memuat lima rekomendasi yang memperluas penanganan ke ranah aparat dan organisasi kemasyarakatan. MUI meminta Kejaksaan Agung melalui Bakorpakem menindaklanjuti keputusan tersebut dan mendorong Polri mengambil langkah sesuai ketentuan hukum yang berlaku. MUI juga mengingatkan ormas Islam agar menjaga struktur mereka dari penyusupan pengikut LDII, mengajak ulama, zuama, dan cendekiawan Muslim membentengi umat, serta mengimbau masyarakat mewaspadai ajaran yang dinilai menyimpang dan melaporkannya kepada pihak berwenang. Sementara itu, dikutip dari ldii.or.id, LDII mengklaim sebagai ormas resmi dan legal berdasarkan UU Nomor 8 Tahun 1985.",
+        "LDII didirikan pada 3 Januari 1972 di Surabaya dengan nama Yayasan Karyawan Islam (YAKARI). Pada musyawarah besar 1981, nama itu diganti menjadi Lembaga Karyawan Islam (LEMKARI), lalu pada musyawarah besar 1990 diubah menjadi Lembaga Dakwah Islam Indonesia (LDII) atas arahan Menteri Dalam Negeri Rudini saat itu. Organisasi ini memiliki AD/ART, program kerja, dan pengurus dari pusat hingga desa, serta tercatat di Bakesbang dan Linmas. Yang belum jelas hingga berita ini ditulis adalah tanggapan resmi LDII atas keputusan MUI dan bentuk konkret tindak lanjut dari Kejaksaan Agung maupun Polri."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu fatwa MUI?",
+          "a": "Ketetapan keagamaan yang dikeluarkan Majelis Ulama Indonesia; fatwa mengikat secara moral bagi umat Islam.",
+          "source": {
+            "outlet": "MUI",
+            "url": "https://mui.or.id/"
+          }
+        },
+        {
+          "q": "Apakah fatwa MUI otomatis menjadi hukum negara?",
+          "a": "Tidak. Fatwa bukan hukum negara dan tidak otomatis menjadi peraturan, meski mengikat secara moral.",
+          "source": {
+            "outlet": "MUI",
+            "url": "https://mui.or.id/"
+          }
+        }
+      ],
+      "action": "Baca keputusan MUI dan pernyataan LDII untuk membandingkan dasar penilaian serta status hukum organisasi.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/duduk-perkara-keputusan-mui-yang-menyatakan-ajaran-ldii-sesat-ie9H",
+          "published_at": "2026-12-27T20:50:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261227131948-20-1443328/mui-nyatakan-ldii-sesat",
+          "published_at": "2026-12-27T13:24:12+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-28T05:45:59+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-28",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Duduk Perkara Keputusan MUI yang Menyatakan Ajaran LDII Sesat",
+          "url": "https://tirto.id/duduk-perkara-keputusan-mui-yang-menyatakan-ajaran-ldii-sesat-ie9H",
+          "at": "2026-12-27T20:50:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "MUI Nyatakan LDII Sesat",
+          "url": "https://www.cnnindonesia.com/nasional/20261227131948-20-1443328/mui-nyatakan-ldii-sesat",
+          "at": "2026-12-27T13:24:12+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
