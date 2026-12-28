@@ -1,0 +1,920 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-29",
+  "scope": "nasional",
+  "published_at": "2026-12-29T05:46:17+07:00",
+  "coverage": {
+    "from": "2026-12-28T05:46:17+07:00",
+    "to": "2026-12-29T05:46:17+07:00"
+  },
+  "generated_at": "2026-12-29T05:46:17+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 33,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 8,
+  "truncated_reason": null,
+  "cards": [
+    {
+      "id": "c1",
+      "type": "deep_dive",
+      "topic_id": "t_serangan_as_ke_kuba_f750",
+      "angle": "Serangan AS ke Kuba menyasar fasilitas militer Havana, memicu kecaman internasional.",
+      "kicker": "Nasional",
+      "title": "Trump Klaim Serangan Presisi AS Hancurkan Fasilitas Militer Havana",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Trump mengklaim militer AS telah menghancurkan fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Presiden Amerika Serikat Donald Trump mengumumkan bahwa militer AS telah melancarkan serangan presisi ke Kuba pada Senin (28/12/2026). Dalam pernyataan resmi yang dibagikan di Truth Social, Trump mengatakan serangan itu diarahkan untuk melumpuhkan program drone dan rudal ofensif Kuba. Ia mengklaim fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana telah dihancurkan. Pengumuman itu muncul setelah Washington berulang kali melontarkan ancaman terhadap kepemimpinan komunis Kuba. Sejumlah media internasional, termasuk Reuters dan AFP, melaporkan hal serupa dengan mengutip pernyataan Trump. Hingga berita diturunkan, belum ada pernyataan resmi dari pemerintah Kuba.",
+        "Menurut Trump, serangan dilakukan atas arahannya dan melibatkan militer AS serta Komando Selatan AS. Ia menyebut lokasi yang dibom adalah tempat rezim Kuba membangun, merakit, dan menguji berbagai drone serang yang dapat beroperasi di air maupun di udara. Trump menilai persenjataan itu berpotensi mengancam Amerika Serikat, kapal-kapal mereka, jalur pelayaran, hingga pesawat. Ia juga menyatakan senjata tersebut hanya sebagian dari persenjataan kuat yang sedang dikembangkan Kuba. Pernyataan itu dapat dibaca sebagai dasar pembenaran militer yang disampaikan Trump, meskipun bahan yang ada belum memuat bukti independen mengenai skala program senjata yang dimaksud.",
+        "Namun, laporan mengenai waktu dan bentuk serangan tidak seragam. Reuters yang mengutip laporan CBS di X menyebut serangan udara AS terhadap Kuba dimulai pukul 2 pagi. Sementara itu, Trump kepada Fox News mengatakan jet tempur AS menjatuhkan 32 bom berpemandu presisi ke Kuba dalam serangan yang dilancarkan semalam. Perbedaan antara versi pukul 2 pagi dan serangan semalam, serta rincian jumlah bom, belum dijelaskan oleh sumber resmi. Bahan yang tersedia belum memuat klarifikasi yang menyatukan versi-versi tersebut, atau penjelasan apakah 32 bom itu bagian dari gelombang serangan yang sama.",
+        "Trump mengklaim serangan telah sepenuhnya berhasil dan seluruh senjata ofensif Kuba telah dilenyapkan. Ia memperingatkan bahwa jika Kuba melakukan tindakan ofensif terhadap AS, serangan yang jauh lebih kuat dan keras akan dilancarkan. Menurutnya, Kuba tidak bisa terus membangun dan menimbun persenjataan canggih tanpa menghadapi pembalasan atau konsekuensi. Ia juga mengatakan AS telah bersiap penuh dan siap bertindak. Pernyataan ini merupakan klaim sepihak; bahan yang tersedia belum memuat verifikasi independen atas tingkat kerusakan, jumlah senjata yang dihancurkan, atau apakah program yang disebut benar-benar terdampak.",
+        "Secara spesifik, target yang disebut Trump adalah fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana, Kuba. Reuters dan AFP menyebut serangan presisi itu menghancurkan fasilitas militer di ibu kota. Sejumlah laporan menyebut sasaran mencakup rudal dan pesawat nirawak ofensif. Namun, bahan tidak merinci bagian mana dari fasilitas yang terkena, apakah galangan kapal sipil turut terdampak, atau sejauh mana kerusakan yang terjadi. Detail mengenai nama pangkalan, jumlah sasaran, dan hasil penilaian kerusakan belum jelas. Keterangan yang ada masih bersumber dari pengumuman Trump dan laporan yang mengutipnya.",
+        "Ketegangan AS-Kuba bukan hal baru. Kuba telah menghadapi sanksi ekonomi dari Washington selama puluhan tahun. Pemerintahan Trump berulang kali menyebut pemerintah Kuba tidak kompeten dan korup serta menyerukan agar kepemimpinannya digulingkan. Washington juga beberapa kali melontarkan ancaman intervensi militer. Di sisi lain, Kuba membantah menjadi ancaman bagi Amerika Serikat. Sebelum serangan ini, Trump berulang kali melontarkan ancaman terhadap kepemimpinan komunis Kuba. Latar belakang tersebut dapat dibaca sebagai konteks yang membuat eskalasi militer ini lebih mudah dipahami, meski bahan tidak memuat penjelasan resmi mengenai alasan pasti pemilihan waktu serangan.",
+        "Respons resmi pemerintah Kuba atas serangan ini belum tersedia dalam bahan yang ada. Saat berita pertama diturunkan, belum ada pernyataan dari pemerintah Kuba. Yang tercatat adalah posisi Kuba sebelumnya yang membantah negaranya menjadi ancaman bagi Amerika Serikat. Hingga laporan terbaru, belum ada konfirmasi mengenai apakah Kuba akan menggelar tindakan balasan, meminta bantuan internasional, atau menyampaikan pernyataan resmi. Bahan juga tidak memuat keterangan dari pejabat Kuba yang bisa mengonfirmasi atau membantah klaim Trump. Dengan demikian, detail respons Havana masih ditunggu dan belum dapat dipastikan.",
+        "Bagaimana dampak serangan bagi keselamatan warga juga belum jelas. Bahan yang tersedia tidak memuat informasi tentang korban jiwa, korban luka, kerusakan permukiman, atau dampak bagi penduduk sipil di Havana dan sekitarnya. Trump menyebut serangan itu presisi dan menyatakan seluruh senjata ofensif telah dihancurkan, tetapi klaim tersebut belum diverifikasi secara independen. Sejumlah laporan menyebut kekhawatiran akan potensi konflik, namun tidak memberi angka korban atau data kerusakan. Tanpa laporan korban dalam bahan, penilaian mengenai risiko keselamatan warga tidak dapat dibuat berdasarkan informasi yang tersedia.",
+        "Serangan itu memicu kecaman dari sejumlah pihak. Iran mengutuk tindakan Amerika Serikat dan menyebutnya sebagai agresi militer. China mengutuk keras serangan terhadap Kuba dan mendesak AS segera menghentikan operasi militernya. Laporan lain menyebut kecaman juga datang dari Kongres AS, Rusia, Iran, Cina, hingga Spanyol. Namun, bahan belum memuat rincian isi pernyataan dari Rusia dan Spanyol, atau bentuk respons resmi dari pemerintah-pemerintah tersebut. Sejauh yang tercatat, kecaman tersebar melalui pernyataan resmi dan pemberitaan media; bahan tidak menjelaskan apakah ada langkah diplomatik lanjutan setelahnya.",
+        "Kecaman juga datang dari dalam negeri Amerika Serikat. Laporan menyebut Kongres AS turut mengecam serangan presisi tersebut. Bahan tidak menyebut nama anggota Kongres, partai mereka, atau kutipan pernyataan yang mereka sampaikan. Bahan juga tidak menjelaskan apakah kecaman itu disampaikan melalui pernyataan resmi, surat terbuka, atau forum lain. Selain itu, tidak ada rincian mengenai tuntutan politik atau langkah yang diambil para anggota Kongres setelah serangan. Yang tersedia hanyalah keterangan umum bahwa Kongres AS termasuk pihak yang mengkritik operasi militer tersebut.",
+        "Reuters melaporkan bahwa potensi konflik di Kuba telah memicu kekhawatiran di kalangan politisi dari berbagai spektrum di AS maupun kawasan Amerika Latin. Kekhawatiran itu muncul di tengah perang yang sedang berlangsung dengan Iran. Bahan juga menyebut ketegangan antara Washington dan Havana meningkat setelah pengumuman serangan. Belum ada informasi dalam bahan mengenai apakah kekhawatiran tersebut sudah berubah menjadi langkah diplomatik konkret atau sidang darurat di forum internasional. Selain itu, bahan tidak memuat pernyataan dari organisasi regional maupun PBB terkait serangan ini.",
+        "Bahan juga menyinggung konteks perang yang sedang berlangsung dengan Iran. Reuters melaporkan bahwa potensi konflik di Kuba muncul di tengah perang tersebut. Salah satu laporan menyebut bahwa pelemahan ini terjadi setelah upaya pemerintah AS untuk membuka pembicaraan langsung dengan Iran. Namun, bahan tidak menjelaskan secara rinci kaitan antara upaya pembicaraan itu dan keputusan menyerang Kuba. Dengan demikian, hubungan sebab-akibat antara kedua peristiwa tersebut belum dapat dipastikan dari informasi yang tersedia. Yang jelas, laporan-laporan tersebut menempatkan serangan ke Kuba dalam situasi keamanan regional yang lebih luas.",
+        "Dalam pernyataannya, Trump menggambarkan Kuba sebagai kediktatoran brutal yang tidak boleh terus berkuasa. Ia mengatakan AS siap, bersedia, dan mampu membantu Kuba menjadi negara yang bebas, bahagia, dan sukses. Trump juga menyinggung rakyat Kuba yang menurutnya telah menderita selama 68 tahun sejak 1 Januari 1959. Ia menilai para pejabat Kuba seharusnya berfokus membantu rakyat mereka alih-alih membeli senjata. Pernyataan itu dapat dibaca sebagai bagian dari pembenaran politik yang disampaikan Trump atas serangan. Bahan tidak memuat tanggapan langsung dari pemerintah Kuba atas pernyataan tersebut.",
+        "Hingga laporan terbaru, belum ada keterangan independen yang mengonfirmasi kerusakan fasilitas militer di Pelabuhan Havana. Bahan juga tidak memuat pernyataan dari Pentagon, saksi mata, atau organisasi internasional yang memverifikasi klaim Trump. Sejumlah laporan hanya mengutip pernyataan Trump di media sosial dan kepada Fox News, serta laporan Reuters dan AFP. Dengan demikian, gambaran lengkap mengenai sasaran yang benar-benar terkena dan dampaknya masih terbatas pada klaim yang beredar. Pembaca perlu membedakan antara pernyataan pejabat Amerika Serikat, laporan media yang mengutipnya, dan fakta lapangan yang sudah diverifikasi.",
+        "Secara ringkas, kronologi yang dapat disusun dari bahan adalah sebagai berikut: Trump mengumumkan serangan presisi ke Kuba pada Senin, menyebut target fasilitas militer dan galangan kapal di Pelabuhan Havana, lalu mengklaim program drone dan rudal ofensif telah dihancurkan. Laporan Reuters dan CBS menyebut serangan dimulai pukul 2 pagi, sementara Trump kepada Fox News menyebut 32 bom presisi dijatuhkan dalam serangan semalam. Sejumlah negara mengutuk, sementara pemerintah Kuba belum mengeluarkan pernyataan resmi. Hingga laporan terakhir, belum ada data korban atau verifikasi independen.",
+        "Yang perlu dicermati berikutnya adalah pernyataan resmi Havana, kemungkinan langkah balasan, serta perkembangan di forum internasional. Bahan yang ada belum mengonfirmasi adanya korban sipil, kerusakan permukiman, atau respons militer Kuba. Publik juga belum mendapat penjelasan terpadu mengenai perbedaan waktu serangan dan jumlah bom yang disebut Trump. Sampai informasi yang lebih lengkap tersedia, pembaca sebaiknya membedakan antara klaim pejabat AS dan fakta yang sudah terverifikasi. Perkembangan situasi ini kemungkinan akan bergantung pada respons Kuba dan reaksi negara-negara lain."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Kuba dan di mana letaknya?",
+          "a": "Kuba adalah negara berbentuk pulau di Laut Karibia utara, Teluk Meksiko, dan Samudra Atlantik, terletak di selatan Florida, Amerika Serikat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kuba"
+          }
+        },
+        {
+          "q": "Siapa Donald Trump?",
+          "a": "Donald Trump adalah politikus Amerika Serikat yang menjabat Presiden AS ke-45 pada 2017–2021 dan ke-47 sejak 2025.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Donald_Trump"
+          }
+        },
+        {
+          "q": "Apa itu Amerika Serikat?",
+          "a": "Amerika Serikat adalah negara republik konstitusional federal yang terdiri dari 50 negara bagian dan satu distrik federal di Amerika Utara.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Amerika_Serikat"
+          }
+        }
+      ],
+      "action": "Pantau pernyataan resmi pemerintah Kuba dan perkembangan diplomatik setelah serangan AS ke Kuba.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "sindonews.com",
+          "url": "https://international.sindonews.com/read/1788047/42/as-jatuhkan-32-bom-berpemandu-presisi-di-kuba-1798459971",
+          "published_at": "2026-12-28T19:37:44+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261228143335-4-797757/breaking-perang-baru-pecah-amerika-bombardir-havana-kuba",
+          "published_at": "2026-12-28T14:39:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/harga-minyak-dunia-turun-di-tengah-sinyal-diplomasi-as-iran-ie9Z",
+          "published_at": "2026-12-28T10:50:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-29",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "dek": "Trump mengumumkan serangan presisi AS ke fasilitas militer di Havana, tetapi dampak bagi warga dan pernyataan resmi Kuba belum jelas.",
+      "optional": true,
+      "read_min": 7,
+      "stats": [
+        {
+          "value": "2",
+          "label": "halaman"
+        },
+        {
+          "value": "3",
+          "label": "media"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "AS Jatuhkan 32 Bom Berpemandu Presisi di Kuba",
+          "url": "https://international.sindonews.com/read/1788047/42/as-jatuhkan-32-bom-berpemandu-presisi-di-kuba-1798459971",
+          "at": "2026-12-28T19:37:44+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnbcindonesia.com",
+          "title": "Breaking: Perang Baru Pecah, Amerika Bombardir Havana Kuba",
+          "url": "https://www.cnbcindonesia.com/news/20261228143335-4-797757/breaking-perang-baru-pecah-amerika-bombardir-havana-kuba",
+          "at": "2026-12-28T14:39:00+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Harga Minyak Dunia Turun di Tengah Sinyal Diplomasi AS-Iran",
+          "url": "https://tirto.id/harga-minyak-dunia-turun-di-tengah-sinyal-diplomasi-as-iran-ie9Z",
+          "at": "2026-12-28T10:50:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_prabowo_dan_program_mbg_e017",
+      "angle": "Prabowo soroti 50 persen anak tak sarapan, MBG, dan 'mafia' di acara RSUP Jayapura",
+      "kicker": "Nasional",
+      "title": "Prabowo Soroti MBG, Anak Tak Sarapan, dan 'Mafia' di Jayapura",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut sekitar 50 persen anak berangkat sekolah tanpa makan dan mengklaim keracunan MBG berkurang setelah Suyudi Ario Seto menjadi Kapolri.",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto memakai peresmian Rumah Sakit Umum Pusat Jayapura, Papua, Senin (28/12), untuk menyoroti beberapa persoalan sekaligus. Dalam pidato yang diberitakan sejumlah media, ia berbicara tentang Program Makan Bergizi Gratis (MBG), kebiasaan anak berangkat sekolah tanpa sarapan, penurunan kasus keracunan, lalu berlanjut ke soal 'mafia pelanggar hukum'. Pernyataan tentang mafia itu muncul dalam konteks gangguan terhadap perekonomian, bukan penjelasan tentang pelaksanaan MBG. Sejumlah klaim disampaikan tanpa angka rinci, data pembanding, atau metodologi yang dijelaskan kepada publik. Laporan ini memisahkan apa yang benar-benar dikatakan Prabowo, apa yang disampaikan Kepala Badan Gizi Nasional, dan bagian yang masih belum jelas.",
+        "Menurut Prabowo, sekitar 50 persen anak-anak di Indonesia berangkat ke sekolah dalam keadaan tidak makan. Ia menyebut angka itu berasal dari pengalaman dan penghitungan yang dilakukan 'di mana-mana', termasuk Jakarta. 'Pengalaman kita yang kita hitung di mana-mana masih kurang lebih 50 persen anak-anak kalau ditanya, di seluruh Indonesia, di Jakarta termasuk, 50 persen kalau ditanya, banyak yang berangkat ke sekolah tidak makan,' kata Prabowo di RSUP Jayapura. Kutipan itu disampaikan ketika ia membicarakan penerima manfaat MBG. Ia tidak menyebut survei resmi, jumlah sampel, atau periode pengumpulan data dalam kutipan yang tersedia. Bahan juga tidak memuat penjelasan dari lembaga lain yang memverifikasi angka tersebut.",
+        "Tanpa metodologi yang diuraikan, angka 50 persen itu belum dapat diperlakukan sebagai statistik resmi dalam bahan ini. Pernyataan Prabowo dapat dibaca sebagai upaya menegaskan perlunya program makanan sekolah. Ia menyinggung anak-anak yang berangkat tanpa sarapan untuk menegaskan bahwa MBG menyasar kelompok yang membutuhkan. Namun bahan tidak menjelaskan apakah angka tersebut berlaku untuk seluruh jenjang pendidikan, hanya sekolah tertentu, atau wilayah tertentu. Perbedaan antara 'tidak sarapan' dan 'tidak makan' juga tidak dijelaskan. Pembaca perlu menunggu data BGN atau lembaga resmi lain untuk mengetahui cakupan dan cara penghitungannya.",
+        "Prabowo juga mengatakan murid dari keluarga mampu tidak perlu menerima MBG. Ia memakai istilah 'anak-anak papan atas' dan menegaskan program itu ditujukan bagi golongan masyarakat yang membutuhkan. 'Kalau istilahnya anak-anak papan atas, ya enggak usah [menerima MBG],' ujarnya. Pernyataan ini menimbulkan pertanyaan tentang siapa yang dimaksud golongan mampu dan bagaimana petugas menentukan penerima manfaat. Bahan tidak memuat kriteria pendataan, mekanisme verifikasi, atau kemungkinan sengketa di lapangan. Tidak ada pula penjelasan apakah pernyataan Prabowo itu mengubah kebijakan penerima manfaat yang sudah berjalan atau hanya penegasan prinsip. Rincian mengenai hal ini belum diumumkan dalam bahan.",
+        "Di sisi pelaksana, Kepala Badan Gizi Nasional (BGN) Sudaryono, yang dikenal sebagai Mas Dar, mengatakan Program MBG saat ini menyalurkan sekitar 60 juta porsi makanan setiap hari di seluruh Indonesia. Angka itu ia sampaikan saat menghadiri perayaan Natal di Banyuwangi, Jumat (25/12), beberapa hari sebelum pernyataan Prabowo di Jayapura. Sudaryono meminta doa, dukungan, dan keterlibatan publik yang luas. Menurutnya, keterlibatan masyarakat diperlukan untuk mengawasi kualitas makanan, pelayanan kepada penerima manfaat, serta kebersihan dapur Satuan Pelayanan Pemenuhan Gizi (SPPG). Ia menilai ketiga aspek itu penting dan perlu mendapat perhatian bersama, bukan hanya kerja pemerintah.",
+        "Langkah perbaikan yang diuraikan dalam bahan sejauh ini bertumpu pada pengawasan publik. Sudaryono meminta warga melaporkan lewat media sosial jika menemukan menu MBG yang dinilai jelek, dapur yang kotor, atau pelayanan yang tidak sesuai standar. Ia juga meminta warga mengunggah pengalaman positif, misalnya menu bagus, pelayanan baik, dan dapur bersih, agar BGN dapat memberi apresiasi. 'Manakala di tempat Bapak-Ibu ada MBG yang tidak sesuai... diup di medsos. Tidak ada masalah,' katanya. Ia berjanji BGN akan mengevaluasi dan memperbaiki pelaksanaan, meski mengakui tidak semua masalah dapat diselesaikan langsung. Bahan tidak merinci langkah perbaikan lain di luar ajakan pengawasan publik tersebut.",
+        "Prabowo juga menyinggung kasus keracunan pada MBG. Ia mengklaim insiden itu sudah sangat berkurang sejak Jenderal Suyudi Ario Seto menjabat sebagai Kapolri. 'Alhamdulillah. Katanya yang keracunan-keracunan sudah sangat berkurang, ya. Terima kasih, Pak Suyudi ya. Setelah Pak Suyudi jadi Kapolri langsung berkurang keracunan itu. Saya enggak tahu kenapa itu,' ucap dia. Pemberitaan lain menyebut Prabowo mengklaim kasus keracunan MBG sudah banyak berkurang. Namun bahan tidak memuat jumlah kasus sebelum dan sesudah pergantian Kapolri, lokasi kejadian, atau data pembanding. Pernyataan itu juga tidak disertai penjelasan mengapa ia mengaitkan penurunan dengan pergantian Kapolri.",
+        "Untuk memahami rujukan tersebut, bahan menyebut Suyudi Ario Seto menggantikan Listyo Sigit Prabowo di kursi Kapolri pada 1 Oktober 2026. Beberapa waktu setelah pergantian itu, Listyo ditetapkan sebagai tersangka dalam kasus dugaan penyadapan ilegal dan makar. Bahan tidak menjelaskan apakah perkara tersebut memiliki hubungan dengan penanganan kasus keracunan MBG. Prabowo sendiri tidak menguraikan mekanisme sebab-akibat antara pergantian Kapolri dan penurunan keracunan; ia justru mengatakan tidak tahu mengapa hal itu terjadi. Dengan begitu, klaim penurunan keracunan masih berdiri sebagai pernyataan presiden yang belum dilengkapi data terbuka dalam bahan.",
+        "Pada acara yang sama, Prabowo memperingatkan adanya pihak yang kerap mengganggu ekonomi Indonesia. Ia menyebut mereka 'mafia pelanggar hukum'. Menurut Prabowo, mereka seolah-olah pengusaha yang baik, tetapi melakukan penipuan, membuat laporan palsu, serta tidak membayar pajak, cukai, dan royalti sebagaimana mestinya. Ia menilai mereka mengambil uang rakyat yang seharusnya dapat digunakan untuk memperbaiki gaji guru, gaji aparatur sipil negara, rumah sakit, dan sekolah. Prabowo juga menyebut kondisi ekonomi Indonesia cukup baik, tetapi kekayaan negara membuatnya selalu akan diganggu. Ia menegaskan gangguan itu akan dihentikan dan mengklaim upaya tersebut sudah mulai berjalan.",
+        "Perlu ditegaskan bahwa bahan yang tersedia tidak menyebut nama orang, perusahaan, atau kelompok tertentu yang disebut Prabowo sebagai mafia. Ia hanya memakai kategori umum 'mafia pelanggar hukum'. Selain itu, pernyataan itu muncul ketika Prabowo berbicara tentang perekonomian, bukan ketika membahas penerima MBG atau kasus keracunan. Dengan begitu, jawaban atas siapa yang dimaksud dalam konteks MBG belum ada dalam bahan. Bahan juga belum memuat penjelasan resmi yang menghubungkan istilah tersebut dengan pelaksanaan program makanan sekolah. Pembaca sebaiknya tidak menyimpulkan adanya keterlibatan pihak tertentu dalam MBG hanya dari rangkaian berita pada hari yang sama.",
+        "Prabowo menegaskan kondisi ekonomi Indonesia kuat. Ia mencontohkan laporan Menteri Koordinator Hilirisasi dan Transisi Energi sekaligus Menteri ESDM Bahlil Lahadalia bahwa pendapatan negara bukan pajak, khususnya dari mineral dan batu bara, sudah mencapai Rp170 triliun. Menurut Prabowo, angka itu melampaui target Rp133 triliun. Ia juga menyebut ekspor mineral naik pesat di tengah dunia yang penuh ketidakpastian, dan investasi dinilainya luar biasa. Pada saat yang sama, ia mengaku tidak menutup mata bahwa ada pihak yang ingin mengkondisikan moril bangsa agar menurun dengan menggambarkan Indonesia gelap atau ekonominya buruk. Bahan tidak memuat data terperinci untuk sebagian klaim tersebut.",
+        "Dalam pemberitaan lain pada hari yang sama, Prabowo juga menyampaikan sejumlah pernyataan yang tidak berhubungan langsung dengan MBG. Ia meyakini utang Indonesia masih berada pada level aman. Ia juga menyatakan optimistis Indonesia dapat menjadi lumbung pangan dunia melalui pengembangan lahan sagu di Papua. Selain itu, Prabowo mengaku memiliki sejumlah rencana strategis yang akan dilaksanakan pada 2027. Ketiga pernyataan itu muncul sebagai judul terpisah dan tidak diuraikan lebih jauh dalam bahan yang tersedia. Dengan begitu, rincian kebijakan, angka, dan lokasi programnya belum dapat diketahui dari bahan ini.",
+        "Bahan yang tersedia belum memuat tanggapan dari pihak-pihak yang disebut sebagai 'mafia pelanggar hukum'. Tanpa nama yang disebut, tidak ada pula pernyataan dari orang atau perusahaan tertentu untuk dikutip. Bahan juga belum memuat tanggapan Kapolri Suyudi Ario Seto, Polri, atau Listyo Sigit Prabowo mengenai klaim penurunan keracunan MBG. Satu-satunya pernyataan institusi lain yang hadir adalah ajakan Kepala BGN Sudaryono agar publik mengawasi MBG, yang disampaikan beberapa hari sebelumnya. Tanggapan dari sekolah, orang tua, penerima manfaat, atau pengelola dapur juga tidak ada dalam bahan. Bila pihak-pihak tersebut memberikan keterangan, isinya belum dapat dilaporkan di sini.",
+        "Gambaran utuh baru dapat disusun bila data resmi menyusul: metodologi penghitungan 50 persen anak yang tidak sarapan, kriteria penerima MBG, serta jumlah kasus keracunan sebelum dan sesudah pergantian Kapolri. Sementara itu, mekanisme yang paling konkret dalam bahan adalah ajakan BGN agar masyarakat melaporkan pelayanan yang buruk maupun yang baik melalui media sosial. Prabowo, dalam kutipan yang tersedia, tidak merinci langkah perbaikan selain menyatakan kasus keracunan menurun. Publik masih menunggu penjelasan siapa 'mafia' yang dimaksud dan apakah ada kaitannya dengan MBG. Tanpa penjelasan itu, beberapa pernyataan pada 28 Desember tetap menjadi klaim yang perlu diuji dengan data."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan apa jabatannya sebelum menjadi presiden?",
+          "a": "Politikus, pengusaha, dan pensiunan perwira militer Indonesia yang menjabat Presiden Indonesia kedelapan sejak 2024; sebelumnya Menteri Pertahanan ke-26 pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Siapa Sudaryono, Kepala BGN yang akrab disapa Mas Dar?",
+          "a": "Politikus dan pengusaha Indonesia yang menjabat Kepala Badan Gizi Nasional sejak 22 Juli 2026.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Sudaryono"
+          }
+        },
+        {
+          "q": "Apa fokus pengawasan yang diminta BGN menurut bahan latar?",
+          "a": "BGN mengajak masyarakat mengawasi kualitas makanan dan pelayanan Program MBG serta berpartisipasi dalam pengawasan.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261228122412-25-1443582/sudaryono-ajak-masyarakat-awasi-program-mbg-yang-layani-60-juta-porsi"
+          }
+        }
+      ],
+      "action": "Awasi pelaksanaan MBG di sekitarmu dan laporkan menu atau dapur yang tidak layak melalui media sosial.",
+      "image": {
+        "url": "assets/ab09457dad.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Soroti MBG, Anak Tak Sarapan, dan 'Mafia' di Jayapura"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261228164253-4-797837/prabowo-bongkar-mafia-di-indonesia-mereka-seolah-olah-pengusaha-baik",
+          "published_at": "2026-12-28T16:52:32+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261228122412-25-1443582/sudaryono-ajak-masyarakat-awasi-program-mbg-yang-layani-60-juta-porsi",
+          "published_at": "2026-12-28T12:40:13+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-29",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_mui_nyatakan_ldii_sesat_d669",
+      "angle": "MUI sebut ajaran LDII sesat, LDII menolak, Kemenag minta warga tidak menghakimi",
+      "kicker": "Budaya",
+      "title": "MUI Sebut Ajaran dan Praktik LDII Sesat, LDII Menolak",
+      "status": "sebagian",
+      "truth": {
+        "claim": "MUI menyatakan ajaran dan praktik LDII sesat serta memberlakukan Fatwa MUI 1978, sementara DPP LDII menyatakan keberatan.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 4,
+          "independent_outlets": 4,
+          "independent_owners": 4,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Majelis Ulama Indonesia (MUI) menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) masih sama dan merupakan kelanjutan dari ajaran serta praktik Islam Jamaah, yang dinilai sesat, menyesatkan, dan menyimpang dari ajaran dasar Islam. Pernyataan itu tertuang dalam Surat Keputusan Dewan Pimpinan MUI Nomor Kep-127/DP-MUI/XI/2026 yang ditetapkan di Jakarta pada 17 November 2026. MUI juga memberlakukan Fatwa MUI Tahun 1978 tentang Islam Jamaah kepada LDII. Keputusan itu baru diberitakan luas pada 28 Desember 2026, sehingga tanggal penetapan dan tanggal publikasi perlu dibedakan.",
+        "Penanganan MUI terhadap LDII bukan perkara sekali jadi. Menurut catatan MUI, prosesnya berlangsung selama 20 tahun, dari 2006 hingga 2026. Pada 2006, Komisi Fatwa MUI melalui Keputusan Nomor 03/Kep/KF-MUI/IX/2006 menerima klarifikasi pimpinan LDII tingkat pusat tentang penerapan paradigma baru. Dalam klarifikasi itu, LDII menyatakan telah meninggalkan sistem keamiran, tidak menganggap umat Islam di luar kelompoknya sebagai kafir atau najis, bersedia mengikuti landasan pemikiran keagamaan yang ditetapkan MUI, serta menyatakan tidak menggunakan maupun mengajarkan ajaran Islam Jamaah. MUI juga mengharuskan klarifikasi serupa disampaikan pengurus LDII di provinsi, kabupaten, dan kota.",
+        "Namun, laporan daerah kemudian mempertanyakan pelaksanaan komitmen itu. Pada 2016, dalam Rakornas II Pengurus MUI masa khidmah 2015–2020, sejumlah pengurus daerah melaporkan aktivitas keagamaan LDII yang dinilai meresahkan masyarakat. Laporan itu menilai paradigma baru dan keputusan MUI tahun 2006 belum berjalan sesuai klarifikasi sebelumnya. Kajian pada 2017 juga menilai komitmen itu belum berjalan sesuai janji. Pada 2019, tim penelitian MUI kembali menyimpulkan LDII belum menjalankan komitmen paradigma baru dan masih mengikuti ajaran serta sistem keamiran Islam Jamaah. Tim juga mencatat pandangan yang menganggap kelompok di luar LDII sebagai kafir dan upaya untuk tidak diimami oleh orang di luar kelompok; bila terpaksa, praktik itu disebut dilakukan secara bithonah dan salat diulang.",
+        "Laporan penelitian itu juga mencatat sejumlah perubahan. Menurut laporan tersebut, LDII tidak lagi menganggap kelompok di luar organisasinya sebagai najis dan sudah menerima pengajar dari luar kelompok. Namun, penerimaan pengajar itu dinilai hanya untuk memenuhi pelaksanaan paradigma baru. Untuk menindaklanjuti temuan tersebut, Dewan Pimpinan MUI membentuk Tim Ruju' ila al-Haq melalui Surat Keputusan Nomor Kep-591/DP-MUI/III/2021. Tim yang melibatkan Komisi Pengkajian, Penelitian, dan Pengembangan, Komisi Fatwa, Komisi Pendidikan dan Kaderisasi, serta Komisi Dakwah itu melakukan tabayun dengan pimpinan LDII.",
+        "Menurut laporan Tim Ruju' ila al-Haq, Ketua Umum DPP LDII Ir H Chriswanto Santoso bersama sejumlah pengurus yang hadir tidak membantah dan mengakui fakta serta bukti hasil penelitian MUI. Dalam pertemuan itu, Ketua Umum DPP LDII, Sekretaris Umum, dan Wakil Ketua Dewan Penasihat LDII menandatangani surat pernyataan berisi empat komitmen. Pertama, DPP LDII tidak mengakui kedudukan Abdul Azis sebagai Amir atau Imam Jamaah sehingga jamaah tidak wajib berbaiat dan menaati perintahnya. Kedua, DPP LDII bersedia menjalankan paradigma baru secara jujur, sungguh-sungguh, murni, konsekuen, dan konsisten. Ketiga, DPP LDII bersedia mendapat pembinaan MUI di pusat dan daerah bersama ormas lain. Keempat, DPP LDII bersedia menerima konsekuensi jika terbukti tidak menjalankan paradigma baru.",
+        "Meski ada surat pernyataan itu, laporan pelaksanaan pembinaan masih mencatat persoalan di lapangan. Laporan tersebut menyebut penolakan terhadap imam salat dan khatib Jumat dari luar LDII karena adanya pandangan yang menganggap orang di luar kelompok sebagai kafir. Tim juga mencatat penolakan terhadap pertemuan dengan pihak yang disebut sebagai amir LDII serta masih ditemukannya kegiatan pembaiatan jamaah. Pada 2026, MUI membentuk Tim Tindak Lanjut Penanganan LDII dan Abah Aos berdasarkan Surat Keputusan Nomor Kep-51/DP-MUI/V/2026. Tim menyusun laporan eksekutif yang dibahas pada 14 September dan 13 Oktober 2026, lalu hasilnya dibawa ke rapat pimpinan MUI pada 17 November 2026.",
+        "Dasar keputusan MUI mencakup hasil klarifikasi, laporan pengurus daerah, penelitian, dan temuan dalam proses pembinaan terhadap LDII. Dalam pengumuman resminya, MUI menyatakan ajaran dan praktik keagamaan LDII masih sama dan merupakan kelanjutan dari ajaran serta praktik Islam Jamaah, yang dinilai sesat dan menyesatkan serta menyimpang dari ajaran dasar Islam. MUI juga memberlakukan Fatwa MUI Tahun 1978 tentang Islam Jamaah kepada LDII. Dengan demikian, alasan yang dipakai bukan hanya satu laporan, melainkan rangkaian penilaian yang berlangsung sejak 2006, meskipun bahan yang tersedia tidak memuat rincian seluruh bukti di balik setiap temuan.",
+        "Keputusan itu membawa lima poin rekomendasi yang memperluas penanganan ke aparat penegak hukum dan organisasi kemasyarakatan. MUI meminta Kejaksaan Agung melalui Badan Koordinasi Pengawas Aliran Kepercayaan Masyarakat (Bakorpakem) menindaklanjuti keputusan tersebut dan mendorong Polri mengambil langkah sesuai ketentuan hukum yang berlaku. MUI juga mengingatkan ormas Islam agar menjaga struktur organisasi dari, mengutip rumusan MUI, \"penyusupan pengikut LDII\". Selain itu, MUI mengajak ulama, zuama, dan cendekiawan Muslim membentengi umat, serta mengimbau masyarakat mewaspadai ajaran yang dinilai menyimpang dan melaporkannya kepada pihak berwenang.",
+        "DPP LDII menyatakan keberatan atas keputusan MUI yang menilai ajaran dan praktik keagamaan LDII sesat, menyesatkan, serta menyimpang dari ajaran dasar Islam. Ketua Umum Dody Taufiq Wijaya, dikutip dari CNN Indonesia, menegaskan menolak fatwa MUI yang menyebut mereka sesat. LDII juga meminta agar penilaian terhadap organisasi dilakukan secara objektif, berimbang, dan berdasarkan kondisi aktual. Bahan yang tersedia belum memuat argumen rinci LDII untuk membantah temuan MUI, sehingga alasan lengkap di balik penolakan itu belum dapat dijelaskan dari sumber-sumber ini.",
+        "Kementerian Agama menghormati langkah MUI menerbitkan surat keputusan tersebut dan mengajak masyarakat menyikapinya secara tenang, bijak, serta tetap mengedepankan kerukunan umat beragama. Menteri Agama Nasaruddin Umar menegaskan persoalan keagamaan perlu disikapi secara proporsional dengan memisahkan evaluasi ajaran organisasi dari perlindungan terhadap warga negara. Ia mengingatkan agar tidak ada tindakan main hakim sendiri, intimidasi, atau persekusi terhadap siapa pun. Menag juga menekankan setiap warga negara, termasuk warga LDII, tetap merupakan saudara sebangsa yang berhak mendapatkan perlindungan dan hidup berdampingan secara damai. \"Ajaran dan tata kelola organisasi dapat dievaluasi melalui mekanisme yang berlaku, tetapi kemanusiaan dan persaudaraan antarwarga harus tetap dijaga,\" ujarnya.",
+        "Sejalan dengan itu, Kemenag mendorong ruang dialog, mekanisme pembinaan yang terukur, dan berpegang pada ketentuan hukum yang berlaku. Pemerintah bersama instansi terkait akan terus memantau dinamika di lapangan. Nasaruddin meminta masyarakat melapor melalui saluran resmi kepada pihak berwenang bila menemukan hal yang dinilai meresahkan atau berpotensi menimbulkan gesekan, bukan mengambil tindakan sendiri. Ia menyebut Early Warning System SI Rukun sebagai sarana mitigasi dan deteksi potensi konflik, yang dapat dimanfaatkan bersama penyuluh agama setempat. Menag juga mengimbau masyarakat bijak bermedia sosial dan merujuk pada sumber resmi, menjelang Tahun Baru, Imlek, Ramadan, dan Idulfitri.",
+        "Apa dampak langsung pernyataan MUI bagi pengikut LDII? Bahan yang tersedia tidak merinci dampak administratif, hukum, atau sosial lainnya. Yang tercatat adalah peringatan Kemenag agar tidak terjadi intimidasi dan persekusi, penegasan bahwa warga LDII tetap berhak dilindungi, serta imbauan MUI kepada ormas dan masyarakat untuk waspada dan melapor kepada pihak berwenang. Reaksi LDII sendiri adalah menolak dan meminta penilaian yang objektif. Langkah tindak lanjut yang disebut dalam bahan baru sebatas rekomendasi MUI kepada Kejaksaan Agung melalui Bakorpakem, Polri, ormas, ulama, dan masyarakat, ditambah pemantauan serta saluran pengaduan Kemenag; belum ada keterangan tentang langkah hukum lanjutan yang sudah diambil.",
+        "Beberapa hal penting belum ada dalam bahan yang tersedia. Bahan tidak menyebut berapa jumlah pengikut LDII, di wilayah mana saja mereka tersebar, atau apakah keputusan MUI sudah menimbulkan perubahan layanan publik bagi warga LDII. Bahan juga belum memuat pernyataan resmi dari Kejaksaan Agung atau Polri tentang tindak lanjut rekomendasi MUI, serta belum menjelaskan apakah LDII akan menempuh upaya hukum atau meminta klarifikasi lanjutan. Pemerintah dalam bahan ini hanya menyampaikan sikap menghormati proses MUI, mengingatkan perlindungan warga, dan menyediakan saluran pengaduan serta pemantauan. Karena itu, perkembangan setelah 28 Desember 2026 perlu dibaca dari sumber resmi MUI, Kemenag, dan aparat hukum, bukan dari potongan narasi media sosial yang belum terverifikasi.",
+        "Perlu dibedakan antara putusan keagamaan dan hukum negara. Bahan latar menyebut fatwa MUI adalah ketetapan keagamaan yang mengikat secara moral bagi umat Islam, tetapi bukan hukum negara dan tidak otomatis menjadi peraturan. Karena itu, pernyataan sesat dalam SK tersebut tidak dengan sendirinya menjadi peraturan negara; rekomendasi MUI kepada Kejaksaan Agung dan Polri masih perlu ditindaklanjuti melalui mekanisme hukum yang berlaku. Hingga bahan ini disusun, belum ada keterangan yang memastikan bagaimana rekomendasi itu akan dijalankan atau apakah sudah ada langkah resmi setelah 28 Desember 2026."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu fatwa MUI dan seberapa mengikat?",
+          "a": "Fatwa MUI adalah ketetapan keagamaan yang mengikat secara moral bagi umat Islam, tetapi bukan hukum negara dan tidak otomatis menjadi peraturan.",
+          "source": {
+            "outlet": "MUI",
+            "url": "https://mui.or.id/"
+          }
+        },
+        {
+          "q": "Apa peran Kementerian Agama dalam urusan keagamaan?",
+          "a": "Kementerian Agama membidangi urusan agama dalam pemerintah dan dipimpin Menteri Agama Nasaruddin Umar, yang menjabat sejak 21 Oktober 2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kementerian_Agama_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa latar singkat Islam Jamaah dalam bahan?",
+          "a": "Bahan latar menyebut MUI menetapkan LDII sebagai kelanjutan ajaran Islam Jamaah yang sesat setelah 20 tahun penanganan dan kajian mendalam.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261227223624-20-1443449/kajian-mui-soal-ldii-sesat-anggap-umat-di-luar-kelompok-kafir-najis"
+          }
+        }
+      ],
+      "action": "Sikapi dengan tenang, hindari intimidasi atau persekusi, dan laporkan potensi gesekan ke saluran resmi.",
+      "image": {
+        "url": "assets/5f5794cd92.webp",
+        "credit": "kumparan.com",
+        "alt": "MUI Sebut Ajaran dan Praktik LDII Sesat, LDII Menolak"
+      },
+      "sources": [
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/mui-nyatakan-ldii-sesat-28qzK63vqJp",
+          "published_at": "2026-12-28T21:27:07+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261227223624-20-1443449/kajian-mui-soal-ldii-sesat-anggap-umat-di-luar-kelompok-kafir-najis",
+          "published_at": "2026-12-28T06:16:28+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1788065/15/dinilai-sesat-dpp-ldii-keberatan-terhadap-keputusan-mui-1798463566",
+          "published_at": "2026-12-28T20:10:05+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/menag-minta-warga-tak-persekusi-jemaah-ldii-usai-sk-mui-terbit-ifak",
+          "published_at": "2026-12-28T12:58:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-28",
+      "previous_edition": "2026-12-28",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "title": "MUI Nyatakan LDII Sesat"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "MUI Nyatakan Ajaran LDII Sesat"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "kumparan.com",
+          "title": "MUI Nyatakan LDII Sesat",
+          "url": "https://kumparan.com/kumparannews/mui-nyatakan-ldii-sesat-28qzK63vqJp",
+          "at": "2026-12-28T21:27:07+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Dinilai Sesat, DPP LDII Keberatan Terhadap Keputusan MUI",
+          "url": "https://nasional.sindonews.com/read/1788065/15/dinilai-sesat-dpp-ldii-keberatan-terhadap-keputusan-mui-1798463566",
+          "at": "2026-12-28T20:10:05+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Menag Minta Warga Tak Persekusi Jemaah LDII Usai SK MUI Terbit",
+          "url": "https://tirto.id/menag-minta-warga-tak-persekusi-jemaah-ldii-usai-sk-mui-terbit-ifak",
+          "at": "2026-12-28T12:58:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Kajian MUI soal LDII Sesat: Anggap Umat di Luar Kelompok Kafir dan Najis",
+          "url": "https://www.cnnindonesia.com/nasional/20261227223624-20-1443449/kajian-mui-soal-ldii-sesat-anggap-umat-di-luar-kelompok-kafir-najis",
+          "at": "2026-12-28T06:16:28+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_bnpt_perkuat_patroli_siber_ana_d884",
+      "angle": "Komdigi dan BNPT perkuat patroli siber serta literasi sekolah cegah ekstremisme anak.",
+      "kicker": "Nasional",
+      "title": "BNPT dan Komdigi Akan Perkuat Patroli Siber Anak pada 2027",
+      "status": "sebagian",
+      "truth": {
+        "claim": "BNPT mencatat anak terindikasi CoVE naik dari 70 pada Januari 2026 menjadi 1.542 hingga Desember 2026, dan 1.207 di antaranya telah mendapat intervensi.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Di Jakarta, Senin (28/12/2026), dalam acara Pernyataan Pers Akhir Tahun dan Perkembangan Tren Terorisme Indonesia Tahun 2026, Badan Nasional Penanggulangan Terorisme (BNPT) dan Kementerian Komunikasi dan Digital (Komdigi) memaparkan penguatan patroli siber serta aturan perlindungan anak di ruang digital. Langkah itu menjadi bagian dari tim terpadu penanganan anak yang terpapar paham ekstremisme berbasis kekerasan. Kepala BNPT Eddy Hartono dan Sekretaris Direktorat Jenderal Pengawasan Ruang Digital Komdigi Mediodecci Lustarini menyampaikan hal tersebut dalam sesi yang sama. Kedua lembaga menekankan kerja lintas instansi, mulai dari deteksi konten di platform hingga pendampingan anak dan keluarga. Acara itu juga menjadi forum pemaparan tren terorisme 2026 dan proyeksi 2027.",
+        "Dorongan untuk memperkuat pengawasan datang dari data BNPT yang menunjukkan jumlah anak terindikasi fenomena Composite Violent Extremism (CoVE), atau ekstremisme kekerasan campuran, meningkat dari 70 anak pada Januari 2026 menjadi 1.542 anak hingga Desember 2026. Dari jumlah itu, 1.207 anak di antaranya telah mendapatkan intervensi dan tersebar di 34 provinsi. Menurut Eddy, latar belakang keterpaparan beragam, mulai dari rasa ingin tahu, perundungan, faktor ekonomi, hingga lingkungan keluarga. Ia menilai pelajaran terpenting dari intervensi lapangan adalah pentingnya komunikasi dan sinergi antara pemerintah, komunitas sekolah, dan orang tua. Data tersebut menjadi dasar langkah pencegahan di ruang digital dan pendampingan keluarga.",
+        "Di sisi deteksi dini, Mediodecci menjelaskan langkah awal difokuskan pada penelusuran konten publik, patroli siber, optimalisasi kanal pengaduan masyarakat dan instansi, serta sistem kepatuhan moderasi konten. Komdigi bersinergi dengan BNPT dan seluruh instansi terkait untuk menangkap sinyal awal paparan ekstremisme sebelum risikonya membesar. Pemantauan mencakup bahaya memuja pelaku atau menormalisasi kekerasan, aktivitas di kanal berisiko, dan grup tertutup. Selain penindakan, Komdigi mendukung asesmen dan pencegahan dengan menyediakan informasi jejak konsumsi konten serta aktivitas daring, termasuk keterkaitan dengan kelompok tertutup daring, agar tim asesor dapat memotret kondisi anak dalam ekosistem sosial digital.",
+        "Komdigi juga memaparkan angka pengawasan sepanjang 2026. Pada periode 1 Januari sampai 26 Desember 2026, kata Mediodecci, Komdigi menangani 11.847 konten terorisme yang tersebar di berbagai platform, dengan pelanggaran paling banyak di platform Meta sebanyak 46,6 persen. Dalam paparan yang sama, Komdigi disebut telah menutup lebih dari 7.200 akses situs bermuatan kekerasan. Angka 11.847 konten dan 7.200 akses situs itu merujuk pada objek yang berbeda, yakni konten terorisme di platform dan akses situs kekerasan; keduanya tidak dapat disamakan begitu saja. Bahan juga tidak merinci periodisasi penutupan 7.200 akses tersebut.",
+        "Pada ranah regulasi, Komdigi mengawasi kepatuhan penyelenggara sistem elektronik (PSE) berdasarkan Peraturan Pemerintah Nomor 17 Tahun 2025 (PP Tunas) dan ketentuan pelaksananya. Mediodecci menyebut PSE wajib menerapkan perlindungan anak, termasuk mematuhi penundaan akses bagi anak di bawah usia 16 tahun pada layanan jejaring dan media sosial berisiko tinggi. Komdigi telah menerima 266 laporan hasil penilaian mandiri atas tujuh aspek risiko: kontak, konten, eksploitasi anak sebagai konsumen, data pribadi, adiksi, gangguan psikologis, dan gangguan fisiologi. Risiko konten disebut paling banyak memicu penetapan aplikasi berisiko tinggi, disusul risiko adiksi dan kebocoran data pribadi. Bahan belum menjelaskan bagaimana penundaan akses usia 16 tahun itu diperiksa dan apa sanksi bagi platform yang tidak patuh.",
+        "Untuk insiden kekerasan atau paparan ekstremisme anak di ruang digital, Mediodecci menjelaskan alur penanganannya. Komdigi mengidentifikasi platform dan menelusuri akun terindikasi bersama aparat serta instansi terkait. Setelah itu, Komdigi menerbitkan perintah penurunan konten atau take down untuk memutus siaran dan mencegah unggah ulang, lalu mengevaluasi verifikasi usia dan persetujuan orang tua, serta menegakkan perlindungan data pribadi anak. Ia menegaskan setiap langkah pengawasan dan deteksi dijalankan dengan prinsip mengutamakan kepentingan terbaik bagi anak, agar ruang digital tetap aman untuk terus terhubung, tumbuh, dan terjaga. Bahan tidak menyebut berapa lama proses penurunan konten biasanya berlangsung.",
+        "Di sisi BNPT, Eddy menyampaikan bahwa pihaknya menyiapkan modul khusus untuk mengevaluasi efektivitas penanganan, rehabilitasi, serta pemulihan anak yang terpapar paham ekstremisme berbasis kekerasan, termasuk CoVE, di ruang digital. Modul itu disusun oleh kelompok kerja lintas kementerian dan lembaga untuk mengukur sejauh mana intervensi, pendampingan, dan pemulihan yang selama ini dijalankan berjalan efektif serta tepat sasaran. Eddy menyebut modul itu akan mengevaluasi apakah kegiatan yang dilakukan cukup efektif untuk rehabilitasi, pendampingan, sampai pemulihan. Namun, bahan yang tersedia belum merinci indikator penilaian, tenggat penyusunan, atau bentuk akhir modul tersebut.",
+        "Jika dibaca dari paparan tersebut, ada dua jalur yang saling melengkapi. Jalur hulu berada di ruang digital: Komdigi menelusuri konten publik, memantau kanal berisiko, menindak konten, dan mengawasi kepatuhan platform. Jalur hilir berada di penanganan anak: BNPT menyiapkan modul evaluasi, Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Kemen-PPPA) terlibat sebelum rehabilitasi, dan sekolah serta orang tua diajak berkomunikasi. Keduanya berada dalam kerja lintas kementerian dan lembaga, termasuk tim terpadu dan kelompok kerja. Meski begitu, bahan belum menunjukkan bagaimana arus informasi dari patroli siber sampai ke asesor atau pendamping anak, termasuk batas waktu penanganannya.",
+        "Eddy juga memaparkan pelajaran dari intervensi lapangan. Komunikasi dan sinergi antara pemerintah, komunitas sekolah yang mencakup tenaga pendidik, orang tua, hingga pemetaan kondisi mikroekonomi keluarga dinilai krusial. Sebab, tidak seluruh orang tua siap menerima pendampingan saat intervensi awal, sehingga pelibatan Kemen-PPPA menjadi bagian utama sebelum rehabilitasi. Selain pendampingan psikososial di rumah aman, pembekalan keterampilan disebut membantu pemulihan jangka panjang. Salah satu anak yang sempat terpapar komunitas true crime (TCC) dilaporkan membaik setelah dipindah ke Sentra Handayani dan mendapat pelatihan vokasional seperti barista dan budi daya, sehingga tidak lagi ingin kembali ke lingkungan lamanya yang rentan memicu paparan kekerasan berulang. Menurut Eddy, setelah intervensi PPPA dan rehabilitasi di rumah aman, pendekatan psikososial dan keterampilan itu sangat berdampak.",
+        "Paparan itu juga menempatkan langkah 2027 sebagai kelanjutan, bukan awal. BNPT menyebut pola deteksi dini lintas lembaga sudah berjalan sejak 2025, tetapi jumlah anak yang terpapar konten kekerasan di ruang digital masih tinggi. Menyusul kondisi itu, literasi sekolah dan patroli siber harian disebut sebagai penguatan untuk 2027. Bahan tidak memuat rincian capaian program 2025–2026, sehingga belum jelas bagian mana yang akan dipertahankan dan bagian mana yang baru.",
+        "Untuk 2027, BNPT bersama kementerian dan lembaga terkait akan memperkuat literasi sekolah serta patroli siber harian sebagai fokus pencegahan dan deteksi dini ekstremisme anak di ruang digital. Menurut Eddy, penguatan itu diarahkan pada literasi dan edukasi di komunitas sekolah serta rencana penyusunan regulasi daerah bersama Kemendagri dan pemerintah daerah agar kepala daerah lebih terlibat, termasuk dialog pembatasan gawai. Ia menyebut Densus 88 Antiteror Polri selama ini sudah melakukan deteksi dini; dengan kelompok kerja, BNPT, Komdigi, BIN, dan BSSN akan terus memonitor anak-anak yang berpotensi diintervensi.",
+        "Pada 2027 pula, pemerintah mendorong penyusunan regulasi daerah agar kepala daerah aktif mencegah paparan ekstremisme di lingkungan masyarakat. Upaya itu disinergikan dengan penguatan literasi di komunitas sekolah, termasuk edukasi pembatasan penggunaan gawai saat jam pelajaran dan pengawasan durasi pemakaian ponsel oleh orang tua di rumah. Eddy menyebut upaya pendampingan edukasi di rumah dan sekolah terus dilakukan. Dalam kaitan itu, ia juga menyebut patroli siber harian akan diarahkan pada akun-akun yang belum terintervensi. Bahan belum mencantumkan tanggal mulai patroli harian, jumlah personel, atau wilayah prioritasnya.",
+        "BNPT juga mencermati pergeseran pola ancaman teror menjelang 2027. Menurut Eddy, jaringan teror bergerak dari organisasi formal menuju sel-sel kecil yang memanfaatkan ruang digital untuk propaganda, perekrutan, serta pendanaan. Ia memaparkan Jamaah Islamiyah (JI), yang dilarang pengadilan pada 2008, telah mendeklarasikan diri kembali ke NKRI pada Juni 2024. Sementara itu, Jemaah Ansharut Daulah (JAD), yang dilarang pada 2018, terus bertransformasi secara digital. Hasil monitor Densus 88 menunjukkan internet dijadikan media paling efektif untuk propaganda, rekrutmen, dan pendanaan. BNPT mencatat 29 rencana serangan teror berhasil digagalkan sejak 2023 hingga akhir 2026.",
+        "Beberapa hal masih belum jelas. Modul evaluasi BNPT belum disebutkan tenggat dan indikatornya, sementara regulasi daerah masih berupa rencana yang disebut sebagai RAB dan bentuk hukum pastinya belum dirinci. Bahan tidak merinci bagaimana status 1.542 anak yang terindikasi setelah 1.207 di antaranya mendapat intervensi, termasuk apakah sisanya sedang didampingi atau belum terjangkau. Rincian teknis patroli siber harian, alokasi anggaran, dan mekanisme verifikasi usia di platform juga belum banyak dijelaskan. Komdigi menyebut optimalisasi kanal pengaduan masyarakat dan instansi, tetapi tidak menyebut nama kanal, nomor kontak, atau alur pengaduan yang dimaksud. Identitas anak dalam contoh kasus juga tidak diungkap; bahan hanya menyebut satu anak yang dilaporkan membaik setelah pendampingan.",
+        "Secara keseluruhan, paparan BNPT dan Komdigi menunjukkan penanganan anak yang terpapar ekstremisme di ruang digital bertumpu pada kombinasi deteksi konten, penegakan aturan platform, pendampingan psikososial, pelatihan keterampilan, dan penguatan literasi sekolah. Komdigi menekankan prinsip kepentingan terbaik anak, sedangkan BNPT berharap penguatan kerja lintas lembaga melalui kelompok kerja dapat meningkatkan efisiensi serta efektivitas mitigasi. Namun, paparan itu sendiri menunjukkan jumlah anak yang terindikasi masih tinggi, sementara sejumlah rincian kebijakan 2027 belum diumumkan. Pembaca yang ingin mengikuti isu ini perlu mencermati apakah modul evaluasi, regulasi daerah, dan patroli siber harian benar-benar berjalan sesuai rencana."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Komdigi?",
+          "a": "Kementerian Komunikasi dan Digital, kementerian Pemerintah Indonesia yang bertugas mengelola dan mengembangkan pemerintahan di bidang teknologi informasi dan komunikasi.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kementerian_Komunikasi_dan_Digital_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Kewenangan apa yang dimiliki Komdigi?",
+          "a": "Komdigi memiliki kewenangan atas perlindungan data pribadi, pengawasan arus internet, infrastruktur TIK, dan peraturan telekomunikasi.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kementerian_Komunikasi_dan_Digital_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Ikuti pembahasan regulasi daerah dan aturan pembatasan gawai, lalu tanyakan jadwal patroli siber harian kepada BNPT dan Komdigi.",
+      "image": {
+        "url": "assets/6949d418fb.webp",
+        "credit": "republika.co.id",
+        "alt": "BNPT dan Komdigi Akan Perkuat Patroli Siber Anak pada 2027"
+      },
+      "sources": [
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5940464/komdigi-perkuat-patroli-siber-dan-aturan-anak-bersama-bnpt",
+          "published_at": "2026-12-28T22:38:22+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqrope2830000/bnpt-perkuat-literasi-sekolah-dan-patroli-siber-cegah-ekstremisme-anak-di-2027",
+          "published_at": "2026-12-29T01:00:50+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-29",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "republika.co.id",
+          "title": "BNPT Perkuat Literasi Sekolah dan Patroli Siber Cegah Ekstremisme Anak di 2027",
+          "url": "https://news.republika.co.id/berita/tqrope2830000/bnpt-perkuat-literasi-sekolah-dan-patroli-siber-cegah-ekstremisme-anak-di-2027",
+          "at": "2026-12-29T01:00:50+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Komdigi perkuat patroli siber dan aturan anak bersama BNPT",
+          "url": "https://www.antaranews.com/berita/5940464/komdigi-perkuat-patroli-siber-dan-aturan-anak-bersama-bnpt",
+          "at": "2026-12-28T22:38:22+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_prabowo_resmikan_rsup_jayapura_6ef2",
+      "angle": "Prabowo resmikan RSUP Jayapura dan janji percepat pembangunan Papua",
+      "kicker": "Kesehatan",
+      "title": "RSUP Jayapura Diresmikan, Prabowo Klaim Kualitas Setara Jawa",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo meresmikan RSUP Jayapura pada 28 Desember 2026 dan mengklaim kualitasnya setara rumah sakit di Jawa.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto meresmikan Rumah Sakit Umum Pusat (RSUP) Jayapura, Provinsi Papua, pada Senin, 28 Desember 2026. Dalam sambutannya, Prabowo menyebut fasilitas tersebut tidak kalah dengan rumah sakit di Pulau Jawa dan menilainya setara dengan Rumah Sakit Cipto Mangunkusumo (RSCM) serta Rumah Sakit Gatot Soebroto (RSGS). Peresmian ini menjadi penanda resmi bagi rumah sakit yang menurut Prabowo sudah beroperasi lebih dari satu tahun. Pemerintah menempatkan kehadiran RSUP Jayapura sebagai bagian dari upaya memperkuat layanan kesehatan modern dan pemerataan fasilitas medis di Papua.",
+        "Kapasitas RSUP Jayapura tercatat 252 tempat tidur dan 18 poli klinik. Fasilitas penunjang yang disebut dalam pemberitaan mencakup mesin MRI, CT Scan, Cath Lab, hingga digital subtraction angiography (DSA). Menurut Prabowo, alat-alat di rumah sakit itu sama kualitasnya dengan yang ada di RSCM dan RSGS. Namun, bahan yang tersedia belum memuat daftar lengkap seluruh fasilitas, rincian layanan di tiap poli, atau spesifikasi alat. Dengan begitu, pembaca baru bisa mengetahui fasilitas utama yang disebut secara eksplisit, sementara gambaran menyeluruh tentang isi rumah sakit belum tersedia.",
+        "Tenaga kesehatan di RSUP Jayapura disebut berjumlah 764 orang. Rinciannya, 31 dokter spesialis, 21 dokter umum, 10 dokter gigi, dan 208 perawat. Sekitar 200 orang disebut sudah menempuh spesialisasi, dan keterangan dalam pemberitaan menyebut 50% merupakan orang asli Papua. Prabowo menyebut jumlah dokter spesialis itu melampaui kebutuhan minimal. Angka-angka tersebut disampaikan dalam sambutan peresmian, tetapi bahan belum memuat verifikasi independen, rincian sebaran tenaga kesehatan per unit, atau penjelasan lebih jauh mengenai keterangan 50% orang asli Papua.",
+        "Prabowo menyatakan RSUP Jayapura menjadi terobosan dalam penanganan empat penyakit terbanyak yang ia sebut: penyakit jantung, gagal ginjal, kanker, dan stroke. Menurutnya, keempat penyakit itu sudah bisa ditangani di Papua. Ia juga mengulang klaim bahwa kualitas rumah sakit tersebut sama dengan rumah sakit terbaik di Jawa, termasuk RSCM dan RSGS. Pemberitaan menyampaikannya sebagai klaim Prabowo tanpa menyertakan hasil audit atau penilaian lembaga independen. Dengan begitu, pembaca perlu membedakan antara fasilitas yang memang disebut tersedia dan penilaian atas mutu layanan yang baru disampaikan pemerintah.",
+        "RSUP Jayapura bukan rumah sakit yang baru mulai beroperasi pada hari peresmian. Prabowo menyatakan rumah sakit itu sudah beroperasi lebih dari satu tahun dan meminta maaf karena baru sempat datang untuk meresmikan. Pernyataan ini membedakan antara momen peresmian dan awal layanan kepada masyarakat. Meski demikian, bahan yang tersedia tidak menyebutkan tanggal pasti mulai beroperasinya atau kapan pelayanan pertama dibuka. Jadi, untuk pertanyaan kapan RSUP Jayapura mulai melayani, bahan hanya menyebut bahwa fasilitas ini telah beroperasi lebih dari setahun sebelum diresmikan.",
+        "Bahan yang tersedia tidak menjelaskan siapa yang akan mengelola RSUP Jayapura setelah peresmian. Prabowo menyebut rumah sakit itu dibangun oleh pemerintah pusat, tetapi tidak merinci apakah pengelolaannya berada di bawah Kementerian Kesehatan, pemerintah daerah, atau lembaga lain. Menteri Kesehatan Budi Gunadi Sadikin dilaporkan menyampaikan informasi kualitas rumah sakit kepada Prabowo, namun laporan itu tidak menjawab soal pengelola. Karena detail ini belum dijelaskan dalam bahan, pembaca belum bisa memastikan pihak yang bertanggung jawab atas operasional sehari-hari.",
+        "Dalam peresmian itu, Prabowo memaparkan rencana besar pembangunan fasilitas kesehatan. Ia menyebut pemerintah akan mulai membangun 400 rumah sakit pada awal tahun depan di 400 kabupaten yang belum memiliki rumah sakit kualitas level 3, yang olehnya disebut sebagai level 4. Ia juga menyampaikan bahwa 66 rumah sakit telah dibangun untuk tahun ini. Prabowo menekankan agar target tidak dipaksakan, tetapi ia tetap menyebut percepatan sebagai kebutuhan rakyat. Ia bahkan menyatakan di banyak negara rumah sakit dengan kualitas seperti ini pun tidak ada. Rincian lokasi, anggaran, dan tahapan pembangunan 400 rumah sakit itu belum dimuat dalam bahan.",
+        "Ada beberapa versi angka dan tenggat yang perlu dicatat. Prabowo menyebut Menteri Kesehatan menyampaikan target 400 rumah sakit dalam lima tahun, lalu ia ingin target itu dipercepat menjadi 2,5 tahun karena rakyat membutuhkan. Untuk renovasi 10 ribu puskesmas, bahan mencatat dua versi: selesai dalam dua tahun dan dua tahun setengah. Ia juga mengingatkan agar pemerintah tidak memaksa diri kalau target itu tidak bisa dicapai, meski ia menyebut dengan niat hal-hal yang tidak diduga bisa tercapai. Pernyataan-pernyataan itu disampaikan dalam acara yang sama, sehingga perbedaan tenggat sebaiknya dibaca sebagai janji yang disampaikan secara lisan. Bahan tidak menjelaskan mana tenggat yang resmi berlaku.",
+        "Selain rumah sakit, Prabowo menyoroti kondisi puskesmas. Ia mengatakan puskesmas-puskesmas di Indonesia sudah lebih dari 30 tahun tidak direnovasi oleh pemerintah pusat dan berencana merenovasi 10 ribu unit. Menurutnya, seluruh renovasi itu akan diselesaikan dalam dua tahun, tetapi ia juga menyebut hitungan dua tahun setengah jika pelaksanaannya tidak bisa. Belum ada rincian daftar puskesmas, sebaran wilayah, anggaran, atau mekanisme pengawasan renovasi dalam bahan yang tersedia.",
+        "Khusus Papua, Prabowo mengatakan rencananya setiap provinsi harus memiliki rumah sakit dengan kualitas seperti RSUP Jayapura. Menurutnya, di Tanah Papua masih diperlukan tambahan empat rumah sakit lagi dengan kualitas serupa. Pemberitaan juga menyebut RSUP Jayapura sebagai pusat rujukan tertinggi di kawasan Indonesia bagian timur. Namun, bahan belum merinci lokasi empat rumah sakit tambahan itu, jadwal pembangunannya, atau apakah kebutuhan tersebut sudah masuk dalam program 400 rumah sakit. Detail mengenai pembagian per provinsi pun belum dijelaskan.",
+        "Prabowo tiba di Papua pada siang hari waktu setempat dan turun dari pesawat kepresidenan didampingi sejumlah menteri Kabinet Merah Putih. Mereka antara lain Menteri ESDM Bahlil Lahadalia, Menteri HAM Natalius Pigai, dan Mensesneg Prasetyo Hadi. Wamendagri Ribka Haluk disebut turut mendampingi Presiden dalam peresmian RSUP Jayapura. Prabowo juga mengaku bahagia atas beroperasinya rumah sakit yang dibangun pemerintah pusat. Pemberitaan menempatkan kehadiran para pejabat itu sebagai bagian dari penguatan layanan kesehatan modern dan pemerataan fasilitas medis di Papua. Namun, bahan tidak memuat keterangan dari pemerintah daerah atau tokoh masyarakat Papua mengenai peresmian tersebut.",
+        "Peresmian ini juga menunjukkan cara pemerintah menempatkan RSUP Jayapura dalam peta layanan kesehatan. Pemberitaan menyebut kehadiran fasilitas kesehatan yang memadai diharapkan mendukung pemenuhan kebutuhan masyarakat akan layanan yang berkualitas dan mudah dijangkau. Di sisi lain, klaim bahwa RSUP Jayapura setara dengan rumah sakit di Jawa disampaikan berulang oleh Prabowo, sementara bahan tidak memuat data pembanding yang bisa diverifikasi. Karena itu, pernyataan tentang kualitas sebaiknya dipahami sebagai klaim pemerintah dan sebagai janji pelayanan, bukan kesimpulan yang sudah diuji secara independen.",
+        "Sejumlah detail penting belum tersedia dalam bahan. Bahan tidak menyebut siapa pengelola RSUP Jayapura, tanggal pasti mulai layanan, daftar lengkap fasilitas, biaya pembangunan, sumber dana, atau mekanisme pengawasan. Bahan juga belum menjelaskan arti istilah rumah sakit level 3 dan level 4 yang dipakai dalam rencana pembangunan. Untuk program renovasi puskesmas, belum ada daftar lokasi atau tenggat per daerah. Tanpa informasi itu, pembaca belum bisa menilai seberapa jauh janji-janji tersebut sudah memiliki rencana pelaksanaan yang terukur.",
+        "Pembaca perlu membedakan antara tiga hal: peresmian, klaim kualitas, dan target pembangunan. Peresmian pada 28 Desember 2026 adalah peristiwa yang dilaporkan, sedangkan klaim kualitas setara Jawa dan target 400 rumah sakit masih berupa pernyataan pejabat. Untuk menilai realisasi janji, dibutuhkan kepastian lokasi, anggaran, jadwal, dan laporan pelaksanaan. Bahan yang tersedia belum memuat semuanya. Perbedaan antara 66 rumah sakit yang disebut sudah dibangun dan target 400 rumah sakit juga belum dijelaskan rinciannya. Hingga informasi baru muncul, janji percepatan pembangunan sebaiknya dibaca sebagai komitmen yang belum dibuktikan oleh data yang bisa diperiksa.",
+        "Yang bisa dipastikan dari bahan ini adalah RSUP Jayapura telah diresmikan dan memiliki 252 tempat tidur serta 18 poli klinik. Rumah sakit itu disebut beroperasi lebih dari satu tahun dan memiliki 764 tenaga kesehatan. Namun, tanggal mulai layanan, pengelola, dan rincian empat rumah sakit tambahan di Papua masih belum jelas. Begitu pula realisasi 400 rumah sakit baru dan renovasi 10 ribu puskesmas. Bagi pembaca, yang tersedia baru pernyataan pejabat dan laporan acara, bukan laporan pelaksanaan. Pembaca yang jarang membuka media sosial perlu menunggu penjelasan resmi berikutnya sebelum menilai seberapa jauh janji percepatan itu sudah berjalan."
+      ],
+      "explain": [
+        {
+          "q": "Apa jabatan Prabowo Subianto sebelum menjadi presiden?",
+          "a": "Prabowo adalah Presiden Indonesia kedelapan sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024 dan merupakan pensiunan perwira militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Di mana Provinsi Papua dan bagaimana kaitannya dengan Jayapura?",
+          "a": "Papua adalah provinsi di pesisir utara Pulau Papua. Ibu kotanya adalah Kota Jayapura, yang berbatasan langsung dengan Papua Nugini.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Papua"
+          }
+        },
+        {
+          "q": "Apa makna peresmian fasilitas kesehatan ini menurut pemberitaan?",
+          "a": "Tirto menulis peresmian fasilitas kesehatan ini menandai babak baru pemerataan layanan medis dan penentuan pusat rujukan tertinggi di kawasan Indonesia bagian timur.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/presiden-prabowo-tiba-di-papua-bakal-resmikan-rsup-jayapura-ifat"
+          }
+        }
+      ],
+      "action": "Pantau realisasi 400 rumah sakit dan renovasi 10 ribu puskesmas, lalu cek kepastian pengelola serta tanggal layanan RSUP Jayapura.",
+      "image": {
+        "url": "assets/70728e7024.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "RSUP Jayapura Diresmikan, Prabowo Klaim Kualitas Setara Jawa"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261228154247-4-797792/prabowo-resmikan-rsup-jayapura-kualitasnya-sama-dengan-rs-di-jawa",
+          "published_at": "2026-12-28T16:02:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261228161309-20-1443709/prabowo-resmikan-rsup-jayapura-kualitasnya-seperti-rscm",
+          "published_at": "2026-12-28T16:27:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/presiden-prabowo-tiba-di-papua-bakal-resmikan-rsup-jayapura-ifat",
+          "published_at": "2026-12-28T14:05:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-29",
+      "previous_edition": null,
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Prabowo Resmikan RSUP Jayapura: Kualitasnya Seperti RSCM",
+          "url": "https://www.cnnindonesia.com/nasional/20261228161309-20-1443709/prabowo-resmikan-rsup-jayapura-kualitasnya-seperti-rscm",
+          "at": "2026-12-28T16:27:06+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "Presiden Prabowo Tiba di Papua, Bakal Resmikan RSUP Jayapura",
+          "url": "https://tirto.id/presiden-prabowo-tiba-di-papua-bakal-resmikan-rsup-jayapura-ifat",
+          "at": "2026-12-28T14:05:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_kpk_usut_23_lhkpn_terindikasi_a3dd",
+      "angle": "KPK telusuri 27 LHKPN pejabat, satu kepala daerah naik Rp37 miliar",
+      "kicker": "Kriminal",
+      "title": "KPK Telusuri 27 LHKPN Pejabat dengan Lonjakan Harta Tak Wajar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "KPK menyebut 27 LHKPN terindikasi korupsi dan seluruhnya sudah masuk ranah penyelidikan.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 3,
+          "independent_owners": 3,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Komisi Pemberantasan Korupsi (KPK) menyoroti 27 Laporan Harta Kekayaan Penyelenggara Negara (LHKPN) yang dinilai tidak wajar dan terindikasi korupsi. Direktur LHKPN KPK Herdi Helmijaya pada Rabu (23/12) menyebut salah satu di antaranya milik kepala daerah yang hartanya naik dari Rp152 miliar menjadi Rp189 miliar, atau melonjak Rp37 miliar. Lonjakan itu terjadi pada 2025 saat yang bersangkutan menjabat kepala daerah. Temuan lonjakan harta pejabat tak wajar itu dilaporkan mencapai Rp37 miliar dalam kurun waktu satu tahun. Identitas pemilik LHKPN tersebut belum dirinci.",
+        "KPK belum membeberkan kriteria terperinci soal batas lonjakan yang disebut tidak wajar. Dari temuan sementara, Herdi menjelaskan lonjakan terjadi pada saldo kas atau setara kas, serta kenaikan pada kepemilikan tanah atau bangunan. Menurut dia, secara substantif tidak ada jenis aset yang janggal dan temuan itu masih berkisar pada aset konvensional. Jadi, gambaran yang tersedia lebih pada jenis aset yang naik, bukan ambang angka atau rumus resmi yang dipakai KPK. Detail mengenai kriteria penilaian itu belum dijelaskan kepada publik.",
+        "Bahan yang tersedia belum merinci instansi mana saja yang menaungi ke-27 pejabat tersebut. KPK hanya menyebut cakupannya meliputi pejabat negara hingga kepala daerah. KPK membantah dua dari 27 LHKPN mencurigakan itu milik pejabat setingkat menteri koordinator (menko); menurut KPK, tidak ada pejabat setingkat menko yang LHKPN-nya diduga tidak wajar atau terindikasi korupsi. Nama-nama pemilik LHKPN juga belum diungkap. Herdi mengatakan seluruh temuan sudah dilimpahkan ke direktorat penyelidikan KPK.",
+        "Terkait tindak lanjut, KPK memastikan seluruh 27 temuan telah masuk ranah penyelidikan. Juru bicara KPK Budi Prasetyo menjelaskan informasi dari Direktorat LHKPN diteruskan ke Kedeputian Penindakan sebagai bagian dari strategi pemberantasan korupsi yang memadukan pencegahan dan penindakan. Saat ini data itu masih dianalisis dan didalami untuk melihat relevansi serta kecukupan informasi, termasuk kemungkinan indikasi tindak pidana korupsi. KPK belum membuka seluruh informasi karena proses dan strategi penanganan mesti dijaga, dan berjanji menyampaikan perkembangan pada waktunya.",
+        "Soal apakah para pejabat terkait sudah dimintai klarifikasi, bahan yang tersedia belum memuat keterangan apa pun. KPK menyatakan pemeriksaan masih berada pada ranah pencegahan dan pendalaman, sehingga detail mengenai permintaan klarifikasi belum dapat dipastikan. Budi menegaskan LHKPN bukan sekadar kewajiban administratif, melainkan instrumen transparansi dan akuntabilitas yang membutuhkan pengawasan bersama. Ia juga menyebut dari histori penanganan perkara, sejumlah kasus di KPK bermula dari hasil pemeriksaan LHKPN."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu KPK?",
+          "a": "Komisi Pemberantasan Korupsi (KPK) adalah lembaga independen yang menyelidiki dan menuntut tindak pidana korupsi di Indonesia.",
+          "source": {
+            "outlet": "KPK",
+            "url": "https://www.kpk.go.id/"
+          }
+        },
+        {
+          "q": "Seberapa besar lonjakan harta yang menjadi sorotan?",
+          "a": "Temuan harta pejabat tidak wajar mencakup lonjakan hingga Rp37 miliar dalam kurun waktu satu tahun.",
+          "source": {
+            "outlet": "tirto.id",
+            "url": "https://tirto.id/kpk-temuan-27-lhkpn-pejabat-ada-lonjakan-harta-tak-wajar-ifad"
+          }
+        }
+      ],
+      "action": "Ikuti pengumuman KPK soal hasil pendalaman 27 LHKPN itu, terutama identitas pejabat dan tindak lanjutnya.",
+      "image": {
+        "url": "assets/0a35a832b0.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "KPK Telusuri 27 LHKPN Pejabat dengan Lonjakan Harta Tak Wajar"
+      },
+      "sources": [
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/kpk-temuan-27-lhkpn-pejabat-ada-lonjakan-harta-tak-wajar-ifad",
+          "published_at": "2026-12-28T12:03:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261228140206-12-1443640/kpk-masih-ogah-bocorkan-lhkpn-27-pejabat-negara-terindikasi-korupsi",
+          "published_at": "2026-12-28T19:34:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1788097/13/beredar-info-lhkpn-pejabat-setingkat-menko-diteruskan-ke-penindakan-kpk-tidak-benar-1798470725",
+          "published_at": "2026-12-28T22:41:20+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-24",
+      "previous_edition": "2026-12-28",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "sindonews.com",
+          "title": "Beredar Info LHKPN Pejabat Setingkat Menko Diteruskan ke Penindakan, KPK: Tidak Benar",
+          "url": "https://nasional.sindonews.com/read/1788097/13/beredar-info-lhkpn-pejabat-setingkat-menko-diteruskan-ke-penindakan-kpk-tidak-benar-1798470725",
+          "at": "2026-12-28T22:41:20+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "KPK Masih Ogah Bocorkan LHKPN 27 Pejabat Negara Terindikasi Korupsi",
+          "url": "https://www.cnnindonesia.com/nasional/20261228140206-12-1443640/kpk-masih-ogah-bocorkan-lhkpn-27-pejabat-negara-terindikasi-korupsi",
+          "at": "2026-12-28T19:34:19+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "tirto.id",
+          "title": "KPK: Temuan 27 LHKPN Pejabat, Ada Lonjakan Harta Tak Wajar",
+          "url": "https://tirto.id/kpk-temuan-27-lhkpn-pejabat-ada-lonjakan-harta-tak-wajar-ifad",
+          "at": "2026-12-28T12:03:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_29",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah soal Gibran, Febrie, dan Komnas HAM",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini, 29 Desember 2026, Kabar yang Beredar merangkum tiga klaim yang telah diperiksa TurnBackHoax dan dinyatakan salah. Ketiganya menyangkut isu politik dan hukum: status Gibran sebagai Wakil Presiden, klaim Febrie Adriansyah dinyatakan bebas tak bersalah, serta pernyataan Ketua Komnas HAM tentang korban begal.",
+        "Dari tiga kasus tersebut, pola yang terlihat adalah klaim yang terdengar meyakinkan tetapi tidak sesuai dengan fakta. Pada kasus Gibran, klaim bahwa ia tetap sah menjabat sebagai Wakil Presiden hingga 2029 disertai video momen relawan Gibran bersujud syukur ketika Mahkamah Konstitusi menolak permohonan Perselisihan Hasil Pemilihan Umum (PHPU) pada 16 Oktober 2026. Pada kasus Febrie Adriansyah, klaim bahwa ia dinyatakan bebas tak bersalah muncul padahal hingga Desember 2026 proses sidang mantan Jaksa Agung Muda Tindak Pidana Khusus (Jampidsus) itu masih berlangsung di Pengadilan Tipikor Jakarta Pusat. Sementara itu, klaim pernyataan Ketua Komnas HAM berisi audio yang menurut pemeriksaan merupakan hasil rekayasa AI dengan tingkat probabilitas mencapai 97,3%.",
+        "Pembaca sebaiknya tidak langsung mempercayai atau membagikan konten yang sudah dinyatakan salah. Periksa sumber resmi dan kanal pemeriksa fakta, terutama untuk video yang konteksnya tidak jelas dan audio yang berpotensi direkayasa AI."
+      ],
+      "action": "Periksa sumber resmi dan kanal pemeriksa fakta sebelum membagikan klaim tentang Gibran, Febrie, atau Komnas HAM.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-29",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Gibran Tetap Dianggap Sah Jadi Wapres Hingga 2029",
+          "verdict": "salah",
+          "reason": "Video yang beredar merupakan momen saat relawan Gibran melakukan sujud syukur ketika MK menolak permohonan Perselisihan Hasil Pemilihan Umum (PHPU) pada Selasa (16/10/2026).",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37824-salah-gibran-tetap-dianggap-sah-jadi-wapres-hingga-2029"
+        },
+        {
+          "claim": "Febrie Adriansyah Dinyatakan Bebas Tak Bersalah",
+          "verdict": "salah",
+          "reason": "Hingga Desember 2026, proses sidang mantan Jaksa Agung Muda Tindak Pidana Khusus (Jampidsus) Febrie Adriansyah masih berlangsung di Pengadilan Tipikor Jakarta Pusat.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37827-salah-febrie-adriansyah-dinyatakan-bebas-tak-bersalah"
+        },
+        {
+          "claim": "Ketua Komnas HAM: \"Ikhlaskan Saja Kalau Kena Begal\"",
+          "verdict": "salah",
+          "reason": "Audio dalam konten yang beredar adalah hasil rekayasa AI dengan tingkat probabilitas mencapai 97,3%.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37822-salah-ketua-komnas-ham-ikhlaskan-saja-kalau-kena-begal"
+        }
+      ],
+      "pattern": "Pola yang terlihat: video momen relawan bersujud syukur muncul bersama klaim tentang status Gibran, proses sidang yang masih berjalan diklaim berujung bebas, dan audio rekayasa AI disajikan sebagai pernyataan pejabat."
+    },
+    {
+      "id": "c8",
+      "type": "good_news",
+      "topic_id": "t_bgn_tutup_permanen_dapur_sppg_ca64",
+      "angle": "Kepala BGN sebut dapur SPPG tanpa sertifikat higiene bakal ditutup permanen",
+      "kicker": "Satu hal baik",
+      "title": "BGN Siap Tutup Permanen Dapur SPPG Tanpa Sertifikat Higiene",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Kepala BGN Sudaryono menyatakan dapur SPPG tanpa sertifikat higiene akan ditutup permanen.",
+        "status": "sebagian",
+        "confidence": 0.8,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-29T05:46:17+07:00"
+      },
+      "body": [
+        "Kepala Badan Gizi Nasional (BGN) Sudaryono, yang juga dikenal sebagai Mas Dar, menegaskan bahwa dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) tanpa sertifikat higiene akan ditutup secara permanen. Pernyataan itu disampaikannya saat menghadiri acara Khataman Kitab Syakhona kholil di Pondok Pesantren Bahrul Hidayah, Banyuwangi, Jawa Timur, Jumat (25/12). Menurut Mas Dar, pemenuhan standar higiene merupakan aspek penting yang tidak dapat ditawar dalam penyelenggaraan program Makan Bergizi Gratis (MBG). Ia menyebut aturan ini sebagai upaya melindungi kesehatan dan keselamatan para penerima manfaat.",
+        "Mas Dar memberi contoh kondisi lingkungan yang membuat dapur SPPG layak ditutup. Jika di atas dapur ada sarang burung walet, di sebelahnya ada kandang ayam, atau berdekatan dengan toko rongsokan, ia meminta dapur itu ditutup. Menurutnya, aktivitas dan lingkungan yang berpotensi mencemari area pengolahan makanan harus menjadi perhatian serius. Ia menegaskan kesehatan dan nyawa seseorang lebih penting daripada urusan lain, dan kebersihan dapur harus benar-benar dijaga agar orang tua tidak was-was saat anak-anak mereka menerima makanan di sekolah.",
+        "Meski menegaskan penutupan permanen, bahan yang tersedia belum memuat rincian teknisnya. Syarat apa saja untuk memperoleh sertifikat higiene, berapa dapur SPPG yang belum memilikinya, dan kapan aturan penutupan mulai berlaku belum dijelaskan. Tenggat bagi dapur untuk memenuhi syarat juga belum disebutkan, begitu pula apakah ada sanksi bertahap sebelum penutupan. Yang disebut dalam bahan hanya penutupan permanen bagi dapur tanpa sertifikat higiene dan dapur yang lingkungannya berpotensi mencemari makanan.",
+        "Untuk pengawasan, Mas Dar meminta masyarakat ikut memantau kondisi lingkungan dapur SPPG. Warga dapat melaporkan dapur yang kotor, berbau, atau berada di lingkungan yang berpotensi mengganggu kebersihan dan keamanan pangan. Ia memastikan akan memeriksa laporan tersebut dan menutup dapur bila ditemukan unsur yang dimaksud. Namun, bahan tidak menjelaskan mekanisme inspeksi rutin, lembaga yang menerbitkan sertifikat, maupun saluran pelaporan resmi.",
+        "Di hari yang sama, BGN juga mengumumkan perubahan mekanisme pendaftaran mitra SPPG melalui Portal Sistem Informasi Mitra (SiMitra). Mitra dari unsur Polri kini mendaftar sebagai perseorangan, tidak lagi melalui Yayasan Polri. Menurut Sudaryono, perubahan ini untuk membenahi tata kelola kemitraan dan memberi kesempatan kepada pihak yang benar-benar membangun serta mengelola dapur. BGN juga menyatakan akan membela pengelola dapur bila terjadi perselisihan dengan yayasan atau investor. Bahan tidak menjelaskan apakah perubahan pendaftaran ini berkaitan langsung dengan aturan sertifikat higiene."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Kepala BGN yang menyatakan standar higiene tidak dapat ditawar?",
+          "a": "Sudaryono, yang dalam pemberitaan juga disebut Mas Dar.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261228164704-25-1443745/kepala-bgn-siap-tutup-permanen-dapur-sppg-tanpa-sertifikat-higiene"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dengan standar higiene dalam bahan latar?",
+          "a": "Bahan latar menyebutnya sebagai aspek penting yang tidak dapat ditawar dalam penyelenggaraan program MBG, tanpa merinci indikator teknisnya.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261228164704-25-1443745/kepala-bgn-siap-tutup-permanen-dapur-sppg-tanpa-sertifikat-higiene"
+          }
+        },
+        {
+          "q": "Program apa yang menaungi dapur-dapur tersebut?",
+          "a": "Program Makan Bergizi Gratis (MBG), yang penyelenggaraannya ditekankan Kepala BGN harus memenuhi standar higiene.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261228164704-25-1443745/kepala-bgn-siap-tutup-permanen-dapur-sppg-tanpa-sertifikat-higiene"
+          }
+        }
+      ],
+      "action": "Laporkan ke BGN bila menemukan dapur SPPG yang kotor, berbau, atau berdekatan dengan kandang ayam dan toko rongsokan.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261228164704-25-1443745/kepala-bgn-siap-tutup-permanen-dapur-sppg-tanpa-sertifikat-higiene",
+          "published_at": "2026-12-28T17:12:04+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        },
+        {
+          "outlet": "harianjogja.com",
+          "url": "https://news.harianjogja.com/r-1284145/bgn-ubah-aturan-mitra-sppg-pendaftaran-tak-bisa-pakai-nama-institusi",
+          "published_at": "2026-12-28T22:17:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-29T05:46:17+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-27",
+      "previous_edition": "2026-12-28",
+      "changes": [],
+      "frames": [
+        {
+          "outlet": "harianjogja.com",
+          "title": "BGN Ubah Aturan Mitra SPPG, Pendaftaran Tak Bisa Pakai Nama Institusi",
+          "url": "https://news.harianjogja.com/r-1284145/bgn-ubah-aturan-mitra-sppg-pendaftaran-tak-bisa-pakai-nama-institusi",
+          "at": "2026-12-28T22:17:02+07:00",
+          "owner": "Bisnis Indonesia",
+          "media": 1
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "title": "Kepala BGN Siap Tutup Permanen Dapur SPPG Tanpa Sertifikat Higiene",
+          "url": "https://www.cnnindonesia.com/nasional/20261228164704-25-1443745/kepala-bgn-siap-tutup-permanen-dapur-sppg-tanpa-sertifikat-higiene",
+          "at": "2026-12-28T17:12:04+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        }
+      ]
+    }
+  ]
+}
