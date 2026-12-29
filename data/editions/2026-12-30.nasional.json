@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-30",
+  "scope": "nasional",
+  "published_at": "2026-12-30T05:46:15+07:00",
+  "coverage": {
+    "from": "2026-12-29T05:46:15+07:00",
+    "to": "2026-12-30T05:46:15+07:00"
+  },
+  "generated_at": "2026-12-30T05:46:15+07:00",
+  "locale": "id-ID",
+  "place": {
+    "kabupaten": "Sleman",
+    "province": "DI Yogyakarta"
+  },
+  "reading_time_min": 34,
+  "generated_by": {
+    "adjudicate": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "write": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "verify": {
+      "provider": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "embed": {
+      "provider": "none",
+      "model": "none"
+    }
+  },
+  "card_count": 7,
+  "truncated_reason": "Hanya 7 kartu yang lolos; sisanya tidak punya konteks atau sumber",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "news",
+      "topic_id": "t_penipuan_tiket_konser_bts_f513",
+      "angle": "Polisi menahan tersangka baru penipuan tiket di hari terakhir konser BTS di GBK.",
+      "kicker": "Kriminal",
+      "title": "Enam Tersangka Penipuan Tiket BTS Ditahan, Kerugian Rp3,31 Miliar",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polda Metro Jaya menahan NPM sebagai tersangka baru penipuan tiket konser BTS dan mencatat total kerugian awal Rp3.331.500.000.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-30T05:46:15+07:00"
+      },
+      "body": [
+        "Pada hari terakhir konser BTS di Stadion Utama Gelora Bung Karno (GBK), Jakarta, Selasa (29/12/2026), Polda Metro Jaya mengumumkan penahanan seorang tersangka baru berinisial NPM dalam kasus penipuan tiket. Kabid Humas Polda Metro Jaya Kombes Budi Hermanto membenarkan bahwa NPM adalah tersangka baru dan telah dilakukan penahanan. Pengumuman itu menambah daftar tersangka yang ditahan menjadi enam orang, yaitu MFDP, EPA, VN, NF, SA, dan NPM. Polisi mencatat total kerugian awal para korban mencapai Rp3.331.500.000, sementara laporan lain menyebut 227 korban dengan kerugian sekitar Rp3,31 miliar.",
+        "Budi Hermanto menjelaskan bahwa NPM diduga berperan sebagai pihak yang menawarkan tiket konser BTS kepada calon pembeli melalui akun media sosialnya di Threads. Setelah ada calon pembeli yang tertarik, NPM disebut mengarahkan mereka untuk bergabung ke dalam grup WhatsApp bernama \"WARUNG WARGA RT 07\" dan \"ALL MEMBER TIKET KAK DIRA\". Dari grup itu, transaksi ditawarkan sebagai jasa titip atau jastip tiket. Peran NPM lebih jauh di luar dugaan penawaran tiket tersebut belum dijelaskan secara rinci oleh polisi, termasuk apakah ia bertindak sendiri atau bersama pihak lain dalam menjalankan penipuan yang dituduhkan.",
+        "Modus yang diduga dijalankan adalah penjualan tiket melalui jastip. Menurut Budi, para calon pembeli kemudian melakukan pembayaran melalui transfer ke rekening pribadi maupun secara tunai. Setelah pembayaran dilakukan, tiket elektronik yang diberikan diduga tidak dapat digunakan, sehingga para pembeli mengalami kerugian. Polisi menyebut penawaran berawal dari media sosial Threads, lalu berlanjut ke grup WhatsApp, dan dari sana pembeli diminta melakukan pembayaran. Detail mengenai berapa lama praktik itu berlangsung, bagaimana tiket elektronik itu dibuat, serta apakah ada pihak lain yang membantu penjualan belum dijelaskan dalam keterangan yang tersedia.",
+        "Perkara ini bermula dari laporan korban berinisial DZ dengan nomor laporan polisi LP/B/10114/XII/2026/SPKT/POLDA METRO JAYA. Dalam pengembangan penyelidikan, polisi mencatat 60 orang mengalami kerugian dengan total mencapai Rp817 juta. Rinciannya, dari pemeriksaan terhadap empat orang, nilai kerugian tercatat Rp42,2 juta, sedangkan kerugian 56 orang lainnya mencapai Rp774,8 juta. Polisi masih mendalami keterangan para pihak dan mengumpulkan bukti transaksi untuk melengkapi proses penyidikan. Hingga keterangan tersebut, polisi belum merinci apakah 60 korban itu merupakan keseluruhan korban dalam perkara NPM atau bagian dari kelompok laporan yang lebih luas.",
+        "Di tingkat yang lebih luas, Budi menyebut ada 29 laporan polisi terkait penipuan tiket konser BTS. Sebanyak 22 laporan ditangani Ditreskrimum Polda Metro Jaya dan tujuh laporan lainnya ditangani Ditressiber Polda Metro Jaya. Berdasarkan data awal, total kerugian para korban dalam perkara-perkara itu mencapai Rp3.331.500.000. Enam tersangka yang kini ditahan adalah MFDP, EPA, VN, NF, SA, dan NPM. Polisi menyatakan para tersangka disangkakan dengan pasal yang penerapannya disesuaikan dengan dugaan perbuatan dalam tiap perkara. Hingga keterangan terakhir, penyidik masih menelusuri bukti dan aliran dana untuk memperkuat perkara.",
+        "Angka korban dan kerugian dalam perkara ini belum seragam di antara keterangan yang dirilis. Keterangan tentang NPM menyebut 60 korban dengan kerugian Rp817 juta, sedangkan data Polda Metro Jaya untuk keseluruhan laporan menyebut total kerugian awal Rp3.331.500.000. Laporan lain menyebut 227 korban dengan kerugian Rp3,31 miliar. Sementara itu, seorang korban disebut merugi Rp16 juta dan korban lain hingga Rp39 juta. Perbedaan angka itu dapat dibaca sebagai data yang masih berkembang. Polisi belum memberikan penjelasan rinci mengenai cakupan tiap angka; pembaca perlu mencermati apakah suatu angka merujuk pada satu perkara, satu kelompok laporan, atau keseluruhan laporan yang sedang ditangani.",
+        "Para tersangka disangkakan dengan Pasal 492 dan/atau Pasal 486 Undang-Undang Nomor 1 Tahun 2023 tentang KUHP. Budi Hermanto menyebut penerapan pasal tersebut disesuaikan dengan dugaan perbuatan dalam masing-masing perkara. Dalam bahan yang tersedia tidak dijelaskan secara rinci unsur pasal mana yang ditujukan kepada NPM secara khusus. Detail konstruksi pasal untuk tersangka baru itu belum dapat dipastikan dari keterangan yang ada. Yang jelas, polisi menyatakan penyidikan masih berjalan dan pasal yang sama juga dipakai dalam perkara penipuan tiket konser BTS ini, sesuai dengan penerapan pasal dalam tiap perkara.",
+        "Selain menahan tersangka, penyidik menelusuri aset dan aliran dana yang diduga berkaitan dengan transaksi penjualan tiket. Sejumlah barang yang diduga dibeli menggunakan uang hasil transaksi telah disita, di antaranya barang elektronik dan tas. Polisi juga menelusuri kemungkinan adanya uang tunai, dana di rekening perbankan, serta aset lain. Penelusuran ini disebut sebagai bagian dari upaya memulihkan kerugian masyarakat. Penyidik mendalami kemungkinan pengembalian kerugian secara utuh maupun sebagian berdasarkan hasil penyidikan dan penelusuran aset. Meskipun begitu, belum ada keterangan tentang nilai aset atau dana yang berhasil disita dan berapa besar kerugian yang dapat dipulihkan.",
+        "Enam tersangka sudah ditahan, tetapi penyidikan belum berhenti pada mereka. Budi Hermanto menyatakan polisi masih melakukan pendalaman terhadap inisial AZ. Status AZ belum dijelaskan secara rinci dalam bahan yang tersedia, termasuk apakah ia berstatus saksi, tersangka, atau masuk daftar pencarian orang. Polisi juga belum mengumumkan apakah masih ada tersangka lain yang sedang diburu; yang disebut dalam keterangan adalah pendalaman terhadap inisial AZ. Informasi mengenai kemungkinan tersangka tambahan masih menunggu perkembangan penyidikan. Pernyataan resmi berikutnya dari Polda Metro Jaya akan menjadi acuan untuk mengetahui apakah jumlah tersangka dan cakupan perkara bertambah.",
+        "Polda Metro Jaya mengimbau masyarakat agar tidak mudah percaya pada penawaran tiket konser dari akun yang belum terverifikasi dan mengutamakan pembelian melalui saluran resmi. Masyarakat yang merasa dirugikan dapat melapor ke Posko Pengaduan Polda Metro Jaya yang dibuka selama 24 jam melalui WhatsApp 0812-8559-9191. Pelapor diminta menyertakan bukti komunikasi, akun penjual, bukti transfer atau pembayaran, serta kronologi kejadian agar laporan dapat ditindaklanjuti penyidik. Imbauan itu disampaikan di tengah berlangsungnya konser BTS dan proses penyidikan yang masih berjalan. Polisi juga meminta masyarakat mengikuti informasi resmi dan mematuhi pengaturan petugas di lapangan.",
+        "Konser BTS di GBK menjadi perhatian besar karena menjadi penampilan terakhir grup asal Korea Selatan itu pada 2026. Gubernur DKI Jakarta Pramono Anung mengatakan akan menghadiri konser hari ketiga pada Selasa (29/12) untuk mendampingi istrinya, Endang Nugrahani. Menurut Pramono, konser itu disiarkan langsung ke 2.800 gedung bioskop dan ke 80 negara. Ia menyebutnya sebagai momen besar bagi Jakarta, BTS, dan para penggemar atau ARMY. Pramono sempat mengalihkan pertanyaan wartawan tentang kehadirannya ke sang istri dan mengatakan akan ikut jika diajak. Pernyataan itu menunjukkan konser terakhir BTS juga menjadi peristiwa publik yang menarik perhatian pejabat daerah.",
+        "Di sisi lalu lintas, Polda Metro Jaya menyiapkan rekayasa arus dan meminta masyarakat yang tidak berkepentingan menghindari kawasan GBK. Penonton diarahkan memanfaatkan 19 titik parkir, sementara kendaraan umum tidak diperbolehkan masuk ke kawasan GBK. Gate reguler dibuka pukul 11.00 WIB, termasuk untuk akses VIP dan VVIP, sedangkan akses tiket premium dibuka pukul 15.00 WIB. Polda Metro Jaya bersama Pemprov DKI dan penyelenggara juga berkoordinasi soal lokasi parkir dan akses masuk penonton. Polisi mengevaluasi aktivitas pengemudi ojek online yang mangkal di sekitar lokasi agar tidak mengganggu kelancaran lalu lintas.",
+        "Pemerintah Provinsi DKI Jakarta juga melaksanakan operasi modifikasi cuaca untuk mengurangi curah hujan pada hari konser. Sementara itu, suasana hari terakhir konser BTS di GBK diwarnai antusiasme ARMY, para penggemar band asal Korea Selatan tersebut. Di tengah keramaian itu, kasus penipuan tiket masih dalam penyidikan: polisi telah menahan enam tersangka dan membuka posko pengaduan, tetapi angka korban, total kerugian, serta kemungkinan tersangka lain belum final. Publik diminta mengikuti informasi resmi, menghindari kawasan GBK bila tidak berkepentingan, dan membeli tiket hanya melalui saluran resmi. Perkembangan kasus akan bergantung pada keterangan para pihak dan bukti transaksi yang masih dikumpulkan penyidik.",
+        "Keterangan Polda Metro Jaya yang dirilis pada Selasa (29/12/2026) menegaskan bahwa perkara ini masih bergerak. Polisi belum membeberkan identitas lengkap para tersangka, hanya inisial, dan belum merinci pembagian peran di antara enam orang yang ditahan. Penyidik juga belum merinci bagaimana aliran transaksi di antara para tersangka. Yang sudah disampaikan adalah penahanan NPM sebagai tersangka baru, rincian modus jastip tiket, pasal yang disangkakan, serta pembukaan posko pengaduan. Sejumlah detail lain masih menunggu hasil pemeriksaan lanjutan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu GBK dalam pemberitaan ini?",
+          "a": "GBK adalah lokasi konser BTS yang pada hari terakhirnya membuat polisi mengimbau masyarakat menghindari kawasan tersebut.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261229074119-20-1443902/hari-terakhir-konser-bts-masyarakat-diimbau-hindari-kawasan-gbk"
+          }
+        },
+        {
+          "q": "Mengapa kawasan GBK perlu dihindari?",
+          "a": "Polisi mengimbau masyarakat menghindari kawasan GBK untuk mengantisipasi kepadatan lalu lintas pada hari terakhir konser BTS.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261229074119-20-1443902/hari-terakhir-konser-bts-masyarakat-diimbau-hindari-kawasan-gbk"
+          }
+        }
+      ],
+      "action": "Waspadai penawaran tiket BTS lewat akun tak terverifikasi dan beli hanya di saluran resmi.",
+      "image": {
+        "url": "assets/1dced50cca.webp",
+        "credit": "detik.com",
+        "alt": "Enam Tersangka Penipuan Tiket BTS Ditahan, Kerugian Rp3,31 Miliar"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8818218/polda-metro-tahan-tersangka-baru-penipuan-tiket-bts-60-army-jadi-korban",
+          "published_at": "2026-12-29T13:20:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261229074119-20-1443902/hari-terakhir-konser-bts-masyarakat-diimbau-hindari-kawasan-gbk",
+          "published_at": "2026-12-29T07:59:30+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-30",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c2",
+      "type": "news",
+      "topic_id": "t_polri_ungkap_1_502_kasus_penye_c31c",
+      "angle": "Polri: 266 kasus tambang ilegal, 774 laporan BBM-LPG subsidi, 1.245 tersangka",
+      "kicker": "Kriminal",
+      "title": "Polri Tetapkan 1.245 Tersangka Kasus Tambang Ilegal dan BBM Subsidi",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Polri menangani 266 kasus tambang ilegal dan 774 laporan penyalahgunaan BBM-LPG subsidi dengan total 1.245 tersangka.",
+        "status": "sebagian",
+        "confidence": 0.77,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 3,
+          "independent_outlets": 2,
+          "independent_owners": 2,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-30T05:46:15+07:00"
+      },
+      "body": [
+        "Badan Reserse Kriminal (Bareskrim) Polri bersama jajaran kepolisian daerah (Polda) mengungkap 266 kasus tambang ilegal dan 774 laporan penyalahgunaan bahan bakar minyak (BBM) serta liquefied petroleum gas (LPG) bersubsidi. Total tersangka yang ditetapkan mencapai 1.245 orang: 346 tersangka dari kasus tambang dan 899 tersangka dari kasus BBM-LPG. Periode penindakannya berbeda; kasus tambang ditangani pada 15 November–28 Desember 2026, sedangkan kasus BBM-LPG pada 19 Oktober–28 Desember 2026. Satu paparan menyebut angka itu sebagai capaian sepanjang 2026, tetapi rincian tanggal yang dipaparkan menunjukkan dua rentang waktu tersebut. Angka 774 yang menonjol di sejumlah judul berlaku untuk kasus BBM-LPG, bukan total seluruh pengungkapan.",
+        "Direktur Tindak Pidana Tertentu Bareskrim Polri Bismo Teguh Prakoso menyebut praktik tambang ilegal dan penyelewengan energi bersubsidi saling berkaitan erat. Menurut dia, sebagian besar minyak dan gas (migas) bersubsidi dipakai untuk mengoperasikan alat berat di tambang ilegal. Keterkaitan itu juga disorot pemberitaan lain yang menyebut penyelewengan migas bersubsidi berkaitan dengan maraknya tambang ilegal. Dari sisi pasokan, Kepala Badan Pengatur Hilir Minyak dan Gas Bumi (BPH Migas) Wahyudi Anas mengatakan penyalahgunaan BBM bersubsidi menjadi salah satu penyebab antrean hingga kekosongan stok di sejumlah stasiun pengisian bahan bakar umum (SPBU). Ia menjelaskan, kuota yang semestinya untuk masyarakat berhak ikut dinikmati pihak yang tidak berhak. Wahyudi mencontohkan wilayah yang sempat bermasalah, antara lain Bali, Makassar, Banyuwangi, Jember, Malang, dan Sumatra Utara.",
+        "Rincian kasus BBM-LPG menunjukkan skala persoalannya. Dari 899 tersangka, 835 orang (92,9%) terjerat penyalahgunaan BBM dengan 729 laporan polisi, sedangkan 64 orang (7,1%) terjerat penyalahgunaan LPG bersubsidi dengan 45 laporan. Jika laporan kedua kelompok dijumlahkan, totalnya 774 laporan, sesuai angka yang dipaparkan polisi. Sebaran laporan terbanyak berada di Polda Jawa Tengah (89 laporan), Jawa Timur (78), Jawa Barat (66), Aceh (56), dan Riau (45). Bareskrim memperkirakan potensi kerugian negara dari praktik ini mencapai Rp18,07 miliar selama periode 19 Oktober–28 Desember 2026. Sebagian besar berasal dari BBM, yaitu Rp17,97 miliar, sementara LPG bersubsidi menyumbang Rp95,21 juta.",
+        "Modus penyelewengan LPG bersubsidi yang dipaparkan polisi adalah mengoplos atau memindahkan isi tabung LPG 3 kilogram bersubsidi ke tabung nonsubsidi berukuran 5 kilogram, 12 kilogram, dan 50 kilogram. Pelaku memanfaatkan selisih harga jual antara LPG bersubsidi dan nonsubsidi untuk meraup keuntungan. Barang bukti yang diamankan mencakup 5.503 tabung LPG bersubsidi ukuran 3 kilogram, 2.079 tabung 12 kilogram, 254 tabung 5 kilogram, dan 98 tabung 50 kilogram, dengan total 7.934 tabung berbagai ukuran. Satu paparan hanya menyebut 5.503 tabung bersubsidi, sedangkan paparan lain merinci total 7.934 tabung; keduanya tidak saling menggantikan, cakupan angkanya berbeda.",
+        "Pada komoditas BBM, polisi menyita total 1,63 juta liter bahan bakar. Rinciannya, 1,36 juta liter solar senilai Rp16,30 miliar, 177.652 liter Pertalite senilai Rp888,26 juta, 97.553 liter minyak olahan senilai Rp780,42 juta, dan 781 liter Pertamax senilai Rp3,91 juta. Bismo menyebut minyak olahan itu ditindak dari sumur-sumur ilegal di masyarakat. Nilai solar merupakan yang terbesar di antara barang bukti BBM yang dirinci. Polisi juga mengamankan 770 kendaraan: 744 unit untuk kasus BBM dan 26 unit untuk kasus LPG. Terdapat perbedaan angka antar paparan: satu paparan menyebut solar 1,35 juta liter dan untuk BBM hanya merinci 177.652 liter Pertalite, sedangkan paparan lain menyebut 1,36 juta liter solar serta menambahkan minyak olahan dan Pertamax.",
+        "Untuk tambang ilegal, polisi menangani 266 laporan dengan 346 tersangka dan menindak area seluas sekitar 305,9 hektar. Barang bukti alat berat didominasi 177 unit ekskavator. Bismo merinci, selain ekskavator, polisi menyita 8 unit loader, 2 unit dozer, 1 unit forklift, 2 unit conveyor, 41 unit pompa, 2 set crusher, dan 5 unit breaker. Lokasi yang dipaparkan mencakup Bengkayang di Kalimantan Barat, Palangka Raya di Kalimantan Tengah, Bangka, Banyuwangi di Jawa Timur, serta dugaan praktik di Kutai Kartanegara, Kalimantan Timur, yang masih didalami. Kasus-kasus itu memperlihatkan penindakan tidak terpusat di satu pulau dan melibatkan berbagai komoditas, dari emas, timah, batu bara, hingga pasir dan batu.",
+        "Kasus di Bengkayang menyangkut penyelundupan emas hasil pertambangan tanpa izin (PETI) ke Malaysia melalui Pos Lintas Batas Negara (PLBN). Polisi menangkap empat tersangka, termasuk LS yang diduga menjadi otak penyelundupan melalui PLBN sejak akhir 2020. Estimasi nilai penyelundupan mencapai Rp2,7 triliun dalam kurun waktu enam tahun. Angka itu adalah estimasi nilai komoditas dalam kasus penyelundupan, bukan angka kerugian negara yang dipaparkan untuk kasus BBM-LPG. Belum ada rincian kerugian negara khusus untuk tambang ilegal, dan total kerugian dari seluruh kasus tambang belum dapat dipastikan dari paparan ini. Kasus ini juga memperlihatkan jalur lintas batas menjadi salah satu pintu keluar komoditas tambang ilegal.",
+        "Di Palangka Raya, Kalimantan Tengah, Bareskrim membongkar aktivitas pemurnian emas hasil tambang ilegal dengan kapasitas pengolahan 3–5 kilogram per hari. Dua tersangka berinisial JM dan ME ditangkap. Polisi menyita uang tunai Rp1 miliar dan sejumlah emas batangan. Menurut Bismo, pelanggan datang membawa emas hasil tambang liar yang masih berupa pentolan, lalu dimurnikan menjadi emas murni kadar 24 karat dalam bentuk batang. Kasus ini memperlihatkan adanya pengolahan lanjutan atas emas hasil tambang ilegal; asal-usul pemasok emas mentah belum dijelaskan. Paparan juga tidak memuat keterangan tentang siapa pembeli emas batangan tersebut.",
+        "Di Bangka, polisi menyita 17 ton timah dari gudang pengolahan tak berizin yang menampung hasil pertambangan ilegal sejak April hingga 1 Desember 2026. Sementara itu, daftar barang bukti tambang mencatat 19,3 ton pasir timah. Kedua angka itu berbeda, dan paparan tidak menjelaskan apakah 17 ton timah di gudang merupakan bagian dari 19,3 ton pasir timah atau objek yang terpisah. Di Banyuwangi, Jawa Timur, polisi menangkap dua pelaku dalam kasus pertambangan pasir dan batu ilegal serta menyita lima unit ekskavator di lokasi kejadian. Kasus Banyuwangi disebut sebagai salah satu contoh penindakan tambang ilegal selain emas dan timah. BPH Migas dalam paparan terpisah menyebut Banyuwangi termasuk wilayah yang sempat mengalami persoalan pasokan BBM bersubsidi.",
+        "Kasus batu bara di Kutai Kartanegara, Kalimantan Timur, masih dalam tahap pendalaman. Bismo menjelaskan modus pelaku: mengambil batu bara di luar wilayah izin usaha pertambangan (IUP), lalu membawanya ke wilayah IUP sendiri agar seolah-olah berasal dari konsesi yang berizin. Polisi menyatakan telah mendatangi lokasi dan akan segera menetapkan tersangka. Belum ada keterangan tentang jumlah tersangka, jumlah batu bara yang diduga dialihkan, atau nilai kerugian dari kasus ini. Status hukum pihak-pihak yang terlibat belum dapat dipastikan selama kasus masih berupa dugaan. Kasus ini berbeda dari sejumlah kasus lain yang sudah disertai penetapan tersangka dan pengumuman barang bukti.",
+        "Daftar barang bukti tambang juga mencakup bahan mineral dan logam. Polisi menyita 160 ton batuan, 19,3 ton pasir timah, 18,37 ton batu bara, 13,2 ton pasir zirkon, 1,49 ton merkuri, 444 kilogram terak timah, 143 kilogram balok timah, 68,24 kilogram perak, dan 16,97 kilogram emas. Selain itu, polisi mencatat uang dalam tiga mata uang: Rp3.758.943.000, ringgit Malaysia (RM) 350.000, dan dolar Singapura (SGD) 7.300. Daftar ini lebih panjang daripada ringkasan awal yang hanya menyebut ekskavator, pasir timah, batu bara, dan emas. Daftar itu memperlihatkan bahwa penindakan tidak hanya menyasar alat berat, tetapi juga komoditas yang sudah atau hendak diperdagangkan. Namun, paparan tidak merinci nilai ekonomi dari setiap jenis barang bukti mineral tersebut.",
+        "Pertanyaan tentang pasal dan ancaman hukuman belum terjawab dalam paparan ini. Tidak ada keterangan mengenai pasal yang disangkakan, ancaman pidana, atau proses hukum lanjutan bagi para tersangka. Yang disebut adalah status tersangka dan barang bukti. Menurut penjelasan latar, status tersangka ditetapkan penyidik berdasarkan minimal dua alat bukti; status itu belum berarti seseorang bersalah, dan putusan tetap ditentukan di pengadilan. Dengan demikian, publik perlu membedakan antara penetapan tersangka, penuntutan, dan putusan yang berkekuatan hukum tetap. Pada kasus batu bara di Kutai Kartanegara, polisi bahkan baru menyatakan akan menetapkan tersangka.",
+        "Di sisi kebijakan harga, pemerintah menetapkan batas harga jual bahan bakar bersubsidi. Penjualan di atas batas itu melanggar aturan dan dapat dikenai sanksi. Ketentuan ini menjadi konteks penting bagi kasus penyelewengan BBM dan LPG; pada kasus LPG, selisih harga antara LPG bersubsidi dan nonsubsidi disebut menjadi celah yang dimanfaatkan pelaku. Meski begitu, paparan belum memuat rincian sanksi apa yang dikenakan kepada tersangka dalam kasus-kasus ini. Selain itu, Bareskrim menyatakan penindakan akan terus dilakukan melalui koordinasi dengan Kementerian ESDM, Kementerian Lingkungan Hidup, Kementerian Kehutanan, dan BPH Migas. Koordinasi lintas lembaga itu menunjukkan penanganan kasus tidak berhenti di kepolisian.",
+        "Angka-angka dalam pengungkapan ini perlu dibaca sebagai laporan awal penegakan hukum, bukan vonis. Polisi telah menjelaskan jumlah laporan, tersangka, barang bukti, lokasi, dan estimasi kerugian untuk BBM-LPG. Sejumlah detail masih belum jelas: pasal dan ancaman hukuman, kerugian negara dari tambang ilegal, jumlah tersangka kasus batu bara di Kutai Kartanegara, serta asal-usul pemasok emas di Palangka Raya. BPH Migas menilai volume penyaluran BBM bersubsidi di Jawa Tengah, Jawa Timur, Jawa Barat, Aceh, dan Riau membuat wilayah-wilayah itu rawan penyelewengan. Pengungkapan ini menunjukkan persoalan subsidi energi dan tambang ilegal beririsan, tetapi masih menyisakan pertanyaan tentang bagaimana rantai pasoknya bekerja."
+      ],
+      "explain": [
+        {
+          "q": "Apa dasar penyidik menetapkan seseorang sebagai tersangka?",
+          "a": "Penyidik menetapkan tersangka berdasarkan minimal dua alat bukti; status tersangka belum berarti bersalah dan putusan tetap di pengadilan.",
+          "source": {
+            "outlet": "Polri",
+            "url": "https://www.polri.go.id/"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud dengan batas harga jual bahan bakar bersubsidi?",
+          "a": "Batas harga jual adalah harga yang ditetapkan pemerintah untuk bahan bakar bersubsidi; menjual di atas batas itu melanggar aturan dan dapat dikenai sanksi.",
+          "source": {
+            "outlet": "ESDM",
+            "url": "https://www.esdm.go.id/"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut undang-undang?",
+          "a": "Polri adalah kepolisian nasional dan lembaga penegak hukum; menurut UU Nomor 2 Tahun 2002, Polri memelihara keamanan dan ketertiban, menegakkan hukum, serta memberikan perlindungan dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        }
+      ],
+      "action": "Laporkan dugaan penyelewengan BBM bersubsidi dan tambang ilegal kepada kepolisian.",
+      "image": {
+        "url": "assets/24a1f78667.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Polri Tetapkan 1.245 Tersangka Kasus Tambang Ilegal dan BBM Subsidi"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261229164509-7-798173/penampakan-tabung-gas-hingga-tumpukan-uang-kasus-tambang-bbm",
+          "published_at": "2026-12-29T17:20:02+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "tirto.id",
+          "url": "https://tirto.id/polri-ungkap-774-kasus-penyelewengan-bbm-gas-lpg-subsidi-ifc5",
+          "published_at": "2026-12-29T21:24:00+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8818957/polri-bongkar-774-kasus-penyalahgunaan-bbm-lpg-subsidi-899-orang-ditangkap",
+          "published_at": "2026-12-29T18:53:11+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 2,
+      "first_seen": "2026-12-22",
+      "previous_edition": "2026-12-29",
+      "changes": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "title": "Polri Ungkap 1.502 Kasus Penyelewengan BBM-LPG"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Polri bongkar penyelewengan BBM, tambang ilegal"
+        }
+      ],
+      "frames": [
+        {
+          "outlet": "tirto.id",
+          "title": "Polri Ungkap 774 Kasus Penyelewengan BBM & Gas LPG Subsidi",
+          "url": "https://tirto.id/polri-ungkap-774-kasus-penyelewengan-bbm-gas-lpg-subsidi-ifc5",
+          "at": "2026-12-29T21:24:00+07:00",
+          "owner": "Tirto",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Polri Bongkar 774 Kasus Penyalahgunaan BBM-LPG Subsidi, 899 Orang Ditangkap",
+          "url": "https://news.detik.com/berita/d-8818957/polri-bongkar-774-kasus-penyalahgunaan-bbm-lpg-subsidi-899-orang-ditangkap",
+          "at": "2026-12-29T18:53:11+07:00",
+          "owner": "CT Corp",
+          "media": 2
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "news",
+      "topic_id": "t_prabowo_kumpulkan_petinggi_tni_8806",
+      "angle": "Prabowo kumpulkan petinggi TNI-Polri di Istana bahas keamanan terkini.",
+      "kicker": "Nasional",
+      "title": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana Bahas Keamanan",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Presiden Prabowo Subianto mengumpulkan pimpinan TNI-Polri di Istana Merdeka pada 29 Desember 2026 untuk membahas situasi keamanan menjelang pergantian tahun.",
+        "status": "sebagian",
+        "confidence": 0.83,
+        "band": "kemungkinan_besar",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 5,
+          "independent_outlets": 6,
+          "independent_owners": 6,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-30T05:46:15+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto mengumpulkan jajaran pimpinan TNI dan Polri di Istana Merdeka, Jakarta, pada Selasa, 29 Desember 2026. Menurut keterangan Sekretariat Kabinet yang dikutip sejumlah media, pertemuan itu berlangsung setibanya Prabowo dari kunjungan kerja di Provinsi Papua dan Provinsi Maluku. Dalam laporan yang sama, forum tersebut disebut sebagai rapat terbatas yang membahas situasi menjelang pergantian tahun serta perkembangan terkini di seluruh Indonesia. Beberapa media menyebut rapat itu dihadiri pimpinan TNI-Polri dan sejumlah anggota kabinet lain. Pemberitaan tidak menyebut adanya jeda antara kepulangan dan rapat; yang ditekankan adalah bahwa Prabowo langsung mengumpulkan para pejabat tersebut.",
+        "Topik yang disebut dalam keterangan resmi cukup ringkas: rapat terbatas membahas situasi menjelang pergantian tahun dan perkembangan terkini yang ada di seluruh Indonesia. Keterangan Sekretariat Kabinet tidak merinci daerah, peristiwa, atau angka tertentu yang menjadi dasar pembahasan. Dari keterangan itu, pembaca perlu membedakan dua hal: sudah tersurat bahwa keamanan menjelang pergantian tahun menjadi salah satu topik, tetapi belum tersurat gangguan atau kasus spesifik apa yang dimaksud. Media yang mengutip siaran resmi tersebut juga tidak memuat daftar keputusan atau kesepakatan yang dihasilkan rapat. Tidak ada penjelasan apakah topik dibahas per wilayah atau serentak; yang tersedia hanyalah rumusan umum tentang situasi dan perkembangan terkini.",
+        "Laporan yang paling lengkap menyebut sejumlah nama yang hadir. Panglima TNI Jenderal TNI Agus Subiyanto dan Kapolri Jenderal Pol. Suyudi Ario Seto tercatat hadir. Di lingkungan TNI, hadir pula Kepala Staf Angkatan Darat Jenderal TNI Tandyo Budi Revita, Kepala Staf Angkatan Laut Laksamana TNI Muhammad Ali, dan Kepala Staf Angkatan Udara Marsekal TNI M. Tonny Harjono. Dari unsur lain, laporan menyebut Kepala Badan Intelijen Negara M. Herindra, Menteri Sekretaris Negara Prasetyo Hadi, Sekretaris Kabinet Teddy Indra Wijaya, Wakil Menteri Pertahanan Marsekal TNI Yusuf Jauhari, Panglima Komando Gabungan Wilayah Pertahanan III Letjen TNI Lucky Avianto, dan Komandan Pasukan Pengamanan Presiden Mayjen TNI Edwin Adrian Sumantha. Nama Kepala BIN ditulis sebagai M. Herindra dalam laporan lengkap dan Herindra dalam laporan lain; laporan singkat hanya menyebut Kapolri dan Panglima TNI.",
+        "Rapat ini berlangsung setelah rangkaian kunjungan kerja Prabowo ke dua provinsi. Di Papua, menurut laporan media, Prabowo meresmikan RSUP Jayapura. Di Maluku, ia meninjau Kampung Nelayan Merah Putih dan meresmikan Sekolah Rakyat Kampus Tual. Ada perbedaan penekanan tanggal di antara bahan: satu laporan menyebut rangkaian kunjungan berlangsung pada 28–29 Desember 2026, sedangkan laporan lain menekankan bahwa Prabowo tiba kembali dan langsung memimpin rapat pada Selasa, 29 Desember 2026. Perbedaan ini dapat dibaca sebagai perbedaan cakupan penulisan; semua bahan merujuk pada kunjungan ke Papua dan Maluku serta rapat di Istana Merdeka pada tanggal yang sama. Bahan tidak merinci pembagian hari kunjungan di masing-masing provinsi.",
+        "Untuk memahami posisi tokoh-tokoh dalam rapat ini, bahan latar memberi dua konteks. Prabowo Subianto adalah presiden Indonesia kedelapan yang menjabat sejak 2024; sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024 dan merupakan pensiunan perwira militer. Sementara itu, Polri menurut Undang-Undang Nomor 2 Tahun 2002 berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat. Konteks ini membantu membaca rapat sebagai pertemuan antara kepala pemerintah dengan aparat keamanan dan penegak hukum, tetapi bahan tidak menjelaskan pembagian tugas atau pesan khusus yang disampaikan Prabowo dalam rapat tersebut. Latar belakang militer Prabowo disebut dalam bahan biografis, tetapi bahan tidak menghubungkannya secara langsung dengan isi rapat.",
+        "Yang belum jelas justru bagian yang paling sering ditanyakan pembaca: apa hasil rapat. Bahan yang tersedia tidak memuat pernyataan tentang keputusan, arahan, target operasi, atau langkah lanjutan setelah rapat. Tidak ada pula rincian mengenai durasi rapat, siapa yang berbicara, atau apakah ada sesi tanya jawab. Keterangan yang dikutip media berasal dari unggahan akun Sekretariat Kabinet dan siaran resmi Sekretariat Kabinet; bahan tidak memuat transkrip lengkap atau dokumen resmi hasil rapat. Dengan demikian, kalimat bahwa rapat membahas keamanan menjelang pergantian tahun adalah informasi yang tersedia, sedangkan kesimpulan bahwa rapat itu menghasilkan kebijakan tertentu belum dapat diverifikasi dari bahan. Ketiadaan rincian itu bukan berarti rapat tidak menghasilkan apa pun; bahan sekadar tidak memuat keterangan tentang hal tersebut.",
+        "Antar bahan juga berbeda dalam menggambarkan luas peserta. Sebagian laporan menyebut \"pimpinan TNI-Polri\", sebagian lain menyebut \"seluruh jajaran pimpinan TNI dan Polri\". Daftar nama yang ditampilkan pun bervariasi: ada laporan yang hanya menyebut Kapolri dan Panglima TNI, ada yang menambahkan kepala staf angkatan, dan ada yang menyebut kepala lembaga serta pejabat kabinet. Bahan tidak menjelaskan apakah perbedaan itu berasal dari cara peliputan atau dari cakupan peserta yang berbeda. Perbedaan juga terlihat pada penyebutan peserta lain: ada laporan yang menyebut \"beberapa anggota kabinet lain\" tanpa nama, ada yang merinci. Untuk pembaca, cara aman adalah merujuk pada daftar nama yang secara eksplisit ditulis dalam laporan lengkap, tanpa menganggap daftar itu telah mencakup semua peserta.",
+        "Frasa \"situasi menjelang pergantian tahun\" muncul berulang dalam keterangan yang dikutip media. Namun, bahan tidak menyebut kota, provinsi, atau jenis gangguan tertentu yang menjadi perhatian. Tidak ada angka kriminalitas, jumlah personel, atau daftar lokasi pengamanan dalam bahan. Keterangan Sekretariat Kabinet hanya menyebut \"perkembangan terkini yang ada di seluruh Indonesia\" tanpa contoh. Ini membatasi penafsiran: rapat dapat dibaca sebagai bagian dari perhatian pemerintah terhadap keamanan akhir tahun, tetapi bahan tidak cukup untuk menyimpulkan adanya ancaman tertentu atau operasi khusus. Pembaca sebaiknya tidak mengisi kekosongan itu dengan dugaan sendiri; yang diketahui hanyalah topik yang disebut dalam keterangan Sekretariat Kabinet.",
+        "Secara waktu, peristiwa ini terjadi pada Selasa, 29 Desember 2026. Laporan pertama yang tersedia dalam bahan muncul pada malam harinya, sekitar pukul 23.23–23.24 WIB, disusul laporan lain pada 23.52 WIB dan setelah tengah malam, 30 Desember 2026. Bahan tidak menjelaskan jam mulai atau jam selesai rapat. Yang dapat dipastikan dari urutan laporan adalah bahwa rapat berlangsung pada hari yang sama dengan kepulangan Prabowo dari kunjungan kerja, dan keterangan kepada publik mengalir pada malam hingga dini hari berikutnya. Detail jam dan durasi rapat belum diumumkan dalam bahan. Tanggal 30 Desember 2026 pada sebagian laporan adalah tanggal tayang, bukan tanggal rapat; laporan-laporan itu tetap menyebut rapat berlangsung pada 29 Desember 2026.",
+        "Kehadiran Kepala BIN, Menteri Sekretaris Negara, Sekretaris Kabinet, Wakil Menteri Pertahanan, Pangkogabwilhan III, dan Danpaspampres menunjukkan bahwa rapat tidak hanya melibatkan dua institusi, meskipun bahan tidak menjelaskan peran masing-masing dalam pembahasan. Nama-nama itu juga memperlihatkan bahwa forum mencakup unsur intelijen, pertahanan, administrasi kabinet, dan pengamanan presiden. Namun, bahan tidak menyebut siapa yang mengundang, siapa yang memimpin jalannya rapat selain Prabowo, atau apakah ada pembahasan yang bersifat tertutup. Penjelasan mengenai struktur dan hasil rapat masih menunggu keterangan resmi lanjutan. Kehadiran Wakil Menteri Pertahanan dan Pangkogabwilhan III juga tercatat, meskipun bahan tidak menyebut apakah mereka hadir mewakili institusi atau dalam kapasitas lain.",
+        "Langkah berikutnya yang masuk akal untuk ditunggu adalah keterangan resmi yang lebih lengkap dari Sekretariat Kabinet atau pernyataan pimpinan TNI-Polri. Bahan belum memuat jadwal jumpa pers, salinan arahan presiden, atau rencana rapat lanjutan. Pembaca juga belum bisa mengetahui apakah rapat berujung pada perubahan penugasan atau kebijakan; bahan tidak menyebut hal itu. Yang tersedia hanyalah deskripsi topik dan daftar sebagian peserta. Sampai ada keterangan tambahan, judul berita yang tepat adalah bahwa Prabowo mengumpulkan pimpinan TNI-Polri untuk membahas keamanan, bukan bahwa rapat itu telah memutuskan sesuatu. Jika nanti muncul pernyataan resmi, hal yang perlu diperiksa adalah apakah pernyataan itu memuat keputusan, daftar peserta lengkap, dan rincian wilayah yang dibahas.",
+        "Secara ringkas, pertanyaan pertama terjawab: Presiden Prabowo Subianto mengumpulkan pimpinan TNI dan Polri di Istana Merdeka pada 29 Desember 2026 setelah kunjungan kerja ke Papua dan Maluku. Pertanyaan kedua juga punya jawaban konkret: tanggal yang disebut adalah 29 Desember 2026, dengan satu laporan menyebut rangkaian kunjungan 28–29 Desember 2026; nama-nama yang tercantum antara lain Agus Subiyanto, Suyudi Ario Seto, Tandyo Budi Revita, Muhammad Ali, M. Tonny Harjono, M. Herindra, Prasetyo Hadi, Teddy Indra Wijaya, Yusuf Jauhari, Lucky Avianto, dan Edwin Adrian Sumantha. Pertanyaan ketiga belum terjawab tuntas: bahan tidak merinci hasil rapat, gangguan keamanan spesifik, atau langkah lanjutan. Tidak ada angka lain yang disebut dalam bahan selain tanggal dan waktu tayang laporan.",
+        "Rapat terbatas ini penting untuk dipantau, tetapi bobotnya harus dibaca proporsional. Dari bahan yang ada, yang diketahui adalah siapa yang hadir, kapan rapat berlangsung, dan tema yang disebut, yaitu keamanan menjelang pergantian tahun serta perkembangan terkini di seluruh Indonesia. Yang belum diketahui adalah hasil, rincian pembahasan, dan tindak lanjut. Bagi pembaca yang ingin memahami, kuncinya adalah menunggu keterangan lanjutan dan tidak menganggap kehadiran sejumlah pejabat sebagai bukti adanya keputusan tertentu. Peran Polri sebagai pemelihara keamanan dan penegak hukum, serta posisi Prabowo sebagai presiden dengan latar belakang militer, menjadi konteks yang berguna untuk menafsirkan rapat ini. Dengan begitu, pembaca tidak perlu mengisi celah informasi dengan asumsi tentang krisis atau ancaman yang tidak disebut dalam bahan."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto dan apa latar belakang yang disebut dalam bahan?",
+          "a": "Prabowo Subianto adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Sebelumnya ia menjabat Menteri Pertahanan ke-26 pada 2019–2024 dan merupakan pensiunan perwira militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa peran Polri menurut bahan?",
+          "a": "Menurut Undang-Undang Nomor 2 Tahun 2002, Polri adalah alat negara yang berperan memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Kepolisian_Negara_Republik_Indonesia"
+          }
+        },
+        {
+          "q": "Apa arti kunker dalam pemberitaan ini?",
+          "a": "Kunker adalah singkatan dari kunjungan kerja. Dalam bahan, kunker Prabowo dilakukan ke Papua dan Maluku sebelum ia mengumpulkan pimpinan TNI-Polri.",
+          "source": {
+            "outlet": "kumparan.com",
+            "url": "https://kumparan.com/kumparannews/pulang-kunker-dari-papua-dan-maluku-prabowo-langsung-kumpulkan-petinggi-tni-polri-ke-istana-28rQaj4Ivej"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi Sekretariat Kabinet dan pernyataan pimpinan TNI-Polri untuk mengetahui hasil rapat terbatas ini.",
+      "image": {
+        "url": "assets/a9d52d5242.webp",
+        "credit": "republika.co.id",
+        "alt": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana Bahas Keamanan"
+      },
+      "sources": [
+        {
+          "outlet": "republika.co.id",
+          "url": "https://news.republika.co.id/berita/tqtgke5230000/prabowo-kumpulkan-petinggi-tnipolri-di-istana-bahas-keamanan-jelang-tahun-baru",
+          "published_at": "2026-12-30T00:00:14+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "sindonews.com",
+          "url": "https://nasional.sindonews.com/read/1788439/14/prabowo-kumpulkan-pimpinan-tni-polri-di-istana-bahas-keamanan-terkini-1798560779",
+          "published_at": "2026-12-29T23:24:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "liputan6.com",
+          "url": "https://www.liputan6.com/news/read/8361995/prabowo-kumpulkan-pimpinan-tni-polri-di-istana",
+          "published_at": "2026-12-30T05:11:59+07:00",
+          "tier": 3,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "kumparan.com",
+          "url": "https://kumparan.com/kumparannews/pulang-kunker-dari-papua-dan-maluku-prabowo-langsung-kumpulkan-petinggi-tni-polri-ke-istana-28rQaj4Ivej",
+          "published_at": "2026-12-29T23:23:01+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "antaranews.com",
+          "url": "https://www.antaranews.com/berita/5942030/di-istana-merdeka-prabowo-kumpulkan-pimpinan-tni-dan-polri",
+          "published_at": "2026-12-29T23:52:49+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8819215/usai-kunker-maluku-prabowo-rapat-bareng-kapolri-panglima-tni-di-istana-merdeka",
+          "published_at": "2026-12-29T23:23:19+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-30",
+      "previous_edition": null,
+      "changes": [],
+      "disclaimer": "Artikel ini memuat klaim yang sumbernya saling bertentangan atau belum dapat dipastikan. Artikel tetap terbit untuk konteks, bukan sebagai rujukan. Jangan mengutip klaim yang diperdebatkan tanpa memeriksa sumber primer.",
+      "frames": [
+        {
+          "outlet": "liputan6.com",
+          "title": "Prabowo Kumpulkan Pimpinan TNI-Polri di Istana",
+          "url": "https://www.liputan6.com/news/read/8361995/prabowo-kumpulkan-pimpinan-tni-polri-di-istana",
+          "at": "2026-12-30T05:11:59+07:00",
+          "owner": "Emtek",
+          "media": 1
+        },
+        {
+          "outlet": "republika.co.id",
+          "title": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana Bahas Keamanan Jelang Tahun Baru",
+          "url": "https://news.republika.co.id/berita/tqtgke5230000/prabowo-kumpulkan-petinggi-tnipolri-di-istana-bahas-keamanan-jelang-tahun-baru",
+          "at": "2026-12-30T00:00:14+07:00",
+          "owner": "Mahaka",
+          "media": 1
+        },
+        {
+          "outlet": "antaranews.com",
+          "title": "Di Istana Merdeka, Prabowo kumpulkan pimpinan TNI dan Polri",
+          "url": "https://www.antaranews.com/berita/5942030/di-istana-merdeka-prabowo-kumpulkan-pimpinan-tni-dan-polri",
+          "at": "2026-12-29T23:52:49+07:00",
+          "owner": "LKN Antara",
+          "media": 1
+        },
+        {
+          "outlet": "sindonews.com",
+          "title": "Prabowo Kumpulkan Pimpinan TNI-Polri di Istana, Bahas Keamanan Terkini",
+          "url": "https://nasional.sindonews.com/read/1788439/14/prabowo-kumpulkan-pimpinan-tni-polri-di-istana-bahas-keamanan-terkini-1798560779",
+          "at": "2026-12-29T23:24:01+07:00",
+          "owner": "MNC",
+          "media": 1
+        },
+        {
+          "outlet": "detik.com",
+          "title": "Usai Kunker Maluku, Prabowo Rapat Bareng Kapolri-Panglima TNI di Istana Merdeka",
+          "url": "https://news.detik.com/berita/d-8819215/usai-kunker-maluku-prabowo-rapat-bareng-kapolri-panglima-tni-di-istana-merdeka",
+          "at": "2026-12-29T23:23:19+07:00",
+          "owner": "CT Corp",
+          "media": 1
+        },
+        {
+          "outlet": "kumparan.com",
+          "title": "Pulang Kunker dari Papua dan Maluku, Prabowo Langsung Kumpulkan Petinggi TNI-Polri ke Istana",
+          "url": "https://kumparan.com/kumparannews/pulang-kunker-dari-papua-dan-maluku-prabowo-langsung-kumpulkan-petinggi-tni-polri-ke-istana-28rQaj4Ivej",
+          "at": "2026-12-29T23:23:01+07:00",
+          "owner": "Kumparan",
+          "media": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "news",
+      "topic_id": "t_mui_nyatakan_ldii_sesat_d669",
+      "angle": "LDII menolak SK MUI; Muhammadiyah serukan dialog dan tolak persekusi.",
+      "kicker": "Budaya",
+      "title": "LDII Keberatan Dicap Sesat oleh MUI, Muhammadiyah Serukan Dialog",
+      "status": "sebagian",
+      "truth": {
+        "claim": "LDII menyatakan keberatan atas SK MUI Nomor Kep-127/DP-MUI/XI/2026 yang menyatakan ajarannya sesat, sementara Muhammadiyah mengusulkan dialog dan menolak persek",
+        "status": "sebagian",
+        "confidence": 0.7,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-30T05:46:15+07:00"
+      },
+      "body": [
+        "Majelis Ulama Indonesia (MUI) mengeluarkan Surat Keputusan Dewan Pimpinan MUI Nomor Kep-127/DP-MUI/XI/2026 tentang LDII. Keputusan itu memuat dua hal utama: menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) masih sama dengan Islam Jamaah yang dinilai sesat dan menyesatkan, serta memberlakukan kembali Fatwa MUI Tahun 1978 tentang Islam Jamaah kepada LDII. Menurut pemberitaan, keputusan tersebut diambil setelah MUI melakukan penanganan dan evaluasi terhadap LDII selama 20 tahun, sejak 2006 hingga 2026. Penerbitan SK itu disebut sebagai puncak dan tindak lanjut rangkaian panjang penanganan, pengkajian, hingga pembinaan MUI terhadap LDII. Dengan demikian, sengketa ini menyangkut penilaian atas ajaran sekaligus proses panjang yang telah ditempuh MUI.",
+        "DPP LDII menyatakan keberatan. Ketua Umum DPP LDII Dody Taufiq Wijaya, dalam keterangan tertulis Senin (28/12), menilai keputusan MUI tidak sepenuhnya mencerminkan perkembangan dan transformasi kelembagaan LDII, pembaruan paradigma dakwah, serta realitas kehidupan keagamaan dan sosial warganya dewasa ini. Menurut Dody, fatwa itu bukan lagi sekadar menyangkut perbedaan pandangan keagamaan, melainkan menyentuh kehormatan organisasi, hak konstitusional warga negara, prinsip keadilan, serta penghormatan terhadap keberagaman dalam kehidupan berbangsa. Ia juga menilai MUI mengabaikan kerja LDII membina anggota agar menjadi warga negara yang baik dan berkontribusi pada pembangunan nasional. Sejak berdiri pada 1972, katanya, LDII terus berkembang dan memperbarui diri sejalan dengan dinamika umat Islam dan bangsa Indonesia.",
+        "LDII menggambarkan dirinya memiliki empat karakter utama dalam berdakwah dan mengabdi: moderat, inklusif, nasionalis yang cinta tanah air serta setia pada Pancasila dan UUD NRI 1945, dan berorientasi pada pengabdian masyarakat. Dody menegaskan LDII menolak generalisasi terhadap jutaan warganya berdasarkan dugaan praktik yang dilakukan individu atau kelompok tertentu. Ia membuka ruang klarifikasi bila laporan tentang praktik pengafiran, penolakan imam atau khatib dari luar kelompok, maupun pembaiatan disertai informasi dan fakta spesifik. LDII juga mengklaim tidak membenarkan pengafiran terhadap sesama muslim dan membuka masjidnya bagi siapa pun. Dody menempatkan ketaatan beragama dan menjadi warga negara yang baik sebagai dua hal yang saling melengkapi.",
+        "Tanggal dan urutan peristiwanya perlu dicatat. Laporan detik menyebut SK itu ditetapkan di Jakarta pada 17 November 2026. Salah satu artikel menyebut pemberitaan detikHikmah dirujuk pada Minggu (27/12), sedangkan artikel lain hanya menyebut pemberitaan detikHikmah tanpa tanggal. Pernyataan Dody disampaikan Senin (28/12), lalu Ketua Umum PP Muhammadiyah Haedar Nashir berbicara di Kantor PP Muhammadiyah, Kota Yogyakarta, Selasa (29/12). Laporan lain bertanggal 30 Desember 2026 memuat pernyataan Menko PM Muhaimin Iskandar. Jarak antara penetapan SK pada 17 November dan pemberitaan pada akhir Desember belum dijelaskan, begitu pula kapan LDII pertama kali mengetahui isi SK tersebut.",
+        "Menteri Agama Nasaruddin Umar menilai persoalan keagamaan harus disikapi proporsional dengan memisahkan evaluasi ajaran organisasi dari perlindungan terhadap warga negara. Ia menegaskan setiap warga negara, termasuk warga LDII, tetap saudara sebangsa yang berhak mendapat perlindungan dan hidup berdampingan secara damai. Kementerian Agama, katanya, menghormati otoritas dan proses panjang MUI sejak 2006 hingga terbitnya SK. Namun ia mengingatkan seluruh elemen masyarakat agar tidak melakukan tindakan main hakim sendiri, intimidasi, atau persekusi. Ia juga menekankan perbedaan pandangan atau evaluasi terhadap praktik keagamaan tidak boleh memicu perpecahan sosial. Ajaran dan tata kelola organisasi, ujarnya, dapat dievaluasi lewat mekanisme yang berlaku, tetapi kemanusiaan dan persaudaraan antarwarga harus tetap dijaga.",
+        "PP Muhammadiyah menawarkan jalur dialog. Haedar Nashir berharap MUI dapat mengundang pengurus LDII dan ormas-ormas Islam lain untuk duduk bersama, membicarakan persoalan, serta menjelaskan maksud kata 'sesat' yang disematkan kepada LDII. Ia yakin dialog dapat membuka perbaikan dan mencegah suasana saling curiga. Haedar juga mendorong organisasi keagamaan Islam meletakkan pondasi pandangan keberagamaan pada yang mu'tabarah, yaitu yang lazim, umum, dan arus besar. Menurutnya, perbedaan mazhab dan aliran tidak boleh menimbulkan kontroversi soal akidah dan keimanan. Ia melihat dialog sebagai cara menjernihkan pemahaman, bukan ajang memperuncing perbedaan. Keterangan yang tersedia tidak menyebut ormas lain yang dimaksud selain LDII.",
+        "Haedar menegaskan tidak boleh ada tindakan persekusi terhadap jemaah LDII atas nama apa pun. Ia tidak memungkiri adanya potensi tindakan persekusi terhadap jemaah LDII menyusul pernyataan MUI. Ia menyebut persekusi dapat ditanggulangi melalui jalur hukum karena di Indonesia persekusi dipidanakan; penyelesaian lewat hukum dinilai lebih berstandar dan bisa menjadi patokan bersama. Selain jalur hukum, ia mendorong musyawarah dan dialog, mengingat dakwah pada dasarnya mengajak menuju kebaikan, bukan alasan melakukan persekusi. Ia menekankan bahwa bangsa ini berpatokan pada hukum, sehingga penyelesaian persoalan keagamaan pun sebaiknya melalui pranata hukum, bukan tindakan sepihak atau main hakim sendiri.",
+        "Haedar juga menyoroti tantangan beragama yang lebih besar: membuat generasi muda tetap dekat pada agama dan menginternalisasikan akhlak, menghadapi revolusi teknologi, serta mengarahkan energi organisasi keagamaan untuk memperkuat moralitas dan spiritualitas masyarakat. Menurutnya, umat beragama perlu hidup cerdas, maju, dan meraih peradaban tinggi, dengan kekuatan agama sebagai pemandu nilai dan pembimbing kehidupan. Ia menyebut tantangan lain seperti perkembangan ilmu pengetahuan dan teknologi, korupsi, serta konflik sosial. Ia mengajak kembali pada pandangan dasar akidah yang umum, yang pada umumnya Ahlussunnah wal Jamaah dalam makna luas dan sesuai dengan Al-Qur'an dan As-Sunnah. Ia menilai perdebatan soal label sesat dapat membuat umat disibukkan hal yang kontraproduktif.",
+        "Respons politik ikut bermunculan. Sekjen Golkar Sarmuji mendorong MUI membimbing LDII setelah dicap sesat, dengan penekanan pada pembinaan agar LDII tetap berkontribusi positif. Laporan lain menyebut Cak Imin mengajak LDII bergabung dengan NU atau Muhammadiyah, lalu LDII merespons ajakan itu; namun belum ada keterangan tentang bentuk atau isi respons tersebut. Ajakan itu muncul usai LDII dinyatakan sesat oleh MUI. Menko PM Muhaimin Iskandar meminta tidak ada persekusi terhadap LDII dan menekankan pentingnya saling menghormati. Keterangan-keterangan itu berupa ringkasan pendek sehingga alasan, forum, dan tindak lanjut konkretnya belum tersedia. Dapat dibaca bahwa ketiganya menekankan hal berbeda: pembinaan, ajakan bergabung, dan perlindungan dari persekusi.",
+        "Ada perbedaan titik berat dalam pemberitaan. MUI, menurut keterangan yang dikutip, menilai ajaran dan praktik LDII masih sama dengan Islam Jamaah serta memberlakukan kembali fatwa 1978. LDII membantah gambaran itu dan menyoroti perkembangan organisasi sejak 1972, empat karakter dakwahnya, serta penolakannya atas generalisasi. Dapat dibaca bahwa LDII tidak menutup diri dari klarifikasi, tetapi mempersoalkan dasar dan cara generalisasi. Pemerintah menekankan pemisahan antara evaluasi ajaran dan perlindungan warga, sementara Muhammadiyah menyoroti bahaya persekusi dan pentingnya dialog. Dapat dibaca sebagai upaya menarik persoalan dari sekadar label ke mekanisme yang lebih terukur, baik dialog keagamaan maupun jalur hukum; namun pemberitaan tidak memuat kesepakatan resmi yang menyatukan semua posisi itu.",
+        "Status fatwa membantu memahami batas daya ikatnya. Menurut keterangan latar, fatwa adalah ketetapan keagamaan yang dikeluarkan MUI; ia mengikat secara moral bagi umat Islam, tetapi bukan hukum negara dan tidak otomatis menjadi peraturan. Dalam kerangka itu, perdebatan setelah SK ini menyangkut cara label keagamaan diterapkan dalam kehidupan sosial, bukan hanya penilaian atas ajaran. Belum ada keterangan tentang sanksi atau mekanisme pemaksaan apa pun dari SK tersebut; yang tampak justru imbauan agar tidak ada intimidasi dan persekusi, serta penegasan bahwa penyelesaian lewat hukum adalah jalur yang sah. Dua jalur yang berbeda, yakni fatwa keagamaan dan proses hukum, tampak berjalan berdampingan.",
+        "LDII menolak dicap sesat, tetapi menyatakan terbuka pada klarifikasi jika ada laporan konkret. Keterangan yang ada tidak memuat tuntutan sanksi atau pembubaran dari Muhammadiyah; yang tercatat adalah usulan dialog, ajakan memakai landasan mu'tabarah, dan larangan persekusi. Pemerintah melalui Menag mengakui otoritas MUI sekaligus menekankan perlindungan warga LDII, dan Menko PM meminta saling menghormati. Kombinasi pernyataan itu menunjukkan pemberitaan yang tersedia belum sampai pada satu keputusan bersama. Yang terlihat masih tahap respons, usulan dialog, dan imbauan agar persoalan tidak berkembang menjadi konflik sosial.",
+        "Yang belum jelas dan menjadi langkah berikutnya. Belum ada keterangan apakah MUI menerima usulan dialog, kapan dan di mana dialog digelar, siapa yang memfasilitasi, atau apakah LDII bersedia hadir. Isi lengkap SK, rincian laporan yang disebut LDII, jumlah pasti warga LDII, dan bentuk respons LDII atas ajakan Cak Imin juga belum dijelaskan. Belum ada pernyataan resmi MUI sebagai tanggapan atas keberatan LDII yang termuat dalam pemberitaan. Langkah yang tampak dari pemberitaan adalah usulan dialog dari Muhammadiyah, imbauan pemerintah agar tidak terjadi persekusi, dan dorongan agar persoalan diselesaikan lewat musyawarah atau jalur hukum. Belum ada keterangan tentang tenggat, mekanisme resmi, atau siapa yang akan mewakili para pihak dalam pertemuan lanjutan."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu fatwa MUI dan seberapa mengikat?",
+          "a": "Fatwa adalah ketetapan keagamaan yang dikeluarkan MUI. Fatwa mengikat secara moral bagi umat Islam, tetapi bukan hukum negara dan tidak otomatis menjadi peraturan.",
+          "source": {
+            "outlet": "MUI",
+            "url": "https://mui.or.id/"
+          }
+        },
+        {
+          "q": "Apa itu Muhammadiyah?",
+          "a": "Muhammadiyah, atau Persyarikatan Muhammadiyah, adalah organisasi non-pemerintah Islam terkemuka yang didirikan KH. Ahmad Dahlan pada 1912 di Yogyakarta sebagai gerakan sosial-keagamaan reformis dan mengedepankan ijtihad.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Muhammadiyah"
+          }
+        },
+        {
+          "q": "Mengapa LDII menolak SK MUI?",
+          "a": "DPP LDII menolak SK MUI Nomor Kep-127/DP-MUI/XI/2026 yang menyatakan ajarannya sesat; LDII menilai keputusan itu mengabaikan pembaruan organisasi.",
+          "source": {
+            "outlet": "cnnindonesia.com",
+            "url": "https://www.cnnindonesia.com/nasional/20261229061259-20-1443884/tolak-dicap-sesat-ldii-minta-bukti-praktik-pengafiran-sesama-muslim"
+          }
+        }
+      ],
+      "action": "Periksa sumber resmi MUI dan LDII, lalu ikuti perkembangan usulan dialog; jangan ikut menyebarkan tuduhan atau persekusi.",
+      "image": {
+        "url": "assets/d546f1f63f.webp",
+        "credit": "cnnindonesia.com",
+        "alt": "LDII Keberatan Dicap Sesat oleh MUI, Muhammadiyah Serukan Dialog"
+      },
+      "sources": [
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261229061259-20-1443884/tolak-dicap-sesat-ldii-minta-bukti-praktik-pengafiran-sesama-muslim",
+          "published_at": "2026-12-29T06:37:23+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "detik.com",
+          "url": "https://www.detik.com/jogja/berita/d-8818959/ketum-pp-muhammadiyah-minta-warga-tak-persekusi-ldii-usai-dinyatakan-sesat",
+          "published_at": "2026-12-29T18:56:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 3,
+      "first_seen": "2026-12-28",
+      "previous_edition": "2026-12-29",
+      "changes": []
+    },
+    {
+      "id": "c5",
+      "type": "news",
+      "topic_id": "t_prabowo_target_5_000_kampung_n_7b91",
+      "angle": "Target 5.000 kampung nelayan diungkap Prabowo saat meninjau Ohoi Labetawi, Tual.",
+      "kicker": "Ekonomi",
+      "title": "Prabowo Sebut Target 5.000 Kampung Nelayan pada 2028-2029",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Prabowo menyebut target 5.000 desa nelayan pada 2028–2029 dan 3.000 desa nelayan rampung pada 2027.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-30T05:46:15+07:00"
+      },
+      "body": [
+        "Presiden Prabowo Subianto mengunjungi Kampung Nelayan Merah Putih Ohoi Labetawi, Kota Tual, Maluku, pada Selasa (29/12). Menurut laporan CNN Indonesia, ia tiba di Ambon pada Senin malam (28/12) dan direncanakan mengunjungi Maluku Tenggara serta Tual. Sebelumnya, pemerintah daerah di kedua wilayah menyiapkan penyambutan, sementara Istana belum memberi keterangan resmi mengenai keberadaan dan agenda Prabowo di wilayah itu. Di lokasi, Prabowo melihat hasil tangkapan dan menyebut ikan yang dihasilkan luar biasa, besar, serta bagus. Ia juga menegaskan nelayan merupakan produsen yang menghasilkan protein bagi pangan masyarakat Indonesia.",
+        "Dalam kunjungan itu, Prabowo menyampaikan harapan agar pada 2028–2029 sudah ada 5.000 desa nelayan di seluruh Indonesia. Ia menyebut target itu dicapai secara bertahap: pada 2027, sebanyak 3.000 desa nelayan ditargetkan rampung terbangun. Saat ini, menurut dia, baru 100 kampung nelayan yang beroperasi, dan tiga sampai empat bulan lagi jumlah itu akan mencapai 1.300. Rentang 2027 hingga 2029 menjadi acuan yang disebut Prabowo, tetapi bahan belum memerinci pembagian per provinsi atau per tahun selain angka-angka tersebut.",
+        "Yang dibangun adalah desa atau kampung nelayan. Sebagai dukungan bagi para nelayan, Prabowo menjanjikan dalam beberapa bulan akan ada armada kapal ikan yang ia sebut pertama kali dalam sejarah Republik Indonesia. Kapal-kapal itu akan dibagikan kepada tiap desa nelayan dengan ukuran berbeda, yaitu 5 ton, 20 ton, dan 30 ton. Ia berjanji mendukung operasional nelayan agar hasil tangkapan meningkat. Selain itu, Prabowo menekankan anak-anak nelayan berhak mendapat pendidikan layak dan kualitas hidup yang baik, dengan harapan mereka kelak menjadi nelayan modern yang mampu mengoperasikan kapal besar.",
+        "Meski demikian, bahan yang tersedia tidak memuat angka anggaran yang disiapkan pemerintah untuk program 5.000 kampung nelayan ini. Dalam pernyataan lain di Jayapura, Prabowo menyebut pemerintah mengejar kebocoran anggaran dan menyalurkan hasil penghematan ke program seperti Makan Bergizi Gratis, tetapi bahan tidak mengaitkan pernyataan itu dengan pembiayaan kampung nelayan. Bahan juga belum menyebut kampung nelayan mana yang lebih dahulu dibangun; yang tercatat hanya kunjungan ke Ohoi Labetawi dan keterangan bahwa 100 kampung telah beroperasi. Rincian anggaran, urutan pembangunan, serta pembagian wilayah belum tersedia dalam bahan yang ada."
+      ],
+      "explain": [
+        {
+          "q": "Siapa Prabowo Subianto?",
+          "a": "Prabowo adalah Presiden Indonesia kedelapan yang menjabat sejak 2024. Ia dikenal sebagai politikus, pengusaha, dan pensiunan perwira militer.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        },
+        {
+          "q": "Apa jabatan Prabowo sebelum menjadi presiden?",
+          "a": "Sebelum menjadi presiden, Prabowo menjabat Menteri Pertahanan ke-26 di bawah Presiden Joko Widodo pada 2019–2024.",
+          "source": {
+            "outlet": "Wikipedia",
+            "url": "https://id.wikipedia.org/wiki/Prabowo_Subianto"
+          }
+        }
+      ],
+      "action": "Pantau keterangan resmi mengenai anggaran dan tahapan pembangunan 5.000 kampung nelayan hingga 2029.",
+      "image": {
+        "url": "assets/869dc4fc88.webp",
+        "credit": "cnbcindonesia.com",
+        "alt": "Prabowo Sebut Target 5.000 Kampung Nelayan pada 2028-2029"
+      },
+      "sources": [
+        {
+          "outlet": "cnbcindonesia.com",
+          "url": "https://www.cnbcindonesia.com/news/20261229140611-4-798111/prabowo-kita-kejar-semua-kebocoran",
+          "published_at": "2026-12-29T14:20:03+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261229073038-20-1443898/prabowo-dijadwalkan-kunjungi-maluku-tenggara-dan-tual-hari-ini",
+          "published_at": "2026-12-29T07:39:06+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-30",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c6",
+      "type": "news",
+      "topic_id": "t_satgas_pkh_kuasai_7_juta_hekta_8f16",
+      "angle": "Satgas PKH melaporkan penguasaan kembali lebih dari 7 juta hektare hutan sepanjang 2026.",
+      "kicker": "Nasional",
+      "title": "Satgas PKH Klaim Kuasai Kembali 7 Juta Hektare Hutan 2026",
+      "status": "sebagian",
+      "truth": {
+        "claim": "Satgas PKH melaporkan penguasaan kembali lebih dari 7 juta hektare kawasan hutan sepanjang 2026 dan penyerahan sekitar 5,85 juta hektare lahan kepada pengelola.",
+        "status": "sebagian",
+        "confidence": 0.67,
+        "band": "belum_pasti",
+        "basis": {
+          "strongest": "two_independent_tier2",
+          "primary": 0,
+          "tier2": 2,
+          "independent_outlets": 1,
+          "independent_owners": 1,
+          "contradicting": 0
+        },
+        "gaps": [],
+        "would_change_if": null,
+        "assessed_at": "2026-12-30T05:46:15+07:00"
+      },
+      "body": [
+        "Satuan Tugas Penertiban Kawasan Hutan (Satgas PKH) melaporkan telah menguasai kembali lebih dari 7 juta hektare kawasan hutan sepanjang 2026. Angka itu disampaikan dalam dua forum berbeda: Anang, yang dikutip detik.com dalam jumpa pers Capaian Kinerja Kejaksaan RI 2026 pada Selasa (29/12/2026), menyebut data per 22 Desember 2026 mencapai 7.067.000 hektare, sedangkan Menteri Pertahanan Sjafrie Sjamsoeddin dalam Rapat Konsolidasi Akhir Tahun 2026 Satgas PKH pada Senin (28/12), yang dikutip cnnindonesia.com dari unggahan Instagram resminya, menyebut lebih dari 7 juta hektare tanpa angka rinci.",
+        "Rincian dari angka tersebut belum seragam antarsumber. Anang merinci sekitar 5,85 juta hektare telah diserahkan secara kumulatif kepada pihak pengelola dan instansi terkait. Selain itu, 1.292 hektare lahan diserahkan untuk program perhutanan sosial kepada tiga kelompok tani hutan yang menurutnya memberi manfaat langsung bagi 450 keluarga. Sjafrie menyebut capaian sepanjang 2026 itu disertai penyerahan uang dan aset kepada negara. Penjelasan soal lokasi kawasan dan sebarannya belum dirinci.",
+        "Pada aspek keuangan, Anang menyebut penagihan denda administrasi bidang kehutanan mencapai sekitar Rp80,23 triliun dan indikasi nilai aset kawasan hutan sektor perkebunan yang dikuasai kembali sekitar Rp367,33 triliun. Akumulasi penyelamatan keuangan negara dan aset disebut Rp423,599 triliun, atau dibulatkan menjadi Rp423,59 triliun. Kontribusi penerimaan negara dari optimalisasi kepatuhan pajak tercatat sekitar Rp78,76 triliun untuk periode 1 Januari hingga 17 Desember 2026. Perlu dicatat, cnnindonesia.com mengutip Sjafrie yang menyebut penyerahan uang dan aset senilai Rp80,23 triliun kepada negara, berbeda dari penjelasan detik.com yang menyebut angka itu sebagai penagihan denda administrasi.",
+        "Susunan Satgas PKH melibatkan banyak lembaga. Sjafrie Sjamsoeddin menjabat Ketua Pengarah, dengan Wakil Ketua Jaksa Agung ST Burhanuddin, Panglima TNI Jenderal Agus Subiyanto, dan Kapolri Jenderal Suyudi Ario Seto. Anggota terdiri atas Menteri Kehutanan, Menteri ESDM, Menteri ATR/BPN, Menteri Keuangan, Menteri LHK, dan Kepala BPKP. Juru Bicara Satgas PKH Barita Simanjuntak menegaskan penertiban tidak menghalangi proses hukum pidana; penegakan hukum dilakukan kepolisian atau kejaksaan sesuai aturan, sedangkan fungsi TNI berada pada pengamanan dan penegakan kedaulatan negara, bukan pro justitia.",
+        "Untuk 2027, Sjafrie menyebut sesuai arahan Presiden Prabowo Subianto Satgas PKH akan melakukan optimalisasi dan terobosan melalui penguatan kelembagaan, penyempurnaan regulasi, dan peningkatan sinergi antar kementerian/lembaga. Barita menambahkan sasaran ke depan mencakup penertiban penguasaan dan pengelolaan kawasan hutan ilegal serta pemenuhan kewajiban administratif, denda, dan perpajakan. Yang belum jelas: rincian lokasi dan pembagian lahan, dasar hukum penertiban, bentuk penyempurnaan regulasi, serta apakah angka Rp80,23 triliun merujuk pada denda atau penyerahan uang dan aset. Detail itu belum diumumkan dalam bahan yang tersedia."
+      ],
+      "explain": [
+        {
+          "q": "Apa itu Satgas PKH?",
+          "a": "Satgas PKH adalah satuan tugas penertiban kawasan hutan; ringkasan latar mencatat capaiannya pada 2026 berupa penguasaan kembali 7 juta hektare hutan.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8818654/satgas-pkh-kuasai-kembali-7-juta-hektare-kawasan-hutan-sepanjang-2026"
+          }
+        },
+        {
+          "q": "Apa yang dimaksud penyelamatan keuangan negara dalam capaian Satgas PKH?",
+          "a": "Menurut ringkasan latar, nilai penyelamatan keuangan negara melalui tugas Satgas PKH pada 2026 mencapai Rp 423,59 triliun.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8818654/satgas-pkh-kuasai-kembali-7-juta-hektare-kawasan-hutan-sepanjang-2026"
+          }
+        },
+        {
+          "q": "Ke mana sebagian lahan yang berhasil dikuasai kembali diserahkan?",
+          "a": "Ringkasan latar menyebut 5,85 juta hektare lahan diserahkan kepada pengelola pada 2026.",
+          "source": {
+            "outlet": "detik.com",
+            "url": "https://news.detik.com/berita/d-8818654/satgas-pkh-kuasai-kembali-7-juta-hektare-kawasan-hutan-sepanjang-2026"
+          }
+        }
+      ],
+      "action": "Pantau rilis resmi Satgas PKH untuk rincian lokasi, dasar hukum, dan langkah penertiban kawasan hutan pada 2027.",
+      "image": {
+        "url": "assets/0de8021500.webp",
+        "credit": "detik.com",
+        "alt": "Satgas PKH Klaim Kuasai Kembali 7 Juta Hektare Hutan 2026"
+      },
+      "sources": [
+        {
+          "outlet": "detik.com",
+          "url": "https://news.detik.com/berita/d-8818654/satgas-pkh-kuasai-kembali-7-juta-hektare-kawasan-hutan-sepanjang-2026",
+          "published_at": "2026-12-29T16:27:59+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        },
+        {
+          "outlet": "cnnindonesia.com",
+          "url": "https://www.cnnindonesia.com/nasional/20261229203433-12-1444236/menhan-sebut-satgas-pkh-kuasai-lebih-dari-7-juta-hektare-kawasan-hutan",
+          "published_at": "2026-12-29T23:15:16+07:00",
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "place": "nasional",
+      "revision": 1,
+      "first_seen": "2026-12-30",
+      "previous_edition": null,
+      "changes": []
+    },
+    {
+      "id": "c7",
+      "type": "hoax_roundup",
+      "topic_id": "t_hoaks_2026_12_30",
+      "angle": "3 pemeriksaan fakta hari ini",
+      "kicker": "Kabar beredar",
+      "title": "Tiga Klaim Salah: Audio AI dan Video Sidang Batam Dialihkan",
+      "status": "dibantah",
+      "truth": null,
+      "body": [
+        "Hari ini, 30 Desember 2026, TurnBackHoax memeriksa tiga klaim yang beredar. Klaim pertama menyebut \"Ring 1 Istana Kantongi Bukti Jokowi Dalang Makar\"; hasil pemeriksaan menyatakan klaim itu salah karena tidak ada bukti Ring 1 Istana mengantongi bukti Jokowi menjadi dalang makar dan akan masuk penjara. Klaim kedua menyebut Ketua DPC Peradi Surabaya menganggap kasus bullying Silva sudah selesai karena korban sudah meninggal; klaim ini juga salah, sebab audio dalam konten yang beredar adalah hasil rekayasa AI dengan tingkat probabilitas mencapai 95%. Klaim ketiga menyebut ibu dari pelaku pembunuhan siswi di Malang tidak terima anaknya dihukum pidana mati; hasil pemeriksaan menyatakan klaim itu salah karena video yang dibagikan merupakan kejadian di ruang sidang Pengadilan Negeri Batam dan tidak terkait dengan kasus perundungan yang terjadi di Malang, Jawa Timur.",
+        "Dari ketiga kartu tersebut, pola yang terlihat adalah penggunaan bahan yang dialihkan dari konteks lain. Pada klaim kedua, audio rekayasa AI dengan probabilitas 95% dipakai untuk membentuk pernyataan seorang tokoh. Pada klaim ketiga, video sidang di Pengadilan Negeri Batam ditempelkan ke peristiwa perundungan di Malang, Jawa Timur. Sementara klaim pertama tidak didukung bukti bahwa Ring 1 Istana mengantongi bukti Jokowi menjadi dalang makar dan akan masuk penjara.",
+        "Pembaca sebaiknya tidak langsung percaya pada konten yang menyertakan audio atau video tanpa sumber yang jelas. Periksa hasil pemeriksaan fakta dari media seperti TurnBackHoax, dan hindari membagikan klaim yang sudah dinyatakan salah."
+      ],
+      "action": "Periksa sumber asli sebelum membagikan dan jangan menyebarkan audio atau video yang asal dan konteksnya belum jelas.",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/",
+          "published_at": null,
+          "tier": 2,
+          "accessed_at": "2026-12-30T05:46:15+07:00"
+        }
+      ],
+      "revision": 1,
+      "first_seen": "2026-12-30",
+      "previous_edition": null,
+      "changes": [],
+      "items": [
+        {
+          "claim": "Ring 1 Istana Kantongi Bukti Jokowi Dalang Makar",
+          "verdict": "salah",
+          "reason": "Tidak ada bukti ring 1 Istana mengantongi bukti Jokowi menjadi dalang makar dan akan masuk penjara.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37829-salah-ring-1-istana-kantongi-bukti-jokowi-dalang-makar"
+        },
+        {
+          "claim": "Ketua DPC Peradi Surabaya Anggap Kasus Bullying Silva Sudah Selesai karena Korban Sudah Meninggal",
+          "verdict": "salah",
+          "reason": "Audio dalam konten yang beredar adalah hasil rekayasa AI dengan tingkat probabilitas mencapai 95%.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37831-salah-ketua-dpc-peradi-surabaya-anggap-kasus-bullying-silva-sudah-selesai-karena-korban-sudah-meninggal"
+        },
+        {
+          "claim": "Ibu dari Pelaku Pembunuhan Siswi di Malang Tidak Terima Anaknya Dihukum Pidana Mati",
+          "verdict": "salah",
+          "reason": "Video yang dibagikan merupakan kejadian di ruang sidang Pengadilan Negeri Batam dan tidak terkait dengan kasus perundungan yang terjadi di Malang, Jawa Timur.",
+          "outlet": "TurnBackHoax",
+          "url": "https://turnbackhoax.id/articles/37832-salah-ibu-dari-pelaku-pembunuhan-siswi-di-malang-tidak-terima-anaknya-dihukum-pidana-mati"
+        }
+      ],
+      "pattern": "Dua dari tiga klaim memakai bahan yang dialihkan dari konteks lain: audio rekayasa AI dan video sidang Pengadilan Negeri Batam yang ditempelkan ke kasus Malang."
+    }
+  ]
+}
